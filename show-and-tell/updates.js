@@ -26,11 +26,76 @@ window.NOOK_PROJECTS = {
   "Fletcher Lite": { shortName: "FL", stampColor: "#d4a574" },
   "Invisible Load": { shortName: "IL", stampColor: "#708090" },
   "The Lemonade Economy": { shortName: "TLE", stampColor: "#8A6500" },
+  "LemonlessTMS": { shortName: "LTMS" },
+  "Porpoise": { shortName: "POR" },
   "Resident Inventor": { shortName: "RI" },
   "Show & Tell Nook": { shortName: "STN" }
 };
 
 window.NOOK_UPDATES = [
+  {
+    id: "oei-retired-consultancy",
+    date: "2026-12-03",
+    project: "OEI Institute",
+    title: "Retired the consultancy and kept the methodology",
+    body: "Operational Entropy stopped offering consultancy services. The site now documents the Index, its investigation methods, and the work that grew out of them. Entropy Compatible Hiring continues separately as a software product.",
+    url: "https://operationalentropy.com/about/history/",
+    linkLabel: "Read the history of OEI"
+  },
+  {
+    id: "oei-operational-stack-review-field-guide",
+    date: "2026-12-02",
+    project: "Operational Entropy Index",
+    title: "Turned Operational Stack Review into a field guide",
+    body: "One focused investigation became a standalone guide. It takes a practitioner from defining the scope and collecting evidence to explaining findings and recommending changes. The structure makes it possible to work through one method without first reading the full OEI canon.",
+    url: "https://operationalentropy.com/services/focused-operational-investigations/operational-stack-review/",
+    linkLabel: "Read the public methodology overview"
+  },
+  {
+    id: "tsho-invention-and-software-navigation",
+    date: "2026-11-20",
+    project: "The Stuff I Have Online",
+    title: "Gave invention and software separate paths through the portfolio",
+    body: "The navigation gained distinct routes for exploring the range of inventions and seeing how a piece of software gets built. One can start with a physical design, a playable book concept, or a perspective experiment. The other leads from the software practice to a worked example in LemonlessTMS.",
+    url: "https://thestuffihave.online/site-navigation.html",
+    linkLabel: "Explore the portfolio directory"
+  },
+  {
+    id: "ltms-2-mood-modes",
+    date: "2026-11-19",
+    project: "LemonlessTMS",
+    title: "Released LemonlessTMS 2.0 with eleven Mood Modes",
+    body: "Mood Modes change what the app shows and how it behaves depending on what a person needs that day. Someone can narrow the list to lighter tasks, see what fits the time they have, or get help making a choice. Switching modes leaves the underlying tasks and their information intact.",
+    url: "https://lemonadeeconomy.online/lemonless-tms",
+    linkLabel: "Explore LemonlessTMS"
+  },
+  {
+    id: "tle-guided-site-tour",
+    date: "2026-11-15",
+    project: "The Lemonade Economy",
+    title: "Built a tour that teaches the site by using it",
+    body: "A guided walkthrough takes readers into a real problem page so they can see a recommended first action, alternatives, and the corresponding Support guidance. The tour gives readers a way to learn the structure while using it, and they can leave whenever they have enough to continue.",
+    url: "https://lemonadeeconomy.online/",
+    linkLabel: "Explore The Lemonade Economy"
+  },
+  {
+    id: "tle-section-search-and-return",
+    date: "2026-10-12",
+    project: "The Lemonade Economy",
+    title: "Made it easier to find a section and come back to it",
+    body: "Search began taking readers to the exact section where remembered wording appears. Reading markers, a return link, and a re-entry guide help people recover their place or find a useful way back after a break. This put the earlier principle of designing for return into the site itself.",
+    url: "https://lemonadeeconomy.online/release-notes",
+    linkLabel: "Browse Website Updates"
+  },
+  {
+    id: "porpoise-stance-chat-workflow",
+    date: "2026-10-10",
+    project: "Porpoise",
+    title: "Showed how to use a stance in an ordinary chat",
+    body: "The landing page gained a short workflow for downloading a stance, attaching it to a new conversation, and then starting the work. Readers could see where a stance fits into a conversation they already know how to have.",
+    url: "https://thestuffihave.online/porpoise/",
+    linkLabel: "Explore Porpoise stances"
+  },
   {
     id: "tle-two-sided-reference-system",
     date: "2026-10-01",
