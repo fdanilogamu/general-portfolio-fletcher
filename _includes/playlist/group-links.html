@@ -1,0 +1,12 @@
+{% assign groups = site.data.playlist_headers | where: "branch", include.branch %}
+{% assign branch_entries = site.data.playlists | where: "branch", include.branch %}
+<ul class="playlist-group-links">
+  {% for group in groups %}
+    {% if group.group and group.provisional != true %}
+      {% assign entries_in_group = branch_entries | where: "route", group.placement %}
+      {% if entries_in_group.size > 0 %}
+        <li><a href="{{ group.placement | relative_url }}">{{ group.title | escape }}</a></li>
+      {% endif %}
+    {% endif %}
+  {% endfor %}
+</ul>

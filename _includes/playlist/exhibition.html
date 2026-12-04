@@ -1,0 +1,26 @@
+{% assign headers = site.data.playlist_headers | where: "branch", page.playlist_branch %}
+{% assign header = headers | where: "placement", page.url | first %}
+{% assign branch = headers | first %}
+{% assign playlists = site.data.playlists | where: "branch", branch.branch %}
+<main class="playlist-exhibition playlist-{{ branch.branch }}" aria-labelledby="playlist-page-title">
+  <div class="playlist-trail">
+    <a href="{{ '/0-things-i-do-for-fun/spotify/spotify.html' | relative_url }}">Playlist archive</a>
+    {% if header.group %}<span aria-hidden="true"> / </span><a href="{{ branch.placement | relative_url }}">{{ branch.title }}</a>{% endif %}
+  </div>
+  {% assign header_file = '/' | append: header.filename %}
+  {% assign asset = site.static_files | where: "path", header_file | first %}
+  <h1 id="playlist-page-title" class="playlist-header">
+    {% if asset %}<img src="{{ header_file | relative_url }}" alt="{{ header.title | escape }}" width="1600" height="400">
+    {% else %}{{ header.title | escape }}{% endif %}
+  </h1>
+  {% if header.group %}
+    {% assign entries = playlists | where: "route", page.url %}
+    {% for entry in entries %}
+      {% include playlist/module.html entry=entry %}
+    {% endfor %}
+    {% if entries.size == 0 %}<p>No playlists in this group yet.</p>{% endif %}
+    <script src="{{ '/assets/js/playlist-copy.js' | relative_url }}" defer></script>
+  {% else %}
+    {% include playlist/group-links.html branch=branch.branch %}
+  {% endif %}
+</main>

@@ -1,0 +1,104 @@
+[
+  {
+    "title": "Mornings with María",
+    "snapshot": "images/mornings.png",
+    "spotify_id": "3BtnxFkFfaKW3vouaJygSX",
+    "route": "/0-things-i-do-for-fun/spotify/medium/these_always_slap.html"
+  },
+  {
+    "title": "El Solle",
+    "snapshot": "images/el_solle.png",
+    "spotify_id": "0OYwYFAJ1vNFqStMAi0dqY",
+    "route": "/0-things-i-do-for-fun/spotify/medium/these_always_slap.html"
+  },
+  {
+    "title": "Picky",
+    "snapshot": "images/picky.png",
+    "spotify_id": "0eCnNf1s8BE9miDBntpARK",
+    "route": "/0-things-i-do-for-fun/spotify/medium/these_always_slap.html"
+  },
+  {
+    "title": "Sway on the Drop",
+    "snapshot": "images/sway.png",
+    "spotify_id": "5x2gvTNrnBkyuA43L2aR6c",
+    "route": "/0-things-i-do-for-fun/spotify/medium/these_always_slap.html"
+  },
+  {
+    "title": "Viejitas",
+    "snapshot": "images/viejitas.png",
+    "spotify_id": "5ztNGYJad2KNzVJb481X5V",
+    "route": "/0-things-i-do-for-fun/spotify/chill/time_capsule.html"
+  },
+  {
+    "title": "90s Pop/Rock",
+    "snapshot": "images/90spoprock.png",
+    "spotify_id": "146WQgTvFoKAzghqtEmTWt",
+    "route": "/0-things-i-do-for-fun/spotify/chill/time_capsule.html"
+  },
+  {
+    "title": "Oldies",
+    "snapshot": "images/oldies.png",
+    "spotify_id": "7xZZ0OCmE21qOs98EcZT27",
+    "route": "/0-things-i-do-for-fun/spotify/chill/time_capsule.html"
+  },
+  {
+    "title": "acousticky guitarry jams",
+    "snapshot": "images/acousticky.png",
+    "spotify_id": "0KB5Z2kKanP6I9NZ4pzarY",
+    "route": "/0-things-i-do-for-fun/spotify/chill/minty_chill.html"
+  },
+  {
+    "title": "bossa novita",
+    "snapshot": "images/bossa_novita.png",
+    "spotify_id": "3EUylN2j7DdETsLj1SMN6I",
+    "route": "/0-things-i-do-for-fun/spotify/chill/minty_chill.html"
+  },
+  {
+    "title": "jack jams",
+    "snapshot": "images/jack_jams.png",
+    "spotify_id": "27l4eRSe8xCf7XHuy3ZSMj",
+    "route": "/0-things-i-do-for-fun/spotify/chill/minty_chill.html"
+  },
+  {
+    "title": "electrovegan",
+    "snapshot": "images/electrovegan.png",
+    "spotify_id": "0MxgeACTPofOJmqq44MStI",
+    "route": "/0-things-i-do-for-fun/spotify/chill/magnum_opus.html"
+  },
+  {
+    "title": "picky smooth",
+    "snapshot": "images/picky_smooth.png",
+    "spotify_id": "196WyOnZXhI0anlP6gRSjQ",
+    "route": "/0-things-i-do-for-fun/spotify/chill/for_driving.html"
+  },
+  {
+    "title": "hello mellow",
+    "snapshot": "images/hello_mellow.png",
+    "spotify_id": "6UFB8abtyhbhoxh0nYB2kC",
+    "route": "/0-things-i-do-for-fun/spotify/chill/for_driving.html"
+  },
+  {
+    "title": "picky acoustic",
+    "snapshot": "images/picky_acoustic.png",
+    "spotify_id": "2DsHOTnlIzc0xo5Vn31vtr",
+    "route": "/0-things-i-do-for-fun/spotify/chill/for_driving.html"
+  },
+  {
+    "title": "midnight molasses",
+    "snapshot": "images/midnight_molasses.png",
+    "spotify_id": "6r6K0yOaLEgJCFxdRa5IiU",
+    "route": "/0-things-i-do-for-fun/spotify/chill/for_driving.html"
+  },
+  {
+    "title": "soda monito",
+    "snapshot": "images/soda_monito.png",
+    "spotify_id": "4t3mWYor5pECgIJWsYhfXg",
+    "route": "/0-things-i-do-for-fun/spotify/chill/for_driving.html"
+  },
+  {
+    "title": "chill hype",
+    "snapshot": "images/chill_hype.png",
+    "spotify_id": "5H5E3sG9gUMPK2WbHacm8R",
+    "route": "/0-things-i-do-for-fun/spotify/chill/for_driving.html"
+  }
+]

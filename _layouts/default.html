@@ -18,6 +18,7 @@
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   {% endif %}
   <link rel="stylesheet" href="{{ '/styles.css' | relative_url }}">
+  {% if page.playlist_exhibition or page.playlist_branch %}<link rel="stylesheet" href="{{ '/assets/css/playlists.css' | relative_url }}">{% endif %}
   <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" type="image/x-icon"> 
 </head>
 
@@ -39,7 +40,7 @@
   </header>
   <div class="main-content">
     {% include sidebar.html %}
-    <div class="left-aligned-content">
+    <div class="left-aligned-content{% if page.playlist_exhibition or page.playlist_branch %} playlist-container{% endif %}">
       {{ content }}
     </div>
   </div>

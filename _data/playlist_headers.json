@@ -1,0 +1,203 @@
+[
+  {
+    "title": "Chill",
+    "branch": "chill",
+    "group": null,
+    "filename": "images/playlist-headers/chill.webp",
+    "placement": "/0-things-i-do-for-fun/spotify/chill.html",
+    "concept": "portable metallic silver and translucent CD player and wired headphones centered right, peaceful afternoon, muted teal sage cream and soft blue"
+  },
+  {
+    "title": "Medium",
+    "branch": "medium",
+    "group": null,
+    "filename": "images/playlist-headers/medium.webp",
+    "placement": "/0-things-i-do-for-fun/spotify/medium.html",
+    "concept": "portable metallic silver and translucent CD player and wired headphones centered right, rhythmic flowing shapes, mustard warm orange muted purple and cream"
+  },
+  {
+    "title": "Hype",
+    "branch": "hype",
+    "group": null,
+    "filename": "images/playlist-headers/hype.webp",
+    "placement": "/0-things-i-do-for-fun/spotify/hype.html",
+    "concept": "portable metallic silver and translucent CD player and wired headphones centered right, explosive diagonal shapes, electric orange crimson cobalt vivid yellow"
+  },
+  {
+    "title": "Time Capsule",
+    "branch": "hype",
+    "group": "Time Capsule",
+    "filename": "images/playlist-headers/hype-time-capsule.webp",
+    "placement": "/0-things-i-do-for-fun/spotify/hype/time_capsule.html",
+    "concept": "transparent plastic box with CDs and concert tickets"
+  },
+  {
+    "title": "Pure Hype",
+    "branch": "hype",
+    "group": "Pure Hype",
+    "filename": "images/playlist-headers/hype-pure-hype.webp",
+    "placement": "/0-things-i-do-for-fun/spotify/hype/pure_hype.html",
+    "concept": "crowded dance floor with exuberant movement"
+  },
+  {
+    "title": "Heavy Hype",
+    "branch": "hype",
+    "group": "Heavy Hype",
+    "filename": "images/playlist-headers/hype-heavy-hype.webp",
+    "placement": "/0-things-i-do-for-fun/spotify/hype/heavy_hype.html",
+    "concept": "huge vibrating speaker stack"
+  },
+  {
+    "title": "Feeling a bit weird",
+    "branch": "hype",
+    "group": "Feeling a bit weird",
+    "filename": "images/playlist-headers/hype-feeling-a-bit-weird.webp",
+    "placement": "/0-things-i-do-for-fun/spotify/hype/feeling_a_bit_weird.html",
+    "concept": "surreal party with incompatible social settings merging"
+  },
+  {
+    "title": "Gay songs for gay kids",
+    "branch": "hype",
+    "group": "Gay songs for gay kids",
+    "filename": "images/playlist-headers/hype-gay-songs-for-gay-kids.webp",
+    "placement": "/0-things-i-do-for-fun/spotify/hype/gay_songs_for_gay_kids.html",
+    "concept": "exuberant confectionery-inspired dance party"
+  },
+  {
+    "title": "Electro stuff",
+    "branch": "hype",
+    "group": "Electro stuff",
+    "filename": "images/playlist-headers/hype-electro-stuff.webp",
+    "placement": "/0-things-i-do-for-fun/spotify/hype/electro_stuff.html",
+    "concept": "retro futuristic robot operating electronic music equipment"
+  },
+  {
+    "title": "These always slap",
+    "branch": "medium",
+    "group": "These always slap",
+    "filename": "images/playlist-headers/medium-these-always-slap.webp",
+    "placement": "/0-things-i-do-for-fun/spotify/medium/these_always_slap.html",
+    "concept": "well loved portable CD case with assorted discs"
+  },
+  {
+    "title": "Feeling a little strange",
+    "branch": "medium",
+    "group": "Feeling a little strange",
+    "filename": "images/playlist-headers/medium-feeling-a-little-strange.webp",
+    "placement": "/0-things-i-do-for-fun/spotify/medium/feeling_a_little_strange.html",
+    "concept": "surreal suburban neighborhood with houses from different universes"
+  },
+  {
+    "title": "These can either slap or slapn't",
+    "branch": "medium",
+    "group": "These can either slap or slapn't",
+    "filename": "images/playlist-headers/medium-these-can-either-slap-or-slapnt.webp",
+    "placement": "/0-things-i-do-for-fun/spotify/medium/these_can_either_slap_or_slapnt.html",
+    "concept": "vintage jukebox with a coin suspended mid-flip"
+  },
+  {
+    "title": "Rock",
+    "branch": "medium",
+    "group": "Rock",
+    "filename": "images/playlist-headers/medium-rock.webp",
+    "placement": "/0-things-i-do-for-fun/spotify/medium/rock.html",
+    "concept": "teenage bedroom with electric guitar amplifier and band posters"
+  },
+  {
+    "title": "Straight up novelty",
+    "branch": "medium",
+    "group": "Straight up novelty",
+    "filename": "images/playlist-headers/medium-straight-up-novelty.webp",
+    "placement": "/0-things-i-do-for-fun/spotify/medium/straight_up_novelty.html",
+    "concept": "strange musical experiments on a scientist workbench"
+  },
+  {
+    "title": "Sadboi",
+    "branch": "medium",
+    "group": "Sadboi",
+    "filename": "images/playlist-headers/medium-sadboi.webp",
+    "placement": "/0-things-i-do-for-fun/spotify/medium/sadboi.html",
+    "concept": "lonely boy sitting on car hood under a streetlight in empty lot"
+  },
+  {
+    "title": "Top Songs",
+    "branch": "medium",
+    "group": "Top Songs",
+    "filename": "images/playlist-headers/medium-top-songs.webp",
+    "placement": "/0-things-i-do-for-fun/spotify/medium/top_songs.html",
+    "provisional": true,
+    "concept": "colorful CD cases arranged chronologically as annual time capsules"
+  },
+  {
+    "title": "Time Capsule",
+    "branch": "medium",
+    "group": "Time Capsule",
+    "filename": "images/playlist-headers/medium-time-capsule.webp",
+    "placement": "/0-things-i-do-for-fun/spotify/medium/time_capsule.html",
+    "concept": "drawer of tangled earbuds old MP3 players and CDs"
+  },
+  {
+    "title": "Perreo",
+    "branch": "medium",
+    "group": "Perreo",
+    "filename": "images/playlist-headers/medium-perreo.webp",
+    "placement": "/0-things-i-do-for-fun/spotify/medium/perreo.html",
+    "concept": "Latin American neighborhood block party at night"
+  },
+  {
+    "title": "Poppy",
+    "branch": "medium",
+    "group": "Poppy",
+    "filename": "images/playlist-headers/medium-poppy.webp",
+    "placement": "/0-things-i-do-for-fun/spotify/medium/poppy.html",
+    "concept": "glossy early-2000s shapes and pop-star accessories"
+  },
+  {
+    "title": "Mellow and smooth",
+    "branch": "chill",
+    "group": "Mellow and smooth",
+    "filename": "images/playlist-headers/chill-mellow-and-smooth.webp",
+    "placement": "/0-things-i-do-for-fun/spotify/chill/mellow_and_smooth.html",
+    "concept": "velvety listening room, flowing curtains and liquid reflections"
+  },
+  {
+    "title": "Magnum Opus",
+    "branch": "chill",
+    "group": "Magnum Opus",
+    "filename": "images/playlist-headers/chill-magnum-opus.webp",
+    "placement": "/0-things-i-do-for-fun/spotify/chill/magnum_opus.html",
+    "concept": "single CD in an ornate museum frame, hilariously reverent dramatic lighting"
+  },
+  {
+    "title": "Time Capsule",
+    "branch": "chill",
+    "group": "Time Capsule",
+    "filename": "images/playlist-headers/chill-time-capsule.webp",
+    "placement": "/0-things-i-do-for-fun/spotify/chill/time_capsule.html",
+    "concept": "sunlit wooden cabinet with family photos cassettes and vinyl"
+  },
+  {
+    "title": "Minty Chill",
+    "branch": "chill",
+    "group": "Minty Chill",
+    "filename": "images/playlist-headers/chill-minty-chill.webp",
+    "placement": "/0-things-i-do-for-fun/spotify/chill/minty_chill.html",
+    "concept": "open window mint curtains leafage and sunlight through ice water"
+  },
+  {
+    "title": "Sad stuff",
+    "branch": "chill",
+    "group": "Sad stuff",
+    "filename": "images/playlist-headers/chill-sad-stuff.webp",
+    "placement": "/0-things-i-do-for-fun/spotify/chill/sad_stuff.html",
+    "concept": "half-empty coffee cup beside rainy window"
+  },
+  {
+    "title": "Chill for Driving",
+    "branch": "chill",
+    "group": "Chill for Driving",
+    "filename": "images/playlist-headers/chill-chill-for-driving.webp",
+    "placement": "/0-things-i-do-for-fun/spotify/chill/for_driving.html",
+    "concept": "windshield view of winding road at dusk, softly lit dashboard"
+  }
+]

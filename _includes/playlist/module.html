@@ -1,0 +1,36 @@
+{% assign entry = include.entry %}
+{% assign art = site.data.playlist_artwork[entry.id] %}
+<article class="playlist-module" id="{{ entry.id }}" aria-labelledby="{{ entry.id }}-title">
+  <h2 id="{{ entry.id }}-title" class="playlist-hero">
+    {% if art %}
+      <img src="{{ art | relative_url }}" alt="{{ entry.title | escape }}" width="1500" height="600" loading="lazy">
+    {% else %}
+      <span>{{ entry.title | escape }}</span>
+    {% endif %}
+  </h2>
+  <div class="playlist-details">
+    {% if entry.vibe %}<p class="playlist-vibe">{{ entry.vibe | escape }}</p>{% endif %}
+    {% if entry.artists or entry.language or entry.songs or entry.hours %}
+      <dl class="playlist-metadata">
+        {% if entry.artists %}<div><dt>Representative artists</dt><dd>{{ entry.artists | escape }}</dd></div>{% endif %}
+        {% if entry.language %}<div><dt>Main language</dt><dd>{{ entry.language | escape }}</dd></div>{% endif %}
+        {% if entry.songs %}<div><dt>Songs</dt><dd>{{ entry.songs | escape }}</dd></div>{% endif %}
+        {% if entry.hours %}<div><dt>Duration (hours)</dt><dd>{{ entry.hours | escape }}</dd></div>{% endif %}
+      </dl>
+    {% endif %}
+    <div class="playlist-actions">
+      {% if entry.link %}
+        <a class="playlist-action" href="{{ entry.link | escape }}">Open on Spotify</a>
+      {% else %}
+        <label class="playlist-copy-label">Playlist name
+          <input readonly value="{{ entry.title | escape }}" data-playlist-title>
+        </label>
+        <button type="button" class="playlist-action" data-playlist-copy hidden>Copy playlist name</button>
+        <span class="playlist-copy-status" role="status"></span>
+        {% if site.data.playlist_settings.spotify_profile %}
+          <a class="playlist-action" href="{{ site.data.playlist_settings.spotify_profile | escape }}">Find this playlist on my Spotify</a>
+        {% endif %}
+      {% endif %}
+    </div>
+  </div>
+</article>

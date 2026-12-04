@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Hype Music"
+title: "Hype"
 permalink: /0-things-i-do-for-fun/spotify/hype.html
+playlist_branch: hype
 ---
-
-Under Construction
+{% include playlist/exhibition.html %}

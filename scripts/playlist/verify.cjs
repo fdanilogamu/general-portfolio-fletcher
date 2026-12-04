@@ -1,0 +1,93 @@
+const { chromium } = require('playwright');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+
+const headers = require('../../_data/playlist_headers.json');
+const playlists = require('../../_data/playlists.json');
+const archive = '/0-things-i-do-for-fun/spotify/';
+const base = process.argv[2];
+const review = path.resolve(process.argv[3] || 'playlist-review');
+
+async function verify() {
+  fs.mkdirSync(review, { recursive: true });
+  const browser = await chromium.launch({ executablePath: process.env.PLAYLIST_CHROME });
+  try {
+    for (const [label, viewport] of [
+      ['desktop', { width: 1440, height: 1000 }],
+      ['mobile', { width: 390, height: 844 }],
+    ]) {
+      const context = await browser.newContext({ viewport, permissions: ['clipboard-read', 'clipboard-write'] });
+      const page = await context.newPage();
+      const errors = [];
+      page.on('pageerror', error => errors.push(error.message));
+      const open = async route => {
+        const response = await page.goto(base + route);
+        assert.equal(response.status(), 200, route);
+        await page.locator('.playlist-exhibition').waitFor();
+        assert(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), route);
+      };
+      const shot = async stage => {
+        if (label === 'mobile' && stage === '3-group') {
+          await page.locator('.playlist-exhibition').evaluate(main => main.scrollIntoView({ behavior: 'instant' }));
+        } else {
+          await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
+        }
+        await page.screenshot({ path: path.join(review, `${label}-${stage}.png`) });
+      };
+      await open(archive + 'spotify.html');
+      assert.deepEqual(await page.locator('.playlist-entrance ol a').allTextContents(), ['Chill', 'Medium', 'Hype']);
+      await shot('1-entrance');
+      await page.getByRole('link', { name: 'Medium', exact: true }).click();
+      await page.getByRole('heading', { name: 'Medium', exact: true }).waitFor();
+      await shot('2-branch');
+      await page.getByRole('link', { name: 'These always slap', exact: true }).click();
+      await page.getByRole('heading', { name: 'These always slap', exact: true }).waitFor();
+      await shot('3-group');
+      const direct = page.getByRole('link', { name: 'Open on Spotify' }).first();
+      assert.match(await direct.getAttribute('href'), /^https:\/\/open\.spotify\.com\/playlist\/[A-Za-z0-9]{22}$/);
+      const fallback = page.locator('.playlist-module').filter({ has: page.getByRole('button', { name: 'Copy playlist name' }) }).first();
+      const title = await fallback.getByLabel('Playlist name').inputValue();
+      await fallback.getByRole('button', { name: 'Copy playlist name' }).click();
+      assert.equal(await page.evaluate(() => navigator.clipboard.readText()), title);
+      assert.equal(await fallback.getByRole('link', { name: 'Find this playlist on my Spotify' }).getAttribute('href'), 'https://open.spotify.com/user/22ahsyjj3ojwyb4agczdijkoi');
+      await fallback.evaluate(card => card.scrollIntoView({ behavior: 'instant' }));
+      await page.screenshot({ path: path.join(review, `${label}-4-discovery.png`) });
+
+      for (const header of headers) {
+        const imgResponse = await context.request.get(`${base}/${header.filename}`);
+        assert.equal(imgResponse.status(), 200, header.filename);
+        const bytes = await imgResponse.body();
+        assert.equal(bytes.toString('ascii', 0, 4), 'RIFF', header.filename);
+        assert.equal(bytes.toString('ascii', 8, 12), 'WEBP', header.filename);
+        if (header.provisional) continue;
+        await open(header.placement);
+        const img = page.getByRole('heading', { name: header.title, exact: true }).locator('img');
+        assert.deepEqual(await img.evaluate(async element => {
+          await element.decode();
+          return [element.naturalWidth, element.naturalHeight];
+        }), [1600, 400], header.filename);
+        assert(!/not for listening|top songs/i.test(await page.locator('.playlist-group-links').allTextContents().then(items => items.join(' '))));
+        if (header.group) {
+          const expected = playlists.filter(item => item.route === header.placement);
+          assert.deepEqual(await page.locator('.playlist-hero').allTextContents().then(titles => titles.map(title => title.trim())), expected.map(item => item.title));
+          for (const entry of expected) {
+            const card = page.locator(`#${entry.id}`);
+            assert.equal(await card.locator('.playlist-metadata dt').count(), ['artists', 'language', 'songs', 'hours'].filter(key => key in entry).length);
+            assert.equal(await card.locator('.playlist-vibe').count(), entry.vibe ? 1 : 0);
+          }
+        }
+      }
+      assert.deepEqual(errors, []);
+      await context.close();
+      console.log(`${label}: navigation, artwork, responsive width, metadata and clipboard verified`);
+    }
+  } finally {
+    await browser.close();
+  }
+}
+
+verify().catch(error => {
+  console.error(error);
+  process.exitCode = 1;
+});

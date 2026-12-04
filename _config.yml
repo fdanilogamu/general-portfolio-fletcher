@@ -3,6 +3,8 @@ url: "https://thestuffihave.online"
 plugins:
   - jekyll-sitemap
 exclude:
+  - scripts/playlist
+  - playlist-review
   - tests
   - porpoise-api
   - "Porpoise AI"
