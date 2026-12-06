@@ -34,6 +34,15 @@ window.NOOK_PROJECTS = {
 
 window.NOOK_UPDATES = [
   {
+    id: "ech-release-1-0-0",
+    date: "2026-12-05",
+    project: "Entropy Compatible Hiring",
+    title: "Released Entropy Compatible Hiring 1.0.0",
+    body: "The Windows release revises all ten hiring instruments and helps facilitators distinguish between what they saw and what they didn’t get a chance to assess. In a separate workflow, employees and managers can compare their observations side by side without turning them into an overall score.",
+    url: "https://operationalentropy.com/entropy-compatible-hiring/",
+    linkLabel: "Explore Entropy Compatible Hiring"
+  },
+  {
     id: "oei-retired-consultancy",
     date: "2026-12-03",
     project: "OEI Institute",
