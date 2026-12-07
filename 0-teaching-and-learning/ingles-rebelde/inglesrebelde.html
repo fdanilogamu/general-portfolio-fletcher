@@ -592,6 +592,8 @@ permalink: /0-things-i-do-for-fun/inglesrebelde.html
             }
         }
     </style>
+    <link rel="stylesheet" href="/0-teaching-and-learning/ingles-rebelde/contrastive-stress.css">
+    <script src="/0-teaching-and-learning/ingles-rebelde/contrastive-stress.js" defer></script>
 </head>
 <body>
 {% capture page_controls %}<button class="language-toggle" type="button" aria-label="Read this page in English" aria-pressed="false">English</button>{% endcapture %}
@@ -610,6 +612,7 @@ permalink: /0-things-i-do-for-fun/inglesrebelde.html
         <section class="hero">
             <h1>Inglés Rebelde</h1>
             <p class="subtitle">La revolución de aprender inglés sin perder la valentía</p>
+            <a class="stress-entry" href="#enfasis">Explora la minilección</a>
         </section>
 
 <section id="que-hacemos">
@@ -766,6 +769,48 @@ permalink: /0-things-i-do-for-fun/inglesrebelde.html
             </div>
         </section>
 
+        <section id="enfasis" class="stress-lesson" aria-labelledby="stress-title">
+            <h2 class="section-title" id="stress-title">Mismas palabras, distinto significado</h2>
+            <div class="stress-demo">
+                <p id="stress-instructions">Selecciona cada palabra para descubrir cómo cambia el significado de la frase según dónde pongas el énfasis al hablar.</p>
+                <div class="stress-sentence" role="group" aria-labelledby="stress-title" aria-describedby="stress-instructions" lang="en">
+                    <span><button type="button" data-stress="i" aria-pressed="true">I</button></span>
+                    <span><button type="button" data-stress="didnt" aria-pressed="false">didn't</button></span>
+                    <span><button type="button" data-stress="steal" aria-pressed="false">steal</button></span>
+                    <span><button type="button" data-stress="her" aria-pressed="false">her</button></span>
+                    <span><button type="button" data-stress="purse" aria-pressed="false">purse</button>.</span>
+                </div>
+                <div class="stress-scenes">
+                    <figure id="stress-i">
+                        <img src="/0-teaching-and-learning/ingles-rebelde/courtroom/i.svg" width="720" height="380" alt="El acusado se señala a sí mismo con cara de sorpresa y apunta hacia otro sospechoso." lang="es">
+                        <figcaption><strong lang="en">Someone else did.</strong><span lang="es">Fue otra persona, no yo.</span></figcaption>
+                    </figure>
+                    <figure id="stress-didnt" class="stress-inactive">
+                        <img src="/0-teaching-and-learning/ingles-rebelde/courtroom/didnt.svg" width="720" height="380" alt="El acusado niega con la cabeza y alza las dos manos ante el juez." lang="es">
+                        <figcaption><strong lang="en">I deny the accusation.</strong><span lang="es">Estoy negando la acusación.</span></figcaption>
+                    </figure>
+                    <figure id="stress-steal" class="stress-inactive">
+                        <img src="/0-teaching-and-learning/ingles-rebelde/courtroom/steal.svg" width="720" height="380" alt="El acusado pide calma con las manos. En un recuadro, la mujer le entrega el bolso con una sonrisa." lang="es">
+                        <figcaption><strong lang="en">I got it some other way.</strong><span lang="es">La conseguí de otra manera. No la robé.</span></figcaption>
+                    </figure>
+                    <figure id="stress-her" class="stress-inactive">
+                        <img src="/0-teaching-and-learning/ingles-rebelde/courtroom/her.svg" width="720" height="380" alt="El acusado apunta a la mujer del bolso azul. La otra mujer sostiene un bolso amarillo." lang="es">
+                        <figcaption><strong lang="en">It was someone else's purse.</strong><span lang="es">Era el bolso de otra persona.</span></figcaption>
+                    </figure>
+                    <figure id="stress-purse" class="stress-inactive">
+                        <img src="/0-teaching-and-learning/ingles-rebelde/courtroom/purse.svg" width="720" height="380" alt="El acusado muestra con vergüenza un paraguas. El bolso sigue junto a su dueña." lang="es">
+                        <figcaption><strong lang="en">I took something else belonging to her.</strong><span lang="es">Tomé otra cosa que le pertenecía.</span></figcaption>
+                    </figure>
+                </div>
+                <div class="stress-status" role="status" aria-atomic="true"></div>
+                <div class="stress-notes">
+                    <h3>¿Qué cambia cuando hablas?</h3>
+                    <p>En inglés hablado, puedes destacar una palabra con la voz para indicar qué parte de la idea estás contrastando, corrigiendo o poniendo en duda. A esto se le llama <strong lang="en">contrastive stress</strong>.</p>
+                    <p>La frase escrita sigue igual, pero lo que das a entender cambia. Cada escena muestra una interpretación posible. Lo que se entiende en una conversación depende del contexto.</p>
+                </div>
+            </div>
+        </section>
+
         <section id="contacto" class="contact-section">
             <h2 class="section-title">Conectemos</h2>
             <div class="contact-content">
@@ -789,6 +834,12 @@ permalink: /0-things-i-do-for-fun/inglesrebelde.html
     </footer>
     <script>
         const translations = {
+            'Explora la minilección': 'Explore the mini-lesson',
+            'Mismas palabras, distinto significado': 'Same Words, Different Meaning',
+            'Selecciona cada palabra para descubrir cómo cambia el significado de la frase según dónde pongas el énfasis al hablar.': 'Select each word to see how the meaning changes depending on where you put the emphasis when speaking.',
+            '¿Qué cambia cuando hablas?': 'What changes when you speak?',
+            'En inglés hablado, puedes destacar una palabra con la voz para indicar qué parte de la idea estás contrastando, corrigiendo o poniendo en duda. A esto se le llama contrastive stress.': 'In spoken English, you can emphasize a word to show which part of an idea you are contrasting, correcting, or questioning. This is called <strong>contrastive stress</strong>.',
+            'La frase escrita sigue igual, pero lo que das a entender cambia. Cada escena muestra una interpretación posible. Lo que se entiende en una conversación depende del contexto.': 'The written sentence stays the same, but what you imply changes. Each scene shows one possible interpretation. What a listener understands depends on the context.',
             'Aprende sin miedo': 'Learn without fear',
             'La revolución de aprender inglés sin perder la valentía': 'A bold new way to learn English without losing your nerve',
             '¿Por qué somos Rebeldes?': 'Why are we Rebels?',
@@ -852,7 +903,7 @@ permalink: /0-things-i-do-for-fun/inglesrebelde.html
         };
 
         const toggle = document.querySelector('.language-toggle');
-        const translatedElements = [...document.querySelectorAll('h1, h2, h3, p, a.btn')]
+        const translatedElements = [...document.querySelectorAll('h1, h2, h3, p, a.btn, a.stress-entry')]
             .filter((element) => translations[element.textContent.trim()])
             .map((element) => ({
                 element,

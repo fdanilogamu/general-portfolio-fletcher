@@ -1,0 +1,133 @@
+.stress-entry {
+    display: inline-block;
+    border: 2px solid var(--neon-blue);
+    border-radius: 8px;
+    padding: 9px 20px;
+    color: var(--neon-blue);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.stress-entry:hover {
+    color: var(--neon-green);
+    border-color: var(--neon-green);
+}
+
+.stress-lesson {
+    scroll-margin-top: 80px;
+}
+
+.stress-demo {
+    max-width: 760px;
+    margin-inline: auto;
+}
+
+.stress-demo > p {
+    text-align: center;
+}
+
+.stress-sentence {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: baseline;
+    gap: 6px;
+    margin-block: 18px 22px;
+    font-size: clamp(1.125rem, 4vw, 2.3rem);
+    font-weight: 800;
+    line-height: 1.25;
+}
+
+.stress-sentence button {
+    font: inherit;
+    min-width: 44px;
+    min-height: 44px;
+    padding: 4px clamp(5px, 1vw, 12px);
+    border: 2px solid rgba(0, 212, 255, 0.35);
+    border-radius: 8px;
+    background: var(--dark-gray);
+    color: var(--white);
+    cursor: pointer;
+}
+
+.stress-sentence button:hover {
+    border-color: var(--neon-blue);
+}
+
+.stress-sentence button[aria-pressed="true"] {
+    border-color: var(--neon-green);
+    background: var(--neon-green);
+    color: var(--black);
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
+}
+
+.stress-sentence button:focus-visible,
+.stress-entry:focus-visible {
+    outline: 2px solid var(--white);
+    outline-offset: 3px;
+}
+
+.stress-scenes {
+    display: grid;
+    background: var(--dark-gray);
+    border: 2px solid rgba(0, 212, 255, 0.4);
+    border-radius: 12px;
+}
+
+.stress-scenes figure {
+    grid-area: 1 / 1;
+    min-width: 0;
+}
+
+/* Every caption contributes to the height, so longer readings cannot move the notes. */
+.stress-scenes .stress-inactive {
+    visibility: hidden;
+}
+
+.stress-scenes img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 720 / 380;
+    border-radius: 10px 10px 0 0;
+}
+
+.stress-scenes figcaption {
+    display: grid;
+    gap: 4px;
+    padding: 14px 16px 18px;
+    text-align: center;
+}
+
+.stress-scenes strong {
+    color: var(--neon-green);
+    font-size: clamp(1.15rem, 3vw, 1.65rem);
+    line-height: 1.3;
+}
+
+.stress-status {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+}
+
+.stress-status > * {
+    display: block;
+}
+
+.stress-notes {
+    margin-top: 24px;
+    padding-inline-start: 16px;
+    border-inline-start: 3px solid var(--neon-blue);
+}
+
+.stress-notes h3 {
+    color: var(--neon-blue);
+}
+
+.stress-notes p {
+    margin-top: 8px;
+}
