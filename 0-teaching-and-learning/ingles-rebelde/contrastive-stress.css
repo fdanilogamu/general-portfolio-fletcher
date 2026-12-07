@@ -26,16 +26,47 @@
     text-align: center;
 }
 
+.stress-delivery {
+    width: max-content;
+    max-width: 100%;
+    margin: 18px auto 22px;
+}
+
 .stress-sentence {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
     align-items: baseline;
     gap: 6px;
-    margin-block: 18px 22px;
     font-size: clamp(1.125rem, 4vw, 2.3rem);
     font-weight: 800;
     line-height: 1.25;
+}
+
+.stress-contour {
+    display: block;
+    width: 100%;
+    margin-top: 6px;
+    overflow: hidden;
+    fill: none;
+    stroke: var(--neon-green);
+    stroke-width: 2.5;
+}
+
+.stress-contour[data-animate] path {
+    transition: transform 200ms ease-out;
+}
+
+.stress-contour-label {
+    text-align: center;
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 0.8125rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .stress-contour[data-animate] path {
+        transition: none;
+    }
 }
 
 .stress-sentence button {
@@ -48,6 +79,17 @@
     background: var(--dark-gray);
     color: var(--white);
     cursor: pointer;
+}
+
+@media (max-width: 360px) {
+    .stress-sentence {
+        gap: 3px;
+        font-size: 0.9375rem;
+    }
+
+    .stress-sentence button {
+        padding-inline: 2px;
+    }
 }
 
 .stress-sentence button:hover {
