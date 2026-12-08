@@ -20,6 +20,8 @@ An optional `Internal ID` column can carry a permanent ID from the generated rec
 
 Artwork assignments live in `_data/playlist_artwork.json` independently of imports. When Phase 2 artwork is approved, add a mapping from the playlist's internal ID to a root-relative 1500 × 600 image path. The existing playlist module will render it in the title panel. Existing Spotify screenshot paths remain in the legacy inventory.
 
+Use stylized, non-photorealistic artwork for playlist heroes. Follow the approved visual reference or medium for each playlist, and favor animation when the brief leaves the medium open.
+
 For each approved production batch, place optimized WebP files under `images/playlist-heroes/` with filenames of the form `<internal-id>.webp`. Use the exact playlist title as the sole image text and keep descriptions and metadata in the workbook. Add only the batch's ID-to-path entries to the existing JSON object. Existing images and mappings can stay in place across batches and workbook refreshes. Use a new filename for a revised image when both versions need to remain available.
 
 `artwork-inventory.json` is the December 8 canonical refresh roster in exhibition order. Each group contains its route and a list of exact titles with stable IDs. `canonical-refresh-delta.json` records changes from the previous exhibition. The live source for future batches remains `_data/playlists.json`.
