@@ -5,11 +5,17 @@ const path = require('node:path');
 
 const headers = require('../../_data/playlist_headers.json');
 const playlists = require('../../_data/playlists.json');
+const artwork = require('../../_data/playlist_artwork.json');
 const archive = '/0-things-i-do-for-fun/spotify/';
 const base = process.argv[2];
 const review = path.resolve(process.argv[3] || 'playlist-review');
 
 async function verify() {
+  const playlistIds = new Set(playlists.map(entry => entry.id));
+  for (const [id, asset] of Object.entries(artwork)) {
+    assert(playlistIds.has(id), `Unknown artwork playlist ID: ${id}`);
+    assert.match(asset, /^\/(?!\/)/, id);
+  }
   fs.mkdirSync(review, { recursive: true });
   const browser = await chromium.launch({ executablePath: process.env.PLAYLIST_CHROME });
   try {
@@ -70,9 +76,24 @@ async function verify() {
         assert(!/not for listening|top songs/i.test(await page.locator('.playlist-group-links').allTextContents().then(items => items.join(' '))));
         if (header.group) {
           const expected = playlists.filter(item => item.route === header.placement);
-          assert.deepEqual(await page.locator('.playlist-hero').allTextContents().then(titles => titles.map(title => title.trim())), expected.map(item => item.title));
+          assert.deepEqual(await page.locator('.playlist-module').evaluateAll(cards => cards.map(card => card.id)), expected.map(item => item.id));
           for (const entry of expected) {
             const card = page.locator(`#${entry.id}`);
+            const hero = card.getByRole('heading', { name: entry.title, exact: true, level: 2 });
+            assert.equal(await hero.count(), 1, entry.title);
+            const image = hero.locator('img');
+            const asset = artwork[entry.id];
+            if (asset) {
+              assert.equal(await image.getAttribute('src'), asset, entry.id);
+              assert.deepEqual(await image.evaluate(async element => {
+                element.loading = 'eager';
+                await element.decode();
+                return [element.naturalWidth, element.naturalHeight];
+              }), [1500, 600], entry.id);
+            } else {
+              assert.equal(await image.count(), 0, entry.id);
+              assert.equal((await hero.textContent()).trim(), entry.title);
+            }
             assert.equal(await card.locator('.playlist-metadata dt').count(), ['artists', 'language', 'songs', 'hours'].filter(key => key in entry).length);
             assert.equal(await card.locator('.playlist-vibe').count(), entry.vibe ? 1 : 0);
           }

@@ -1,0 +1,817 @@
+[
+  {
+    "branch": "chill",
+    "group": "Mellow and smooth",
+    "route": "/0-things-i-do-for-fun/spotify/chill/mellow_and_smooth.html",
+    "playlists": [
+      {
+        "title": "Picky smooth",
+        "id": "spotify-196WyOnZXhI0anlP6gRSjQ"
+      },
+      {
+        "title": "Gooey Distortion",
+        "id": "playlist-05742617b4b169b2"
+      },
+      {
+        "title": "Midnight Molasses",
+        "id": "spotify-6r6K0yOaLEgJCFxdRa5IiU"
+      },
+      {
+        "title": "Sexy Mellow",
+        "id": "playlist-25bcbd5b16d1e012"
+      },
+      {
+        "title": "Hello Mellow",
+        "id": "spotify-6UFB8abtyhbhoxh0nYB2kC"
+      }
+    ]
+  },
+  {
+    "branch": "chill",
+    "group": "Magnum Opus",
+    "route": "/0-things-i-do-for-fun/spotify/chill/magnum_opus.html",
+    "playlists": [
+      {
+        "title": "Electrovegan",
+        "id": "spotify-0MxgeACTPofOJmqq44MStI"
+      }
+    ]
+  },
+  {
+    "branch": "chill",
+    "group": "Time Capsule",
+    "route": "/0-things-i-do-for-fun/spotify/chill/time_capsule.html",
+    "playlists": [
+      {
+        "title": "Oldies",
+        "id": "spotify-7xZZ0OCmE21qOs98EcZT27"
+      },
+      {
+        "title": "90s pop/rock",
+        "id": "spotify-146WQgTvFoKAzghqtEmTWt"
+      },
+      {
+        "title": "Viejitas",
+        "id": "spotify-5ztNGYJad2KNzVJb481X5V"
+      }
+    ]
+  },
+  {
+    "branch": "chill",
+    "group": "Minty Chill",
+    "route": "/0-things-i-do-for-fun/spotify/chill/minty_chill.html",
+    "playlists": [
+      {
+        "title": "Solle Chill",
+        "id": "playlist-2f741b70136f828b"
+      },
+      {
+        "title": "acousticky guitarry jams",
+        "id": "spotify-0KB5Z2kKanP6I9NZ4pzarY"
+      },
+      {
+        "title": "Bossa novita",
+        "id": "spotify-3EUylN2j7DdETsLj1SMN6I"
+      },
+      {
+        "title": "Jack jams",
+        "id": "spotify-27l4eRSe8xCf7XHuy3ZSMj"
+      }
+    ]
+  },
+  {
+    "branch": "chill",
+    "group": "Sad stuff",
+    "route": "/0-things-i-do-for-fun/spotify/chill/sad_stuff.html",
+    "playlists": [
+      {
+        "title": "Camilo Depresso",
+        "id": "playlist-800c885603c6d29d"
+      }
+    ]
+  },
+  {
+    "branch": "chill",
+    "group": "Chill for Driving",
+    "route": "/0-things-i-do-for-fun/spotify/chill/for_driving.html",
+    "playlists": [
+      {
+        "title": "Chill hype",
+        "id": "spotify-5H5E3sG9gUMPK2WbHacm8R"
+      },
+      {
+        "title": "Soda Monito",
+        "id": "spotify-4t3mWYor5pECgIJWsYhfXg"
+      },
+      {
+        "title": "Picky Folk",
+        "id": "playlist-cb122c8da5338240"
+      },
+      {
+        "title": "Picky acoustic",
+        "id": "spotify-2DsHOTnlIzc0xo5Vn31vtr"
+      }
+    ]
+  },
+  {
+    "branch": "medium",
+    "group": "These always slap",
+    "route": "/0-things-i-do-for-fun/spotify/medium/these_always_slap.html",
+    "playlists": [
+      {
+        "title": "Camilo uh-huh",
+        "id": "spotify-0KY9s00D7mZXMAs3FyrtHQ"
+      },
+      {
+        "title": "Critical Thinking at the Club",
+        "id": "spotify-3S8RY6mo2a9JIUpmSa7GAo"
+      },
+      {
+        "title": "Picky Naby",
+        "id": "spotify-2smY3CT7oKg1asWX4kh6y0"
+      },
+      {
+        "title": "Lava Lamp",
+        "id": "spotify-6qyQgukHUt4eNjP4lrKNf9"
+      },
+      {
+        "title": "Camilo recent jams",
+        "id": "spotify-0CCCO0IaJ1X8dq3dujYo0i"
+      },
+      {
+        "title": "PickySolle/SollePicky",
+        "id": "spotify-2pLOiIOM8yMdpOn45PMX9n"
+      },
+      {
+        "title": "El Solle",
+        "id": "spotify-0OYwYFAJ1vNFqStMAi0dqY"
+      },
+      {
+        "title": "Picky",
+        "id": "spotify-0eCnNf1s8BE9miDBntpARK"
+      },
+      {
+        "title": "Sway on the drop",
+        "id": "spotify-5x2gvTNrnBkyuA43L2aR6c"
+      },
+      {
+        "title": "One tree hill girls",
+        "id": "playlist-471d027ead4f928d"
+      },
+      {
+        "title": "Sexy Rock Solle",
+        "id": "playlist-d8e8a9232df2ec06"
+      },
+      {
+        "title": "Karaoke time, bitch",
+        "id": "playlist-fc7d52c582fb894c"
+      },
+      {
+        "title": "Sexy Smooth Solle",
+        "id": "playlist-b50c8816ae594afe"
+      },
+      {
+        "title": "Bad b***h break up",
+        "id": "playlist-317a6cc4956a9e2a"
+      },
+      {
+        "title": "Camilo Yearn",
+        "id": "playlist-cff614c66dd5e397"
+      },
+      {
+        "title": "Camilo Romanticoso",
+        "id": "playlist-34c061f5302e8f7c"
+      }
+    ]
+  },
+  {
+    "branch": "medium",
+    "group": "Feeling a little strange",
+    "route": "/0-things-i-do-for-fun/spotify/medium/feeling_a_little_strange.html",
+    "playlists": [
+      {
+        "title": "Guilty Pleasures",
+        "id": "playlist-874cbde203db687a"
+      },
+      {
+        "title": "Suburban Creatures",
+        "id": "playlist-44792b7742effc2f"
+      },
+      {
+        "title": "Pure Christmas",
+        "id": "playlist-cd0dfd3c5a5a6bb5"
+      },
+      {
+        "title": "Road trip",
+        "id": "playlist-1cf96799853b0fae"
+      },
+      {
+        "title": "Forest afterparty",
+        "id": "playlist-39733c2f24ad9893"
+      },
+      {
+        "title": "Elven Party",
+        "id": "playlist-c2ed14cf2606516f"
+      },
+      {
+        "title": "Lerololelole",
+        "id": "playlist-053a2d922f538f40"
+      },
+      {
+        "title": "Picky urban",
+        "id": "playlist-5211ef39c84960e6"
+      },
+      {
+        "title": "Pain songs",
+        "id": "playlist-a8b62b5733392a38"
+      },
+      {
+        "title": "R I P Canceled Artists",
+        "id": "playlist-b252ada827a2fb82"
+      },
+      {
+        "title": "Picky pain",
+        "id": "playlist-5c8182c0f3267dd9"
+      },
+      {
+        "title": "A good time overall",
+        "id": "playlist-f0903e9c72674ed0"
+      },
+      {
+        "title": "White people wedding",
+        "id": "playlist-2895889f8e596f03"
+      },
+      {
+        "title": "Español despechoso",
+        "id": "playlist-b5f63daf3894700b"
+      },
+      {
+        "title": "Surfer Chic",
+        "id": "playlist-22e86c7836d8822c"
+      },
+      {
+        "title": "Early 2k forest party",
+        "id": "playlist-a410e507e8199f45"
+      },
+      {
+        "title": "Slut Core",
+        "id": "playlist-f5b9d1a26f299987"
+      },
+      {
+        "title": "Jerry 2",
+        "id": "playlist-4b850d75e763abea"
+      },
+      {
+        "title": "Music we don't know",
+        "id": "playlist-c3e48551b1741698"
+      },
+      {
+        "title": "Duets",
+        "id": "playlist-19f29927d8c49b71"
+      }
+    ]
+  },
+  {
+    "branch": "medium",
+    "group": "These can either slap or slapn't",
+    "route": "/0-things-i-do-for-fun/spotify/medium/these_can_either_slap_or_slapnt.html",
+    "playlists": [
+      {
+        "title": "Songs I can actually sing",
+        "id": "playlist-ae8cb56849e0ef47"
+      },
+      {
+        "title": "Bumpin' Somethin'",
+        "id": "playlist-a528b4ccc3f5be13"
+      },
+      {
+        "title": "Salsita Sabrosa",
+        "id": "playlist-c4157a49ba6cffe6"
+      },
+      {
+        "title": "Funky jams",
+        "id": "playlist-1d294642f750c39b"
+      },
+      {
+        "title": "Modern American Cowboy",
+        "id": "playlist-8a9030a43788696d"
+      },
+      {
+        "title": "The king of Pawp",
+        "id": "playlist-3893ffe7d5ea5bcb"
+      },
+      {
+        "title": "Evil Boy Playlist",
+        "id": "playlist-fbe5692901a2adb2"
+      },
+      {
+        "title": "Español romanticon",
+        "id": "playlist-38e5006bf8723a09"
+      },
+      {
+        "title": "Heartwrenching shit",
+        "id": "playlist-9fe21c7c301871ea"
+      },
+      {
+        "title": "Soda Mono",
+        "id": "playlist-2dd76a3eadfdc380"
+      },
+      {
+        "title": "Multi-cultural Grunge",
+        "id": "playlist-89e420ec8ea3e5d8"
+      },
+      {
+        "title": "Weyo weyo",
+        "id": "playlist-b0c224bf7b9b3630"
+      },
+      {
+        "title": "Picky Joy",
+        "id": "playlist-f1e5819ac24bd100"
+      },
+      {
+        "title": "French music",
+        "id": "playlist-e4aef697266c9a6d"
+      },
+      {
+        "title": "Early 2k Spanish",
+        "id": "playlist-c64431924743900b"
+      },
+      {
+        "title": "Young Lovers Road Trip",
+        "id": "playlist-69a5af5c77473227"
+      },
+      {
+        "title": "90s spanish",
+        "id": "playlist-8cd8cbfc15f2e81c"
+      },
+      {
+        "title": "Picky Hipster",
+        "id": "playlist-2fb95ce8f8a6bfcf"
+      },
+      {
+        "title": "Picky romantic",
+        "id": "playlist-b3d8af4b3bb0a070"
+      },
+      {
+        "title": "Español Yearn",
+        "id": "playlist-cfa22f8f1b3e52bb"
+      },
+      {
+        "title": "Trap",
+        "id": "playlist-11ba65852271cd24"
+      }
+    ]
+  },
+  {
+    "branch": "medium",
+    "group": "Rock",
+    "route": "/0-things-i-do-for-fun/spotify/medium/rock.html",
+    "playlists": [
+      {
+        "title": "Alternative Rock",
+        "id": "playlist-99806c5134d62896"
+      },
+      {
+        "title": "Nothing but Fall Out Boy",
+        "id": "playlist-c94bf03a7760afe5"
+      },
+      {
+        "title": "Every fall out boy song ever",
+        "id": "playlist-bac5ad715c4bdfed"
+      },
+      {
+        "title": "Don't Say just Anything",
+        "id": "playlist-f550e00bcbb3886b"
+      },
+      {
+        "title": "Rocksito Popsudo",
+        "id": "playlist-b9c589be661a3170"
+      },
+      {
+        "title": "Emo",
+        "id": "playlist-dca9cd96e0a72fd1"
+      }
+    ]
+  },
+  {
+    "branch": "medium",
+    "group": "Straight up novelty",
+    "route": "/0-things-i-do-for-fun/spotify/medium/straight_up_novelty.html",
+    "playlists": [
+      {
+        "title": "Shorties",
+        "id": "playlist-e6e1350a6462e536"
+      },
+      {
+        "title": "With or Without you",
+        "id": "playlist-cde25950cf88b5da"
+      },
+      {
+        "title": "Closer and that's it",
+        "id": "playlist-1c8fae8c8bb130fd"
+      },
+      {
+        "title": "I don't wanna",
+        "id": "playlist-ba61d9ab2178ebac"
+      },
+      {
+        "title": "Wanna...?",
+        "id": "playlist-ff568c291fafdddc"
+      },
+      {
+        "title": "A thousand million things",
+        "id": "playlist-52a0f3ddf0b1ac20"
+      }
+    ]
+  },
+  {
+    "branch": "medium",
+    "group": "Sadboi",
+    "route": "/0-things-i-do-for-fun/spotify/medium/sadboi.html",
+    "playlists": [
+      {
+        "title": "Redemption arc",
+        "id": "playlist-5ad5dd66de57344d"
+      },
+      {
+        "title": "#Despecho",
+        "id": "playlist-96057dacf7467629"
+      },
+      {
+        "title": "One Tree Hill Boys",
+        "id": "playlist-0619c94eaa5d6afe"
+      },
+      {
+        "title": "Picky Sad",
+        "id": "playlist-e3697ddf61083640"
+      },
+      {
+        "title": "Straight up sad",
+        "id": "playlist-9ff04a78fdf35c83"
+      }
+    ]
+  },
+  {
+    "branch": "medium",
+    "group": "Time Capsule",
+    "route": "/0-things-i-do-for-fun/spotify/medium/time_capsule.html",
+    "playlists": [
+      {
+        "title": "Early 2k rock",
+        "id": "playlist-70a1fa0782ab5c96"
+      },
+      {
+        "title": "Perreo early 2020s",
+        "id": "playlist-c74f6c0ee77b4b7f"
+      },
+      {
+        "title": "Early 2k Hip Hop and R&B",
+        "id": "playlist-d2be1dbc785e32a8"
+      },
+      {
+        "title": "Perreo late 2020s",
+        "id": "playlist-491ff63052738d43"
+      }
+    ]
+  },
+  {
+    "branch": "medium",
+    "group": "Perreo",
+    "route": "/0-things-i-do-for-fun/spotify/medium/perreo.html",
+    "playlists": [
+      {
+        "title": "Babbonee",
+        "id": "playlist-eb06375da3a178ac"
+      },
+      {
+        "title": "Bichotax",
+        "id": "playlist-bdfdecd22081f71a"
+      },
+      {
+        "title": "Perreo despechoso",
+        "id": "playlist-1487ad2e60214b70"
+      },
+      {
+        "title": "Perreo romanticoso",
+        "id": "playlist-45b61e20a31c506d"
+      },
+      {
+        "title": "Perreito Sabroso",
+        "id": "playlist-505fe5b0ce09f6b1"
+      }
+    ]
+  },
+  {
+    "branch": "medium",
+    "group": "Poppy",
+    "route": "/0-things-i-do-for-fun/spotify/medium/poppy.html",
+    "playlists": [
+      {
+        "title": "Simp Anthems",
+        "id": "playlist-6f383162b6090fce"
+      },
+      {
+        "title": "Soda Poppy",
+        "id": "playlist-d86ce0ec0fa40bae"
+      },
+      {
+        "title": "Early 2k pop",
+        "id": "playlist-bfdfde7f2c2c2841"
+      },
+      {
+        "title": "Fun poppy shit for girls",
+        "id": "playlist-c54e843d1b54f7ae"
+      },
+      {
+        "title": "Twenty tens",
+        "id": "playlist-29cf8c31372da18e"
+      },
+      {
+        "title": "Fun poppy shit for boys",
+        "id": "playlist-97e1446f45692bfa"
+      },
+      {
+        "title": "Picky Español",
+        "id": "playlist-ef233d69a71422fc"
+      },
+      {
+        "title": "TV romance",
+        "id": "playlist-3d1743206e612373"
+      },
+      {
+        "title": "Fish, chips, and guitar picks",
+        "id": "playlist-6a26a5daa0fea1c5"
+      }
+    ]
+  },
+  {
+    "branch": "hype",
+    "group": "Time Capsule",
+    "route": "/0-things-i-do-for-fun/spotify/hype/time_capsule.html",
+    "playlists": [
+      {
+        "title": "Middle/High school basketball",
+        "id": "spotify-5CCJWR7bDdAKU3AZDDc1ky"
+      },
+      {
+        "title": "Teenage TV Music",
+        "id": "spotify-6uoYn6SST5pShAc1KXtpLT"
+      },
+      {
+        "title": "8th grade sock hop",
+        "id": "spotify-3jWSIntlZONot6uyDj54B4"
+      },
+      {
+        "title": "80s pop hype",
+        "id": "spotify-5QjQKyVbh5SbgP2q6WCoP5"
+      },
+      {
+        "title": "Euro-American 90s Party",
+        "id": "spotify-1pQsFT1xFQb6ENtvNhfvlz"
+      }
+    ]
+  },
+  {
+    "branch": "hype",
+    "group": "Pure Hype",
+    "route": "/0-things-i-do-for-fun/spotify/hype/pure_hype.html",
+    "playlists": [
+      {
+        "title": "Español Hype-ish",
+        "id": "spotify-4HGO1wblaOOWhan9MAYgkH"
+      },
+      {
+        "title": "Rush Jams for Bois",
+        "id": "spotify-4bUf9TaNWIh3usIMz3qvZo"
+      },
+      {
+        "title": "Forest Party",
+        "id": "spotify-50J5XtDNTcpPi5BQUUwCjV"
+      },
+      {
+        "title": "Don't stop the paaaaarty",
+        "id": "spotify-4OMEiE7Ov86Agrc8mLJ0qf"
+      },
+      {
+        "title": "Block Party",
+        "id": "spotify-7stQgXa0mCAD46Cxdf9irc"
+      },
+      {
+        "title": "Español X",
+        "id": "spotify-7vlwstf0u28FQJmrYRXmyP"
+      },
+      {
+        "title": "Bad bunny hype",
+        "id": "spotify-0ZbFfYyAdfaHYExDVq79Dl"
+      },
+      {
+        "title": "Middle/high school rock",
+        "id": "spotify-1zHs46XGF2JsyzsyVIyrjK"
+      },
+      {
+        "title": "Rush Jams",
+        "id": "spotify-5hOoQOPMIQw9zdnwOyAeSf"
+      },
+      {
+        "title": "Hype AND Reggaeton",
+        "id": "spotify-7GI3X5SbL0ST2cVd9Mz2mn"
+      },
+      {
+        "title": "Fun Poppy Shit",
+        "id": "spotify-4RWyKUnYT1HWy5VUKRrusT"
+      },
+      {
+        "title": "Solle Hype",
+        "id": "playlist-cd04b3e467688efc"
+      },
+      {
+        "title": "Rush Jams for Girls",
+        "id": "playlist-ab224cd51fd0d066"
+      }
+    ]
+  },
+  {
+    "branch": "hype",
+    "group": "Heavy Hype",
+    "route": "/0-things-i-do-for-fun/spotify/hype/heavy_hype.html",
+    "playlists": [
+      {
+        "title": "The Rave",
+        "id": "spotify-6sFJf4NwAVG3ambagUaMte"
+      },
+      {
+        "title": "Unhinged Hype",
+        "id": "spotify-041rnvduFgLhZ58UZSsPgq"
+      },
+      {
+        "title": "Jompin Jompin",
+        "id": "spotify-3It32Y2Mts2zAGBWIJRrzo"
+      },
+      {
+        "title": "Bad B***h Jams",
+        "id": "spotify-0bx6YIn9e4vLUixVUvzlpx"
+      },
+      {
+        "title": "Fast hype",
+        "id": "spotify-3Jp7Vj5q2JqXWXwSkXXyuI"
+      },
+      {
+        "title": "Perreo Violento",
+        "id": "spotify-1Dj2DoBfFGhJy6H1Qjbe3b"
+      },
+      {
+        "title": "FUCK",
+        "id": "spotify-5bb2naFtzx9NquEqBV7UZI"
+      },
+      {
+        "title": "Digital creatures",
+        "id": "playlist-3cd39087743e9912"
+      },
+      {
+        "title": "Hype melting pot",
+        "id": "playlist-b754b49eba31d382"
+      }
+    ]
+  },
+  {
+    "branch": "hype",
+    "group": "Feeling a bit weird",
+    "route": "/0-things-i-do-for-fun/spotify/hype/feeling_a_bit_weird.html",
+    "playlists": [
+      {
+        "title": "Creatures",
+        "id": "spotify-7knL63mJG1p0JPZ2H38qfp"
+      },
+      {
+        "title": "Shrek B-Side",
+        "id": "spotify-1TsWSkf7aMWDaonk8T7uXl"
+      },
+      {
+        "title": "Songs to hate your ex to",
+        "id": "spotify-1bpE9YHEAPWcKbJopNJxK6"
+      },
+      {
+        "title": "Corporate Christmas party vibes",
+        "id": "spotify-5ZFS0ctT7tuXYfqnh5wtGn"
+      },
+      {
+        "title": "Tweaky Hype",
+        "id": "spotify-4582MAgzLaWiWcztYTsdX2"
+      },
+      {
+        "title": "Corporate Hype",
+        "id": "spotify-14Fw1b2JDVAFatLdRfpL9w"
+      },
+      {
+        "title": "Hardcore Pain",
+        "id": "spotify-7KwpKIvZSvFhPIhss5WSz5"
+      },
+      {
+        "title": "Hoedown party",
+        "id": "spotify-1XSeRcxDKcB5hMg5FMj1c7"
+      },
+      {
+        "title": "Hype Sad",
+        "id": "spotify-0F2lTyloFkG93nmXoKZSZk"
+      },
+      {
+        "title": "Grown-up basketball",
+        "id": "spotify-41MEpMiZs0XbgamnBjVruh"
+      },
+      {
+        "title": "Stifled Hype",
+        "id": "spotify-4KpkRQ2wh58aH4Zr4uT9jc"
+      },
+      {
+        "title": "ATL jams",
+        "id": "spotify-2xSBXykurPoYZQe5yXQWly"
+      },
+      {
+        "title": "Sleepy Hype",
+        "id": "spotify-7MoOjphVduFlgyHMjkqbHe"
+      },
+      {
+        "title": "2k4evr Prow test",
+        "id": "spotify-1TAm4Z0Xm5EIHfPGVEk1MU"
+      },
+      {
+        "title": "Saturday Playlist",
+        "id": "playlist-98df367fe664fcf4"
+      },
+      {
+        "title": "Camilo Hype",
+        "id": "playlist-b592f1bb42c9f02e"
+      },
+      {
+        "title": "Corporate Pizza Party",
+        "id": "playlist-d8af42fb0cab3a6e"
+      },
+      {
+        "title": "Strength potion",
+        "id": "playlist-5aaa79358b7ec12e"
+      },
+      {
+        "title": "A little bit party",
+        "id": "playlist-03a8c0800b420e8c"
+      },
+      {
+        "title": "Shakira Hype",
+        "id": "playlist-fac8b0a672b95c53"
+      }
+    ]
+  },
+  {
+    "branch": "hype",
+    "group": "Gay songs for gay kids",
+    "route": "/0-things-i-do-for-fun/spotify/hype/gay_songs_for_gay_kids.html",
+    "playlists": [
+      {
+        "title": "Marshmallow Hype",
+        "id": "spotify-4M7TUy5tmdu8UIzXfDTxoR"
+      },
+      {
+        "title": "Closet Hype",
+        "id": "spotify-6sowWVfV5jympYcvme040q"
+      },
+      {
+        "title": "Ultra queer",
+        "id": "spotify-4Ekp4K1RQdsXONOxAgMxba"
+      },
+      {
+        "title": "Soda Hype",
+        "id": "spotify-4Ly4U8w1tUlL9T8CqpBFMv"
+      },
+      {
+        "title": "Picky Hype",
+        "id": "spotify-39N2lNXi8ueG9XVcJWDAUB"
+      },
+      {
+        "title": "Strawberry Hype",
+        "id": "spotify-3X7wuZEuWL1PiCS8g8IRjc"
+      },
+      {
+        "title": "Lime Hype",
+        "id": "playlist-5899d711c231fe08"
+      },
+      {
+        "title": "Sexy Hype Solle",
+        "id": "playlist-6bf1a18d1c2786d3"
+      }
+    ]
+  },
+  {
+    "branch": "hype",
+    "group": "Electro stuff",
+    "route": "/0-things-i-do-for-fun/spotify/hype/electro_stuff.html",
+    "playlists": [
+      {
+        "title": "Beep Boops",
+        "id": "spotify-4yZDZKG6FTZMSViWzgCUXT"
+      },
+      {
+        "title": "DIGITAL stuff",
+        "id": "spotify-0JfpyWBKMgRuPLwYzZQZBA"
+      }
+    ]
+  }
+]

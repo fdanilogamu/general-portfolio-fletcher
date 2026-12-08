@@ -49,6 +49,9 @@ def import_workbook(path, sheet_name):
     groups = {(h["branch"], key(h["group"])): h for h in headers if h["group"]}
     previous = read_json(OUTPUT, [])
     legacy = read_json(ROOT / "scripts/playlist/legacy.json", [])
+    editorial = read_json(ROOT / "scripts/playlist/editorial.json", {})
+    title_ids = {key(title): identifier for title, identifier in editorial.get("title_ids", {}).items()}
+    retired_legacy = set(editorial.get("retired_legacy_spotify_ids", []))
     workbook = load_workbook(path, data_only=True)
     sheet = workbook[sheet_name]
     columns = {key(cell.value): cell.column - 1 for cell in sheet[1] if cell.value}
@@ -90,6 +93,9 @@ def import_workbook(path, sheet_name):
         old = next(iter(candidates), None)
         if link and not sid:
             report.append(f"Row {number}: invalid direct link for {row['title']!r}")
+        if (sid or (old and old["spotify_id"])) in retired_legacy:
+            report.append(f"Row {number}: withheld retired legacy playlist {row['title']!r}")
+            continue
         if key(row["group"]) == "not for listening" or (group and group.get("provisional")):
             report.append(f"Row {number}: withheld ({row['group']})")
             if sid or old:
@@ -134,6 +140,7 @@ def import_workbook(path, sheet_name):
                 if key(p["title"]) == title_key and (not sid or not p.get("spotify_id"))
             ]
         explicit = cells[columns["internal id"]].value if "internal id" in columns else None
+        explicit = explicit or title_ids.get(title_key)
         if len(matches) > 1 or (not sid and source_titles[title_key] > 1):
             report.append(f"Row {number}: ambiguous prior identity for {row['title']!r}; use Internal ID to resolve")
         seed = title_key if source_titles[title_key] == 1 else f"{title_key}/{row['route']}"
@@ -153,6 +160,9 @@ def import_workbook(path, sheet_name):
     records = [row for row in records if row.get("spotify_id") not in excluded_legacy]
     for item in legacy:
         sid = item["spotify_id"]
+        if sid in retired_legacy:
+            report.append(f"Withheld retired legacy playlist {item['title']!r} ({sid})")
+            continue
         if sid in used_legacy or sid in excluded_legacy:
             continue
         group = next(h for h in headers if h["placement"] == item["route"])
