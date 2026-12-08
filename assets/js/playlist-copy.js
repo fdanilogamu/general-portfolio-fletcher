@@ -1,4 +1,4 @@
-document.querySelectorAll('[data-playlist-copy]').forEach(button => {
+window.enablePlaylistCopy = (root = document) => root.querySelectorAll('[data-playlist-copy][hidden]').forEach(button => {
   const actions = button.parentElement;
   const title = actions.querySelector('[data-playlist-title]');
   const status = actions.querySelector('[role="status"]');
@@ -15,3 +15,4 @@ document.querySelectorAll('[data-playlist-copy]').forEach(button => {
     }
   });
 });
+window.enablePlaylistCopy();

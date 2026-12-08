@@ -188,7 +188,7 @@ test('specialized controls retain language selector, calculator flow and playlis
   assert.doesNotMatch(language.match(/\.language-toggle \{([\s\S]*?)\}/)[1],/position:|top:|right:|z-index:/);
   assert.match(compose(sourceFor('/0-things-i-do-for-fun/ircalc.html')),/flex-direction: column/);
   assert.match(page('0-music-and-mischief/spotify/spotify.md').metadata,/published: false/);
-  assert.match(page(sourceFor('/0-things-i-do-for-fun/spotify/spotify.html')).body,/playlist_body \| markdownify/);
+  assert.match(page(sourceFor('/0-things-i-do-for-fun/spotify/energy.html')).body,/playlist_body \| markdownify/);
 });
 
 test('crypto rejection sampling excludes modulo bias',()=>{

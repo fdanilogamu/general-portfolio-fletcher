@@ -9,6 +9,7 @@
     {% endif %}
   </h2>
   <div class="playlist-details">
+    {% if include.explanation %}<div class="word-web-explanation" data-word-web-explanation></div>{% endif %}
     {% if entry.vibe %}<p class="playlist-vibe">{{ entry.vibe | escape }}</p>{% endif %}
     {% if entry.artists or entry.language or entry.songs or entry.hours %}
       <dl class="playlist-metadata">

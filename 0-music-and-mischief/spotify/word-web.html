@@ -1,0 +1,40 @@
+---
+layout: default
+title: Word Web
+playlist_exhibition: true
+permalink: /0-things-i-do-for-fun/spotify/word-web.html
+---
+
+<main class="playlist-exhibition word-web" aria-labelledby="playlist-page-title">
+  <p class="playlist-trail"><a href="{{ '/0-things-i-do-for-fun/spotify/spotify.html' | relative_url }}">Playlist Journey</a></p>
+  <h1 id="playlist-page-title" class="playlist-header">Word Web</h1>
+  <p id="word-web-instructions">Pick words for how you want the music to feel.</p>
+  <form data-word-web data-source="{{ '/0-things-i-do-for-fun/spotify/word-web-data.json' | relative_url }}" aria-describedby="word-web-instructions" hidden>
+    <div class="word-web-actions">
+      <button class="playlist-action" type="submit">Find my playlists</button>
+      <button class="word-web-clear" type="button">Clear selection</button>
+      <p role="status" data-word-web-status></p>
+    </div>
+    <div class="word-web-field" role="group" aria-label="Words">
+      {% assign terms = site.data.word_web_terms | sort_natural: "label" %}
+      {% for term in terms %}
+      <button type="button" class="word-web-word" aria-pressed="false">{{ term.label | escape }}</button>
+      {% endfor %}
+    </div>
+  </form>
+  <noscript><p>Turn on JavaScript to use Word Web. <a href="{{ '/0-things-i-do-for-fun/spotify/energy.html' | relative_url }}">Browse by energy</a>.</p></noscript>
+  <section class="word-web-results" aria-labelledby="word-web-results-title" hidden>
+    <h2 id="word-web-results-title" tabindex="-1">Playlist matches</h2>
+    <p data-word-web-query></p>
+    <ol data-word-web-matches></ol>
+  </section>
+  {% for playlist in site.data.playlists %}
+  <template id="word-web-{{ playlist.id }}">
+    <li class="playlist-{{ playlist.branch }}">
+      {% include playlist/module.html entry=playlist explanation=true %}
+    </li>
+  </template>
+  {% endfor %}
+</main>
+<script src="{{ '/assets/js/playlist-copy.js' | relative_url }}" defer></script>
+<script type="module" src="{{ '/assets/js/word-web.mjs' | relative_url }}"></script>

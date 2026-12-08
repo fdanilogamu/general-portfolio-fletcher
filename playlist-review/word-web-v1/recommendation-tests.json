@@ -1,0 +1,3110 @@
+[
+  {
+    "query": [
+      "Bubbly",
+      "Romantic",
+      "Groovy"
+    ],
+    "evaluated": 167,
+    "results": [
+      {
+        "title": "Perreo romanticoso",
+        "id": "playlist-45b61e20a31c506d",
+        "score": 0.42166995784553246,
+        "facets": [
+          {
+            "label": "Romantic",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.96,
+            "evidence": "The romantic side of perreo, from tender affection and enthusiastic infatuation to flirtation, seduction and yearning.",
+            "weight": 1
+          },
+          {
+            "label": "Groovy",
+            "source": "model",
+            "affinity": 0.14267999999999995,
+            "evidence": "Music for when you're feeling particularly romanticoso, with enough room for tenderness and horniness to coexist.",
+            "weight": 1
+          },
+          {
+            "label": "Bubbly",
+            "source": "model",
+            "affinity": 0.31816000000000005,
+            "evidence": "Music for when you're feeling particularly romanticoso, with enough room for tenderness and horniness to coexist.",
+            "weight": 1
+          }
+        ],
+        "explanation": "A partial match in the playlist notes: “The romantic side of perreo, from tender affection and enthusiastic infatuation to flirtation, seduction and yearning.” The notes leave part of your selection unconfirmed."
+      },
+      {
+        "title": "Funky jams",
+        "id": "playlist-1d294642f750c39b",
+        "score": 0.386916687547581,
+        "facets": [
+          {
+            "label": "Romantic",
+            "source": "model",
+            "affinity": 0,
+            "evidence": "Expressive basslines, playful syncopation and instrumentation that works together to create an irresistible groove.",
+            "weight": 1
+          },
+          {
+            "label": "Groovy",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.98,
+            "evidence": "Expressive basslines, playful syncopation and instrumentation that works together to create an irresistible groove.",
+            "weight": 1
+          },
+          {
+            "label": "Bubbly",
+            "source": "model",
+            "affinity": 0.39524000000000004,
+            "evidence": "Expressive basslines, playful syncopation and instrumentation that works together to create an irresistible groove.",
+            "weight": 1
+          }
+        ],
+        "explanation": "A partial match in the playlist notes: “Expressive basslines, playful syncopation and instrumentation that works together to create an irresistible groove.” The notes leave part of your selection unconfirmed."
+      },
+      {
+        "title": "Sexy Smooth Solle",
+        "id": "playlist-b50c8816ae594afe",
+        "score": 0.3672427329954961,
+        "facets": [
+          {
+            "label": "Romantic",
+            "source": "model",
+            "affinity": 0.09676,
+            "evidence": "Effortlessly sexy songs with smooth grooves, warm vocals and a flirtatious quality.",
+            "weight": 1
+          },
+          {
+            "label": "Groovy",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.92,
+            "evidence": "Effortlessly sexy songs with smooth grooves, warm vocals and a flirtatious quality.",
+            "weight": 1
+          },
+          {
+            "label": "Bubbly",
+            "source": "model",
+            "affinity": 0.2706,
+            "evidence": "Effortlessly sexy songs with smooth grooves, warm vocals and a flirtatious quality.",
+            "weight": 1
+          }
+        ],
+        "explanation": "A partial match in the playlist notes: “Effortlessly sexy songs with smooth grooves, warm vocals and a flirtatious quality.” The notes leave part of your selection unconfirmed."
+      }
+    ]
+  },
+  {
+    "query": [
+      "Sad",
+      "Yearning",
+      "Intense"
+    ],
+    "evaluated": 167,
+    "results": [
+      {
+        "title": "Heartwrenching shit",
+        "id": "playlist-9fe21c7c301871ea",
+        "score": 0.8733333333333334,
+        "facets": [
+          {
+            "label": "Sad",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.84,
+            "evidence": "Songs that reliably make me feel something intensely, regardless of whether that feeling is sadness, longing, love or something overwhelmingly beautiful.",
+            "weight": 1
+          },
+          {
+            "label": "Yearning",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.83,
+            "evidence": "Songs that reliably make me feel something intensely, regardless of whether that feeling is sadness, longing, love or something overwhelmingly beautiful.",
+            "weight": 1
+          },
+          {
+            "label": "Intense",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.95,
+            "evidence": "Songs that reliably make me feel something intensely, regardless of whether that feeling is sadness, longing, love or something overwhelmingly beautiful.",
+            "weight": 1
+          }
+        ],
+        "explanation": "The playlist notes describe: “Songs that reliably make me feel something intensely, regardless of whether that feeling is sadness, longing, love or something overwhelmingly beautiful.”"
+      },
+      {
+        "title": "TV romance",
+        "id": "playlist-3d1743206e612373",
+        "score": 0.5665433251459208,
+        "facets": [
+          {
+            "label": "Sad",
+            "source": "model",
+            "affinity": 0.17712,
+            "evidence": "Music that captures romance as it's experienced on television, with a certain cinematic intensity to the affection, longing, attraction and heartbreak.",
+            "weight": 1
+          },
+          {
+            "label": "Yearning",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.86,
+            "evidence": "Music that captures romance as it's experienced on television, with a certain cinematic intensity to the affection, longing, attraction and heartbreak.",
+            "weight": 1
+          },
+          {
+            "label": "Intense",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.79,
+            "evidence": "Music that captures romance as it's experienced on television, with a certain cinematic intensity to the affection, longing, attraction and heartbreak.",
+            "weight": 1
+          }
+        ],
+        "explanation": "A partial match in the playlist notes: “Music that captures romance as it's experienced on television, with a certain cinematic intensity to the affection, longing, attraction and heartbreak.” The notes leave part of your selection unconfirmed."
+      },
+      {
+        "title": "Hype Sad",
+        "id": "spotify-0F2lTyloFkG93nmXoKZSZk",
+        "score": 0.5537271299659025,
+        "facets": [
+          {
+            "label": "Sad",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.91,
+            "evidence": "For when you're sad but you're not depressed, and you still wanna turn up.",
+            "weight": 1
+          },
+          {
+            "label": "Yearning",
+            "source": "model",
+            "affinity": 0.13775999999999997,
+            "evidence": "For when you're sad but you're not depressed, and you still wanna turn up.",
+            "weight": 1
+          },
+          {
+            "label": "Intense",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.76,
+            "evidence": "Energetic, emotionally charged music that allows you to enjoy yourself without necessarily trying to cheer yourself up.",
+            "weight": 1
+          }
+        ],
+        "explanation": "A partial match in the playlist notes: “For when you're sad but you're not depressed, and you still wanna turn up.” · “Energetic, emotionally charged music that allows you to enjoy yourself without necessarily trying to cheer yourself up.” The notes leave part of your selection unconfirmed."
+      }
+    ]
+  },
+  {
+    "query": [
+      "Bright",
+      "Heartbroken",
+      "Danceable"
+    ],
+    "evaluated": 167,
+    "results": [
+      {
+        "title": "Español despechoso",
+        "id": "playlist-b5f63daf3894700b",
+        "score": 0.6482530866586969,
+        "facets": [
+          {
+            "label": "Heartbroken",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.96,
+            "evidence": "Heartbreak, betrayal and romantic disappointment expressed through music that's as satisfying to dance to as it is to sing dramatically",
+            "weight": 1
+          },
+          {
+            "label": "Bright",
+            "source": "model",
+            "affinity": 0.17384,
+            "evidence": "Spanish-language songs for indulging in a little despecho.",
+            "weight": 1
+          },
+          {
+            "label": "Danceable",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.94,
+            "evidence": "Heartbreak, betrayal and romantic disappointment expressed through music that's as satisfying to dance to as it is to sing dramatically",
+            "weight": 1
+          }
+        ],
+        "explanation": "A partial match in the playlist notes: “Heartbreak, betrayal and romantic disappointment expressed through music that's as satisfying to dance to as it is to sing dramatically” The notes leave part of your selection unconfirmed."
+      },
+      {
+        "title": "Perreo despechoso",
+        "id": "playlist-1487ad2e60214b70",
+        "score": 0.6001853385678246,
+        "facets": [
+          {
+            "label": "Heartbroken",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.95,
+            "evidence": "Reggaetón across different eras about heartbreak, romantic disappointment, lingering attachment and everything that comes with it.",
+            "weight": 1
+          },
+          {
+            "label": "Bright",
+            "source": "model",
+            "affinity": 0.09019999999999999,
+            "evidence": "You're at home with your headphones on, listening to perfectly danceable music with a single tear running down your cheek.",
+            "weight": 1
+          },
+          {
+            "label": "Danceable",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.93,
+            "evidence": "You're at home with your headphones on, listening to perfectly danceable music with a single tear running down your cheek.",
+            "weight": 1
+          }
+        ],
+        "explanation": "A partial match in the playlist notes: “Reggaetón across different eras about heartbreak, romantic disappointment, lingering attachment and everything that comes with it.” · “You're at home with your headphones on, listening to perfectly danceable music with a single tear running down your cheek.” The notes leave part of your selection unconfirmed."
+      },
+      {
+        "title": "TV romance",
+        "id": "playlist-3d1743206e612373",
+        "score": 0.41093531076888856,
+        "facets": [
+          {
+            "label": "Heartbroken",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.83,
+            "evidence": "Music that captures romance as it's experienced on television, with a certain cinematic intensity to the affection, longing, attraction and heartbreak.",
+            "weight": 1
+          },
+          {
+            "label": "Bright",
+            "source": "model",
+            "affinity": 0.22796000000000005,
+            "evidence": "Music that captures romance as it's experienced on television, with a certain cinematic intensity to the affection, longing, attraction and heartbreak.",
+            "weight": 1
+          },
+          {
+            "label": "Danceable",
+            "source": "model",
+            "affinity": 0.29848,
+            "evidence": "Music that captures romance as it's experienced on television, with a certain cinematic intensity to the affection, longing, attraction and heartbreak.",
+            "weight": 1
+          }
+        ],
+        "explanation": "A partial match in the playlist notes: “Music that captures romance as it's experienced on television, with a certain cinematic intensity to the affection, longing, attraction and heartbreak.” The notes leave part of your selection unconfirmed."
+      }
+    ]
+  },
+  {
+    "query": [
+      "Relaxed",
+      "Groovy",
+      "Driving"
+    ],
+    "evaluated": 167,
+    "results": [
+      {
+        "title": "Chill hype",
+        "id": "spotify-5H5E3sG9gUMPK2WbHacm8R",
+        "score": 0.8933333333333332,
+        "facets": [
+          {
+            "label": "Relaxed",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.89,
+            "evidence": "A combination of laid-back swagger and rhythmic momentum that's particularly satisfying when driving.",
+            "weight": 1
+          },
+          {
+            "label": "Groovy",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.82,
+            "evidence": "A combination of laid-back swagger and rhythmic momentum that's particularly satisfying when driving.",
+            "weight": 1
+          },
+          {
+            "label": "Driving",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.97,
+            "evidence": "A combination of laid-back swagger and rhythmic momentum that's particularly satisfying when driving.",
+            "weight": 1
+          }
+        ],
+        "explanation": "The playlist notes describe: “A combination of laid-back swagger and rhythmic momentum that's particularly satisfying when driving.”"
+      },
+      {
+        "title": "El Solle",
+        "id": "spotify-0OYwYFAJ1vNFqStMAi0dqY",
+        "score": 0.6090648725689756,
+        "facets": [
+          {
+            "label": "Relaxed",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.83,
+            "evidence": "Enjoyable across many circumstances, ignorable in conversation but it can also draw you in if you let it for things like singing and moving a little.",
+            "weight": 1
+          },
+          {
+            "label": "Groovy",
+            "source": "model",
+            "affinity": 0.17548,
+            "evidence": "Enjoyable across many circumstances, ignorable in conversation but it can also draw you in if you let it for things like singing and moving a little.",
+            "weight": 1
+          },
+          {
+            "label": "Driving",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.95,
+            "evidence": "This is a playlist to put on in the car with friends",
+            "weight": 1
+          }
+        ],
+        "explanation": "A partial match in the playlist notes: “This is a playlist to put on in the car with friends” · “Enjoyable across many circumstances, ignorable in conversation but it can also draw you in if you let it for things like singing and moving a little.” The notes leave part of your selection unconfirmed."
+      },
+      {
+        "title": "Modern American Cowboy",
+        "id": "playlist-8a9030a43788696d",
+        "score": 0.5797543901067287,
+        "facets": [
+          {
+            "label": "Relaxed",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.83,
+            "evidence": "Guitar-driven nostalgia, laid-back swagger, a bit of rebelliousness and sentimentality, and the feeling of driving with the windows down.",
+            "weight": 1
+          },
+          {
+            "label": "Groovy",
+            "source": "model",
+            "affinity": 0.12300000000000004,
+            "evidence": "Guitar-driven nostalgia, laid-back swagger, a bit of rebelliousness and sentimentality, and the feeling of driving with the windows down.",
+            "weight": 1
+          },
+          {
+            "label": "Driving",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.94,
+            "evidence": "Guitar-driven nostalgia, laid-back swagger, a bit of rebelliousness and sentimentality, and the feeling of driving with the windows down.",
+            "weight": 1
+          }
+        ],
+        "explanation": "A partial match in the playlist notes: “Guitar-driven nostalgia, laid-back swagger, a bit of rebelliousness and sentimentality, and the feeling of driving with the windows down.” The notes leave part of your selection unconfirmed."
+      }
+    ]
+  },
+  {
+    "query": [
+      "Mystical",
+      "Shimmering",
+      "Danceable"
+    ],
+    "evaluated": 167,
+    "results": [
+      {
+        "title": "Elven Party",
+        "id": "playlist-c2ed14cf2606516f",
+        "score": 0.8766666666666666,
+        "facets": [
+          {
+            "label": "Shimmering",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.98,
+            "evidence": "A mixture of quirky indie pop, shimmering electronic textures and playful rhythms with a particularly sparkly, angular bounciness.",
+            "weight": 1
+          },
+          {
+            "label": "Mystical",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.89,
+            "evidence": "You're partying with elves in a forest of bioluminescent trees.",
+            "weight": 1
+          },
+          {
+            "label": "Danceable",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.76,
+            "evidence": "The dancing is a little strange, there's something mischievous about the atmosphere",
+            "weight": 1
+          }
+        ],
+        "explanation": "The playlist notes describe: “A mixture of quirky indie pop, shimmering electronic textures and playful rhythms with a particularly sparkly, angular bounciness.” · “You're partying with elves in a forest of bioluminescent trees.”"
+      },
+      {
+        "title": "Forest Party",
+        "id": "spotify-50J5XtDNTcpPi5BQUUwCjV",
+        "score": 0.5624122382339158,
+        "facets": [
+          {
+            "label": "Shimmering",
+            "source": "model",
+            "affinity": 0.04756,
+            "evidence": "There's something communal and slightly mystical about these songs, with lots of indie and folky elements that lend themselves to dancing around a bonfire.",
+            "weight": 1
+          },
+          {
+            "label": "Mystical",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.91,
+            "evidence": "There's something communal and slightly mystical about these songs, with lots of indie and folky elements that lend themselves to dancing around a bonfire.",
+            "weight": 1
+          },
+          {
+            "label": "Danceable",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.92,
+            "evidence": "There's something communal and slightly mystical about these songs, with lots of indie and folky elements that lend themselves to dancing around a bonfire.",
+            "weight": 1
+          }
+        ],
+        "explanation": "A partial match in the playlist notes: “There's something communal and slightly mystical about these songs, with lots of indie and folky elements that lend themselves to dancing around a bonfire.” The notes leave part of your selection unconfirmed."
+      },
+      {
+        "title": "Forest afterparty",
+        "id": "playlist-39733c2f24ad9893",
+        "score": 0.5422037801691715,
+        "facets": [
+          {
+            "label": "Shimmering",
+            "source": "model",
+            "affinity": 0,
+            "evidence": "Everyone is dancing with an almost ceremonial enthusiasm.",
+            "weight": 1
+          },
+          {
+            "label": "Mystical",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.93,
+            "evidence": "Everyone is dancing with an almost ceremonial enthusiasm. You can't quite establish whether you've been invited to a party or accidentally interrupted a ritual",
+            "weight": 1
+          },
+          {
+            "label": "Danceable",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.91,
+            "evidence": "Everyone is dancing with an almost ceremonial enthusiasm. You can't quite establish whether you've been invited to a party or accidentally interrupted a ritual",
+            "weight": 1
+          }
+        ],
+        "explanation": "A partial match in the playlist notes: “Everyone is dancing with an almost ceremonial enthusiasm. You can't quite establish whether you've been invited to a party or accidentally interrupted a ritual” The notes leave part of your selection unconfirmed."
+      }
+    ]
+  },
+  {
+    "query": [
+      "Sexy",
+      "Playful",
+      "Energetic",
+      "Tender",
+      "Mischievous"
+    ],
+    "evaluated": 167,
+    "results": [
+      {
+        "title": "Sexy Hype Solle",
+        "id": "playlist-6bf1a18d1c2786d3",
+        "score": 0.744638437398995,
+        "facets": [
+          {
+            "label": "Tender",
+            "source": "model",
+            "affinity": 0.10988000000000002,
+            "evidence": "High-energy songs with a playful, mischievous and physically expressive kind of sexiness.",
+            "weight": 1
+          },
+          {
+            "label": "Sexy",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.96,
+            "evidence": "High-energy songs with a playful, mischievous and physically expressive kind of sexiness.",
+            "weight": 1
+          },
+          {
+            "label": "Energetic",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.96,
+            "evidence": "High-energy songs with a playful, mischievous and physically expressive kind of sexiness.",
+            "weight": 1
+          },
+          {
+            "label": "Playful",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.95,
+            "evidence": "High-energy songs with a playful, mischievous and physically expressive kind of sexiness.",
+            "weight": 1
+          },
+          {
+            "label": "Mischievous",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.95,
+            "evidence": "High-energy songs with a playful, mischievous and physically expressive kind of sexiness.",
+            "weight": 1
+          }
+        ],
+        "explanation": "A partial match in the playlist notes: “High-energy songs with a playful, mischievous and physically expressive kind of sexiness.” The notes leave part of your selection unconfirmed."
+      },
+      {
+        "title": "Lime Hype",
+        "id": "playlist-5899d711c231fe08",
+        "score": 0.5350125337266669,
+        "facets": [
+          {
+            "label": "Tender",
+            "source": "model",
+            "affinity": 0.21976000000000004,
+            "evidence": "Fresh, energetic and a little cocky.",
+            "weight": 1
+          },
+          {
+            "label": "Sexy",
+            "source": "model",
+            "affinity": 0.35424,
+            "evidence": "Fresh, energetic and a little cocky.",
+            "weight": 1
+          },
+          {
+            "label": "Energetic",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.92,
+            "evidence": "Fresh, energetic and a little cocky. Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Playful",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.86,
+            "evidence": "Fresh, energetic and a little cocky. Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Mischievous",
+            "source": "model",
+            "affinity": 0.46904,
+            "evidence": "Fresh, energetic and a little cocky.",
+            "weight": 1
+          }
+        ],
+        "explanation": "A partial match in the playlist notes: “Fresh, energetic and a little cocky. Music with a playful, almost citrusy sharpness to it.” The notes leave part of your selection unconfirmed."
+      },
+      {
+        "title": "Camilo Romanticoso",
+        "id": "playlist-34c061f5302e8f7c",
+        "score": 0.36042938727027557,
+        "facets": [
+          {
+            "label": "Tender",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.95,
+            "evidence": "Songs that capture the tenderness, playfulness and sheer delight of being in love with someone.",
+            "weight": 1
+          },
+          {
+            "label": "Sexy",
+            "source": "model",
+            "affinity": 0.32800000000000007,
+            "evidence": "Songs that capture the tenderness, playfulness and sheer delight of being in love with someone.",
+            "weight": 1
+          },
+          {
+            "label": "Energetic",
+            "source": "model",
+            "affinity": 0,
+            "evidence": "My personal selection of Camilo songs for when I'm feeling particularly romanticoso.",
+            "weight": 1
+          },
+          {
+            "label": "Playful",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.92,
+            "evidence": "Songs that capture the tenderness, playfulness and sheer delight of being in love with someone.",
+            "weight": 1
+          },
+          {
+            "label": "Mischievous",
+            "source": "model",
+            "affinity": 0,
+            "evidence": "Songs that capture the tenderness, playfulness and sheer delight of being in love with someone.",
+            "weight": 1
+          }
+        ],
+        "explanation": "A partial match in the playlist notes: “Songs that capture the tenderness, playfulness and sheer delight of being in love with someone.” The notes leave part of your selection unconfirmed."
+      }
+    ]
+  },
+  {
+    "query": [
+      "Acoustic",
+      "Bright",
+      "Folk"
+    ],
+    "evaluated": 167,
+    "results": [
+      {
+        "title": "Picky acoustic",
+        "id": "spotify-2DsHOTnlIzc0xo5Vn31vtr",
+        "score": 0.7311775178796335,
+        "facets": [
+          {
+            "label": "Bright",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.88,
+            "evidence": "bringing together music across genres with acoustic instrumental textures, melodic brightness and a poppy sensibility.",
+            "weight": 1
+          },
+          {
+            "label": "Acoustic",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.94,
+            "evidence": "bringing together music across genres with acoustic instrumental textures, melodic brightness and a poppy sensibility.",
+            "weight": 1
+          },
+          {
+            "label": "Folk",
+            "source": "model",
+            "affinity": 0.39524000000000004,
+            "evidence": "The acoustic manifestation of Picky, bringing together music across genres with acoustic instrumental textures, melodic brightness and a poppy sensibility.",
+            "weight": 1
+          }
+        ],
+        "explanation": "A partial match in the playlist notes: “bringing together music across genres with acoustic instrumental textures, melodic brightness and a poppy sensibility.” The notes leave part of your selection unconfirmed."
+      },
+      {
+        "title": "acousticky guitarry jams",
+        "id": "spotify-0KB5Z2kKanP6I9NZ4pzarY",
+        "score": 0.7148556099818435,
+        "facets": [
+          {
+            "label": "Bright",
+            "source": "model",
+            "affinity": 0.369,
+            "evidence": "A collection of music with a predominantly acoustic, guitar-driven sound, including songs that aren't strictly acoustic but share that instrumental character.",
+            "weight": 1
+          },
+          {
+            "label": "Acoustic",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.95,
+            "evidence": "A collection of music with a predominantly acoustic, guitar-driven sound, including songs that aren't strictly acoustic but share that instrumental character. Lots of folk, indie rock and singer-songwriter music",
+            "weight": 1
+          },
+          {
+            "label": "Folk",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.86,
+            "evidence": "Lots of folk, indie rock and singer-songwriter music across a variety of moods and energy levels.",
+            "weight": 1
+          }
+        ],
+        "explanation": "A partial match in the playlist notes: “A collection of music with a predominantly acoustic, guitar-driven sound, including songs that aren't strictly acoustic but share that instrumental character. Lots of folk, indie…” · “Lots of folk, indie rock and singer-songwriter music across a variety of moods and energy levels.” The notes leave part of your selection unconfirmed."
+      },
+      {
+        "title": "Picky Folk",
+        "id": "playlist-cb122c8da5338240",
+        "score": 0.6846110732367932,
+        "facets": [
+          {
+            "label": "Bright",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.91,
+            "evidence": "Folk, indie folk, folk-rock and adjacent music with bright, melodic instrumentation and a poppy sensibility, regardless of how melancholic the subject matter might be.",
+            "weight": 1
+          },
+          {
+            "label": "Acoustic",
+            "source": "model",
+            "affinity": 0.26076,
+            "evidence": "Folk, indie folk, folk-rock and adjacent music with bright, melodic instrumentation and a poppy sensibility, regardless of how melancholic the subject matter might be.",
+            "weight": 1
+          },
+          {
+            "label": "Folk",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.97,
+            "evidence": "Folk, indie folk, folk-rock and adjacent music with bright, melodic instrumentation and a poppy sensibility, regardless of how melancholic the subject matter might be.",
+            "weight": 1
+          }
+        ],
+        "explanation": "A partial match in the playlist notes: “Folk, indie folk, folk-rock and adjacent music with bright, melodic instrumentation and a poppy sensibility, regardless of how melancholic the subject matter might be.” The notes leave part of your selection unconfirmed."
+      }
+    ]
+  },
+  {
+    "query": [
+      "Dark",
+      "Wild",
+      "Electronic"
+    ],
+    "evaluated": 167,
+    "results": [
+      {
+        "title": "Digital creatures",
+        "id": "playlist-3cd39087743e9912",
+        "score": 0.6045890268880939,
+        "facets": [
+          {
+            "label": "Electronic",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.95,
+            "evidence": "There's a wildness to any creaturish song, and the digitalness of it is directly related to how digitally mixed and unnatural the instruments and sounds of the songs sound.",
+            "weight": 1
+          },
+          {
+            "label": "Dark",
+            "source": "model",
+            "affinity": 0.07215999999999997,
+            "evidence": "A variation of Creatures.",
+            "weight": 1
+          },
+          {
+            "label": "Wild",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.97,
+            "evidence": "There's a wildness to any creaturish song, and the digitalness of it is directly related to how digitally mixed and unnatural the instruments and sounds of the songs sound.",
+            "weight": 1
+          }
+        ],
+        "explanation": "A partial match in the playlist notes: “There's a wildness to any creaturish song, and the digitalness of it is directly related to how digitally mixed and unnatural the instruments and sounds of the songs sound.” The notes leave part of your selection unconfirmed."
+      },
+      {
+        "title": "Creatures",
+        "id": "spotify-7knL63mJG1p0JPZ2H38qfp",
+        "score": 0.5755371135025047,
+        "facets": [
+          {
+            "label": "Electronic",
+            "source": "model",
+            "affinity": 0,
+            "evidence": "Songs with a dark, instinctive and untamed quality.",
+            "weight": 1
+          },
+          {
+            "label": "Dark",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.96,
+            "evidence": "Songs with a dark, instinctive and untamed quality.",
+            "weight": 1
+          },
+          {
+            "label": "Wild",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.98,
+            "evidence": "Songs with a dark, instinctive and untamed quality.",
+            "weight": 1
+          }
+        ],
+        "explanation": "A partial match in the playlist notes: “Songs with a dark, instinctive and untamed quality.” The notes leave part of your selection unconfirmed."
+      },
+      {
+        "title": "Elven Party",
+        "id": "playlist-c2ed14cf2606516f",
+        "score": 0.32925665947812593,
+        "facets": [
+          {
+            "label": "Electronic",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.87,
+            "evidence": "A mixture of quirky indie pop, shimmering electronic textures and playful rhythms with a particularly sparkly, angular bounciness.",
+            "weight": 1
+          },
+          {
+            "label": "Dark",
+            "source": "model",
+            "affinity": 0.20992000000000005,
+            "evidence": "A mixture of quirky indie pop, shimmering electronic textures and playful rhythms with a particularly sparkly, angular bounciness.",
+            "weight": 1
+          },
+          {
+            "label": "Wild",
+            "source": "model",
+            "affinity": 0.10496000000000003,
+            "evidence": "You're partying with elves in a forest of bioluminescent trees.",
+            "weight": 1
+          }
+        ],
+        "explanation": "A partial match in the playlist notes: “A mixture of quirky indie pop, shimmering electronic textures and playful rhythms with a particularly sparkly, angular bounciness.” The notes leave part of your selection unconfirmed."
+      }
+    ]
+  },
+  {
+    "query": [
+      "Funky"
+    ],
+    "evaluated": 167,
+    "results": [
+      {
+        "title": "Funky jams",
+        "id": "playlist-1d294642f750c39b",
+        "score": 0.96,
+        "facets": [
+          {
+            "label": "Funky",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.96,
+            "evidence": "Expressive basslines, playful syncopation and instrumentation that works together to create an irresistible groove.",
+            "weight": 1
+          }
+        ],
+        "explanation": "The playlist notes describe: “Expressive basslines, playful syncopation and instrumentation that works together to create an irresistible groove.”"
+      },
+      {
+        "title": "Lime Hype",
+        "id": "playlist-5899d711c231fe08",
+        "score": 0.4393856000000001,
+        "facets": [
+          {
+            "label": "Funky",
+            "source": "model",
+            "affinity": 0.4395200000000001,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          }
+        ],
+        "explanation": "A partial match in the playlist notes: “Music with a playful, almost citrusy sharpness to it.” The notes leave part of your selection unconfirmed."
+      },
+      {
+        "title": "Picky Naby",
+        "id": "spotify-2smY3CT7oKg1asWX4kh6y0",
+        "score": 0.41419520000000015,
+        "facets": [
+          {
+            "label": "Funky",
+            "source": "model",
+            "affinity": 0.4198400000000001,
+            "evidence": "Bright, playful music for when we're both up and about, doing chores or otherwise moving around the house together.",
+            "weight": 1
+          }
+        ],
+        "explanation": "A partial match in the playlist notes: “Bright, playful music for when we're both up and about, doing chores or otherwise moving around the house together.” The notes leave part of your selection unconfirmed."
+      }
+    ]
+  },
+  {
+    "query": [
+      "Mellow",
+      "Relaxed",
+      "Gentle"
+    ],
+    "evaluated": 167,
+    "results": [
+      {
+        "title": "Marshmallow Hype",
+        "id": "spotify-4M7TUy5tmdu8UIzXfDTxoR",
+        "score": 0.6350620000000001,
+        "facets": [
+          {
+            "label": "Relaxed",
+            "source": "model",
+            "affinity": 0.31980000000000003,
+            "evidence": "Quieter and softer than Strawberry Hype.",
+            "weight": 0.5
+          },
+          {
+            "label": "Mellow",
+            "source": "model",
+            "affinity": 0.5477600000000001,
+            "evidence": "The fluffiest music that'll get you out of your seat.",
+            "weight": 0.5
+          },
+          {
+            "label": "Gentle",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.87,
+            "evidence": "The fluffiest music that'll get you out of your seat. Quieter and softer than Strawberry Hype.",
+            "weight": 1
+          }
+        ],
+        "explanation": "A partial match in the playlist notes: “The fluffiest music that'll get you out of your seat. Quieter and softer than Strawberry Hype.” The notes leave part of your selection unconfirmed."
+      },
+      {
+        "title": "Sexy Mellow",
+        "id": "playlist-25bcbd5b16d1e012",
+        "score": 0.4650333320665851,
+        "facets": [
+          {
+            "label": "Relaxed",
+            "source": "model",
+            "affinity": 0.29356000000000004,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 0.5
+          },
+          {
+            "label": "Mellow",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.92,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 0.5
+          },
+          {
+            "label": "Gentle",
+            "source": "model",
+            "affinity": 0.37228,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          }
+        ],
+        "explanation": "A partial match in the playlist notes: “The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.” The notes leave part of your selection unconfirmed."
+      },
+      {
+        "title": "Solle Chill",
+        "id": "playlist-2f741b70136f828b",
+        "score": 0.4032513956503353,
+        "facets": [
+          {
+            "label": "Relaxed",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.96,
+            "evidence": "Songs that are easy to enjoy regardless of what mood I'm in, with an overall relaxed energy. I can comfortably go about whatever I'm doing while they're playing",
+            "weight": 0.5
+          },
+          {
+            "label": "Mellow",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.8,
+            "evidence": "with an overall relaxed energy.",
+            "weight": 0.5
+          },
+          {
+            "label": "Gentle",
+            "source": "model",
+            "affinity": 0.07215999999999997,
+            "evidence": "Songs that are easy to enjoy regardless of what mood I'm in, with an overall relaxed energy.",
+            "weight": 1
+          }
+        ],
+        "explanation": "A partial match in the playlist notes: “Songs that are easy to enjoy regardless of what mood I'm in, with an overall relaxed energy. I can comfortably go about whatever I'm doing while they're playing” The notes leave part of your selection unconfirmed."
+      }
+    ]
+  },
+  {
+    "query": [
+      "Relaxed",
+      "Energetic",
+      "Bright",
+      "Sad"
+    ],
+    "evaluated": 167,
+    "results": [
+      {
+        "title": "Picky Hype",
+        "id": "spotify-39N2lNXi8ueG9XVcJWDAUB",
+        "score": 0.5377711170979746,
+        "facets": [
+          {
+            "label": "Sad",
+            "source": "model",
+            "affinity": 0.18203999999999998,
+            "evidence": "There's an inherent optimism to the sound, even when the subject matter isn't particularly happy.",
+            "weight": 1
+          },
+          {
+            "label": "Relaxed",
+            "source": "model",
+            "affinity": 0.28700000000000003,
+            "evidence": "There's an inherent optimism to the sound, even when the subject matter isn't particularly happy.",
+            "weight": 1
+          },
+          {
+            "label": "Energetic",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.94,
+            "evidence": "High-energy music with a poppy, crispy, treble-heavy quality. There's an inherent optimism to the sound, even when the subject matter isn't particularly happy.",
+            "weight": 1
+          },
+          {
+            "label": "Bright",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.91,
+            "evidence": "High-energy music with a poppy, crispy, treble-heavy quality. There's an inherent optimism to the sound, even when the subject matter isn't particularly happy.",
+            "weight": 1
+          }
+        ],
+        "explanation": "A partial match in the playlist notes: “High-energy music with a poppy, crispy, treble-heavy quality. There's an inherent optimism to the sound, even when the subject matter isn't particularly happy.” The notes leave part of your selection unconfirmed."
+      },
+      {
+        "title": "Hype Sad",
+        "id": "spotify-0F2lTyloFkG93nmXoKZSZk",
+        "score": 0.5268467530568905,
+        "facets": [
+          {
+            "label": "Sad",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.91,
+            "evidence": "For when you're sad but you're not depressed, and you still wanna turn up.",
+            "weight": 1
+          },
+          {
+            "label": "Relaxed",
+            "source": "model",
+            "affinity": 0.21976000000000004,
+            "evidence": "Energetic, emotionally charged music that allows you to enjoy yourself without necessarily trying to cheer yourself up.",
+            "weight": 1
+          },
+          {
+            "label": "Energetic",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.93,
+            "evidence": "Energetic, emotionally charged music that allows you to enjoy yourself without necessarily trying to cheer yourself up.",
+            "weight": 1
+          },
+          {
+            "label": "Bright",
+            "source": "model",
+            "affinity": 0.22140000000000004,
+            "evidence": "Energetic, emotionally charged music that allows you to enjoy yourself without necessarily trying to cheer yourself up.",
+            "weight": 1
+          }
+        ],
+        "explanation": "A partial match in the playlist notes: “Energetic, emotionally charged music that allows you to enjoy yourself without necessarily trying to cheer yourself up.” · “For when you're sad but you're not depressed, and you still wanna turn up.” The notes leave part of your selection unconfirmed."
+      },
+      {
+        "title": "Lime Hype",
+        "id": "playlist-5899d711c231fe08",
+        "score": 0.44330279064623257,
+        "facets": [
+          {
+            "label": "Sad",
+            "source": "model",
+            "affinity": 0.05576000000000001,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Relaxed",
+            "source": "model",
+            "affinity": 0.27224,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Energetic",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.92,
+            "evidence": "Fresh, energetic and a little cocky. Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Bright",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.76,
+            "evidence": "Fresh, energetic and a little cocky. Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          }
+        ],
+        "explanation": "A partial match in the playlist notes: “Fresh, energetic and a little cocky. Music with a playful, almost citrusy sharpness to it.” The notes leave part of your selection unconfirmed."
+      }
+    ]
+  },
+  {
+    "query": [
+      "Sad",
+      "Melancholy",
+      "Wistful",
+      "Heartbroken",
+      "Yearning",
+      "Lonely",
+      "Angry",
+      "Anguished",
+      "Tender",
+      "Romantic",
+      "Flirty",
+      "Sensual",
+      "Sexy",
+      "Joyful",
+      "Hopeful",
+      "Optimistic",
+      "Empowering",
+      "Cathartic",
+      "Relaxed",
+      "Mellow",
+      "Gentle",
+      "Sleepy",
+      "Energetic",
+      "Intense",
+      "Fast",
+      "Bouncy",
+      "Groovy",
+      "Funky",
+      "Tense",
+      "Explosive",
+      "Chaotic",
+      "Warm",
+      "Smooth",
+      "Bright",
+      "Shimmering",
+      "Heavy",
+      "Gritty",
+      "Distorted",
+      "Bass-driven",
+      "Melodic",
+      "Catchy",
+      "Acoustic",
+      "Guitar-driven",
+      "Electronic",
+      "Soulful",
+      "Poppy",
+      "Playful",
+      "Bubbly",
+      "Mischievous",
+      "Dark",
+      "Eerie",
+      "Wild",
+      "Mystical",
+      "Dreamlike",
+      "Theatrical",
+      "Cinematic",
+      "Intimate",
+      "Swaggering",
+      "Euphoric",
+      "Tropical",
+      "Feminine",
+      "Masculine",
+      "Carefree",
+      "Confident",
+      "Bohemian",
+      "Nostalgic",
+      "Familiar",
+      "Retro",
+      "Danceable",
+      "Sing-along",
+      "Background",
+      "Driving",
+      "Workout",
+      "Party",
+      "Communal",
+      "Reflective",
+      "Pop",
+      "Rock",
+      "Folk",
+      "Hip-hop",
+      "R&B",
+      "Reggaetón",
+      "Reggae",
+      "Salsa",
+      "Ballads",
+      "Emo",
+      "Queer"
+    ],
+    "evaluated": 167,
+    "results": [
+      {
+        "title": "Sexy Mellow",
+        "id": "playlist-25bcbd5b16d1e012",
+        "score": 0.18166132110973765,
+        "facets": [
+          {
+            "label": "Sad",
+            "source": "model",
+            "affinity": 0.25748,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Melancholy",
+            "source": "model",
+            "affinity": 0.1968,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Wistful",
+            "source": "model",
+            "affinity": 0.18039999999999998,
+            "evidence": "There's something earnest and almost reverential about this particular kind of sexiness.",
+            "weight": 0.5
+          },
+          {
+            "label": "Heartbroken",
+            "source": "model",
+            "affinity": 0,
+            "evidence": "There's something earnest and almost reverential about this particular kind of sexiness.",
+            "weight": 1
+          },
+          {
+            "label": "Yearning",
+            "source": "model",
+            "affinity": 0.15907999999999997,
+            "evidence": "There's something earnest and almost reverential about this particular kind of sexiness.",
+            "weight": 1
+          },
+          {
+            "label": "Lonely",
+            "source": "model",
+            "affinity": 0.06723999999999998,
+            "evidence": "There's something earnest and almost reverential about this particular kind of sexiness.",
+            "weight": 1
+          },
+          {
+            "label": "Angry",
+            "source": "model",
+            "affinity": 0,
+            "evidence": "There's something earnest and almost reverential about this particular kind of sexiness.",
+            "weight": 1
+          },
+          {
+            "label": "Anguished",
+            "source": "model",
+            "affinity": 0.09019999999999999,
+            "evidence": "There's something earnest and almost reverential about this particular kind of sexiness.",
+            "weight": 1
+          },
+          {
+            "label": "Tender",
+            "source": "model",
+            "affinity": 0.34768,
+            "evidence": "There's something earnest and almost reverential about this particular kind of sexiness.",
+            "weight": 1
+          },
+          {
+            "label": "Romantic",
+            "source": "model",
+            "affinity": 0.27552,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Flirty",
+            "source": "model",
+            "affinity": 0.36572,
+            "evidence": "There's something earnest and almost reverential about this particular kind of sexiness.",
+            "weight": 1
+          },
+          {
+            "label": "Sensual",
+            "source": "model",
+            "affinity": 0.60024,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Sexy",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.89,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Joyful",
+            "source": "model",
+            "affinity": 0.3312800000000001,
+            "evidence": "There's something earnest and almost reverential about this particular kind of sexiness.",
+            "weight": 1
+          },
+          {
+            "label": "Hopeful",
+            "source": "model",
+            "affinity": 0,
+            "evidence": "There's something earnest and almost reverential about this particular kind of sexiness.",
+            "weight": 0.5
+          },
+          {
+            "label": "Optimistic",
+            "source": "model",
+            "affinity": 0.01475999999999997,
+            "evidence": "There's something earnest and almost reverential about this particular kind of sexiness.",
+            "weight": 0.5
+          },
+          {
+            "label": "Empowering",
+            "source": "model",
+            "affinity": 0,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Cathartic",
+            "source": "model",
+            "affinity": 0.04428,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Relaxed",
+            "source": "model",
+            "affinity": 0.29356000000000004,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 0.5
+          },
+          {
+            "label": "Mellow",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.92,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 0.5
+          },
+          {
+            "label": "Gentle",
+            "source": "model",
+            "affinity": 0.37228,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Sleepy",
+            "source": "model",
+            "affinity": 0.07051999999999999,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Energetic",
+            "source": "model",
+            "affinity": 0.06887999999999998,
+            "evidence": "There's something earnest and almost reverential about this particular kind of sexiness.",
+            "weight": 1
+          },
+          {
+            "label": "Intense",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.78,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Fast",
+            "source": "model",
+            "affinity": 0.12136000000000004,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Bouncy",
+            "source": "model",
+            "affinity": 0.05903999999999997,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Groovy",
+            "source": "model",
+            "affinity": 0.15907999999999997,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 0.5
+          },
+          {
+            "label": "Funky",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 0.5
+          },
+          {
+            "label": "Tense",
+            "source": "model",
+            "affinity": 0.03607999999999999,
+            "evidence": "There's something earnest and almost reverential about this particular kind of sexiness.",
+            "weight": 1
+          },
+          {
+            "label": "Explosive",
+            "source": "model",
+            "affinity": 0,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Chaotic",
+            "source": "model",
+            "affinity": 0.10168,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Warm",
+            "source": "model",
+            "affinity": 0.5526800000000001,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Smooth",
+            "source": "model",
+            "affinity": 0.44444,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Bright",
+            "source": "model",
+            "affinity": 0.45428,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Shimmering",
+            "source": "model",
+            "affinity": 0.14595999999999995,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Heavy",
+            "source": "model",
+            "affinity": 0.21648000000000003,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Gritty",
+            "source": "model",
+            "affinity": 0.16563999999999998,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Distorted",
+            "source": "model",
+            "affinity": 0.16727999999999998,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Bass-driven",
+            "source": "model",
+            "affinity": 0.39852,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Melodic",
+            "source": "model",
+            "affinity": 0.45428,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Catchy",
+            "source": "model",
+            "affinity": 0.12464000000000003,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Acoustic",
+            "source": "model",
+            "affinity": 0.40016,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Guitar-driven",
+            "source": "model",
+            "affinity": 0.31160000000000004,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Electronic",
+            "source": "model",
+            "affinity": 0.17548,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Soulful",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.94,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Poppy",
+            "source": "model",
+            "affinity": 0.4247600000000001,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Playful",
+            "source": "model",
+            "affinity": 0.38704,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Bubbly",
+            "source": "model",
+            "affinity": 0.43296000000000007,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Mischievous",
+            "source": "model",
+            "affinity": 0.26896,
+            "evidence": "There's something earnest and almost reverential about this particular kind of sexiness.",
+            "weight": 1
+          },
+          {
+            "label": "Dark",
+            "source": "model",
+            "affinity": 0.36407999999999996,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Eerie",
+            "source": "model",
+            "affinity": 0.33292000000000005,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Wild",
+            "source": "model",
+            "affinity": 0.03443999999999999,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Mystical",
+            "source": "model",
+            "affinity": 0.19516,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Dreamlike",
+            "source": "model",
+            "affinity": 0.25584,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Theatrical",
+            "source": "model",
+            "affinity": 0.38212,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Cinematic",
+            "source": "model",
+            "affinity": 0.004920000000000005,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Intimate",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.96,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Swaggering",
+            "source": "model",
+            "affinity": 0,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Euphoric",
+            "source": "model",
+            "affinity": 0.09676,
+            "evidence": "There's something earnest and almost reverential about this particular kind of sexiness.",
+            "weight": 1
+          },
+          {
+            "label": "Tropical",
+            "source": "model",
+            "affinity": 0.10168,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Feminine",
+            "source": "unknown",
+            "affinity": 0,
+            "evidence": "",
+            "weight": 1
+          },
+          {
+            "label": "Masculine",
+            "source": "unknown",
+            "affinity": 0,
+            "evidence": "",
+            "weight": 1
+          },
+          {
+            "label": "Carefree",
+            "source": "model",
+            "affinity": 0.021319999999999974,
+            "evidence": "There's something earnest and almost reverential about this particular kind of sexiness.",
+            "weight": 1
+          },
+          {
+            "label": "Confident",
+            "source": "model",
+            "affinity": 0.13775999999999997,
+            "evidence": "There's something earnest and almost reverential about this particular kind of sexiness.",
+            "weight": 1
+          },
+          {
+            "label": "Bohemian",
+            "source": "model",
+            "affinity": 0.38212,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Nostalgic",
+            "source": "model",
+            "affinity": 0,
+            "evidence": "There's something earnest and almost reverential about this particular kind of sexiness.",
+            "weight": 0.5
+          },
+          {
+            "label": "Familiar",
+            "source": "model",
+            "affinity": 0.32800000000000007,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Retro",
+            "source": "model",
+            "affinity": 0.36407999999999996,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Danceable",
+            "source": "model",
+            "affinity": 0.34275999999999995,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Sing-along",
+            "source": "model",
+            "affinity": 0.35916,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Background",
+            "source": "model",
+            "affinity": 0.39032,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Driving",
+            "source": "model",
+            "affinity": 0.31324,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Workout",
+            "source": "model",
+            "affinity": 0.29356000000000004,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Party",
+            "source": "model",
+            "affinity": 0.40016,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Communal",
+            "source": "model",
+            "affinity": 0,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Reflective",
+            "source": "model",
+            "affinity": 0.06067999999999997,
+            "evidence": "There's something earnest and almost reverential about this particular kind of sexiness.",
+            "weight": 1
+          },
+          {
+            "label": "Pop",
+            "source": "model",
+            "affinity": 0.34112,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Rock",
+            "source": "model",
+            "affinity": 0.16727999999999998,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Folk",
+            "source": "model",
+            "affinity": 0.19516,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Hip-hop",
+            "source": "model",
+            "affinity": 0.26732,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "R&B",
+            "source": "model",
+            "affinity": 0.26076,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Reggaetón",
+            "source": "model",
+            "affinity": 0.26404,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Reggae",
+            "source": "model",
+            "affinity": 0.22468000000000005,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Salsa",
+            "source": "model",
+            "affinity": 0.05248000000000001,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Ballads",
+            "source": "model",
+            "affinity": 0.28044,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Emo",
+            "source": "model",
+            "affinity": 0.56744,
+            "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+            "weight": 1
+          },
+          {
+            "label": "Queer",
+            "source": "unknown",
+            "affinity": 0,
+            "evidence": "",
+            "weight": 1
+          }
+        ],
+        "explanation": "A partial match in the playlist notes: “The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.” The notes leave part of your selection unconfirmed."
+      },
+      {
+        "title": "Lime Hype",
+        "id": "playlist-5899d711c231fe08",
+        "score": 0.18002568102872524,
+        "facets": [
+          {
+            "label": "Sad",
+            "source": "model",
+            "affinity": 0.05576000000000001,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Melancholy",
+            "source": "model",
+            "affinity": 0.14595999999999995,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Wistful",
+            "source": "model",
+            "affinity": 0.24107999999999996,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 0.5
+          },
+          {
+            "label": "Heartbroken",
+            "source": "model",
+            "affinity": 0,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Yearning",
+            "source": "model",
+            "affinity": 0,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Lonely",
+            "source": "model",
+            "affinity": 0,
+            "evidence": "Fresh, energetic and a little cocky.",
+            "weight": 1
+          },
+          {
+            "label": "Angry",
+            "source": "model",
+            "affinity": 0.08528,
+            "evidence": "Fresh, energetic and a little cocky.",
+            "weight": 1
+          },
+          {
+            "label": "Anguished",
+            "source": "model",
+            "affinity": 0.026239999999999982,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Tender",
+            "source": "model",
+            "affinity": 0.21976000000000004,
+            "evidence": "Fresh, energetic and a little cocky.",
+            "weight": 1
+          },
+          {
+            "label": "Romantic",
+            "source": "model",
+            "affinity": 0.057399999999999965,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Flirty",
+            "source": "model",
+            "affinity": 0.28208,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Sensual",
+            "source": "model",
+            "affinity": 0.37556,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Sexy",
+            "source": "model",
+            "affinity": 0.35424,
+            "evidence": "Fresh, energetic and a little cocky.",
+            "weight": 1
+          },
+          {
+            "label": "Joyful",
+            "source": "model",
+            "affinity": 0.22796000000000005,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Hopeful",
+            "source": "model",
+            "affinity": 0,
+            "evidence": "Fresh, energetic and a little cocky.",
+            "weight": 0.5
+          },
+          {
+            "label": "Optimistic",
+            "source": "model",
+            "affinity": 0.03771999999999999,
+            "evidence": "Fresh, energetic and a little cocky.",
+            "weight": 0.5
+          },
+          {
+            "label": "Empowering",
+            "source": "model",
+            "affinity": 0,
+            "evidence": "Fresh, energetic and a little cocky.",
+            "weight": 1
+          },
+          {
+            "label": "Cathartic",
+            "source": "model",
+            "affinity": 0.04264,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Relaxed",
+            "source": "model",
+            "affinity": 0.27224,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 0.5
+          },
+          {
+            "label": "Mellow",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0,
+            "evidence": "Fresh, energetic and a little cocky.",
+            "weight": 0.5
+          },
+          {
+            "label": "Gentle",
+            "source": "model",
+            "affinity": 0.37392,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Sleepy",
+            "source": "model",
+            "affinity": 0,
+            "evidence": "Fresh, energetic and a little cocky.",
+            "weight": 1
+          },
+          {
+            "label": "Energetic",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.92,
+            "evidence": "Fresh, energetic and a little cocky. Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Intense",
+            "source": "model",
+            "affinity": 0.20336,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Fast",
+            "source": "model",
+            "affinity": 0.24271999999999996,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Bouncy",
+            "source": "model",
+            "affinity": 0.20172,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Groovy",
+            "source": "model",
+            "affinity": 0.19188,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 0.5
+          },
+          {
+            "label": "Funky",
+            "source": "model",
+            "affinity": 0.4395200000000001,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 0.5
+          },
+          {
+            "label": "Tense",
+            "source": "model",
+            "affinity": 0.05412000000000001,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Explosive",
+            "source": "model",
+            "affinity": 0.09183999999999999,
+            "evidence": "Fresh, energetic and a little cocky.",
+            "weight": 1
+          },
+          {
+            "label": "Chaotic",
+            "source": "model",
+            "affinity": 0.10824000000000002,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Warm",
+            "source": "model",
+            "affinity": 0.46740000000000004,
+            "evidence": "Fresh, energetic and a little cocky.",
+            "weight": 1
+          },
+          {
+            "label": "Smooth",
+            "source": "model",
+            "affinity": 0.5133200000000001,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Bright",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.76,
+            "evidence": "Fresh, energetic and a little cocky. Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Shimmering",
+            "source": "model",
+            "affinity": 0.34112,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Heavy",
+            "source": "model",
+            "affinity": 0.16235999999999998,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Gritty",
+            "source": "model",
+            "affinity": 0.34603999999999996,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Distorted",
+            "source": "model",
+            "affinity": 0.21812000000000004,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Bass-driven",
+            "source": "model",
+            "affinity": 0.34768,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Melodic",
+            "source": "model",
+            "affinity": 0.47888000000000003,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Catchy",
+            "source": "model",
+            "affinity": 0.39852,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Acoustic",
+            "source": "model",
+            "affinity": 0.45264,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Guitar-driven",
+            "source": "model",
+            "affinity": 0.37228,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Electronic",
+            "source": "model",
+            "affinity": 0.21648000000000003,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Soulful",
+            "source": "model",
+            "affinity": 0.32472000000000006,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Poppy",
+            "source": "model",
+            "affinity": 0.4214800000000001,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Playful",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.86,
+            "evidence": "Fresh, energetic and a little cocky. Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Bubbly",
+            "source": "model",
+            "affinity": 0.51168,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Mischievous",
+            "source": "model",
+            "affinity": 0.46904,
+            "evidence": "Fresh, energetic and a little cocky.",
+            "weight": 1
+          },
+          {
+            "label": "Dark",
+            "source": "model",
+            "affinity": 0.27388,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Eerie",
+            "source": "model",
+            "affinity": 0.27224,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Wild",
+            "source": "model",
+            "affinity": 0.19024,
+            "evidence": "Fresh, energetic and a little cocky.",
+            "weight": 1
+          },
+          {
+            "label": "Mystical",
+            "source": "model",
+            "affinity": 0.10660000000000001,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Dreamlike",
+            "source": "model",
+            "affinity": 0.1968,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Theatrical",
+            "source": "model",
+            "affinity": 0.23124000000000006,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Cinematic",
+            "source": "model",
+            "affinity": 0,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Intimate",
+            "source": "model",
+            "affinity": 0.18696,
+            "evidence": "Fresh, energetic and a little cocky.",
+            "weight": 1
+          },
+          {
+            "label": "Swaggering",
+            "source": "model",
+            "affinity": 0.09512,
+            "evidence": "Fresh, energetic and a little cocky.",
+            "weight": 1
+          },
+          {
+            "label": "Euphoric",
+            "source": "model",
+            "affinity": 0.045919999999999996,
+            "evidence": "Fresh, energetic and a little cocky.",
+            "weight": 1
+          },
+          {
+            "label": "Tropical",
+            "source": "model",
+            "affinity": 0.12792000000000003,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Feminine",
+            "source": "unknown",
+            "affinity": 0,
+            "evidence": "",
+            "weight": 1
+          },
+          {
+            "label": "Masculine",
+            "source": "unknown",
+            "affinity": 0,
+            "evidence": "",
+            "weight": 1
+          },
+          {
+            "label": "Carefree",
+            "source": "model",
+            "affinity": 0,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Confident",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.88,
+            "evidence": "Fresh, energetic and a little cocky. Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Bohemian",
+            "source": "model",
+            "affinity": 0.32964000000000004,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Nostalgic",
+            "source": "model",
+            "affinity": 0,
+            "evidence": "Fresh, energetic and a little cocky.",
+            "weight": 0.5
+          },
+          {
+            "label": "Familiar",
+            "source": "model",
+            "affinity": 0.38704,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Retro",
+            "source": "model",
+            "affinity": 0.37392,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Danceable",
+            "source": "model",
+            "affinity": 0.37063999999999997,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Sing-along",
+            "source": "model",
+            "affinity": 0.26404,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Background",
+            "source": "model",
+            "affinity": 0.5198800000000001,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Driving",
+            "source": "model",
+            "affinity": 0.35096,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Workout",
+            "source": "model",
+            "affinity": 0.32800000000000007,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Party",
+            "source": "model",
+            "affinity": 0.4313200000000001,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Communal",
+            "source": "model",
+            "affinity": 0,
+            "evidence": "Fresh, energetic and a little cocky.",
+            "weight": 1
+          },
+          {
+            "label": "Reflective",
+            "source": "model",
+            "affinity": 0.20008,
+            "evidence": "Fresh, energetic and a little cocky.",
+            "weight": 1
+          },
+          {
+            "label": "Pop",
+            "source": "model",
+            "affinity": 0.30668,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Rock",
+            "source": "model",
+            "affinity": 0.18039999999999998,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Folk",
+            "source": "model",
+            "affinity": 0.29028000000000004,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Hip-hop",
+            "source": "model",
+            "affinity": 0.20336,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "R&B",
+            "source": "model",
+            "affinity": 0.23452000000000006,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Reggaetón",
+            "source": "model",
+            "affinity": 0.21976000000000004,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Reggae",
+            "source": "model",
+            "affinity": 0.18696,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Salsa",
+            "source": "model",
+            "affinity": 0.15907999999999997,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Ballads",
+            "source": "model",
+            "affinity": 0.27716,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Emo",
+            "source": "model",
+            "affinity": 0.44444,
+            "evidence": "Music with a playful, almost citrusy sharpness to it.",
+            "weight": 1
+          },
+          {
+            "label": "Queer",
+            "source": "unknown",
+            "affinity": 0,
+            "evidence": "",
+            "weight": 1
+          }
+        ],
+        "explanation": "A partial match in the playlist notes: “Fresh, energetic and a little cocky. Music with a playful, almost citrusy sharpness to it.” The notes leave part of your selection unconfirmed."
+      },
+      {
+        "title": "Picky smooth",
+        "id": "spotify-196WyOnZXhI0anlP6gRSjQ",
+        "score": 0.17738396432187814,
+        "facets": [
+          {
+            "label": "Sad",
+            "source": "model",
+            "affinity": 0.31160000000000004,
+            "evidence": "Relaxed without necessarily being gentle, cheerful or sleepy.",
+            "weight": 1
+          },
+          {
+            "label": "Melancholy",
+            "source": "model",
+            "affinity": 0.35096,
+            "evidence": "Relaxed without necessarily being gentle, cheerful or sleepy.",
+            "weight": 1
+          },
+          {
+            "label": "Wistful",
+            "source": "model",
+            "affinity": 0.16399999999999998,
+            "evidence": "A broad collection of music that satisfies my Picky sensibilities while lending itself to a more relaxed listening experience.",
+            "weight": 0.5
+          },
+          {
+            "label": "Heartbroken",
+            "source": "model",
+            "affinity": 0,
+            "evidence": "A broad collection of music that satisfies my Picky sensibilities while lending itself to a more relaxed listening experience.",
+            "weight": 1
+          },
+          {
+            "label": "Yearning",
+            "source": "model",
+            "affinity": 0,
+            "evidence": "A broad collection of music that satisfies my Picky sensibilities while lending itself to a more relaxed listening experience.",
+            "weight": 1
+          },
+          {
+            "label": "Lonely",
+            "source": "model",
+            "affinity": 0.03279999999999999,
+            "evidence": "Relaxed without necessarily being gentle, cheerful or sleepy.",
+            "weight": 1
+          },
+          {
+            "label": "Angry",
+            "source": "model",
+            "affinity": 0,
+            "evidence": "Relaxed without necessarily being gentle, cheerful or sleepy.",
+            "weight": 1
+          },
+          {
+            "label": "Anguished",
+            "source": "model",
+            "affinity": 0.07707999999999998,
+            "evidence": "Relaxed without necessarily being gentle, cheerful or sleepy.",
+            "weight": 1
+          },
+          {
+            "label": "Tender",
+            "source": "model",
+            "affinity": 0.3312800000000001,
+            "evidence": "Relaxed without necessarily being gentle, cheerful or sleepy.",
+            "weight": 1
+          },
+          {
+            "label": "Romantic",
+            "source": "model",
+            "affinity": 0.08692,
+            "evidence": "A broad collection of music that satisfies my Picky sensibilities while lending itself to a more relaxed listening experience.",
+            "weight": 1
+          },
+          {
+            "label": "Flirty",
+            "source": "model",
+            "affinity": 0,
+            "evidence": "Relaxed without necessarily being gentle, cheerful or sleepy.",
+            "weight": 1
+          },
+          {
+            "label": "Sensual",
+            "source": "model",
+            "affinity": 0.38704,
+            "evidence": "Relaxed without necessarily being gentle, cheerful or sleepy.",
+            "weight": 1
+          },
+          {
+            "label": "Sexy",
+            "source": "model",
+            "affinity": 0.21812000000000004,
+            "evidence": "Relaxed without necessarily being gentle, cheerful or sleepy.",
+            "weight": 1
+          },
+          {
+            "label": "Joyful",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0,
+            "evidence": "Relaxed without necessarily being gentle, cheerful or sleepy.",
+            "weight": 1
+          },
+          {
+            "label": "Hopeful",
+            "source": "model",
+            "affinity": 0,
+            "evidence": "A broad collection of music that satisfies my Picky sensibilities while lending itself to a more relaxed listening experience.",
+            "weight": 0.5
+          },
+          {
+            "label": "Optimistic",
+            "source": "model",
+            "affinity": 0.20664000000000005,
+            "evidence": "Relaxed without necessarily being gentle, cheerful or sleepy.",
+            "weight": 0.5
+          },
+          {
+            "label": "Empowering",
+            "source": "model",
+            "affinity": 0,
+            "evidence": "A broad collection of music that satisfies my Picky sensibilities while lending itself to a more relaxed listening experience.",
+            "weight": 1
+          },
+          {
+            "label": "Cathartic",
+            "source": "model",
+            "affinity": 0.21648000000000003,
+            "evidence": "Relaxed without necessarily being gentle, cheerful or sleepy.",
+            "weight": 1
+          },
+          {
+            "label": "Relaxed",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.96,
+            "evidence": "Relaxed without necessarily being gentle, cheerful or sleepy.",
+            "weight": 0.5
+          },
+          {
+            "label": "Mellow",
+            "source": "model",
+            "affinity": 0.7117600000000001,
+            "evidence": "A broad collection of music that satisfies my Picky sensibilities while lending itself to a more relaxed listening experience.",
+            "weight": 0.5
+          },
+          {
+            "label": "Gentle",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0,
+            "evidence": "Relaxed without necessarily being gentle, cheerful or sleepy.",
+            "weight": 1
+          },
+          {
+            "label": "Sleepy",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0,
+            "evidence": "Relaxed without necessarily being gentle, cheerful or sleepy.",
+            "weight": 1
+          },
+          {
+            "label": "Energetic",
+            "source": "model",
+            "affinity": 0.12792000000000003,
+            "evidence": "Relaxed without necessarily being gentle, cheerful or sleepy.",
+            "weight": 1
+          },
+          {
+            "label": "Intense",
+            "source": "model",
+            "affinity": 0.22468000000000005,
+            "evidence": "Relaxed without necessarily being gentle, cheerful or sleepy.",
+            "weight": 1
+          },
+          {
+            "label": "Fast",
+            "source": "model",
+            "affinity": 0.1722,
+            "evidence": "There's plenty of melodic accessibility, interesting instrumental textures and little sonic details to appreciate.",
+            "weight": 1
+          },
+          {
+            "label": "Bouncy",
+            "source": "model",
+            "affinity": 0.05576000000000001,
+            "evidence": "A broad collection of music that satisfies my Picky sensibilities while lending itself to a more relaxed listening experience.",
+            "weight": 1
+          },
+          {
+            "label": "Groovy",
+            "source": "model",
+            "affinity": 0.14759999999999995,
+            "evidence": "There's plenty of melodic accessibility, interesting instrumental textures and little sonic details to appreciate.",
+            "weight": 0.5
+          },
+          {
+            "label": "Funky",
+            "source": "model",
+            "affinity": 0.39688,
+            "evidence": "There's plenty of melodic accessibility, interesting instrumental textures and little sonic details to appreciate.",
+            "weight": 0.5
+          },
+          {
+            "label": "Tense",
+            "source": "model",
+            "affinity": 0.13939999999999997,
+            "evidence": "Relaxed without necessarily being gentle, cheerful or sleepy.",
+            "weight": 1
+          },
+          {
+            "label": "Explosive",
+            "source": "model",
+            "affinity": 0,
+            "evidence": "Relaxed without necessarily being gentle, cheerful or sleepy.",
+            "weight": 1
+          },
+          {
+            "label": "Chaotic",
+            "source": "model",
+            "affinity": 0.17384,
+            "evidence": "Relaxed without necessarily being gentle, cheerful or sleepy.",
+            "weight": 1
+          },
+          {
+            "label": "Warm",
+            "source": "model",
+            "affinity": 0.39524000000000004,
+            "evidence": "Relaxed without necessarily being gentle, cheerful or sleepy.",
+            "weight": 1
+          },
+          {
+            "label": "Smooth",
+            "source": "model",
+            "affinity": 0.47888000000000003,
+            "evidence": "There's plenty of melodic accessibility, interesting instrumental textures and little sonic details to appreciate.",
+            "weight": 1
+          },
+          {
+            "label": "Bright",
+            "source": "model",
+            "affinity": 0.5280800000000001,
+            "evidence": "There's plenty of melodic accessibility, interesting instrumental textures and little sonic details to appreciate.",
+            "weight": 1
+          },
+          {
+            "label": "Shimmering",
+            "source": "model",
+            "affinity": 0.2542,
+            "evidence": "There's plenty of melodic accessibility, interesting instrumental textures and little sonic details to appreciate.",
+            "weight": 1
+          },
+          {
+            "label": "Heavy",
+            "source": "model",
+            "affinity": 0.12136000000000004,
+            "evidence": "There's plenty of melodic accessibility, interesting instrumental textures and little sonic details to appreciate.",
+            "weight": 1
+          },
+          {
+            "label": "Gritty",
+            "source": "model",
+            "affinity": 0.21156000000000003,
+            "evidence": "There's plenty of melodic accessibility, interesting instrumental textures and little sonic details to appreciate.",
+            "weight": 1
+          },
+          {
+            "label": "Distorted",
+            "source": "model",
+            "affinity": 0.07215999999999997,
+            "evidence": "There's plenty of melodic accessibility, interesting instrumental textures and little sonic details to appreciate.",
+            "weight": 1
+          },
+          {
+            "label": "Bass-driven",
+            "source": "model",
+            "affinity": 0.37063999999999997,
+            "evidence": "A broad collection of music that satisfies my Picky sensibilities while lending itself to a more relaxed listening experience.",
+            "weight": 1
+          },
+          {
+            "label": "Melodic",
+            "source": "model",
+            "affinity": 0.50348,
+            "evidence": "There's plenty of melodic accessibility, interesting instrumental textures and little sonic details to appreciate.",
+            "weight": 1
+          },
+          {
+            "label": "Catchy",
+            "source": "model",
+            "affinity": 0.32964000000000004,
+            "evidence": "A broad collection of music that satisfies my Picky sensibilities while lending itself to a more relaxed listening experience.",
+            "weight": 1
+          },
+          {
+            "label": "Acoustic",
+            "source": "model",
+            "affinity": 0.49856000000000006,
+            "evidence": "There's plenty of melodic accessibility, interesting instrumental textures and little sonic details to appreciate.",
+            "weight": 1
+          },
+          {
+            "label": "Guitar-driven",
+            "source": "model",
+            "affinity": 0.4280400000000001,
+            "evidence": "There's plenty of melodic accessibility, interesting instrumental textures and little sonic details to appreciate.",
+            "weight": 1
+          },
+          {
+            "label": "Electronic",
+            "source": "model",
+            "affinity": 0.17548,
+            "evidence": "A broad collection of music that satisfies my Picky sensibilities while lending itself to a more relaxed listening experience.",
+            "weight": 1
+          },
+          {
+            "label": "Soulful",
+            "source": "model",
+            "affinity": 0.4100000000000001,
+            "evidence": "A broad collection of music that satisfies my Picky sensibilities while lending itself to a more relaxed listening experience.",
+            "weight": 1
+          },
+          {
+            "label": "Poppy",
+            "source": "model",
+            "affinity": 0.6724,
+            "evidence": "There's plenty of melodic accessibility, interesting instrumental textures and little sonic details to appreciate.",
+            "weight": 1
+          },
+          {
+            "label": "Playful",
+            "source": "model",
+            "affinity": 0.4428,
+            "evidence": "There's plenty of melodic accessibility, interesting instrumental textures and little sonic details to appreciate.",
+            "weight": 1
+          },
+          {
+            "label": "Bubbly",
+            "source": "model",
+            "affinity": 0.44772,
+            "evidence": "There's plenty of melodic accessibility, interesting instrumental textures and little sonic details to appreciate.",
+            "weight": 1
+          },
+          {
+            "label": "Mischievous",
+            "source": "model",
+            "affinity": 0.03607999999999999,
+            "evidence": "Relaxed without necessarily being gentle, cheerful or sleepy.",
+            "weight": 1
+          },
+          {
+            "label": "Dark",
+            "source": "model",
+            "affinity": 0.34603999999999996,
+            "evidence": "Relaxed without necessarily being gentle, cheerful or sleepy.",
+            "weight": 1
+          },
+          {
+            "label": "Eerie",
+            "source": "model",
+            "affinity": 0.29192,
+            "evidence": "There's plenty of melodic accessibility, interesting instrumental textures and little sonic details to appreciate.",
+            "weight": 1
+          },
+          {
+            "label": "Wild",
+            "source": "model",
+            "affinity": 0.07379999999999998,
+            "evidence": "Relaxed without necessarily being gentle, cheerful or sleepy.",
+            "weight": 1
+          },
+          {
+            "label": "Mystical",
+            "source": "model",
+            "affinity": 0.16399999999999998,
+            "evidence": "A broad collection of music that satisfies my Picky sensibilities while lending itself to a more relaxed listening experience.",
+            "weight": 1
+          },
+          {
+            "label": "Dreamlike",
+            "source": "model",
+            "affinity": 0.23943999999999996,
+            "evidence": "There's plenty of melodic accessibility, interesting instrumental textures and little sonic details to appreciate.",
+            "weight": 1
+          },
+          {
+            "label": "Theatrical",
+            "source": "model",
+            "affinity": 0.24435999999999997,
+            "evidence": "There's plenty of melodic accessibility, interesting instrumental textures and little sonic details to appreciate.",
+            "weight": 1
+          },
+          {
+            "label": "Cinematic",
+            "source": "model",
+            "affinity": 0.01639999999999997,
+            "evidence": "There's plenty of melodic accessibility, interesting instrumental textures and little sonic details to appreciate.",
+            "weight": 1
+          },
+          {
+            "label": "Intimate",
+            "source": "model",
+            "affinity": 0.30668,
+            "evidence": "Relaxed without necessarily being gentle, cheerful or sleepy.",
+            "weight": 1
+          },
+          {
+            "label": "Swaggering",
+            "source": "model",
+            "affinity": 0,
+            "evidence": "Relaxed without necessarily being gentle, cheerful or sleepy.",
+            "weight": 1
+          },
+          {
+            "label": "Euphoric",
+            "source": "model",
+            "affinity": 0.01475999999999997,
+            "evidence": "A broad collection of music that satisfies my Picky sensibilities while lending itself to a more relaxed listening experience.",
+            "weight": 1
+          },
+          {
+            "label": "Tropical",
+            "source": "model",
+            "affinity": 0.11316000000000002,
+            "evidence": "There's plenty of melodic accessibility, interesting instrumental textures and little sonic details to appreciate.",
+            "weight": 1
+          },
+          {
+            "label": "Feminine",
+            "source": "unknown",
+            "affinity": 0,
+            "evidence": "",
+            "weight": 1
+          },
+          {
+            "label": "Masculine",
+            "source": "unknown",
+            "affinity": 0,
+            "evidence": "",
+            "weight": 1
+          },
+          {
+            "label": "Carefree",
+            "source": "model",
+            "affinity": 0.18203999999999998,
+            "evidence": "Relaxed without necessarily being gentle, cheerful or sleepy.",
+            "weight": 1
+          },
+          {
+            "label": "Confident",
+            "source": "model",
+            "affinity": 0.19352,
+            "evidence": "Relaxed without necessarily being gentle, cheerful or sleepy.",
+            "weight": 1
+          },
+          {
+            "label": "Bohemian",
+            "source": "model",
+            "affinity": 0.44116,
+            "evidence": "A broad collection of music that satisfies my Picky sensibilities while lending itself to a more relaxed listening experience.",
+            "weight": 1
+          },
+          {
+            "label": "Nostalgic",
+            "source": "model",
+            "affinity": 0.10824000000000002,
+            "evidence": "A broad collection of music that satisfies my Picky sensibilities while lending itself to a more relaxed listening experience.",
+            "weight": 0.5
+          },
+          {
+            "label": "Familiar",
+            "source": "model",
+            "affinity": 0.5789200000000001,
+            "evidence": "A broad collection of music that satisfies my Picky sensibilities while lending itself to a more relaxed listening experience.",
+            "weight": 1
+          },
+          {
+            "label": "Retro",
+            "source": "model",
+            "affinity": 0.4378800000000001,
+            "evidence": "There's plenty of melodic accessibility, interesting instrumental textures and little sonic details to appreciate.",
+            "weight": 1
+          },
+          {
+            "label": "Danceable",
+            "source": "model",
+            "affinity": 0.40508,
+            "evidence": "There's plenty of melodic accessibility, interesting instrumental textures and little sonic details to appreciate.",
+            "weight": 1
+          },
+          {
+            "label": "Sing-along",
+            "source": "model",
+            "affinity": 0.40344,
+            "evidence": "A broad collection of music that satisfies my Picky sensibilities while lending itself to a more relaxed listening experience.",
+            "weight": 1
+          },
+          {
+            "label": "Background",
+            "source": "model",
+            "affinity": 0.65764,
+            "evidence": "A broad collection of music that satisfies my Picky sensibilities while lending itself to a more relaxed listening experience.",
+            "weight": 1
+          },
+          {
+            "label": "Driving",
+            "source": "model",
+            "affinity": 0.56744,
+            "evidence": "A broad collection of music that satisfies my Picky sensibilities while lending itself to a more relaxed listening experience.",
+            "weight": 1
+          },
+          {
+            "label": "Workout",
+            "source": "model",
+            "affinity": 0.46576,
+            "evidence": "A broad collection of music that satisfies my Picky sensibilities while lending itself to a more relaxed listening experience.",
+            "weight": 1
+          },
+          {
+            "label": "Party",
+            "source": "model",
+            "affinity": 0.5740000000000001,
+            "evidence": "A broad collection of music that satisfies my Picky sensibilities while lending itself to a more relaxed listening experience.",
+            "weight": 1
+          },
+          {
+            "label": "Communal",
+            "source": "model",
+            "affinity": 0.04428,
+            "evidence": "A broad collection of music that satisfies my Picky sensibilities while lending itself to a more relaxed listening experience.",
+            "weight": 1
+          },
+          {
+            "label": "Reflective",
+            "source": "model",
+            "affinity": 0.24763999999999997,
+            "evidence": "A broad collection of music that satisfies my Picky sensibilities while lending itself to a more relaxed listening experience.",
+            "weight": 1
+          },
+          {
+            "label": "Pop",
+            "source": "model",
+            "affinity": 0.45592,
+            "evidence": "A broad collection of music that satisfies my Picky sensibilities while lending itself to a more relaxed listening experience.",
+            "weight": 1
+          },
+          {
+            "label": "Rock",
+            "source": "model",
+            "affinity": 0.26896,
+            "evidence": "A broad collection of music that satisfies my Picky sensibilities while lending itself to a more relaxed listening experience.",
+            "weight": 1
+          },
+          {
+            "label": "Folk",
+            "source": "model",
+            "affinity": 0.33947999999999995,
+            "evidence": "A broad collection of music that satisfies my Picky sensibilities while lending itself to a more relaxed listening experience.",
+            "weight": 1
+          },
+          {
+            "label": "Hip-hop",
+            "source": "model",
+            "affinity": 0.28700000000000003,
+            "evidence": "A broad collection of music that satisfies my Picky sensibilities while lending itself to a more relaxed listening experience.",
+            "weight": 1
+          },
+          {
+            "label": "R&B",
+            "source": "model",
+            "affinity": 0.26896,
+            "evidence": "A broad collection of music that satisfies my Picky sensibilities while lending itself to a more relaxed listening experience.",
+            "weight": 1
+          },
+          {
+            "label": "Reggaetón",
+            "source": "model",
+            "affinity": 0.30832000000000004,
+            "evidence": "A broad collection of music that satisfies my Picky sensibilities while lending itself to a more relaxed listening experience.",
+            "weight": 1
+          },
+          {
+            "label": "Reggae",
+            "source": "model",
+            "affinity": 0.30668,
+            "evidence": "There's plenty of melodic accessibility, interesting instrumental textures and little sonic details to appreciate.",
+            "weight": 1
+          },
+          {
+            "label": "Salsa",
+            "source": "model",
+            "affinity": 0.11808000000000003,
+            "evidence": "A broad collection of music that satisfies my Picky sensibilities while lending itself to a more relaxed listening experience.",
+            "weight": 1
+          },
+          {
+            "label": "Ballads",
+            "source": "model",
+            "affinity": 0.29192,
+            "evidence": "A broad collection of music that satisfies my Picky sensibilities while lending itself to a more relaxed listening experience.",
+            "weight": 1
+          },
+          {
+            "label": "Emo",
+            "source": "model",
+            "affinity": 0.5920400000000001,
+            "evidence": "There's plenty of melodic accessibility, interesting instrumental textures and little sonic details to appreciate.",
+            "weight": 1
+          },
+          {
+            "label": "Queer",
+            "source": "unknown",
+            "affinity": 0,
+            "evidence": "",
+            "weight": 1
+          }
+        ],
+        "explanation": "A partial match in the playlist notes: “Relaxed without necessarily being gentle, cheerful or sleepy.” · “A broad collection of music that satisfies my Picky sensibilities while lending itself to a more relaxed listening experience.” The notes leave part of your selection unconfirmed."
+      }
+    ]
+  }
+]

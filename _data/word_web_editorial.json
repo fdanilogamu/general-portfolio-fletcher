@@ -1,0 +1,1270 @@
+{
+  "version": 1,
+  "associations": {
+    "playlist-f1e5819ac24bd100": {
+      "Bright": {
+        "strength": 0.9,
+        "evidence": "Bright, bubbly, poppy music with a genuinely joyful disposition.",
+        "review": "proposed"
+      },
+      "Bubbly": {
+        "strength": 0.96,
+        "evidence": "Bright, bubbly, poppy music with a genuinely joyful disposition.",
+        "review": "proposed"
+      },
+      "Poppy": {
+        "strength": 0.88,
+        "evidence": "Bright, bubbly, poppy music with a genuinely joyful disposition.",
+        "review": "proposed"
+      },
+      "Joyful": {
+        "strength": 0.97,
+        "evidence": "Bright, bubbly, poppy music with a genuinely joyful disposition.",
+        "review": "proposed"
+      }
+    },
+    "playlist-b3d8af4b3bb0a070": {
+      "Poppy": {
+        "strength": 0.9,
+        "evidence": "Poppy, treble-heavy music with an inherently optimistic sound, expressing romance in its various manifestations, from tender affection to enthusiastic infatuation.",
+        "review": "proposed"
+      },
+      "Bright": {
+        "strength": 0.85,
+        "evidence": "Poppy, treble-heavy music with an inherently optimistic sound, expressing romance in its various manifestations, from tender affection to enthusiastic infatuation.",
+        "review": "proposed"
+      },
+      "Optimistic": {
+        "strength": 0.96,
+        "evidence": "Poppy, treble-heavy music with an inherently optimistic sound, expressing romance in its various manifestations, from tender affection to enthusiastic infatuation.",
+        "review": "proposed"
+      },
+      "Romantic": {
+        "strength": 0.95,
+        "evidence": "Poppy, treble-heavy music with an inherently optimistic sound, expressing romance in its various manifestations, from tender affection to enthusiastic infatuation.",
+        "review": "proposed"
+      },
+      "Tender": {
+        "strength": 0.8,
+        "evidence": "Poppy, treble-heavy music with an inherently optimistic sound, expressing romance in its various manifestations, from tender affection to enthusiastic infatuation.",
+        "review": "proposed"
+      }
+    },
+    "playlist-e3697ddf61083640": {
+      "Sad": {
+        "strength": 0.98,
+        "evidence": "Sad music with the musical characteristics of Picky: poppy, treble-heavy and optimistic in its sound, even when its subject matter is sad.",
+        "review": "proposed"
+      },
+      "Poppy": {
+        "strength": 0.92,
+        "evidence": "Sad music with the musical characteristics of Picky: poppy, treble-heavy and optimistic in its sound, even when its subject matter is sad.",
+        "review": "proposed"
+      },
+      "Bright": {
+        "strength": 0.93,
+        "evidence": "Sad music with the musical characteristics of Picky: poppy, treble-heavy and optimistic in its sound, even when its subject matter is sad.",
+        "review": "proposed"
+      },
+      "Optimistic": {
+        "strength": 0.94,
+        "evidence": "Sad music with the musical characteristics of Picky: poppy, treble-heavy and optimistic in its sound, even when its subject matter is sad.",
+        "review": "proposed"
+      }
+    },
+    "spotify-39N2lNXi8ueG9XVcJWDAUB": {
+      "Optimistic": {
+        "strength": 0.93,
+        "evidence": "High-energy music with a poppy, crispy, treble-heavy quality. There's an inherent optimism to the sound, even when the subject matter isn't particularly happy.",
+        "review": "proposed"
+      },
+      "Bright": {
+        "strength": 0.91,
+        "evidence": "High-energy music with a poppy, crispy, treble-heavy quality. There's an inherent optimism to the sound, even when the subject matter isn't particularly happy.",
+        "review": "proposed"
+      },
+      "Poppy": {
+        "strength": 0.9,
+        "evidence": "High-energy music with a poppy, crispy, treble-heavy quality. There's an inherent optimism to the sound, even when the subject matter isn't particularly happy.",
+        "review": "proposed"
+      },
+      "Energetic": {
+        "strength": 0.94,
+        "evidence": "High-energy music with a poppy, crispy, treble-heavy quality. There's an inherent optimism to the sound, even when the subject matter isn't particularly happy.",
+        "review": "proposed"
+      }
+    },
+    "spotify-196WyOnZXhI0anlP6gRSjQ": {
+      "Relaxed": {
+        "strength": 0.96,
+        "evidence": "Relaxed without necessarily being gentle, cheerful or sleepy.",
+        "review": "proposed"
+      },
+      "Gentle": {
+        "strength": 0.0,
+        "evidence": "Relaxed without necessarily being gentle, cheerful or sleepy.",
+        "review": "proposed"
+      },
+      "Sleepy": {
+        "strength": 0.0,
+        "evidence": "Relaxed without necessarily being gentle, cheerful or sleepy.",
+        "review": "proposed"
+      },
+      "Joyful": {
+        "strength": 0.0,
+        "evidence": "Relaxed without necessarily being gentle, cheerful or sleepy.",
+        "review": "proposed"
+      }
+    },
+    "spotify-2DsHOTnlIzc0xo5Vn31vtr": {
+      "Acoustic": {
+        "strength": 0.94,
+        "evidence": "bringing together music across genres with acoustic instrumental textures, melodic brightness and a poppy sensibility.",
+        "review": "proposed"
+      },
+      "Bright": {
+        "strength": 0.88,
+        "evidence": "bringing together music across genres with acoustic instrumental textures, melodic brightness and a poppy sensibility.",
+        "review": "proposed"
+      },
+      "Melodic": {
+        "strength": 0.9,
+        "evidence": "bringing together music across genres with acoustic instrumental textures, melodic brightness and a poppy sensibility.",
+        "review": "proposed"
+      },
+      "Poppy": {
+        "strength": 0.85,
+        "evidence": "bringing together music across genres with acoustic instrumental textures, melodic brightness and a poppy sensibility.",
+        "review": "proposed"
+      }
+    },
+    "playlist-cb122c8da5338240": {
+      "Folk": {
+        "strength": 0.97,
+        "evidence": "Folk, indie folk, folk-rock and adjacent music with bright, melodic instrumentation and a poppy sensibility, regardless of how melancholic the subject matter might be.",
+        "review": "proposed"
+      },
+      "Bright": {
+        "strength": 0.91,
+        "evidence": "Folk, indie folk, folk-rock and adjacent music with bright, melodic instrumentation and a poppy sensibility, regardless of how melancholic the subject matter might be.",
+        "review": "proposed"
+      },
+      "Melodic": {
+        "strength": 0.91,
+        "evidence": "Folk, indie folk, folk-rock and adjacent music with bright, melodic instrumentation and a poppy sensibility, regardless of how melancholic the subject matter might be.",
+        "review": "proposed"
+      },
+      "Poppy": {
+        "strength": 0.88,
+        "evidence": "Folk, indie folk, folk-rock and adjacent music with bright, melodic instrumentation and a poppy sensibility, regardless of how melancholic the subject matter might be.",
+        "review": "proposed"
+      }
+    },
+    "spotify-0KB5Z2kKanP6I9NZ4pzarY": {
+      "Acoustic": {
+        "strength": 0.95,
+        "evidence": "A collection of music with a predominantly acoustic, guitar-driven sound, including songs that aren't strictly acoustic but share that instrumental character. Lots of folk, indie rock and singer-songwriter music",
+        "review": "proposed"
+      },
+      "Guitar-driven": {
+        "strength": 0.96,
+        "evidence": "A collection of music with a predominantly acoustic, guitar-driven sound, including songs that aren't strictly acoustic but share that instrumental character. Lots of folk, indie rock and singer-songwriter music",
+        "review": "proposed"
+      },
+      "Folk": {
+        "strength": 0.86,
+        "evidence": "Lots of folk, indie rock and singer-songwriter music across a variety of moods and energy levels.",
+        "review": "proposed"
+      }
+    },
+    "playlist-9fe21c7c301871ea": {
+      "Intense": {
+        "strength": 0.95,
+        "evidence": "Songs that reliably make me feel something intensely, regardless of whether that feeling is sadness, longing, love or something overwhelmingly beautiful.",
+        "review": "proposed"
+      },
+      "Sad": {
+        "strength": 0.84,
+        "evidence": "Songs that reliably make me feel something intensely, regardless of whether that feeling is sadness, longing, love or something overwhelmingly beautiful.",
+        "review": "proposed"
+      },
+      "Yearning": {
+        "strength": 0.83,
+        "evidence": "Songs that reliably make me feel something intensely, regardless of whether that feeling is sadness, longing, love or something overwhelmingly beautiful.",
+        "review": "proposed"
+      },
+      "Cathartic": {
+        "strength": 0.74,
+        "evidence": "Songs that reliably make me feel something intensely, regardless of whether that feeling is sadness, longing, love or something overwhelmingly beautiful.",
+        "review": "proposed"
+      }
+    },
+    "playlist-cff614c66dd5e397": {
+      "Yearning": {
+        "strength": 0.98,
+        "evidence": "romantic yearning, longing and the excitement of wanting someone.",
+        "review": "proposed"
+      },
+      "Romantic": {
+        "strength": 0.94,
+        "evidence": "romantic yearning, longing and the excitement of wanting someone.",
+        "review": "proposed"
+      }
+    },
+    "playlist-cfa22f8f1b3e52bb": {
+      "Yearning": {
+        "strength": 0.97,
+        "evidence": "Spanish-language music that captures the feeling of yearning. Predominantly romantic ballads, but also songs from other genres about wanting or missing someone.",
+        "review": "proposed"
+      },
+      "Ballads": {
+        "strength": 0.92,
+        "evidence": "Spanish-language music that captures the feeling of yearning. Predominantly romantic ballads, but also songs from other genres about wanting or missing someone.",
+        "review": "proposed"
+      },
+      "Romantic": {
+        "strength": 0.83,
+        "evidence": "Spanish-language music that captures the feeling of yearning. Predominantly romantic ballads, but also songs from other genres about wanting or missing someone.",
+        "review": "proposed"
+      }
+    },
+    "playlist-9ff04a78fdf35c83": {
+      "Sad": {
+        "strength": 0.97,
+        "evidence": "There's a lot of melancholy, grief and emotional vulnerability here. Sometimes you just need some sad music to be sad with.",
+        "review": "proposed"
+      },
+      "Melancholy": {
+        "strength": 0.95,
+        "evidence": "There's a lot of melancholy, grief and emotional vulnerability here. Sometimes you just need some sad music to be sad with.",
+        "review": "proposed"
+      }
+    },
+    "playlist-96057dacf7467629": {
+      "Heartbroken": {
+        "strength": 0.96,
+        "evidence": "songs in English and Spanish that accompany heartbreak, longing, loneliness and romantic disappointment",
+        "review": "proposed"
+      },
+      "Yearning": {
+        "strength": 0.92,
+        "evidence": "songs in English and Spanish that accompany heartbreak, longing, loneliness and romantic disappointment",
+        "review": "proposed"
+      },
+      "Lonely": {
+        "strength": 0.94,
+        "evidence": "songs in English and Spanish that accompany heartbreak, longing, loneliness and romantic disappointment",
+        "review": "proposed"
+      },
+      "Sad": {
+        "strength": 0.89,
+        "evidence": "songs in English and Spanish that accompany heartbreak, longing, loneliness and romantic disappointment",
+        "review": "proposed"
+      }
+    },
+    "playlist-1487ad2e60214b70": {
+      "Reggaetón": {
+        "strength": 0.97,
+        "evidence": "Reggaetón across different eras about heartbreak, romantic disappointment, lingering attachment and everything that comes with it. You're at home with your headphones on, listening to perfectly danceable music with a single tear running down your cheek.",
+        "review": "proposed"
+      },
+      "Heartbroken": {
+        "strength": 0.95,
+        "evidence": "Reggaetón across different eras about heartbreak, romantic disappointment, lingering attachment and everything that comes with it.",
+        "review": "proposed"
+      },
+      "Danceable": {
+        "strength": 0.93,
+        "evidence": "You're at home with your headphones on, listening to perfectly danceable music with a single tear running down your cheek.",
+        "review": "proposed"
+      },
+      "Yearning": {
+        "strength": 0.73,
+        "evidence": "Reggaetón across different eras about heartbreak, romantic disappointment, lingering attachment and everything that comes with it. You're at home with your headphones on, listening to perfectly danceable music with a single tear running down your cheek.",
+        "review": "proposed"
+      }
+    },
+    "playlist-b5f63daf3894700b": {
+      "Heartbroken": {
+        "strength": 0.96,
+        "evidence": "Heartbreak, betrayal and romantic disappointment expressed through music that's as satisfying to dance to as it is to sing dramatically",
+        "review": "proposed"
+      },
+      "Danceable": {
+        "strength": 0.94,
+        "evidence": "Heartbreak, betrayal and romantic disappointment expressed through music that's as satisfying to dance to as it is to sing dramatically",
+        "review": "proposed"
+      },
+      "Sing-along": {
+        "strength": 0.85,
+        "evidence": "Heartbreak, betrayal and romantic disappointment expressed through music that's as satisfying to dance to as it is to sing dramatically",
+        "review": "proposed"
+      }
+    },
+    "spotify-0F2lTyloFkG93nmXoKZSZk": {
+      "Energetic": {
+        "strength": 0.93,
+        "evidence": "Energetic, emotionally charged music that allows you to enjoy yourself without necessarily trying to cheer yourself up.",
+        "review": "proposed"
+      },
+      "Intense": {
+        "strength": 0.76,
+        "evidence": "Energetic, emotionally charged music that allows you to enjoy yourself without necessarily trying to cheer yourself up.",
+        "review": "proposed"
+      },
+      "Sad": {
+        "strength": 0.91,
+        "evidence": "For when you're sad but you're not depressed, and you still wanna turn up.",
+        "review": "proposed"
+      }
+    },
+    "spotify-4KpkRQ2wh58aH4Zr4uT9jc": {
+      "Tense": {
+        "strength": 0.96,
+        "evidence": "These songs feel like they're going to explode at some point but they never do. You're perpetually waiting for a drop that never comes.",
+        "review": "proposed"
+      },
+      "Explosive": {
+        "strength": -0.72,
+        "evidence": "These songs feel like they're going to explode at some point but they never do. You're perpetually waiting for a drop that never comes.",
+        "review": "proposed"
+      }
+    },
+    "spotify-5H5E3sG9gUMPK2WbHacm8R": {
+      "Relaxed": {
+        "strength": 0.89,
+        "evidence": "A combination of laid-back swagger and rhythmic momentum that's particularly satisfying when driving.",
+        "review": "proposed"
+      },
+      "Swaggering": {
+        "strength": 0.89,
+        "evidence": "A combination of laid-back swagger and rhythmic momentum that's particularly satisfying when driving.",
+        "review": "proposed"
+      },
+      "Groovy": {
+        "strength": 0.82,
+        "evidence": "A combination of laid-back swagger and rhythmic momentum that's particularly satisfying when driving.",
+        "review": "proposed"
+      },
+      "Driving": {
+        "strength": 0.97,
+        "evidence": "A combination of laid-back swagger and rhythmic momentum that's particularly satisfying when driving.",
+        "review": "proposed"
+      }
+    },
+    "playlist-8a9030a43788696d": {
+      "Driving": {
+        "strength": 0.94,
+        "evidence": "Guitar-driven nostalgia, laid-back swagger, a bit of rebelliousness and sentimentality, and the feeling of driving with the windows down.",
+        "review": "proposed"
+      },
+      "Guitar-driven": {
+        "strength": 0.88,
+        "evidence": "Guitar-driven nostalgia, laid-back swagger, a bit of rebelliousness and sentimentality, and the feeling of driving with the windows down.",
+        "review": "proposed"
+      },
+      "Nostalgic": {
+        "strength": 0.87,
+        "evidence": "Guitar-driven nostalgia, laid-back swagger, a bit of rebelliousness and sentimentality, and the feeling of driving with the windows down.",
+        "review": "proposed"
+      },
+      "Relaxed": {
+        "strength": 0.83,
+        "evidence": "Guitar-driven nostalgia, laid-back swagger, a bit of rebelliousness and sentimentality, and the feeling of driving with the windows down.",
+        "review": "proposed"
+      },
+      "Swaggering": {
+        "strength": 0.88,
+        "evidence": "Guitar-driven nostalgia, laid-back swagger, a bit of rebelliousness and sentimentality, and the feeling of driving with the windows down.",
+        "review": "proposed"
+      }
+    },
+    "spotify-4t3mWYor5pECgIJWsYhfXg": {
+      "Warm": {
+        "strength": 0.92,
+        "evidence": "Warm, predominantly Spanish-language music with a romantic and slightly bohemian quality, perfect for an unhurried drive through somewhere pretty.",
+        "review": "proposed"
+      },
+      "Romantic": {
+        "strength": 0.9,
+        "evidence": "Warm, predominantly Spanish-language music with a romantic and slightly bohemian quality, perfect for an unhurried drive through somewhere pretty.",
+        "review": "proposed"
+      },
+      "Bohemian": {
+        "strength": 0.91,
+        "evidence": "Warm, predominantly Spanish-language music with a romantic and slightly bohemian quality, perfect for an unhurried drive through somewhere pretty.",
+        "review": "proposed"
+      },
+      "Driving": {
+        "strength": 0.92,
+        "evidence": "Warm, predominantly Spanish-language music with a romantic and slightly bohemian quality, perfect for an unhurried drive through somewhere pretty.",
+        "review": "proposed"
+      },
+      "Relaxed": {
+        "strength": 0.83,
+        "evidence": "Warm, predominantly Spanish-language music with a romantic and slightly bohemian quality, perfect for an unhurried drive through somewhere pretty.",
+        "review": "proposed"
+      }
+    },
+    "playlist-2f741b70136f828b": {
+      "Relaxed": {
+        "strength": 0.96,
+        "evidence": "Songs that are easy to enjoy regardless of what mood I'm in, with an overall relaxed energy. I can comfortably go about whatever I'm doing while they're playing",
+        "review": "proposed"
+      },
+      "Background": {
+        "strength": 0.91,
+        "evidence": "Songs that are easy to enjoy regardless of what mood I'm in, with an overall relaxed energy. I can comfortably go about whatever I'm doing while they're playing",
+        "review": "proposed"
+      },
+      "Mellow": {
+        "strength": 0.8,
+        "evidence": "with an overall relaxed energy.",
+        "review": "proposed"
+      }
+    },
+    "playlist-1d294642f750c39b": {
+      "Funky": {
+        "strength": 0.96,
+        "evidence": "Expressive basslines, playful syncopation and instrumentation that works together to create an irresistible groove.",
+        "review": "proposed"
+      },
+      "Groovy": {
+        "strength": 0.98,
+        "evidence": "Expressive basslines, playful syncopation and instrumentation that works together to create an irresistible groove.",
+        "review": "proposed"
+      },
+      "Bass-driven": {
+        "strength": 0.92,
+        "evidence": "Expressive basslines, playful syncopation and instrumentation that works together to create an irresistible groove.",
+        "review": "proposed"
+      },
+      "Playful": {
+        "strength": 0.83,
+        "evidence": "Expressive basslines, playful syncopation and instrumentation that works together to create an irresistible groove.",
+        "review": "proposed"
+      }
+    },
+    "playlist-a528b4ccc3f5be13": {
+      "Bouncy": {
+        "strength": 0.94,
+        "evidence": "These songs come in already bouncing and you just get to groove. Playful, celebratory Latin urban music with a consistently bumpin' rhythm.",
+        "review": "proposed"
+      },
+      "Groovy": {
+        "strength": 0.93,
+        "evidence": "These songs come in already bouncing and you just get to groove. Playful, celebratory Latin urban music with a consistently bumpin' rhythm.",
+        "review": "proposed"
+      },
+      "Playful": {
+        "strength": 0.87,
+        "evidence": "These songs come in already bouncing and you just get to groove. Playful, celebratory Latin urban music with a consistently bumpin' rhythm.",
+        "review": "proposed"
+      }
+    },
+    "playlist-b50c8816ae594afe": {
+      "Sexy": {
+        "strength": 0.95,
+        "evidence": "Effortlessly sexy songs with smooth grooves, warm vocals and a flirtatious quality.",
+        "review": "proposed"
+      },
+      "Smooth": {
+        "strength": 0.97,
+        "evidence": "Effortlessly sexy songs with smooth grooves, warm vocals and a flirtatious quality.",
+        "review": "proposed"
+      },
+      "Groovy": {
+        "strength": 0.92,
+        "evidence": "Effortlessly sexy songs with smooth grooves, warm vocals and a flirtatious quality.",
+        "review": "proposed"
+      },
+      "Warm": {
+        "strength": 0.92,
+        "evidence": "Effortlessly sexy songs with smooth grooves, warm vocals and a flirtatious quality.",
+        "review": "proposed"
+      },
+      "Flirty": {
+        "strength": 0.95,
+        "evidence": "Effortlessly sexy songs with smooth grooves, warm vocals and a flirtatious quality.",
+        "review": "proposed"
+      },
+      "Sensual": {
+        "strength": 0.84,
+        "evidence": "Effortlessly sexy songs with smooth grooves, warm vocals and a flirtatious quality.",
+        "review": "proposed"
+      }
+    },
+    "playlist-25bcbd5b16d1e012": {
+      "Sexy": {
+        "strength": 0.89,
+        "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+        "review": "proposed"
+      },
+      "Intimate": {
+        "strength": 0.96,
+        "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+        "review": "proposed"
+      },
+      "Mellow": {
+        "strength": 0.92,
+        "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+        "review": "proposed"
+      },
+      "Soulful": {
+        "strength": 0.94,
+        "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+        "review": "proposed"
+      },
+      "Intense": {
+        "strength": 0.78,
+        "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+        "review": "proposed"
+      },
+      "Funky": {
+        "strength": 0,
+        "evidence": "The quieter, more intimate manifestation of sexy music, with earthy instrumentation, soulful vocals and a certain emotional intensity.",
+        "review": "proposed"
+      }
+    },
+    "playlist-6bf1a18d1c2786d3": {
+      "Sexy": {
+        "strength": 0.96,
+        "evidence": "High-energy songs with a playful, mischievous and physically expressive kind of sexiness.",
+        "review": "proposed"
+      },
+      "Playful": {
+        "strength": 0.95,
+        "evidence": "High-energy songs with a playful, mischievous and physically expressive kind of sexiness.",
+        "review": "proposed"
+      },
+      "Energetic": {
+        "strength": 0.96,
+        "evidence": "High-energy songs with a playful, mischievous and physically expressive kind of sexiness.",
+        "review": "proposed"
+      },
+      "Mischievous": {
+        "strength": 0.95,
+        "evidence": "High-energy songs with a playful, mischievous and physically expressive kind of sexiness.",
+        "review": "proposed"
+      }
+    },
+    "playlist-45b61e20a31c506d": {
+      "Romantic": {
+        "strength": 0.96,
+        "evidence": "The romantic side of perreo, from tender affection and enthusiastic infatuation to flirtation, seduction and yearning.",
+        "review": "proposed"
+      },
+      "Reggaetón": {
+        "strength": 0.94,
+        "evidence": "The romantic side of perreo, from tender affection and enthusiastic infatuation to flirtation, seduction and yearning.",
+        "review": "proposed"
+      },
+      "Tender": {
+        "strength": 0.92,
+        "evidence": "The romantic side of perreo, from tender affection and enthusiastic infatuation to flirtation, seduction and yearning.",
+        "review": "proposed"
+      },
+      "Flirty": {
+        "strength": 0.94,
+        "evidence": "The romantic side of perreo, from tender affection and enthusiastic infatuation to flirtation, seduction and yearning.",
+        "review": "proposed"
+      },
+      "Sexy": {
+        "strength": 0.82,
+        "evidence": "The romantic side of perreo, from tender affection and enthusiastic infatuation to flirtation, seduction and yearning.",
+        "review": "proposed"
+      },
+      "Yearning": {
+        "strength": 0.88,
+        "evidence": "The romantic side of perreo, from tender affection and enthusiastic infatuation to flirtation, seduction and yearning.",
+        "review": "proposed"
+      },
+      "Sensual": {
+        "strength": 0.84,
+        "evidence": "with enough room for tenderness and horniness to coexist.",
+        "review": "proposed"
+      }
+    },
+    "playlist-34c061f5302e8f7c": {
+      "Tender": {
+        "strength": 0.95,
+        "evidence": "Songs that capture the tenderness, playfulness and sheer delight of being in love with someone.",
+        "review": "proposed"
+      },
+      "Romantic": {
+        "strength": 0.96,
+        "evidence": "Songs that capture the tenderness, playfulness and sheer delight of being in love with someone.",
+        "review": "proposed"
+      },
+      "Playful": {
+        "strength": 0.92,
+        "evidence": "Songs that capture the tenderness, playfulness and sheer delight of being in love with someone.",
+        "review": "proposed"
+      },
+      "Joyful": {
+        "strength": 0.87,
+        "evidence": "Songs that capture the tenderness, playfulness and sheer delight of being in love with someone.",
+        "review": "proposed"
+      }
+    },
+    "spotify-6r6K0yOaLEgJCFxdRa5IiU": {
+      "Warm": {
+        "strength": 0.88,
+        "evidence": "There's a particular combination of warmth, swagger and sensuality to these songs that feels like molasses under the city lights at midnight.",
+        "review": "proposed"
+      },
+      "Swaggering": {
+        "strength": 0.87,
+        "evidence": "There's a particular combination of warmth, swagger and sensuality to these songs that feels like molasses under the city lights at midnight.",
+        "review": "proposed"
+      },
+      "Sensual": {
+        "strength": 0.95,
+        "evidence": "There's a particular combination of warmth, swagger and sensuality to these songs that feels like molasses under the city lights at midnight.",
+        "review": "proposed"
+      }
+    },
+    "playlist-c2ed14cf2606516f": {
+      "Shimmering": {
+        "strength": 0.98,
+        "evidence": "A mixture of quirky indie pop, shimmering electronic textures and playful rhythms with a particularly sparkly, angular bounciness.",
+        "review": "proposed"
+      },
+      "Electronic": {
+        "strength": 0.87,
+        "evidence": "A mixture of quirky indie pop, shimmering electronic textures and playful rhythms with a particularly sparkly, angular bounciness.",
+        "review": "proposed"
+      },
+      "Playful": {
+        "strength": 0.9,
+        "evidence": "A mixture of quirky indie pop, shimmering electronic textures and playful rhythms with a particularly sparkly, angular bounciness.",
+        "review": "proposed"
+      },
+      "Bouncy": {
+        "strength": 0.88,
+        "evidence": "A mixture of quirky indie pop, shimmering electronic textures and playful rhythms with a particularly sparkly, angular bounciness.",
+        "review": "proposed"
+      },
+      "Mystical": {
+        "strength": 0.89,
+        "evidence": "You're partying with elves in a forest of bioluminescent trees.",
+        "review": "proposed"
+      },
+      "Dreamlike": {
+        "strength": 0.84,
+        "evidence": "You're partying with elves in a forest of bioluminescent trees.",
+        "review": "proposed"
+      },
+      "Danceable": {
+        "strength": 0.76,
+        "evidence": "The dancing is a little strange, there's something mischievous about the atmosphere",
+        "review": "proposed"
+      },
+      "Mischievous": {
+        "strength": 0.93,
+        "evidence": "The dancing is a little strange, there's something mischievous about the atmosphere",
+        "review": "proposed"
+      }
+    },
+    "playlist-39733c2f24ad9893": {
+      "Mystical": {
+        "strength": 0.93,
+        "evidence": "Everyone is dancing with an almost ceremonial enthusiasm. You can't quite establish whether you've been invited to a party or accidentally interrupted a ritual",
+        "review": "proposed"
+      },
+      "Danceable": {
+        "strength": 0.91,
+        "evidence": "Everyone is dancing with an almost ceremonial enthusiasm. You can't quite establish whether you've been invited to a party or accidentally interrupted a ritual",
+        "review": "proposed"
+      },
+      "Party": {
+        "strength": 0.82,
+        "evidence": "Everyone is dancing with an almost ceremonial enthusiasm. You can't quite establish whether you've been invited to a party or accidentally interrupted a ritual",
+        "review": "proposed"
+      },
+      "Eerie": {
+        "strength": 0.76,
+        "evidence": "Everyone is dancing with an almost ceremonial enthusiasm. You can't quite establish whether you've been invited to a party or accidentally interrupted a ritual",
+        "review": "proposed"
+      }
+    },
+    "spotify-50J5XtDNTcpPi5BQUUwCjV": {
+      "Mystical": {
+        "strength": 0.91,
+        "evidence": "There's something communal and slightly mystical about these songs, with lots of indie and folky elements that lend themselves to dancing around a bonfire.",
+        "review": "proposed"
+      },
+      "Danceable": {
+        "strength": 0.92,
+        "evidence": "There's something communal and slightly mystical about these songs, with lots of indie and folky elements that lend themselves to dancing around a bonfire.",
+        "review": "proposed"
+      },
+      "Communal": {
+        "strength": 0.87,
+        "evidence": "There's something communal and slightly mystical about these songs, with lots of indie and folky elements that lend themselves to dancing around a bonfire.",
+        "review": "proposed"
+      },
+      "Folk": {
+        "strength": 0.81,
+        "evidence": "There's something communal and slightly mystical about these songs, with lots of indie and folky elements that lend themselves to dancing around a bonfire.",
+        "review": "proposed"
+      }
+    },
+    "spotify-7knL63mJG1p0JPZ2H38qfp": {
+      "Dark": {
+        "strength": 0.96,
+        "evidence": "Songs with a dark, instinctive and untamed quality.",
+        "review": "proposed"
+      },
+      "Wild": {
+        "strength": 0.98,
+        "evidence": "Songs with a dark, instinctive and untamed quality.",
+        "review": "proposed"
+      }
+    },
+    "playlist-3cd39087743e9912": {
+      "Wild": {
+        "strength": 0.97,
+        "evidence": "There's a wildness to any creaturish song, and the digitalness of it is directly related to how digitally mixed and unnatural the instruments and sounds of the songs sound.",
+        "review": "proposed"
+      },
+      "Electronic": {
+        "strength": 0.95,
+        "evidence": "There's a wildness to any creaturish song, and the digitalness of it is directly related to how digitally mixed and unnatural the instruments and sounds of the songs sound.",
+        "review": "proposed"
+      }
+    },
+    "spotify-4yZDZKG6FTZMSViWzgCUXT": {
+      "Electronic": {
+        "strength": 0.93,
+        "evidence": "Sounds like a robot band.",
+        "review": "proposed"
+      }
+    },
+    "playlist-05742617b4b169b2": {
+      "Distorted": {
+        "strength": 0.78,
+        "evidence": "The song feels like you're watching honey pour from a jar onto a bass drum, but you're watching it on a faulty CRT TV.",
+        "review": "proposed"
+      },
+      "Dreamlike": {
+        "strength": 0.74,
+        "evidence": "The song feels like you're watching honey pour from a jar onto a bass drum, but you're watching it on a faulty CRT TV.",
+        "review": "proposed"
+      }
+    },
+    "spotify-3X7wuZEuWL1PiCS8g8IRjc": {
+      "Bright": {
+        "strength": 0.89,
+        "evidence": "Bright, intensely feminine music to get lit to.",
+        "review": "proposed"
+      },
+      "Feminine": {
+        "strength": 0.97,
+        "evidence": "Bright, intensely feminine music to get lit to.",
+        "review": "proposed"
+      },
+      "Energetic": {
+        "strength": 0.87,
+        "evidence": "Bright, intensely feminine music to get lit to.",
+        "review": "proposed"
+      }
+    },
+    "playlist-c54e843d1b54f7ae": {
+      "Feminine": {
+        "strength": 0.96,
+        "evidence": "Catchy, playful pop with a carefree femininity that doesn't necessarily depend on who's singing.",
+        "review": "proposed"
+      },
+      "Carefree": {
+        "strength": 0.95,
+        "evidence": "Catchy, playful pop with a carefree femininity that doesn't necessarily depend on who's singing.",
+        "review": "proposed"
+      },
+      "Catchy": {
+        "strength": 0.91,
+        "evidence": "Catchy, playful pop with a carefree femininity that doesn't necessarily depend on who's singing.",
+        "review": "proposed"
+      },
+      "Playful": {
+        "strength": 0.89,
+        "evidence": "Catchy, playful pop with a carefree femininity that doesn't necessarily depend on who's singing.",
+        "review": "proposed"
+      },
+      "Pop": {
+        "strength": 0.89,
+        "evidence": "Catchy, playful pop with a carefree femininity that doesn't necessarily depend on who's singing.",
+        "review": "proposed"
+      }
+    },
+    "playlist-97e1446f45692bfa": {
+      "Masculine": {
+        "strength": 0.86,
+        "evidence": "The boyish manifestation of Fun Poppy Shit, with playful swagger, catchy melodies and a slightly goofy enthusiasm.",
+        "review": "proposed"
+      },
+      "Swaggering": {
+        "strength": 0.87,
+        "evidence": "The boyish manifestation of Fun Poppy Shit, with playful swagger, catchy melodies and a slightly goofy enthusiasm.",
+        "review": "proposed"
+      },
+      "Playful": {
+        "strength": 0.91,
+        "evidence": "The boyish manifestation of Fun Poppy Shit, with playful swagger, catchy melodies and a slightly goofy enthusiasm.",
+        "review": "proposed"
+      },
+      "Catchy": {
+        "strength": 0.87,
+        "evidence": "The boyish manifestation of Fun Poppy Shit, with playful swagger, catchy melodies and a slightly goofy enthusiasm.",
+        "review": "proposed"
+      }
+    },
+    "spotify-4bUf9TaNWIh3usIMz3qvZo": {
+      "Workout": {
+        "strength": 0.93,
+        "evidence": "Music for jogging in the rain on a stressful day, but also you're a boy",
+        "review": "proposed"
+      },
+      "Masculine": {
+        "strength": 0.76,
+        "evidence": "Music for jogging in the rain on a stressful day, but also you're a boy",
+        "review": "proposed"
+      },
+      "Tense": {
+        "strength": 0.72,
+        "evidence": "Music for jogging in the rain on a stressful day, but also you're a boy",
+        "review": "proposed"
+      }
+    },
+    "spotify-4Ekp4K1RQdsXONOxAgMxba": {
+      "Queer": {
+        "strength": 0.98,
+        "evidence": "Iconic pop divas and gay nightclub staples with a theatrical, unapologetically queer energy.",
+        "review": "proposed"
+      },
+      "Theatrical": {
+        "strength": 0.96,
+        "evidence": "Iconic pop divas and gay nightclub staples with a theatrical, unapologetically queer energy.",
+        "review": "proposed"
+      },
+      "Pop": {
+        "strength": 0.84,
+        "evidence": "Iconic pop divas and gay nightclub staples with a theatrical, unapologetically queer energy.",
+        "review": "proposed"
+      }
+    },
+    "spotify-6sowWVfV5jympYcvme040q": {
+      "Queer": {
+        "strength": 0.95,
+        "evidence": "The stuff you listened to growing up as a closeted queer kid. Mainstream dance-pop and club hits from your adolescence",
+        "review": "proposed"
+      },
+      "Pop": {
+        "strength": 0.92,
+        "evidence": "The stuff you listened to growing up as a closeted queer kid. Mainstream dance-pop and club hits from your adolescence",
+        "review": "proposed"
+      },
+      "Nostalgic": {
+        "strength": 0.85,
+        "evidence": "The stuff you listened to growing up as a closeted queer kid. Mainstream dance-pop and club hits from your adolescence",
+        "review": "proposed"
+      }
+    },
+    "playlist-5aaa79358b7ec12e": {
+      "Empowering": {
+        "strength": 0.96,
+        "evidence": "This playlist takes you through an emotional arc, starting in despair, gradually picking you up, restoring your confidence and eventually kicking you in the ass.",
+        "review": "proposed"
+      },
+      "Hopeful": {
+        "strength": 0.78,
+        "evidence": "This playlist takes you through an emotional arc, starting in despair, gradually picking you up, restoring your confidence and eventually kicking you in the ass.",
+        "review": "proposed"
+      }
+    },
+    "playlist-29cf8c31372da18e": {
+      "Euphoric": {
+        "strength": 0.94,
+        "evidence": "with that peculiar combination of euphoria and melancholy.",
+        "review": "proposed"
+      },
+      "Melancholy": {
+        "strength": 0.89,
+        "evidence": "with that peculiar combination of euphoria and melancholy.",
+        "review": "proposed"
+      }
+    },
+    "spotify-3Jp7Vj5q2JqXWXwSkXXyuI": {
+      "Fast": {
+        "strength": 0.98,
+        "evidence": "High BPM, rapid vocal delivery or instrumentation that makes you feel like you're moving at an unreasonable speed.",
+        "review": "proposed"
+      },
+      "Energetic": {
+        "strength": 0.91,
+        "evidence": "High BPM, rapid vocal delivery or instrumentation that makes you feel like you're moving at an unreasonable speed.",
+        "review": "proposed"
+      }
+    },
+    "spotify-5x2gvTNrnBkyuA43L2aR6c": {
+      "Explosive": {
+        "strength": 0.82,
+        "evidence": "Songs with particularly satisfying rhythmic entrances or transitions that make it almost impossible to remain physically still.",
+        "review": "proposed"
+      },
+      "Groovy": {
+        "strength": 0.85,
+        "evidence": "Songs with particularly satisfying rhythmic entrances or transitions that make it almost impossible to remain physically still.",
+        "review": "proposed"
+      },
+      "Danceable": {
+        "strength": 0.83,
+        "evidence": "Songs with particularly satisfying rhythmic entrances or transitions that make it almost impossible to remain physically still.",
+        "review": "proposed"
+      }
+    },
+    "playlist-d8e8a9232df2ec06": {
+      "Gritty": {
+        "strength": 0.85,
+        "evidence": "There's a combination of swagger, intensity and slightly dirty instrumentation that makes you feel attractive just listening to them.",
+        "review": "proposed"
+      },
+      "Swaggering": {
+        "strength": 0.91,
+        "evidence": "There's a combination of swagger, intensity and slightly dirty instrumentation that makes you feel attractive just listening to them.",
+        "review": "proposed"
+      },
+      "Intense": {
+        "strength": 0.88,
+        "evidence": "There's a combination of swagger, intensity and slightly dirty instrumentation that makes you feel attractive just listening to them.",
+        "review": "proposed"
+      },
+      "Sexy": {
+        "strength": 0.9,
+        "evidence": "There's a combination of swagger, intensity and slightly dirty instrumentation that makes you feel attractive just listening to them.",
+        "review": "proposed"
+      }
+    },
+    "playlist-c4157a49ba6cffe6": {
+      "Salsa": {
+        "strength": 0.98,
+        "evidence": "My catch-all salsa playlist, containing all the salsa songs I personally know and enjoy.",
+        "review": "proposed"
+      }
+    },
+    "playlist-b0c224bf7b9b3630": {
+      "Reggae": {
+        "strength": 0.98,
+        "evidence": "reggae, dancehall and songs that borrow from their rhythmic and instrumental characteristics",
+        "review": "proposed"
+      }
+    },
+    "playlist-dca9cd96e0a72fd1": {
+      "Emo": {
+        "strength": 0.97,
+        "evidence": "That particular mid-2000s manifestation of melodic anguish, emotional vulnerability and occasionally desperate vocals.",
+        "review": "proposed"
+      },
+      "Anguished": {
+        "strength": 0.95,
+        "evidence": "That particular mid-2000s manifestation of melodic anguish, emotional vulnerability and occasionally desperate vocals.",
+        "review": "proposed"
+      },
+      "Melodic": {
+        "strength": 0.88,
+        "evidence": "That particular mid-2000s manifestation of melodic anguish, emotional vulnerability and occasionally desperate vocals.",
+        "review": "proposed"
+      }
+    },
+    "spotify-7MoOjphVduFlgyHMjkqbHe": {
+      "Sleepy": {
+        "strength": 0.93,
+        "evidence": "For when you're already in bed but you're not quite ready to surrender your day. Familiar, relatively mellow songs that still make you wanna wiggle a bit under the covers.",
+        "review": "proposed"
+      },
+      "Mellow": {
+        "strength": 0.88,
+        "evidence": "For when you're already in bed but you're not quite ready to surrender your day. Familiar, relatively mellow songs that still make you wanna wiggle a bit under the covers.",
+        "review": "proposed"
+      },
+      "Familiar": {
+        "strength": 0.84,
+        "evidence": "For when you're already in bed but you're not quite ready to surrender your day. Familiar, relatively mellow songs that still make you wanna wiggle a bit under the covers.",
+        "review": "proposed"
+      },
+      "Relaxed": {
+        "strength": 0.83,
+        "evidence": "Familiar, relatively mellow songs that still make you wanna wiggle a bit under the covers.",
+        "review": "proposed"
+      }
+    },
+    "spotify-041rnvduFgLhZ58UZSsPgq": {
+      "Chaotic": {
+        "strength": 0.95,
+        "evidence": "Aggressive, chaotic or outrageously energetic songs that make you feel like you're gonna tear out of your SKIN.",
+        "review": "proposed"
+      },
+      "Intense": {
+        "strength": 0.95,
+        "evidence": "Aggressive, chaotic or outrageously energetic songs that make you feel like you're gonna tear out of your SKIN.",
+        "review": "proposed"
+      },
+      "Explosive": {
+        "strength": 0.91,
+        "evidence": "Aggressive, chaotic or outrageously energetic songs that make you feel like you're gonna tear out of your SKIN.",
+        "review": "proposed"
+      },
+      "Wild": {
+        "strength": 0.87,
+        "evidence": "Aggressive, chaotic or outrageously energetic songs that make you feel like you're gonna tear out of your SKIN.",
+        "review": "proposed"
+      }
+    },
+    "spotify-7KwpKIvZSvFhPIhss5WSz5": {
+      "Heavy": {
+        "strength": 0.92,
+        "evidence": "Heavy, emotionally charged music for when you're biting like a hurt dog and need to scream some of that pain out of your system.",
+        "review": "proposed"
+      },
+      "Angry": {
+        "strength": 0.84,
+        "evidence": "Heavy, emotionally charged music for when you're biting like a hurt dog and need to scream some of that pain out of your system.",
+        "review": "proposed"
+      },
+      "Cathartic": {
+        "strength": 0.96,
+        "evidence": "Heavy, emotionally charged music for when you're biting like a hurt dog and need to scream some of that pain out of your system.",
+        "review": "proposed"
+      },
+      "Anguished": {
+        "strength": 0.87,
+        "evidence": "Heavy, emotionally charged music for when you're biting like a hurt dog and need to scream some of that pain out of your system.",
+        "review": "proposed"
+      }
+    },
+    "spotify-0OYwYFAJ1vNFqStMAi0dqY": {
+      "Background": {
+        "strength": 0.95,
+        "evidence": "Enjoyable across many circumstances, ignorable in conversation but it can also draw you in if you let it for things like singing and moving a little.",
+        "review": "proposed"
+      },
+      "Relaxed": {
+        "strength": 0.83,
+        "evidence": "Enjoyable across many circumstances, ignorable in conversation but it can also draw you in if you let it for things like singing and moving a little.",
+        "review": "proposed"
+      },
+      "Sing-along": {
+        "strength": 0.78,
+        "evidence": "Enjoyable across many circumstances, ignorable in conversation but it can also draw you in if you let it for things like singing and moving a little.",
+        "review": "proposed"
+      },
+      "Driving": {
+        "strength": 0.95,
+        "evidence": "This is a playlist to put on in the car with friends",
+        "review": "proposed"
+      }
+    },
+    "playlist-69a5af5c77473227": {
+      "Romantic": {
+        "strength": 0.94,
+        "evidence": "Songs that capture the romance of being in transit, the excitement of having a life ahead of you and the youthful optimism of figuring it out together.",
+        "review": "proposed"
+      },
+      "Optimistic": {
+        "strength": 0.92,
+        "evidence": "Songs that capture the romance of being in transit, the excitement of having a life ahead of you and the youthful optimism of figuring it out together.",
+        "review": "proposed"
+      },
+      "Hopeful": {
+        "strength": 0.85,
+        "evidence": "Songs that capture the romance of being in transit, the excitement of having a life ahead of you and the youthful optimism of figuring it out together.",
+        "review": "proposed"
+      }
+    },
+    "playlist-5ad5dd66de57344d": {
+      "Hopeful": {
+        "strength": 0.92,
+        "evidence": "Things aren't necessarily better yet, but they're about to be.",
+        "review": "proposed"
+      },
+      "Empowering": {
+        "strength": 0.84,
+        "evidence": "Things aren't necessarily better yet, but they're about to be.",
+        "review": "proposed"
+      }
+    },
+    "spotify-4RWyKUnYT1HWy5VUKRrusT": {
+      "Catchy": {
+        "strength": 0.96,
+        "evidence": "A generous collection of ridiculously catchy pop, pop-rock and dance-pop",
+        "review": "proposed"
+      },
+      "Pop": {
+        "strength": 0.95,
+        "evidence": "A generous collection of ridiculously catchy pop, pop-rock and dance-pop",
+        "review": "proposed"
+      },
+      "Poppy": {
+        "strength": 0.89,
+        "evidence": "A generous collection of ridiculously catchy pop, pop-rock and dance-pop",
+        "review": "proposed"
+      }
+    },
+    "spotify-4M7TUy5tmdu8UIzXfDTxoR": {
+      "Gentle": {
+        "strength": 0.87,
+        "evidence": "The fluffiest music that'll get you out of your seat. Quieter and softer than Strawberry Hype.",
+        "review": "proposed"
+      },
+      "Bubbly": {
+        "strength": 0.75,
+        "evidence": "The fluffiest music that'll get you out of your seat. Quieter and softer than Strawberry Hype.",
+        "review": "proposed"
+      }
+    },
+    "playlist-5899d711c231fe08": {
+      "Confident": {
+        "strength": 0.88,
+        "evidence": "Fresh, energetic and a little cocky. Music with a playful, almost citrusy sharpness to it.",
+        "review": "proposed"
+      },
+      "Playful": {
+        "strength": 0.86,
+        "evidence": "Fresh, energetic and a little cocky. Music with a playful, almost citrusy sharpness to it.",
+        "review": "proposed"
+      },
+      "Bright": {
+        "strength": 0.76,
+        "evidence": "Fresh, energetic and a little cocky. Music with a playful, almost citrusy sharpness to it.",
+        "review": "proposed"
+      },
+      "Energetic": {
+        "strength": 0.92,
+        "evidence": "Fresh, energetic and a little cocky. Music with a playful, almost citrusy sharpness to it.",
+        "review": "proposed"
+      },
+      "Mellow": {
+        "strength": 0,
+        "evidence": "Fresh, energetic and a little cocky.",
+        "review": "proposed"
+      }
+    },
+    "spotify-2smY3CT7oKg1asWX4kh6y0": {
+      "Bright": {
+        "strength": 0.91,
+        "evidence": "Bright, playful music for when we're both up and about, doing chores or otherwise moving around the house together.",
+        "review": "proposed"
+      },
+      "Playful": {
+        "strength": 0.9,
+        "evidence": "Bright, playful music for when we're both up and about, doing chores or otherwise moving around the house together.",
+        "review": "proposed"
+      },
+      "Bubbly": {
+        "strength": 0.74,
+        "evidence": "Bright, playful music for when we're both up and about, doing chores or otherwise moving around the house together.",
+        "review": "proposed"
+      }
+    },
+    "playlist-6f383162b6090fce": {
+      "Romantic": {
+        "strength": 0.97,
+        "evidence": "Unapologetically poppy declarations of romantic devotion.",
+        "review": "proposed"
+      },
+      "Poppy": {
+        "strength": 0.94,
+        "evidence": "Unapologetically poppy declarations of romantic devotion.",
+        "review": "proposed"
+      }
+    },
+    "playlist-3d1743206e612373": {
+      "Cinematic": {
+        "strength": 0.96,
+        "evidence": "Music that captures romance as it's experienced on television, with a certain cinematic intensity to the affection, longing, attraction and heartbreak.",
+        "review": "proposed"
+      },
+      "Romantic": {
+        "strength": 0.93,
+        "evidence": "Music that captures romance as it's experienced on television, with a certain cinematic intensity to the affection, longing, attraction and heartbreak.",
+        "review": "proposed"
+      },
+      "Yearning": {
+        "strength": 0.86,
+        "evidence": "Music that captures romance as it's experienced on television, with a certain cinematic intensity to the affection, longing, attraction and heartbreak.",
+        "review": "proposed"
+      },
+      "Heartbroken": {
+        "strength": 0.83,
+        "evidence": "Music that captures romance as it's experienced on television, with a certain cinematic intensity to the affection, longing, attraction and heartbreak.",
+        "review": "proposed"
+      },
+      "Intense": {
+        "strength": 0.79,
+        "evidence": "Music that captures romance as it's experienced on television, with a certain cinematic intensity to the affection, longing, attraction and heartbreak.",
+        "review": "proposed"
+      }
+    },
+    "spotify-7stQgXa0mCAD46Cxdf9irc": {
+      "Party": {
+        "strength": 0.98,
+        "evidence": "Predominantly 2000s hip-hop, crunk and R&B with a communal party atmosphere, full of songs everybody knows the words or the dance moves to.",
+        "review": "proposed"
+      },
+      "Communal": {
+        "strength": 0.98,
+        "evidence": "Predominantly 2000s hip-hop, crunk and R&B with a communal party atmosphere, full of songs everybody knows the words or the dance moves to.",
+        "review": "proposed"
+      },
+      "Hip-hop": {
+        "strength": 0.93,
+        "evidence": "Predominantly 2000s hip-hop, crunk and R&B with a communal party atmosphere, full of songs everybody knows the words or the dance moves to.",
+        "review": "proposed"
+      },
+      "R&B": {
+        "strength": 0.85,
+        "evidence": "Predominantly 2000s hip-hop, crunk and R&B with a communal party atmosphere, full of songs everybody knows the words or the dance moves to.",
+        "review": "proposed"
+      },
+      "Danceable": {
+        "strength": 0.85,
+        "evidence": "Predominantly 2000s hip-hop, crunk and R&B with a communal party atmosphere, full of songs everybody knows the words or the dance moves to.",
+        "review": "proposed"
+      },
+      "Familiar": {
+        "strength": 0.85,
+        "evidence": "Predominantly 2000s hip-hop, crunk and R&B with a communal party atmosphere, full of songs everybody knows the words or the dance moves to.",
+        "review": "proposed"
+      },
+      "Groovy": {
+        "strength": 0.78,
+        "evidence": "full of songs everybody knows the words or the dance moves to.",
+        "review": "proposed"
+      }
+    },
+    "playlist-fbe5692901a2adb2": {
+      "Dark": {
+        "strength": 0.91,
+        "evidence": "Music with a sinister, mischievous and occasionally aggressive quality to it.",
+        "review": "proposed"
+      },
+      "Mischievous": {
+        "strength": 0.94,
+        "evidence": "Music with a sinister, mischievous and occasionally aggressive quality to it.",
+        "review": "proposed"
+      },
+      "Eerie": {
+        "strength": 0.75,
+        "evidence": "Music with a sinister, mischievous and occasionally aggressive quality to it.",
+        "review": "proposed"
+      }
+    },
+    "playlist-a410e507e8199f45": {
+      "Emo": {
+        "strength": 0.9,
+        "evidence": "A little theatrical, a little emo, with plenty of songs to collectively scream into the wilderness.",
+        "review": "proposed"
+      }
+    }
+  }
+}

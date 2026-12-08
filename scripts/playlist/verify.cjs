@@ -39,9 +39,18 @@ async function verify() {
         } else {
           await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
         }
-        await page.screenshot({ path: path.join(review, `${label}-${stage}.png`) });
+        await page.screenshot({ path: path.join(review, `${label}-${stage}.png`), fullPage: stage === '0-journeys' && label === 'mobile' });
       };
       await open(archive + 'spotify.html');
+      assert.equal(await page.locator('.playlist-journey').count(), 4);
+      assert.equal(await page.locator('.playlist-journey-pending a, .playlist-glossary a').count(), 0);
+      assert.equal(await page.getByText('Coming Soon', { exact: true }).count(), 3);
+      await shot('0-journeys');
+      await page.getByRole('link', { name: 'I know how much energy I want.' }).click();
+      assert.equal(new URL(page.url()).pathname, archive + 'energy.html');
+      await page.getByRole('link', { name: 'Playlist Journey', exact: true }).click();
+      assert.equal(new URL(page.url()).pathname, archive + 'spotify.html');
+      await page.getByRole('link', { name: 'I know how much energy I want.' }).click();
       assert.deepEqual(await page.locator('.playlist-entrance ol a').allTextContents(), ['Chill', 'Medium', 'Hype']);
       await shot('1-entrance');
       await page.getByRole('link', { name: 'Medium', exact: true }).click();

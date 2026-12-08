@@ -1,0 +1,22 @@
+---
+layout: default
+title: "Browse by energy"
+playlist_exhibition: true
+permalink: /0-things-i-do-for-fun/spotify/energy.html
+---
+
+<main class="playlist-exhibition playlist-entrance" aria-labelledby="playlist-page-title">
+  <p class="playlist-trail"><a href="{{ '/0-things-i-do-for-fun/spotify/spotify.html' | relative_url }}">Playlist Journey</a></p>
+  <h1 id="playlist-page-title">My never-ending quest for the perfect playlist</h1>
+  {% capture playlist_source %}{% include_relative spotify.md %}{% endcapture %}
+  {% assign playlist_body = playlist_source | split: '---' | last %}
+  {{ playlist_body | markdownify }}
+  <p class="playlist-discovery">
+    {% if site.data.playlist_settings.spotify_profile %}
+      If a playlist has no direct link, copy its name and look for it on <a href="{{ site.data.playlist_settings.spotify_profile | escape }}">my Spotify profile</a>.
+    {% else %}
+      If a playlist has no direct link, copy its name to search in Spotify.
+    {% endif %}
+    Some playlists may be private or unlisted.
+  </p>
+</main>

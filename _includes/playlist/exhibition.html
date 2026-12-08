@@ -4,7 +4,7 @@
 {% assign playlists = site.data.playlists | where: "branch", branch.branch %}
 <main class="playlist-exhibition playlist-{{ branch.branch }}" aria-labelledby="playlist-page-title">
   <div class="playlist-trail">
-    <a href="{{ '/0-things-i-do-for-fun/spotify/spotify.html' | relative_url }}">Playlist archive</a>
+    <a href="{{ '/0-things-i-do-for-fun/spotify/energy.html' | relative_url }}">Browse by energy</a>
     {% if header.group %}<span aria-hidden="true"> / </span><a href="{{ branch.placement | relative_url }}">{{ branch.title }}</a>{% endif %}
   </div>
   {% assign header_file = '/' | append: header.filename %}

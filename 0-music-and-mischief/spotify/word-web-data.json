@@ -1,0 +1,23 @@
+---
+layout: null
+permalink: /0-things-i-do-for-fun/spotify/word-web-data.json
+---
+{
+  "terms": {{ site.data.word_web_terms | jsonify }},
+  "model": {{ site.data.word_web_semantic | jsonify }},
+  "editorial": {{ site.data.word_web_editorial | jsonify }},
+  "enrichment": {{ site.data.word_web_enrichment | jsonify }},
+  "artistEnrichment": {{ site.data.word_web_artist_enrichment | jsonify }},
+  "recordMetadata": {
+    {% for record in site.data.playlists %}
+    {{ record.id | jsonify }}: [{{ record.title | jsonify }}, {{ record.artists | jsonify }}, {{ record.language | jsonify }}, {{ record.songs | jsonify }}, {{ record.hours | jsonify }}, {{ record.link | jsonify }}]{% unless forloop.last %},{% endunless %}
+    {% endfor %}
+  },
+  "explanations": {{ site.data.word_web_explanations | jsonify }},
+  "settings": {{ site.data.word_web_settings | jsonify }},
+  "catalog": {
+    {% for record in site.data.playlists %}
+    {{ record.id | jsonify }}: {{ record.vibe | jsonify }}{% unless forloop.last %},{% endunless %}
+    {% endfor %}
+  }
+}

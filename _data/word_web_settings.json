@@ -1,0 +1,8 @@
+{
+  "modelFloor": 0.2,
+  "modelCeiling": 0.7,
+  "modelWeight": 0.82,
+  "coverageWeight": 0.28,
+  "evidenceFloor": 0.44,
+  "editorialOnly": ["Feminine", "Masculine", "Queer"]
+}

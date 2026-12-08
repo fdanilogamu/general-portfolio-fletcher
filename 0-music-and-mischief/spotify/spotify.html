@@ -1,21 +1,21 @@
 ---
 layout: default
 title: "My Playlists"
+description: "Choose how to explore Fletcher's playlist collection."
 playlist_exhibition: true
 permalink: /0-things-i-do-for-fun/spotify/spotify.html
 ---
 
-<main class="playlist-exhibition playlist-entrance" aria-labelledby="playlist-page-title">
-  <h1 id="playlist-page-title">My never-ending quest for the perfect playlist</h1>
-  {% capture playlist_source %}{% include_relative spotify.md %}{% endcapture %}
-  {% assign playlist_body = playlist_source | split: '---' | last %}
-  {{ playlist_body | markdownify }}
-  <p class="playlist-discovery">
-    {% if site.data.playlist_settings.spotify_profile %}
-      If a playlist has no direct link, copy its name and look for it on <a href="{{ site.data.playlist_settings.spotify_profile | escape }}">my Spotify profile</a>.
-    {% else %}
-      If a playlist has no direct link, copy its name to search in Spotify.
-    {% endif %}
-    Some playlists may be private or unlisted.
-  </p>
+<main class="playlist-exhibition" aria-labelledby="playlist-page-title">
+  <h1 id="playlist-page-title" class="playlist-header">My never-ending quest for the perfect playlist</h1>
+  <div class="playlist-journeys">
+    {% for journey in site.data.playlist_journeys %}
+      <section class="playlist-journey{% unless journey.path %} playlist-journey-pending{% endunless %}">
+        <h2>{% if journey.path %}<a href="{{ journey.path | relative_url }}">{{ journey.title | escape }}</a>{% else %}{{ journey.title | escape }}{% endif %}</h2>
+        <p>{{ journey.copy | escape }}</p>
+        {% unless journey.path %}<p class="playlist-coming-soon">Coming Soon</p>{% endunless %}
+      </section>
+    {% endfor %}
+  </div>
+  <p class="playlist-glossary">Glossary of Musical Nonsense <span class="playlist-coming-soon">Coming Soon</span></p>
 </main>
