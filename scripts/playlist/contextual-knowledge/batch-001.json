@@ -1,0 +1,927 @@
+{
+  "schemaVersion": 1,
+  "batch": "001",
+  "provenance": {
+    "validation": "Fletcher and George 82 collaborative review as reported in the Batch 001 handoff.",
+    "interpretation": "George 82’s musical interpretation of the supplied track screenshots, validated in the collaborative review.",
+    "fletcher": "Representative examples or contextual evidence explicitly supplied by Fletcher in the Batch 001 handoff.",
+    "observation": "Current screenshot observations reported in the Batch 001 handoff.",
+    "archive": "Archived Spotify header, images/jack_jams.png.",
+    "previous dossier": "Track count recorded in the pre-review semantic richness dossier."
+  },
+  "records": {
+    "spotify-27l4eRSe8xCf7XHuy3ZSMj": {
+      "title": "Jack jams",
+      "identity": "Historical Jack Johnson catch-all. Its breadth accommodates several related manifestations of his musical character.",
+      "associations": {
+        "reaffirmed": [
+          "Acoustic",
+          "Guitar-driven",
+          "Mellow",
+          "Folk",
+          "Groovy",
+          "Warm",
+          "Relaxed",
+          "Gentle",
+          "Melodic"
+        ],
+        "additional": [
+          "Reflective",
+          "Wistful",
+          "Tender",
+          "Romantic",
+          "Intimate",
+          "Nostalgic",
+          "Familiar",
+          "Shimmering",
+          "Carefree",
+          "Bouncy",
+          "Catchy",
+          "Soulful"
+        ]
+      },
+      "coverage": {
+        "Relaxed": "collection",
+        "Bouncy": "recurring",
+        "Groovy": "recurring",
+        "Reflective": "recurring",
+        "Shimmering": "examples",
+        "Nostalgic": "collection"
+      },
+      "relationships": [
+        {
+          "terms": [
+            "Bouncy",
+            "Groovy",
+            "Relaxed"
+          ],
+          "type": "coexistence",
+          "scope": "recurring",
+          "summary": "Rhythmic bounce and groove coexist with relaxed energy.",
+          "examples": [
+            "rhythm"
+          ]
+        },
+        {
+          "terms": [
+            "Reflective",
+            "Melodic",
+            "Relaxed"
+          ],
+          "type": "coexistence",
+          "scope": "recurring",
+          "summary": "Reflective and philosophical content coexists with melodic accessibility and ease of listening.",
+          "examples": [
+            "reflection",
+            "social-reflection"
+          ]
+        },
+        {
+          "terms": [
+            "Romantic",
+            "Tender",
+            "Intimate"
+          ],
+          "type": "manifestation",
+          "scope": "recurring",
+          "summary": "Romantic tenderness manifests through understated, comfortable intimacy.",
+          "examples": [
+            "tenderness"
+          ]
+        },
+        {
+          "terms": [
+            "Shimmering",
+            "Guitar-driven"
+          ],
+          "type": "coexistence",
+          "scope": "examples",
+          "summary": "Shimmering textures occur within guitar-driven arrangements.",
+          "examples": [
+            "shimmer"
+          ]
+        },
+        {
+          "terms": [
+            "Nostalgic"
+          ],
+          "type": "manifestation",
+          "scope": "collection",
+          "summary": "The concentration of 2000s material contributes to the recognizable period character and nostalgia."
+        }
+      ],
+      "trackEvidence": {
+        "shimmer": {
+          "focus": "Shimmering",
+          "tracks": [
+            "All At Once",
+            "Crying Shame",
+            "Times Like These"
+          ],
+          "source": "fletcher"
+        },
+        "rhythm": {
+          "focus": "Rhythmic character",
+          "tracks": [
+            "Rodeo Clowns",
+            "Wasting Time",
+            "Taylor"
+          ]
+        },
+        "reflection": {
+          "focus": "Reflective character",
+          "tracks": [
+            "Dreams Be Dreams",
+            "Breakdown",
+            "All At Once"
+          ]
+        },
+        "tenderness": {
+          "focus": "Romantic tenderness",
+          "tracks": [
+            "Better Together",
+            "Banana Pancakes",
+            "Angel",
+            "Do You Remember"
+          ]
+        },
+        "social-reflection": {
+          "focus": "Social and philosophical reflection",
+          "tracks": [
+            "Cookie Jar",
+            "Good People",
+            "Traffic In The Sky",
+            "Gone"
+          ]
+        }
+      },
+      "observations": [
+        {
+          "field": "trackCount",
+          "value": 48,
+          "status": "current",
+          "source": "observation"
+        },
+        {
+          "field": "durationMinutes",
+          "value": 148,
+          "status": "historical",
+          "source": "archive"
+        }
+      ],
+      "basis": {
+        "selectionSha256": "ff60c0cacd2e7237b4c7e9028874be81250ca726370759a3a7f97e60245d76d9",
+        "importedTrackCount": null
+      }
+    },
+    "spotify-4KpkRQ2wh58aH4Zr4uT9jc": {
+      "title": "Stifled Hype",
+      "associations": {
+        "reaffirmed": [
+          "Tense",
+          "Dark",
+          "Electronic",
+          "Bass-driven"
+        ],
+        "additional": [
+          "Eerie",
+          "Masculine",
+          "Reflective",
+          "Intense",
+          "Swaggering",
+          "Confident",
+          "Gritty",
+          "Hip-hop",
+          "Driving",
+          "Melodic",
+          "Catchy",
+          "Angry",
+          "Gentle"
+        ],
+        "notAccepted": {
+          "Groovy": "Proposed during review and not accepted."
+        },
+        "retainedNegative": {
+          "Explosive": "Existing editorial contradiction. Anticipation without release remains the central curatorial mechanism."
+        }
+      },
+      "coverage": {
+        "Tense": "collection",
+        "Intense": "collection",
+        "Eerie": "examples",
+        "Masculine": "examples",
+        "Reflective": "examples",
+        "Angry": "examples",
+        "Gentle": "examples"
+      },
+      "descriptors": [
+        "Hypnotic"
+      ],
+      "relationships": [
+        {
+          "terms": [
+            "Intense",
+            "Tense"
+          ],
+          "type": "mechanism",
+          "scope": "collection",
+          "summary": "Sustained anticipation and withheld musical release generate intensity.",
+          "examples": [
+            "insistence"
+          ]
+        },
+        {
+          "terms": [
+            "Tense",
+            "Melodic"
+          ],
+          "descriptors": [
+            "Hypnotic"
+          ],
+          "type": "mechanism",
+          "scope": "recurring",
+          "summary": "Repetitive, hypnotic rhythmic and melodic structures maintain tension.",
+          "examples": [
+            "insistence"
+          ]
+        },
+        {
+          "terms": [
+            "Eerie"
+          ],
+          "type": "manifestation",
+          "scope": "examples",
+          "summary": "Ominous atmosphere is one expression of the tension.",
+          "examples": [
+            "eerie"
+          ]
+        },
+        {
+          "terms": [
+            "Masculine",
+            "Swaggering",
+            "Confident"
+          ],
+          "type": "manifestation",
+          "scope": "examples",
+          "summary": "Masculinity manifests through brooding, defiance and controlled swagger.",
+          "examples": [
+            "defiance"
+          ]
+        },
+        {
+          "terms": [
+            "Reflective",
+            "Bass-driven"
+          ],
+          "type": "coexistence",
+          "scope": "examples",
+          "summary": "Reflective and introspective content can coexist with forceful rhythmic production.",
+          "examples": [
+            "reflection"
+          ]
+        },
+        {
+          "terms": [
+            "Angry",
+            "Gentle"
+          ],
+          "type": "contrast",
+          "scope": "examples",
+          "summary": "Anger and gentleness can coexist. Emotional aggression need not produce explosive instrumentation or a dynamic release.",
+          "examples": [
+            "contrast"
+          ]
+        }
+      ],
+      "trackEvidence": {
+        "insistence": {
+          "focus": "Sustained rhythmic insistence",
+          "tracks": [
+            "Atlas",
+            "Love Lockdown",
+            "DARE"
+          ]
+        },
+        "eerie": {
+          "focus": "Eeriness and ominous atmosphere",
+          "tracks": [
+            "meet the grahams",
+            "Day 'N' Nite",
+            "Money Trees"
+          ]
+        },
+        "defiance": {
+          "focus": "Masculine defiance and swagger",
+          "tracks": [
+            "DNA.",
+            "99 Problems",
+            "Starboy"
+          ]
+        },
+        "reflection": {
+          "focus": "Reflection alongside rhythmic momentum",
+          "tracks": [
+            "Money Trees",
+            "Day 'N' Nite",
+            "Love Lockdown"
+          ]
+        },
+        "contrast": {
+          "focus": "Dynamic contrast",
+          "tracks": [
+            "Heartbeat",
+            "Love Lockdown",
+            "Pray For Me"
+          ]
+        }
+      },
+      "observations": [
+        {
+          "field": "trackCount",
+          "value": 14,
+          "status": "historical",
+          "source": "previous dossier"
+        },
+        {
+          "field": "trackCount",
+          "value": 15,
+          "status": "current",
+          "source": "observation"
+        },
+        {
+          "field": "trackAdded",
+          "value": {
+            "title": "Atlas",
+            "artist": "Battles"
+          },
+          "status": "current",
+          "source": "observation"
+        }
+      ],
+      "basis": {
+        "selectionSha256": "46c451ea32b4138a87eb395846ae66e793c93c9e6414e4b287847a5162f56e50",
+        "importedTrackCount": 15
+      }
+    },
+    "spotify-4bUf9TaNWIh3usIMz3qvZo": {
+      "title": "Rush Jams for Bois",
+      "associations": {
+        "reaffirmed": [
+          "Workout",
+          "Masculine",
+          "Tense",
+          "Cinematic",
+          "Catchy",
+          "Intense"
+        ],
+        "additional": [
+          "Reflective",
+          "Euphoric",
+          "Nostalgic",
+          "Familiar",
+          "Empowering",
+          "Hopeful",
+          "Cathartic",
+          "Energetic",
+          "Driving",
+          "Sing-along",
+          "Melodic",
+          "Shimmering",
+          "Wistful",
+          "Poppy",
+          "Electronic",
+          "Guitar-driven",
+          "Explosive"
+        ],
+        "notAccepted": {
+          "Gentle": "Explicitly judged insufficiently representative.",
+          "Eerie": "Explicitly judged insufficiently representative."
+        }
+      },
+      "coverage": {
+        "Reflective": "recurring",
+        "Energetic": "collection",
+        "Nostalgic": "recurring"
+      },
+      "descriptors": [
+        "Anthemic",
+        "Earnest",
+        "Emotionally urgent"
+      ],
+      "relationships": [
+        {
+          "terms": [
+            "Energetic",
+            "Reflective"
+          ],
+          "type": "mechanism",
+          "scope": "recurring",
+          "summary": "Physical momentum provides an outlet for emotional reflection.",
+          "examples": [
+            "momentum",
+            "urgency"
+          ]
+        },
+        {
+          "terms": [
+            "Euphoric",
+            "Intense"
+          ],
+          "type": "coexistence",
+          "scope": "examples",
+          "summary": "Euphoria and emotional weight coexist.",
+          "examples": [
+            "euphoria"
+          ]
+        },
+        {
+          "terms": [
+            "Masculine"
+          ],
+          "descriptors": [
+            "Earnest"
+          ],
+          "type": "manifestation",
+          "scope": "examples",
+          "summary": "Masculinity manifests through earnestness, determination and emotional expressiveness.",
+          "examples": [
+            "earnestness"
+          ]
+        },
+        {
+          "terms": [
+            "Nostalgic",
+            "Familiar",
+            "Poppy",
+            "Electronic"
+          ],
+          "type": "manifestation",
+          "scope": "recurring",
+          "summary": "Nostalgia relates to the recognizable convergence of 2010s alternative pop, folk-pop and electronic dance music.",
+          "examples": [
+            "period"
+          ]
+        },
+        {
+          "terms": [
+            "Cathartic"
+          ],
+          "descriptors": [
+            "Anthemic",
+            "Emotionally urgent"
+          ],
+          "type": "mechanism",
+          "scope": "recurring",
+          "summary": "Anthemic arrangements reinforce emotional urgency and catharsis.",
+          "examples": [
+            "anthems",
+            "urgency"
+          ]
+        },
+        {
+          "terms": [
+            "Energetic",
+            "Reflective"
+          ],
+          "type": "coexistence",
+          "scope": "collection",
+          "summary": "Youthful enthusiasm coexists with emotional vulnerability."
+        }
+      ],
+      "trackEvidence": {
+        "urgency": {
+          "focus": "Emotional urgency",
+          "tracks": [
+            "Counting Stars",
+            "I Will Wait",
+            "Stitches"
+          ]
+        },
+        "euphoria": {
+          "focus": "Euphoria alongside emotional complexity",
+          "tracks": [
+            "Wake Me Up",
+            "Waiting For Love",
+            "A Sky Full of Stars"
+          ]
+        },
+        "anthems": {
+          "focus": "Anthemic arrangements",
+          "tracks": [
+            "Pompeii",
+            "Viva La Vida",
+            "Hey Brother"
+          ]
+        },
+        "earnestness": {
+          "focus": "Masculine earnestness and determination",
+          "tracks": [
+            "Radioactive",
+            "Counting Stars",
+            "I Will Wait"
+          ]
+        },
+        "period": {
+          "focus": "Period-specific musical character",
+          "tracks": [
+            "Hey Brother",
+            "Counting Stars",
+            "Wake Me Up"
+          ]
+        },
+        "momentum": {
+          "focus": "Physical momentum across stylistic outliers",
+          "tracks": [
+            "Pass The Nirvana",
+            "Universal Mind Control"
+          ]
+        }
+      },
+      "basis": {
+        "selectionSha256": "bfb3628ad6c4d0aabff00294e1f809e51c4c8f71453985aad5049b17da985de4",
+        "importedTrackCount": 15
+      }
+    },
+    "playlist-9fe21c7c301871ea": {
+      "title": "Heartwrenching shit",
+      "identity": "The defining selection criterion is the depth and reliability of emotional response across subjects and genres.",
+      "associations": {
+        "reaffirmed": [
+          "Intense",
+          "Sad",
+          "Yearning",
+          "Cathartic",
+          "Sing-along",
+          "Acoustic",
+          "Soulful",
+          "Tender",
+          "Intimate"
+        ],
+        "additional": [
+          "Anguished",
+          "Euphoric",
+          "Familiar",
+          "Nostalgic",
+          "Heartbroken",
+          "Wistful",
+          "Melancholy",
+          "Reflective",
+          "Romantic",
+          "Lonely",
+          "Hopeful",
+          "Empowering",
+          "Melodic",
+          "Ballads",
+          "Theatrical",
+          "Cinematic",
+          "Explosive"
+        ]
+      },
+      "coverage": {
+        "Intense": "collection",
+        "Anguished": "examples",
+        "Euphoric": "examples",
+        "Familiar": "recurring",
+        "Hopeful": "examples",
+        "Acoustic": "recurring",
+        "Explosive": "unspecified"
+      },
+      "descriptors": [
+        "Emotionally overwhelming",
+        "Vulnerable",
+        "Bittersweet",
+        "Expressive",
+        "Poignant"
+      ],
+      "relationships": [
+        {
+          "terms": [
+            "Anguished",
+            "Intense"
+          ],
+          "descriptors": [
+            "Emotionally overwhelming"
+          ],
+          "type": "mechanism",
+          "scope": "collection",
+          "summary": "Beauty and anguish can produce comparable emotional intensity.",
+          "examples": [
+            "anguish",
+            "beauty"
+          ]
+        },
+        {
+          "terms": [
+            "Familiar"
+          ],
+          "type": "manifestation",
+          "scope": "recurring",
+          "summary": "Familiarity can come from songs, melodies, themes or relatable human experiences.",
+          "examples": [
+            "familiarity",
+            "appreciation"
+          ]
+        },
+        {
+          "terms": [
+            "Familiar",
+            "Intense"
+          ],
+          "type": "mechanism",
+          "scope": "examples",
+          "summary": "Gracias A La Vida links overwhelming beauty to the familiar, comforting experience of appreciating the world. Recognition of the experience can contribute to the music’s impact.",
+          "examples": [
+            "appreciation"
+          ],
+          "source": "fletcher"
+        },
+        {
+          "terms": [
+            "Cathartic",
+            "Euphoric",
+            "Anguished"
+          ],
+          "type": "contrast",
+          "scope": "examples",
+          "summary": "Cathartic emotional release can be euphoric despite painful subject matter.",
+          "examples": [
+            "release"
+          ]
+        },
+        {
+          "terms": [
+            "Intimate",
+            "Intense"
+          ],
+          "type": "coexistence",
+          "scope": "recurring",
+          "summary": "Intimacy and intensity coexist in both sparse and expansive arrangements.",
+          "examples": [
+            "vulnerability"
+          ]
+        },
+        {
+          "terms": [
+            "Hopeful",
+            "Sad",
+            "Intense"
+          ],
+          "type": "mechanism",
+          "scope": "collection",
+          "summary": "Hopefulness and appreciation can be as emotionally overwhelming as sadness.",
+          "examples": [
+            "appreciation",
+            "empowerment"
+          ]
+        }
+      ],
+      "trackEvidence": {
+        "vulnerability": {
+          "focus": "Emotional vulnerability",
+          "tracks": [
+            "Leave",
+            "Particles",
+            "Cuando nadie me ve"
+          ]
+        },
+        "anguish": {
+          "focus": "Anguish",
+          "tracks": [
+            "Manos de Tijera",
+            "Me Dediqué a Perderte",
+            "Ojalá"
+          ]
+        },
+        "beauty": {
+          "focus": "Overwhelming beauty",
+          "tracks": [
+            "Vincent",
+            "Gracias A La Vida",
+            "San Lucas"
+          ]
+        },
+        "release": {
+          "focus": "Cathartic release",
+          "tracks": [
+            "White Blank Page",
+            "Y, ¿Si fuera ella?",
+            "Abrázame Muy Fuerte"
+          ]
+        },
+        "empowerment": {
+          "focus": "Empowerment and determination",
+          "tracks": [
+            "Flowers",
+            "No Me Doy Por Vencido"
+          ]
+        },
+        "familiarity": {
+          "focus": "Musical familiarity",
+          "tracks": [
+            "Amiga mía",
+            "Ahora Quien",
+            "Ordinary People"
+          ]
+        },
+        "appreciation": {
+          "focus": "Overwhelming beauty through familiar, comforting appreciation of the world",
+          "tracks": [
+            "Gracias A La Vida"
+          ],
+          "source": "fletcher"
+        }
+      },
+      "basis": {
+        "selectionSha256": "fed75f49f00d8769df6732719d196fb0e221769da81fb9d300f69d2d0669f55f",
+        "importedTrackCount": 43
+      }
+    },
+    "playlist-cff614c66dd5e397": {
+      "title": "Camilo Yearn",
+      "associations": {
+        "reaffirmed": [
+          "Yearning",
+          "Romantic",
+          "Acoustic",
+          "Melodic",
+          "Tender",
+          "Intimate"
+        ],
+        "additional": [
+          "Anguished",
+          "Euphoric",
+          "Familiar",
+          "Hopeful",
+          "Wistful",
+          "Flirty",
+          "Sensual",
+          "Sexy",
+          "Playful",
+          "Warm",
+          "Groovy",
+          "Bouncy",
+          "Catchy",
+          "Poppy",
+          "Tropical",
+          "Danceable",
+          "Sing-along",
+          "Soulful",
+          "Reggaetón",
+          "Melancholy"
+        ],
+        "notAccepted": {
+          "Bubbly": "Proposed during review and not accepted."
+        }
+      },
+      "coverage": {
+        "Yearning": "collection",
+        "Romantic": "collection",
+        "Euphoric": "recurring",
+        "Sensual": "examples",
+        "Intimate": "examples"
+      },
+      "descriptors": [
+        "Romantic anticipation",
+        "Emotional vulnerability",
+        "Playful desperation",
+        "Lovestruck"
+      ],
+      "relationships": [
+        {
+          "terms": [
+            "Yearning",
+            "Euphoric"
+          ],
+          "descriptors": [
+            "Romantic anticipation"
+          ],
+          "type": "mechanism",
+          "scope": "recurring",
+          "summary": "Yearning can generate excitement and euphoria independently of whether desire is fulfilled.",
+          "examples": [
+            "anticipation"
+          ]
+        },
+        {
+          "terms": [
+            "Anguished",
+            "Catchy",
+            "Playful"
+          ],
+          "descriptors": [
+            "Playful desperation"
+          ],
+          "type": "contrast",
+          "scope": "examples",
+          "summary": "Romantic frustration and anguish can coexist with catchy, upbeat instrumentation.",
+          "examples": [
+            "frustration"
+          ]
+        },
+        {
+          "terms": [
+            "Sensual",
+            "Sexy",
+            "Tender"
+          ],
+          "descriptors": [
+            "Emotional vulnerability"
+          ],
+          "type": "coexistence",
+          "scope": "examples",
+          "summary": "Sensuality and physical desire can coexist with tenderness and emotional vulnerability.",
+          "examples": [
+            "sensuality",
+            "vulnerability",
+            "intimacy"
+          ]
+        },
+        {
+          "terms": [
+            "Familiar",
+            "Yearning"
+          ],
+          "descriptors": [
+            "Romantic anticipation"
+          ],
+          "type": "manifestation",
+          "scope": "recurring",
+          "summary": "Familiarity can arise through recognizable experiences of anticipation, uncertainty and longing."
+        },
+        {
+          "terms": [
+            "Tropical",
+            "Warm",
+            "Danceable"
+          ],
+          "type": "mechanism",
+          "scope": "examples",
+          "summary": "Tropical warmth and danceable rhythmic arrangements can reinforce emotional expressiveness.",
+          "examples": [
+            "warmth"
+          ]
+        },
+        {
+          "terms": [
+            "Yearning"
+          ],
+          "descriptors": [
+            "Romantic anticipation"
+          ],
+          "type": "comparison",
+          "scope": "collection",
+          "summary": "Compared with Camilo Depresso, this selection frequently expresses wanting through anticipation and rhythmic movement."
+        }
+      ],
+      "trackEvidence": {
+        "anticipation": {
+          "focus": "Romantic anticipation",
+          "tracks": [
+            "Palpita",
+            "Si Me Dices Que Sí"
+          ]
+        },
+        "sensuality": {
+          "focus": "Sensuality",
+          "tracks": [
+            "Ambulancia",
+            "Desconocidos"
+          ]
+        },
+        "frustration": {
+          "focus": "Playful frustration",
+          "tracks": [
+            "La Difícil",
+            "Autodiagnóstico"
+          ]
+        },
+        "vulnerability": {
+          "focus": "Emotional vulnerability",
+          "tracks": [
+            "No Te Vayas",
+            "Primer Avión"
+          ]
+        },
+        "warmth": {
+          "focus": "Rhythmic warmth",
+          "tracks": [
+            "Baloncito Viejo",
+            "Bebiendo Sola"
+          ]
+        },
+        "intimacy": {
+          "focus": "Intimacy",
+          "tracks": [
+            "Lejos de la Ciudad",
+            "Primer Avión"
+          ]
+        }
+      },
+      "basis": {
+        "selectionSha256": "65b1ab4cd74f5b9691e419d13fc13182a0d043ffd2660d7e1eb6494765c972ce",
+        "importedTrackCount": 12
+      }
+    }
+  }
+}

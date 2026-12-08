@@ -1,0 +1,74 @@
+import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
+import fs from 'node:fs';
+
+const root = new URL('../../', import.meta.url);
+const read = path => JSON.parse(fs.readFileSync(new URL(path, root)));
+const catalogue = new Map(read('_data/playlists.json').map(row => [row.id, row]));
+const vocabulary = new Set(read('_data/word_web_terms.json').map(row => row.label));
+const editorial = read('_data/word_web_editorial.json').associations;
+const location = new URL('scripts/playlist/contextual-knowledge/', root);
+const files = fs.readdirSync(location).filter(name => /^batch-\d+\.json$/.test(name)).sort();
+const coverage = new Set(['collection', 'recurring', 'examples', 'unspecified']);
+const basisFor = row => ({
+  selectionSha256: createHash('sha256').update(JSON.stringify([row.title, row.vibe, row.artists ?? null])).digest('hex'),
+  importedTrackCount: row.songs ?? null,
+});
+
+for (const file of files) {
+  const url = new URL(file, location);
+  const batch = JSON.parse(fs.readFileSync(url));
+  assert.equal(batch.schemaVersion, 1);
+  assert.equal(file, `batch-${batch.batch}.json`);
+  const counts = { reaffirmed: 0, additional: 0, notAccepted: 0, retainedNegative: 0, relationships: 0,
+    evidenceGroups: 0, descriptors: 0 };
+  let sealed = false;
+  for (const [id, record] of Object.entries(batch.records)) {
+    const current = catalogue.get(id);
+    assert(current, `${id} is absent from the current exhibition`);
+    assert.equal(record.title, current.title);
+    const basis = basisFor(current);
+    if (process.argv.includes('--seal-new') && !record.basis) {
+      record.basis = basis;
+      sealed = true;
+    }
+    assert.deepEqual(record.basis, basis, `${id}: selection or track-count basis changed. Recheck the record against the reviewed evidence.`);
+    const positive = [...record.associations.reaffirmed, ...record.associations.additional];
+    const notAccepted = Object.keys(record.associations.notAccepted || {});
+    const negative = Object.keys(record.associations.retainedNegative || {});
+    const all = [...positive, ...notAccepted, ...negative];
+    assert.equal(new Set(all).size, all.length, id);
+    assert(all.every(term => vocabulary.has(term)), id);
+    for (const term of negative) assert(editorial[id]?.[term]?.strength < 0, `${id}: ${term}`);
+    for (const [term, scope] of Object.entries(record.coverage || {})) {
+      assert(positive.includes(term) && coverage.has(scope), `${id}: ${term}`);
+    }
+    for (const descriptor of record.descriptors || []) assert(!vocabulary.has(descriptor), descriptor);
+    for (const relation of record.relationships) {
+      assert(['coexistence', 'contrast', 'mechanism', 'manifestation', 'comparison'].includes(relation.type), id);
+      assert(coverage.has(relation.scope) && relation.summary, id);
+      assert(relation.terms.length && relation.terms.every(term => positive.includes(term)), id);
+      assert((relation.descriptors || []).every(term => record.descriptors?.includes(term)), id);
+      assert((relation.examples || []).every(ref => Object.hasOwn(record.trackEvidence, ref)), id);
+      assert(batch.provenance[relation.source ?? 'validation'], id);
+    }
+    for (const group of Object.values(record.trackEvidence)) {
+      assert(group.focus && group.tracks.length && group.tracks.every(title => typeof title === 'string' && title.trim()), id);
+      assert(batch.provenance[group.source ?? 'interpretation'], id);
+    }
+    for (const observation of record.observations || []) {
+      assert(['current', 'historical'].includes(observation.status), id);
+      assert(batch.provenance[observation.source], id);
+      assert(Object.hasOwn(observation, 'value'), id);
+    }
+    counts.reaffirmed += record.associations.reaffirmed.length;
+    counts.additional += record.associations.additional.length;
+    counts.notAccepted += notAccepted.length;
+    counts.retainedNegative += negative.length;
+    counts.relationships += record.relationships.length;
+    counts.evidenceGroups += Object.keys(record.trackEvidence).length;
+    counts.descriptors += record.descriptors?.length || 0;
+  }
+  if (sealed) fs.writeFileSync(url, JSON.stringify(batch, null, 2) + '\n');
+  console.log(batch.batch, Object.keys(batch.records).length, counts);
+}

@@ -1,0 +1,175 @@
+{
+  "int8": {
+    "modelBytes": 23012404,
+    "tokenizerBytes": 711396,
+    "modelSha256": "a13ec391ca99f49886694e12d3e800521f36d4267d7d448c34421c541a2baf50",
+    "threads": 4,
+    "timing": {
+      "firstMs": 715.4966999660246,
+      "medianMs": 715.4966999660246,
+      "maxMs": 874.7802999569103
+    },
+    "coldSessionMs": 71.98239996796474,
+    "peakWorkingSetBytes": 369729536
+  },
+  "int8OneThread": {
+    "modelBytes": 23012404,
+    "tokenizerBytes": 711396,
+    "modelSha256": "a13ec391ca99f49886694e12d3e800521f36d4267d7d448c34421c541a2baf50",
+    "threads": 1,
+    "timing": {
+      "firstMs": 2092.4101000418887,
+      "medianMs": 2194.1110999905504,
+      "maxMs": 2998.9318000152707
+    },
+    "coldSessionMs": 70.21430000895634,
+    "peakWorkingSetBytes": 366587904
+  },
+  "fp32": {
+    "modelBytes": 90992115,
+    "tokenizerBytes": 711396,
+    "modelSha256": "c623d0bcb99f4622beb413eaef00cfbe5db20df9f1dd982da4b4f26022881870",
+    "threads": 4,
+    "timing": {
+      "firstMs": 1721.283399965614,
+      "medianMs": 1982.475799974054,
+      "maxMs": 2282.035599986557
+    },
+    "coldSessionMs": 141.16070000454783,
+    "peakWorkingSetBytes": 360738816
+  },
+  "comparisons": [
+    {
+      "query": [
+        "Gentle",
+        "Explosive",
+        "Eerie"
+      ],
+      "int8": [
+        "Creatures",
+        "Forest afterparty",
+        "Evil Boy Playlist"
+      ],
+      "int8OneThread": [
+        "Creatures",
+        "Forest afterparty",
+        "Evil Boy Playlist"
+      ],
+      "fp32": [
+        "Creatures",
+        "Evil Boy Playlist",
+        "Forest afterparty"
+      ],
+      "overlap": 3,
+      "rankCorrelation": 0.9884774341162769
+    },
+    {
+      "query": [
+        "Gentle",
+        "Eerie",
+        "Masculine",
+        "Reflective"
+      ],
+      "int8": [
+        "Creatures",
+        "Forest afterparty",
+        "Sexy Mellow"
+      ],
+      "int8OneThread": [
+        "Creatures",
+        "Forest afterparty",
+        "Sexy Mellow"
+      ],
+      "fp32": [
+        "Creatures",
+        "Forest afterparty",
+        "Evil Boy Playlist"
+      ],
+      "overlap": 2,
+      "rankCorrelation": 0.9885238129592794
+    },
+    {
+      "query": [
+        "Intimate"
+      ],
+      "int8": [
+        "Sexy Mellow",
+        "Soda Monito",
+        "Sleepy Hype"
+      ],
+      "int8OneThread": [
+        "Sexy Mellow",
+        "Soda Monito",
+        "Sleepy Hype"
+      ],
+      "fp32": [
+        "Sexy Mellow",
+        "Soda Monito",
+        "Sleepy Hype"
+      ],
+      "overlap": 3,
+      "rankCorrelation": 0.9912524348892576
+    },
+    {
+      "query": [
+        "Mellow",
+        "Warm",
+        "Shimmering",
+        "Melodic",
+        "Electronic",
+        "Tropical",
+        "Danceable"
+      ],
+      "int8": [
+        "Twenty tens",
+        "Soda Poppy",
+        "Beep Boops"
+      ],
+      "int8OneThread": [
+        "Twenty tens",
+        "Soda Poppy",
+        "Beep Boops"
+      ],
+      "fp32": [
+        "Twenty tens",
+        "Soda Poppy",
+        "Beep Boops"
+      ],
+      "overlap": 3,
+      "rankCorrelation": 0.997490389273089
+    },
+    {
+      "query": [
+        "Sad",
+        "Lonely",
+        "Warm",
+        "Smooth",
+        "Dark",
+        "Eerie",
+        "Dreamlike",
+        "Intimate",
+        "Nostalgic",
+        "Driving",
+        "Reflective",
+        "Folk"
+      ],
+      "int8": [
+        "Midnight Molasses",
+        "Soda Monito",
+        "#Despecho"
+      ],
+      "int8OneThread": [
+        "Midnight Molasses",
+        "Soda Monito",
+        "#Despecho"
+      ],
+      "fp32": [
+        "Midnight Molasses",
+        "Straight up sad",
+        "Soda Monito"
+      ],
+      "overlap": 2,
+      "rankCorrelation": 0.988887113896132
+    }
+  ]
+}
