@@ -283,7 +283,11 @@
           "status": "current",
           "source": "observation"
         }
-      ]
+      ],
+      "basis": {
+        "selectionSha256": "47ca9d1075b90a9b4e63c7654ea72e3ae3f2f917b1a8b9a8b6296328551f5c63",
+        "importedTrackCount": null
+      }
     },
     "playlist-471d027ead4f928d": {
       "title": "One tree hill girls",
@@ -502,7 +506,11 @@
           "source": "observation"
         }
       ],
-      "identity": "Musical embodiment of fictional characters rather than a representation of what those characters would listen to."
+      "identity": "Musical embodiment of fictional characters rather than a representation of what those characters would listen to.",
+      "basis": {
+        "selectionSha256": "f9cd5109ae7f5efc3fb12e59fd4315f80fd737ab4ad176bfe6f1375b5af0185a",
+        "importedTrackCount": 20
+      }
     },
     "spotify-0MxgeACTPofOJmqq44MStI": {
       "title": "Electrovegan",
@@ -802,7 +810,11 @@
           "source": "fletcher"
         }
       ],
-      "identity": "Atmosphere-setting social listening that sustains its atmosphere without continuously demanding attention. It rewards attentive listening while accommodating conversation and social interaction. Background, Party, Danceable and Communal can coexist within the collection's Chill energy classification."
+      "identity": "Atmosphere-setting social listening that sustains its atmosphere without continuously demanding attention. It rewards attentive listening while accommodating conversation and social interaction. Background, Party, Danceable and Communal can coexist within the collection's Chill energy classification.",
+      "basis": {
+        "selectionSha256": "90efe214fe466d219272240a2030e9865d9aed28cae0f585270e3ca616327ea3",
+        "importedTrackCount": 211
+      }
     },
     "playlist-44792b7742effc2f": {
       "title": "Suburban Creatures",
@@ -1071,7 +1083,11 @@
           "status": "current",
           "source": "fletcher"
         }
-      ]
+      ],
+      "basis": {
+        "selectionSha256": "0c14fbb2e40c68e46d8607d8b94a358c753373641593aff6030aa70fd456789b",
+        "importedTrackCount": 22
+      }
     },
     "spotify-5hOoQOPMIQw9zdnwOyAeSf": {
       "title": "Rush Jams",
@@ -1343,7 +1359,11 @@
           "status": "current",
           "source": "fletcher"
         }
-      ]
+      ],
+      "basis": {
+        "selectionSha256": "577c1bdd299f3b930942f6a09c0d47a6fd48508a63c42bd63258010e7ee645c7",
+        "importedTrackCount": 31
+      }
     }
   },
   "comparisonNote": "Comparisons describe tendencies and allow overlap.",
