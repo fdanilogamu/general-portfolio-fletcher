@@ -10,6 +10,7 @@ const editorial = read('_data/word_web_editorial.json').associations;
 const location = new URL('scripts/playlist/contextual-knowledge/', root);
 const files = fs.readdirSync(location).filter(name => /^batch-\d+\.json$/.test(name)).sort();
 const coverage = new Set(['collection', 'recurring', 'examples', 'unspecified']);
+const validatedTerms = new Map();
 const basisFor = row => ({
   selectionSha256: createHash('sha256').update(JSON.stringify([row.title, row.vibe, row.artists ?? null])).digest('hex'),
   importedTrackCount: row.songs ?? null,
@@ -39,6 +40,7 @@ for (const file of files) {
     const all = [...positive, ...notAccepted, ...negative];
     assert.equal(new Set(all).size, all.length, id);
     assert(all.every(term => vocabulary.has(term)), id);
+    validatedTerms.set(id, new Set(positive));
     for (const term of negative) assert(editorial[id]?.[term]?.strength < 0, `${id}: ${term}`);
     for (const [term, scope] of Object.entries(record.coverage || {})) {
       assert(positive.includes(term) && coverage.has(scope), `${id}: ${term}`);
@@ -69,6 +71,18 @@ for (const file of files) {
     counts.evidenceGroups += Object.keys(record.trackEvidence).length;
     counts.descriptors += record.descriptors?.length || 0;
   }
+  const comparisons = batch.comparisons || [];
+  for (const { term, aspect, manifestations, source } of comparisons) {
+    assert(Boolean(term) !== Boolean(aspect), 'A comparison needs one term or aspect');
+    assert(term ? vocabulary.has(term) : typeof aspect === 'string' && aspect.trim(), term || aspect);
+    assert(batch.provenance[source ?? 'validation'], term || aspect);
+    assert(Object.keys(manifestations).length >= 2, term || aspect);
+    for (const [id, text] of Object.entries(manifestations)) {
+      assert(validatedTerms.has(id), `${id}: unreviewed comparison playlist`);
+      if (term) assert(validatedTerms.get(id).has(term), `${id}: comparison term ${term} has not been validated`);
+      assert(typeof text === 'string' && text.trim(), `${id}: ${term || aspect}`);
+    }
+  }
   if (sealed) fs.writeFileSync(url, JSON.stringify(batch, null, 2) + '\n');
-  console.log(batch.batch, Object.keys(batch.records).length, counts);
+  console.log(batch.batch, Object.keys(batch.records).length, { ...counts, comparisons: comparisons.length });
 }

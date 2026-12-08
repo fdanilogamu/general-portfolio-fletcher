@@ -1,0 +1,1181 @@
+{
+  "schemaVersion": 1,
+  "batch": "002",
+  "provenance": {
+    "validation": "Fletcher reviewed the contextual findings as reported in the Batch 002 handoff.",
+    "interpretation": "George 82’s musical interpretation of Fletcher’s supplied Spotify track screenshots, reviewed by Fletcher.",
+    "observation": "Spotify screenshot observations reported in the Batch 002 handoff."
+  },
+  "records": {
+    "spotify-4t3mWYor5pECgIJWsYhfXg": {
+      "title": "Soda Monito",
+      "associations": {
+        "reaffirmed": [
+          "Warm",
+          "Romantic",
+          "Bohemian",
+          "Driving",
+          "Relaxed",
+          "Intimate",
+          "Gentle",
+          "Folk",
+          "Acoustic",
+          "Tender",
+          "Melodic"
+        ],
+        "additional": [
+          "Sensual",
+          "Mystical",
+          "Confident",
+          "Soulful",
+          "Reflective",
+          "Wistful",
+          "Yearning",
+          "Melancholy",
+          "Nostalgic",
+          "Familiar",
+          "Groovy",
+          "Smooth",
+          "Guitar-driven",
+          "Mellow",
+          "Tropical",
+          "Shimmering",
+          "Catchy",
+          "Sing-along",
+          "Heartbroken",
+          "Dreamlike",
+          "Poppy",
+          "Flirty"
+        ]
+      },
+      "coverage": {
+        "Warm": "collection",
+        "Relaxed": "collection",
+        "Reflective": "recurring",
+        "Groovy": "recurring",
+        "Sensual": "examples",
+        "Mystical": "examples",
+        "Confident": "examples"
+      },
+      "descriptors": [
+        "Earthy",
+        "Poetic",
+        "Organic",
+        "Understated",
+        "Expressive"
+      ],
+      "relationships": [
+        {
+          "type": "manifestation",
+          "scope": "examples",
+          "terms": [
+            "Sensual",
+            "Intimate",
+            "Warm"
+          ],
+          "examples": [
+            "sensuality"
+          ],
+          "summary": "Sensuality manifests through intimacy, organic instrumentation, rhythmic warmth and understated physical desire."
+        },
+        {
+          "type": "contrast",
+          "scope": "examples",
+          "terms": [
+            "Gentle",
+            "Yearning",
+            "Heartbroken"
+          ],
+          "examples": [
+            "vulnerability"
+          ],
+          "summary": "Gentle delivery can coexist with substantial emotional intensity, vulnerability, yearning and heartbreak."
+        },
+        {
+          "type": "manifestation",
+          "scope": "examples",
+          "terms": [
+            "Confident",
+            "Bohemian"
+          ],
+          "examples": [
+            "confidence"
+          ],
+          "summary": "Artistic individuality and expressive freedom give confidence its bohemian character."
+        },
+        {
+          "type": "manifestation",
+          "scope": "examples",
+          "terms": [
+            "Mystical",
+            "Dreamlike"
+          ],
+          "examples": [
+            "mysticism"
+          ],
+          "summary": "Mysticism manifests through poetic expression, atmospheric textures and occasionally ethereal qualities."
+        },
+        {
+          "type": "coexistence",
+          "scope": "recurring",
+          "terms": [
+            "Reflective",
+            "Warm",
+            "Melodic"
+          ],
+          "examples": [
+            "reflection"
+          ],
+          "summary": "Philosophical and emotional reflectiveness coexist with warmth, approachable melodies and comfortable listening."
+        },
+        {
+          "type": "coexistence",
+          "scope": "recurring",
+          "terms": [
+            "Groovy",
+            "Tropical",
+            "Relaxed"
+          ],
+          "examples": [
+            "rhythm"
+          ],
+          "summary": "Groove and tropical rhythmic influences coexist with an unhurried musical character."
+        }
+      ],
+      "trackEvidence": {
+        "sensuality": {
+          "focus": "Sensuality",
+          "tracks": [
+            "Tu Boca",
+            "La flaca",
+            "Camino de Tu Ombligo"
+          ]
+        },
+        "vulnerability": {
+          "focus": "Emotional vulnerability",
+          "tracks": [
+            "Te Guardo",
+            "Con Las Ganas",
+            "guerrera"
+          ]
+        },
+        "reflection": {
+          "focus": "Reflectiveness",
+          "tracks": [
+            "Ojalá",
+            "Por Amor al Odio (Versión Jazz)",
+            "Lejos de la ciudad"
+          ]
+        },
+        "rhythm": {
+          "focus": "Rhythmic warmth",
+          "tracks": [
+            "Chachachá",
+            "Vengas Cuando Vengas",
+            "Agua"
+          ]
+        },
+        "nostalgia": {
+          "focus": "Nostalgia",
+          "tracks": [
+            "La Playa",
+            "Eres",
+            "Un Misil En Mi Placard (MTV Unplugged)"
+          ]
+        },
+        "mysticism": {
+          "focus": "Mysticism and atmospheric character",
+          "tracks": [
+            "Ojos Noche",
+            "Afuera Del Planeta",
+            "Hasta la Raíz"
+          ]
+        },
+        "confidence": {
+          "focus": "Artistic confidence",
+          "tracks": [
+            "La flaca",
+            "Rara Bien",
+            "Brindo"
+          ]
+        }
+      },
+      "observations": [
+        {
+          "field": "trackCount",
+          "value": 47,
+          "status": "current",
+          "source": "observation"
+        },
+        {
+          "field": "durationMinutes",
+          "value": 188,
+          "status": "current",
+          "source": "observation"
+        },
+        {
+          "field": "screenshotCoverage",
+          "value": {
+            "visibleTrackEntries": 41,
+            "notVisibleTrackNumbers": [
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ]
+          },
+          "status": "current",
+          "source": "observation"
+        }
+      ],
+      "basis": {
+        "selectionSha256": "bc6582296fb086a2bf2c64ca93d789490ec821a8d1f0cf1b30f1d26d00d082e4",
+        "importedTrackCount": 47
+      }
+    },
+    "playlist-1487ad2e60214b70": {
+      "title": "Perreo despechoso",
+      "associations": {
+        "reaffirmed": [
+          "Reggaetón",
+          "Heartbroken",
+          "Danceable",
+          "Yearning",
+          "Tropical",
+          "Groovy",
+          "Melodic",
+          "Smooth",
+          "Soulful",
+          "Intimate"
+        ],
+        "additional": [
+          "Sexy",
+          "Sensual",
+          "Sad",
+          "Anguished",
+          "Melancholy",
+          "Wistful",
+          "Nostalgic",
+          "Familiar",
+          "Catchy",
+          "Sing-along",
+          "Romantic",
+          "Lonely",
+          "Angry",
+          "Confident",
+          "Swaggering",
+          "Empowering",
+          "Cathartic",
+          "Bass-driven",
+          "Electronic",
+          "Poppy",
+          "Flirty",
+          "Warm",
+          "Bouncy",
+          "Euphoric"
+        ]
+      },
+      "coverage": {
+        "Reggaetón": "collection",
+        "Heartbroken": "collection",
+        "Danceable": "collection",
+        "Sensual": "recurring",
+        "Nostalgic": "recurring",
+        "Sexy": "examples"
+      },
+      "descriptors": [
+        "Bittersweet",
+        "Defiant",
+        "Resentful",
+        "Lovesick",
+        "Emotionally conflicted"
+      ],
+      "relationships": [
+        {
+          "type": "coexistence",
+          "scope": "recurring",
+          "terms": [
+            "Sexy",
+            "Heartbroken",
+            "Yearning"
+          ],
+          "examples": [
+            "desire",
+            "longing"
+          ],
+          "summary": "Physical attraction and desire can persist alongside heartbreak and romantic disappointment."
+        },
+        {
+          "type": "contrast",
+          "scope": "collection",
+          "terms": [
+            "Danceable",
+            "Sad"
+          ],
+          "examples": [
+            "groove",
+            "vulnerability"
+          ],
+          "summary": "Danceability and sadness coexist. Rhythmic movement does not require an emotionally uplifting experience."
+        },
+        {
+          "type": "manifestation",
+          "scope": "examples",
+          "terms": [
+            "Swaggering",
+            "Confident",
+            "Heartbroken"
+          ],
+          "examples": [
+            "defiance"
+          ],
+          "summary": "Swagger, defiance and confidence can manifest as emotional self-protection following heartbreak."
+        },
+        {
+          "type": "manifestation",
+          "scope": "recurring",
+          "terms": [
+            "Sensual",
+            "Danceable",
+            "Reggaetón"
+          ],
+          "examples": [
+            "desire",
+            "groove"
+          ],
+          "summary": "Sensuality manifests through rhythmic and physical expression, including when lyrics are painful."
+        },
+        {
+          "type": "manifestation",
+          "scope": "recurring",
+          "terms": [
+            "Nostalgic",
+            "Reggaetón"
+          ],
+          "examples": [
+            "nostalgia"
+          ],
+          "summary": "Nostalgia encompasses generations of reggaetón, from older romantic styles to contemporary urban production."
+        },
+        {
+          "type": "coexistence",
+          "scope": "examples",
+          "terms": [
+            "Heartbroken",
+            "Empowering",
+            "Cathartic"
+          ],
+          "examples": [
+            "empowerment"
+          ],
+          "summary": "Romantic disappointment can coexist with empowerment, independence and cathartic release."
+        }
+      ],
+      "trackEvidence": {
+        "desire": {
+          "focus": "Sexiness and desire",
+          "tracks": [
+            "Borro Cassette",
+            "Te Busco",
+            "SEJODIOTO"
+          ]
+        },
+        "vulnerability": {
+          "focus": "Emotional vulnerability",
+          "tracks": [
+            "El Farsante",
+            "Down",
+            "Igual Que Ayer"
+          ]
+        },
+        "defiance": {
+          "focus": "Defiance",
+          "tracks": [
+            "Soy Peor",
+            "Vete",
+            "HP"
+          ]
+        },
+        "empowerment": {
+          "focus": "Empowerment",
+          "tracks": [
+            "Relación",
+            "Solo de Mi",
+            "Ahora Me Llama"
+          ]
+        },
+        "nostalgia": {
+          "focus": "Nostalgia",
+          "tracks": [
+            "Lo Que Paso, Paso",
+            "Quizas - Remix",
+            "¿Qué Tengo Que Hacer?"
+          ]
+        },
+        "groove": {
+          "focus": "Melancholic groove",
+          "tracks": [
+            "AMARGURA",
+            "Cúrame",
+            "Sigo Extrañándote"
+          ]
+        },
+        "longing": {
+          "focus": "Intoxicated longing",
+          "tracks": [
+            "Un Coco",
+            "Borro Cassette",
+            "Fumando"
+          ]
+        }
+      },
+      "observations": [
+        {
+          "field": "visibleTrackEntries",
+          "value": 45,
+          "status": "current",
+          "source": "observation"
+        }
+      ],
+      "identity": "The collection retains a physical reggaetón character throughout its emotional exploration, distinguishing it from heartbreak collections without the rhythmic and sensual dimensions of perreo.",
+      "basis": {
+        "selectionSha256": "4a77da450b664441785ba6b2a32acfce33dd158579b45402a121ca8f1f85d321",
+        "importedTrackCount": 45
+      }
+    },
+    "playlist-8a9030a43788696d": {
+      "title": "Modern American Cowboy",
+      "associations": {
+        "reaffirmed": [
+          "Driving",
+          "Guitar-driven",
+          "Nostalgic",
+          "Relaxed",
+          "Swaggering",
+          "Gritty",
+          "Groovy",
+          "Rock",
+          "Carefree"
+        ],
+        "additional": [
+          "Masculine",
+          "Reflective",
+          "Gentle",
+          "Eerie",
+          "Shimmering",
+          "Wistful",
+          "Melancholy",
+          "Familiar",
+          "Confident",
+          "Mischievous",
+          "Warm",
+          "Smooth",
+          "Melodic",
+          "Catchy",
+          "Sing-along",
+          "Soulful",
+          "Sexy",
+          "Sensual",
+          "Distorted",
+          "Bass-driven",
+          "Mellow",
+          "Retro",
+          "Reggae",
+          "Cathartic",
+          "Dreamlike"
+        ],
+        "notAccepted": {
+          "Romantic": "Explicitly not accepted. Sentimentality and sensuality are supported independently of romance."
+        }
+      },
+      "coverage": {
+        "Guitar-driven": "collection",
+        "Relaxed": "collection",
+        "Nostalgic": "collection",
+        "Masculine": "examples",
+        "Gentle": "examples",
+        "Eerie": "examples",
+        "Shimmering": "examples",
+        "Reflective": "examples"
+      },
+      "descriptors": [
+        "Nonchalant",
+        "Rebellious",
+        "Sentimental",
+        "Independent",
+        "Unassuming"
+      ],
+      "relationships": [
+        {
+          "type": "manifestation",
+          "scope": "recurring",
+          "terms": [
+            "Masculine",
+            "Confident"
+          ],
+          "examples": [
+            "independence",
+            "sentiment"
+          ],
+          "summary": "Masculinity manifests through independence, nonchalance, sentimentality and understated confidence."
+        },
+        {
+          "type": "contrast",
+          "scope": "examples",
+          "terms": [
+            "Gritty",
+            "Gentle",
+            "Melodic"
+          ],
+          "examples": [
+            "gentleness",
+            "reflection"
+          ],
+          "summary": "Gritty instrumentation can coexist with gentle melodies and restrained emotional delivery."
+        },
+        {
+          "type": "coexistence",
+          "scope": "recurring",
+          "terms": [
+            "Swaggering",
+            "Confident",
+            "Relaxed"
+          ],
+          "examples": [
+            "swagger",
+            "outlier"
+          ],
+          "summary": "Rhythmic swagger and confidence coexist with relaxed energy and an absence of urgency."
+        },
+        {
+          "type": "manifestation",
+          "scope": "examples",
+          "terms": [
+            "Eerie",
+            "Guitar-driven",
+            "Dreamlike"
+          ],
+          "examples": [
+            "eerie",
+            "shimmer"
+          ],
+          "summary": "Eeriness manifests through unusual guitar textures, suspended melodic elements and spacious arrangements without necessarily becoming threatening."
+        },
+        {
+          "type": "manifestation",
+          "scope": "collection",
+          "terms": [
+            "Nostalgic",
+            "Familiar"
+          ],
+          "examples": [
+            "nostalgia",
+            "outlier"
+          ],
+          "summary": "Nostalgia manifests through recognizable musical eras, songs and instrumental textures."
+        },
+        {
+          "type": "manifestation",
+          "scope": "examples",
+          "terms": [
+            "Sensual",
+            "Guitar-driven",
+            "Bass-driven",
+            "Swaggering"
+          ],
+          "examples": [
+            "swagger"
+          ],
+          "summary": "Sensuality can arise through guitar tone, bass movement and rhythmic swagger independently of romantic lyrical content."
+        }
+      ],
+      "trackEvidence": {
+        "independence": {
+          "focus": "Masculinity and independence",
+          "tracks": [
+            "Santeria",
+            "Ain't No Rest For The Wicked",
+            "Sex on Fire"
+          ]
+        },
+        "eerie": {
+          "focus": "Eeriness",
+          "tracks": [
+            "Where Is My Mind?",
+            "Closer",
+            "Dumb"
+          ]
+        },
+        "shimmer": {
+          "focus": "Shimmering",
+          "tracks": [
+            "Scar Tissue",
+            "Amber",
+            "Where Is My Mind?"
+          ]
+        },
+        "reflection": {
+          "focus": "Reflectiveness",
+          "tracks": [
+            "Under the Bridge",
+            "Rocket Man",
+            "Dumb"
+          ]
+        },
+        "gentleness": {
+          "focus": "Gentleness",
+          "tracks": [
+            "Island In The Sun",
+            "A Horse with No Name",
+            "Amber"
+          ]
+        },
+        "swagger": {
+          "focus": "Swagger",
+          "tracks": [
+            "Come Together",
+            "Smooth",
+            "Ain't No Rest For The Wicked"
+          ]
+        },
+        "sentiment": {
+          "focus": "Sentimentality and emotional release",
+          "tracks": [
+            "Hero",
+            "Use Somebody",
+            "More Than a Feeling"
+          ]
+        },
+        "nostalgia": {
+          "focus": "Nostalgia",
+          "tracks": [
+            "The Chain",
+            "Mr. Jones",
+            "Closing Time"
+          ]
+        },
+        "outlier": {
+          "focus": "Stylistic outlier by RJD2 illustrating instrumental swagger and nostalgic atmosphere",
+          "tracks": [
+            "Ghostwriter"
+          ]
+        }
+      },
+      "observations": [
+        {
+          "field": "minimumVisibleTrackCount",
+          "value": 25,
+          "status": "current",
+          "source": "observation"
+        }
+      ],
+      "basis": {
+        "selectionSha256": "62eabdce70dd06c498161829b95073c79c4653c189a890d488c5845fe7410e84",
+        "importedTrackCount": null
+      }
+    },
+    "playlist-c2ed14cf2606516f": {
+      "title": "Elven Party",
+      "associations": {
+        "reaffirmed": [
+          "Shimmering",
+          "Electronic",
+          "Playful",
+          "Bouncy",
+          "Mystical",
+          "Dreamlike",
+          "Danceable",
+          "Mischievous",
+          "Pop",
+          "Bubbly",
+          "Melodic",
+          "Bright"
+        ],
+        "additional": [
+          "Sensual",
+          "Sexy",
+          "Confident",
+          "Feminine",
+          "Flirty",
+          "Eerie",
+          "Groovy",
+          "Funky",
+          "Theatrical",
+          "Euphoric",
+          "Cathartic",
+          "Energetic",
+          "Catchy",
+          "Poppy",
+          "Bohemian",
+          "Party",
+          "Carefree",
+          "Joyful",
+          "Bass-driven",
+          "Guitar-driven",
+          "Nostalgic",
+          "Familiar",
+          "Wild",
+          "Swaggering"
+        ]
+      },
+      "coverage": {
+        "Mystical": "collection",
+        "Shimmering": "collection",
+        "Sensual": "examples",
+        "Feminine": "examples",
+        "Confident": "examples"
+      },
+      "descriptors": [
+        "Impish",
+        "Ethereal",
+        "Angular",
+        "Eccentric",
+        "Quirky",
+        "Effervescent"
+      ],
+      "relationships": [
+        {
+          "type": "manifestation",
+          "scope": "collection",
+          "terms": [
+            "Mystical",
+            "Dreamlike"
+          ],
+          "examples": [
+            "otherworld",
+            "rhythm"
+          ],
+          "summary": "Mysticism manifests through musical eccentricity, unusual textures, rhythmic patterns and otherworldliness."
+        },
+        {
+          "type": "manifestation",
+          "scope": "examples",
+          "terms": [
+            "Sensual",
+            "Playful",
+            "Mischievous",
+            "Melodic"
+          ],
+          "examples": [
+            "sensuality",
+            "outlier"
+          ],
+          "summary": "Sensuality manifests through playful, mischievous physical expression and melodic lightness."
+        },
+        {
+          "type": "manifestation",
+          "scope": "examples",
+          "terms": [
+            "Confident"
+          ],
+          "examples": [
+            "confidence"
+          ],
+          "summary": "Confidence manifests through deliberate individuality and unapologetic musical eccentricity."
+        },
+        {
+          "type": "manifestation",
+          "scope": "examples",
+          "terms": [
+            "Feminine",
+            "Sensual",
+            "Confident"
+          ],
+          "examples": [
+            "femininity"
+          ],
+          "summary": "Femininity manifests through agency, assertiveness, sensuality and eccentricity."
+        },
+        {
+          "type": "coexistence",
+          "scope": "recurring",
+          "terms": [
+            "Shimmering",
+            "Bouncy",
+            "Danceable"
+          ],
+          "examples": [
+            "rhythm"
+          ],
+          "summary": "Shimmering, luminous textures coexist with sharp, angular rhythmic movement."
+        },
+        {
+          "type": "contrast",
+          "scope": "examples",
+          "terms": [
+            "Bright",
+            "Playful"
+          ],
+          "examples": [
+            "contrast"
+          ],
+          "summary": "Musical brightness and playful instrumentation can coexist with emotionally complicated or darker lyrical content."
+        }
+      ],
+      "trackEvidence": {
+        "sensuality": {
+          "focus": "Eccentric sensuality",
+          "tracks": [
+            "Little Bit",
+            "My Love",
+            "(I Got That) Boom Boom"
+          ]
+        },
+        "confidence": {
+          "focus": "Confidence",
+          "tracks": [
+            "Shut Up and Let Me Go",
+            "The Fight",
+            "Polite Dance Song"
+          ]
+        },
+        "otherworld": {
+          "focus": "Otherworldliness",
+          "tracks": [
+            "Psyche",
+            "White Nights",
+            "New Gold"
+          ]
+        },
+        "femininity": {
+          "focus": "Femininity",
+          "tracks": [
+            "Little Bit",
+            "The Fight",
+            "Ship To Wreck"
+          ]
+        },
+        "uplift": {
+          "focus": "Emotional uplift",
+          "tracks": [
+            "Shake It Out",
+            "Sunlight",
+            "Reflections"
+          ]
+        },
+        "rhythm": {
+          "focus": "Rhythmic eccentricity",
+          "tracks": [
+            "Oxford Comma",
+            "Mansard Roof",
+            "I Feel It All"
+          ]
+        },
+        "contrast": {
+          "focus": "Emotional contrast",
+          "tracks": [
+            "We Will Become Silhouettes",
+            "Carried Away",
+            "The Sound of Settling"
+          ]
+        },
+        "outlier": {
+          "focus": "Stylistic outlier illustrating physical expressiveness across genre boundaries",
+          "tracks": [
+            "(I Got That) Boom Boom"
+          ]
+        }
+      },
+      "observations": [
+        {
+          "field": "visibleTrackEntries",
+          "value": 21,
+          "status": "current",
+          "source": "observation"
+        }
+      ],
+      "basis": {
+        "selectionSha256": "7f030464f5599234c5caada599f85d4b4bcc994f20fa8076be22e9b4ad6468f1",
+        "importedTrackCount": 21
+      }
+    },
+    "playlist-39733c2f24ad9893": {
+      "title": "Forest afterparty",
+      "associations": {
+        "reaffirmed": [
+          "Mystical",
+          "Danceable",
+          "Party",
+          "Eerie",
+          "Theatrical",
+          "Intense",
+          "Cinematic"
+        ],
+        "additional": [
+          "Sensual",
+          "Sexy",
+          "Confident",
+          "Feminine",
+          "Masculine",
+          "Communal",
+          "Euphoric",
+          "Cathartic",
+          "Empowering",
+          "Wild",
+          "Dark",
+          "Dreamlike",
+          "Mischievous",
+          "Swaggering",
+          "Groovy",
+          "Bass-driven",
+          "Electronic",
+          "Energetic",
+          "Explosive",
+          "Catchy",
+          "Sing-along",
+          "Pop",
+          "Melodic",
+          "Nostalgic",
+          "Familiar",
+          "Queer",
+          "Shimmering",
+          "Soulful",
+          "Bouncy"
+        ]
+      },
+      "coverage": {
+        "Mystical": "collection",
+        "Danceable": "collection",
+        "Intense": "recurring",
+        "Euphoric": "recurring",
+        "Feminine": "examples",
+        "Sensual": "examples",
+        "Confident": "examples"
+      },
+      "descriptors": [
+        "Ceremonial",
+        "Hypnotic",
+        "Incantatory",
+        "Visceral",
+        "Uninhibited",
+        "Devotional"
+      ],
+      "relationships": [
+        {
+          "type": "manifestation",
+          "scope": "collection",
+          "terms": [
+            "Mystical",
+            "Communal",
+            "Danceable"
+          ],
+          "examples": [
+            "ceremonial"
+          ],
+          "summary": "Mysticism manifests through collective movement and an almost ceremonial or ritualistic character."
+        },
+        {
+          "type": "manifestation",
+          "scope": "examples",
+          "terms": [
+            "Sensual",
+            "Sexy",
+            "Confident"
+          ],
+          "examples": [
+            "sensuality"
+          ],
+          "summary": "Sensuality manifests through physical abandon, uninhibited expression, confidence and immersion."
+        },
+        {
+          "type": "contrast",
+          "scope": "examples",
+          "terms": [
+            "Eerie",
+            "Sensual"
+          ],
+          "examples": [
+            "eerie"
+          ],
+          "summary": "Eeriness can coexist with attraction. An unsettling atmosphere can be enticing."
+        },
+        {
+          "type": "mechanism",
+          "scope": "recurring",
+          "terms": [
+            "Euphoric",
+            "Communal",
+            "Intense",
+            "Danceable",
+            "Cathartic"
+          ],
+          "examples": [
+            "euphoria"
+          ],
+          "summary": "Collective participation, repetition, vocal intensity, rhythmic momentum and shared emotional release contribute to euphoria."
+        },
+        {
+          "type": "manifestation",
+          "scope": "examples",
+          "terms": [
+            "Feminine",
+            "Sensual",
+            "Theatrical"
+          ],
+          "examples": [
+            "femininity"
+          ],
+          "summary": "Femininity manifests through power, sexual agency and theatrical authority."
+        },
+        {
+          "type": "manifestation",
+          "scope": "examples",
+          "terms": [
+            "Confident",
+            "Empowering",
+            "Wild",
+            "Cathartic"
+          ],
+          "examples": [
+            "confidence",
+            "liberation"
+          ],
+          "summary": "Confidence manifests through liberation, empowerment, wildness and emotional release."
+        },
+        {
+          "type": "mechanism",
+          "scope": "recurring",
+          "terms": [
+            "Intense",
+            "Danceable"
+          ],
+          "examples": [
+            "hypnotic"
+          ],
+          "summary": "Hypnotic repetition sustains intensity and immersion."
+        }
+      ],
+      "trackEvidence": {
+        "ceremonial": {
+          "focus": "Mystical and ceremonial character",
+          "tracks": [
+            "Abracadabra",
+            "Nina Cried Power",
+            "Bad Romance"
+          ]
+        },
+        "sensuality": {
+          "focus": "Sensuality",
+          "tracks": [
+            "Gimme More",
+            "Guess featuring billie eilish",
+            "Too Sweet"
+          ]
+        },
+        "confidence": {
+          "focus": "Confidence",
+          "tracks": [
+            "Femininomenon",
+            "Guess featuring billie eilish",
+            "Bad Romance"
+          ]
+        },
+        "euphoria": {
+          "focus": "Collective euphoria",
+          "tracks": [
+            "Dog Days Are Over",
+            "Nina Cried Power",
+            "Hung Up"
+          ]
+        },
+        "eerie": {
+          "focus": "Eeriness",
+          "tracks": [
+            "Thriller",
+            "Abracadabra",
+            "Stylo"
+          ]
+        },
+        "femininity": {
+          "focus": "Commanding femininity",
+          "tracks": [
+            "Gimme More",
+            "Femininomenon",
+            "Bad Romance"
+          ]
+        },
+        "hypnotic": {
+          "focus": "Hypnotic movement",
+          "tracks": [
+            "Hung Up",
+            "Stylo",
+            "Wait a Minute!"
+          ]
+        },
+        "liberation": {
+          "focus": "Emotional liberation",
+          "tracks": [
+            "Dog Days Are Over",
+            "All The Things She Said"
+          ]
+        }
+      },
+      "observations": [
+        {
+          "field": "visibleTrackEntries",
+          "value": 14,
+          "status": "current",
+          "source": "observation"
+        }
+      ],
+      "basis": {
+        "selectionSha256": "051be7039fabf9bb16c5d57b6c97773bf3f7958a9ffe12c05fdc55ae8306273e",
+        "importedTrackCount": 14
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "term": "Mystical",
+      "manifestations": {
+        "playlist-c2ed14cf2606516f": "Otherworldly eccentricity",
+        "playlist-39733c2f24ad9893": "Ceremonial immersion"
+      }
+    },
+    {
+      "term": "Sensual",
+      "manifestations": {
+        "playlist-c2ed14cf2606516f": "Playful and mischievous physical expression",
+        "playlist-39733c2f24ad9893": "Visceral and uninhibited physical expression"
+      }
+    },
+    {
+      "term": "Feminine",
+      "manifestations": {
+        "playlist-c2ed14cf2606516f": "Impish, eccentric and expressive agency",
+        "playlist-39733c2f24ad9893": "Commanding and powerful agency"
+      }
+    },
+    {
+      "term": "Confident",
+      "manifestations": {
+        "playlist-c2ed14cf2606516f": "Unapologetic individuality",
+        "playlist-39733c2f24ad9893": "Liberated self-expression"
+      }
+    },
+    {
+      "term": "Danceable",
+      "manifestations": {
+        "playlist-c2ed14cf2606516f": "Angular, bouncy rhythmic movement",
+        "playlist-39733c2f24ad9893": "Hypnotic, immersive rhythmic movement"
+      }
+    },
+    {
+      "term": "Eerie",
+      "manifestations": {
+        "playlist-c2ed14cf2606516f": "Strange and whimsical",
+        "playlist-39733c2f24ad9893": "Ominous but enticing"
+      }
+    },
+    {
+      "term": "Masculine",
+      "manifestations": {
+        "spotify-4KpkRQ2wh58aH4Zr4uT9jc": "Brooding, defiant and controlled",
+        "spotify-4bUf9TaNWIh3usIMz3qvZo": "Earnest, determined and emotionally expressive",
+        "playlist-8a9030a43788696d": "Independent, nonchalant and sentimental"
+      }
+    }
+  ]
+}

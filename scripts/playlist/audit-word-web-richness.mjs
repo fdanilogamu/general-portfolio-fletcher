@@ -5,7 +5,9 @@ import { recommend } from '../../assets/js/word-web-ranking.mjs';
 
 const root = new URL('../../', import.meta.url);
 const output = new URL('playlist-review/word-web-richness-audit/', root);
-const nextBatch = process.argv.includes('--batch-002');
+const requestedBatch = process.argv.find(argument => /^--batch-00[234]$/.test(argument))?.slice(8);
+const nextBatch = Boolean(requestedBatch);
+const batchPriority = { '002': 'Next batch', '003': 'Catalogue follow-up', '004': 'Targeted control' }[requestedBatch] || 'First batch';
 const read = path => JSON.parse(fs.readFileSync(new URL(path + '.json', root)));
 const data = name => read('_data/' + name);
 const rows = data('playlists');
@@ -158,18 +160,19 @@ if (!nextBatch) fs.writeFileSync(new URL('catalogue.md', output), catalogue);
 
 const nominationReport = ['# Prioritized review inventory', '',
   'Ordered by curatorial evidence, significance of the missing relationship, and the chance that a conversation can resolve it.', ''];
-const packageReport = [nextBatch ? '# Batch 002 playlist dossiers' : '# First five playlist dossiers', '',
+const packageReport = [nextBatch ? `# Batch ${requestedBatch} playlist dossiers` : '# First five playlist dossiers', '',
   'For Fletcher and George 82. Review questions describe uncertainties. The descriptions are verbatim and association strengths are internal retrieval values.', ''];
+let dossierIndex = 0;
 for (const [index, note] of authorNotes.entries()) {
   const x = audit.find(row => row.title === note.title);
-  const heading = `## ${index + 1 - (nextBatch ? 5 : 0)}. ${x.title}`;
+  const heading = `## ${index + 1}. ${x.title}`;
   nominationReport.push(heading, '', `**${note.priority}** · \`${x.id}\``, '', note.gap, '', `**Basis.** ${note.basis}`,
     '', `**Why it matters.** ${note.significance}`, '',
     `**Audit evidence.** ${x.richness.documented} documented/editorial, ${x.richness.inferred} inferred and ${x.richness.modelOnly} model-only qualifying facets. Production top ten in ${x.visibility.production.top10} of 83 selections. Two-order cross-encoder top ten in ${x.visibility.contextCross.top10} of 83.`,
     '', ...x.visibility.judged.map(q => `Case ${q.case} (${q.roles.join(', ')}), production #${q.current.production}, contextual cross #${q.current.symmetricCross}.`),
     ...(note.archive ? [note.archive] : []), '', ...note.questions.map(q => '- ' + q), '');
-  if (note.priority !== (nextBatch ? 'Next batch' : 'First batch')) continue;
-  packageReport.push(heading, '', `\`${x.id}\` · ${x.branch} / ${x.group}`, '', '> ' + x.vibe, '',
+  if (note.priority !== batchPriority) continue;
+  packageReport.push(`## ${++dossierIndex}. ${x.title}`, '', `\`${x.id}\` · ${x.branch} / ${x.group}`, '', '> ' + x.vibe, '',
     `**Representative artists.** ${x.artists ?? 'Unavailable'}`, '',
     `**Canonical metadata.** ${x.language ?? 'Language unavailable'} · ${x.songs ?? 'Track count unavailable'}${x.songs != null ? ' tracks' : ''} · ${x.hours == null ? 'Duration unavailable' : x.hours + ' hours'}${x.link ? ` · [Spotify playlist](${x.link})` : ' · Individual Spotify link unavailable'}.`, '',
     note.archive ? `${note.archive} [Archived header](../../${note.archiveFile}).` : 'Track titles are unavailable in the exhibition data. The representative artist field supplies context for review.', '',
@@ -188,8 +191,14 @@ for (const [index, note] of authorNotes.entries()) {
     table(['Production', 'Whole-query hybrid 50', 'Compatibility contrast', 'Cross canonical', 'Cross documented', 'Cross definitions', 'Two-order cross', 'Combined'],
       [[q.current.production, q.prior.hybrid50, q.current.evidenceContrast, q.current.labelsCanonical,
         q.current.labelsEditorial, q.current.definitionsEnriched, q.current.symmetricCross, q.current.combined]]), '');
+  if (['003', '004'].includes(requestedBatch) && !x.visibility.judged.length) {
+    const best = x.visibility.production.best;
+    const exampleIndex = queryRanks.findIndex(ranks => ranks.get(x.id) === best);
+    packageReport.push(`**Exploratory retrieval.** Best observed production rank was ${best} for ${latest.comparisons[exampleIndex].query.join(' + ')}. No curator relevance judgment is recorded for this playlist in the suite. The rank is a visibility observation.`, '');
+  }
   packageReport.push(note.gap, '', `**Status.** ${note.basis}`, '', ...note.questions.map(q => '- ' + q), '');
 }
 if (!nextBatch) fs.writeFileSync(new URL('priorities.md', output), nominationReport.join('\n'));
-fs.writeFileSync(new URL(nextBatch ? 'batch-002.md' : 'batch-001.md', output), packageReport.join('\n'));
+assert.equal(dossierIndex, requestedBatch === '004' ? 4 : 5);
+fs.writeFileSync(new URL(`batch-${requestedBatch || '001'}.md`, output), packageReport.join('\n'));
 if (!nextBatch) console.log(JSON.stringify(summary, null, 2));
