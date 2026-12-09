@@ -1,0 +1,3969 @@
+{
+  "schemaVersion": 1,
+  "batch": "008",
+  "round": "catalogue-wide",
+  "roundBatch": "002",
+  "provenance": {
+    "validation": "Fletcher validated the screenshot-based reviews in the Catalogue-wide Batch 002 handoff.",
+    "interpretation": "George 82 interpreted Fletcher’s Spotify screenshots using musical knowledge. No direct audio analysis.",
+    "provisional": "Style-informed interpretation. Familiarity with the style exceeded familiarity with every individual recording.",
+    "observation": "Screenshot observations in the Batch 002 handoff.",
+    "fletcher": "Explicit curator statement or approval in the Batch 002 handoff.",
+    "existingEvidence": "Prior production, canonical or expanded-vocabulary evidence."
+  },
+  "records": {
+    "spotify-7MoOjphVduFlgyHMjkqbHe": {
+      "title": "Sleepy Hype",
+      "review": 43,
+      "associations": {
+        "reaffirmed": [
+          "Relaxed",
+          "Mellow",
+          "Gentle",
+          "Sleepy",
+          "Groovy",
+          "Warm",
+          "Acoustic",
+          "Poppy",
+          "Intimate",
+          "Familiar"
+        ],
+        "additional": [
+          "Tender",
+          "Romantic",
+          "Yearning",
+          "Wistful",
+          "Melancholy",
+          "Sad",
+          "Heartbroken",
+          "Reflective",
+          "Hopeful",
+          "Optimistic",
+          "Joyful",
+          "Cathartic",
+          "Euphoric",
+          "Anguished",
+          "Energetic",
+          "Intense",
+          "Explosive",
+          "Bouncy",
+          "Funky",
+          "Playful",
+          "Bright",
+          "Shimmering",
+          "Smooth",
+          "Melodic",
+          "Catchy",
+          "Soulful",
+          "Guitar-driven",
+          "Bass-driven",
+          "Folk",
+          "Rock",
+          "Pop",
+          "Nostalgic",
+          "Sing-along",
+          "Background",
+          "Cinematic",
+          "Earnest",
+          "Bittersweet",
+          "Immersive",
+          "Propulsive",
+          "Buoyant"
+        ],
+        "confirmedProposals": [
+          "Unhurried"
+        ],
+        "notAccepted": {
+          "Texturally rich": "Explicit rejection. Insufficient textural variety.",
+          "Anthemic": "Explicit rejection. Expansive emotion alone does not establish anthemic character."
+        }
+      },
+      "coverage": {
+        "Relaxed": "collection",
+        "Mellow": "collection",
+        "Sleepy": "collection"
+      },
+      "descriptors": [
+        "Comforting",
+        "Sentimental",
+        "Affectionate",
+        "Emotionally expansive",
+        "Bedtime-compatible",
+        "Organic",
+        "Understated"
+      ],
+      "relationships": [
+        {
+          "terms": [],
+          "textOnly": true,
+          "type": "mechanism",
+          "scope": "collection",
+          "summary": "Bedtime-compatible listening accommodates emotionally and instrumentally expansive music.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Earnest"
+          ],
+          "type": "mechanism",
+          "scope": "recurring",
+          "summary": "Earnest expression contributes to emotional warmth and comfort.",
+          "source": "validation",
+          "examples": [
+            "example-1"
+          ]
+        },
+        {
+          "terms": [],
+          "textOnly": true,
+          "type": "mechanism",
+          "scope": "collection",
+          "summary": "Musical movement remains compatible with physical rest.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Familiar"
+          ],
+          "type": "mechanism",
+          "scope": "recurring",
+          "summary": "Familiar melodies encourage participation without demanding substantial exertion.",
+          "source": "validation",
+          "examples": [
+            "example-7"
+          ]
+        },
+        {
+          "terms": [
+            "Gentle"
+          ],
+          "type": "coexistence",
+          "scope": "recurring",
+          "summary": "Gentle passages and expansive emotional release coexist.",
+          "source": "validation"
+        },
+        {
+          "terms": [],
+          "textOnly": true,
+          "type": "mechanism",
+          "scope": "recurring",
+          "summary": "Nostalgia and emotional attachment contribute to listening comfort.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Relaxed"
+          ],
+          "type": "mechanism",
+          "scope": "recurring",
+          "summary": "Organic instrumentation supports relaxed groove and emotional escalation.",
+          "source": "validation"
+        }
+      ],
+      "trackEvidence": {
+        "example-1": {
+          "focus": "Earnest",
+          "tracks": [
+            "Your Song",
+            "The Story",
+            "You'll Be In My Heart"
+          ],
+          "source": "interpretation"
+        },
+        "example-2": {
+          "focus": "Warmth",
+          "tracks": [
+            "Go On",
+            "Budapest",
+            "Rodeo Clowns"
+          ],
+          "source": "interpretation"
+        },
+        "example-3": {
+          "focus": "Bittersweet",
+          "tracks": [
+            "Go On",
+            "Drops of Jupiter",
+            "With Or Without You"
+          ],
+          "source": "interpretation"
+        },
+        "example-4": {
+          "focus": "Unhurried",
+          "tracks": [
+            "Rodeo Clowns",
+            "Your Song"
+          ],
+          "source": "interpretation"
+        },
+        "example-5": {
+          "focus": "Cathartic",
+          "tracks": [
+            "The Story",
+            "The Cave"
+          ],
+          "source": "interpretation"
+        },
+        "example-6": {
+          "focus": "Shimmering",
+          "tracks": [
+            "With Or Without You",
+            "Go On"
+          ],
+          "source": "interpretation"
+        },
+        "example-7": {
+          "focus": "Familiar",
+          "tracks": [
+            "Mr. Jones",
+            "Budapest",
+            "Drops of Jupiter"
+          ],
+          "source": "interpretation"
+        }
+      },
+      "observations": [
+        {
+          "field": "trackCountEvidence",
+          "value": {
+            "confirmedCount": 10
+          },
+          "status": "current",
+          "source": "observation"
+        },
+        {
+          "field": "definitionReassessment",
+          "value": {
+            "term": "Buoyant",
+            "validatedAgainst": 1,
+            "status": "reassessment pending under version 2"
+          },
+          "source": "fletcher",
+          "status": "current"
+        }
+      ],
+      "reconciliation": [
+        {
+          "term": "Relaxed",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Relaxed",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.83,
+            "evidence": "Familiar, relatively mellow songs that still make you wanna wiggle a bit under the covers.",
+            "weight": 0.5
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Mellow",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Mellow",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.88,
+            "evidence": "For when you're already in bed but you're not quite ready to surrender your day. Familiar, relatively mellow songs that still make you wanna wiggle a bit under the covers.",
+            "weight": 0.5
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Gentle",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Gentle",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "For when you're already in bed but you're not quite ready to surrender your day. Familiar, relatively mellow songs that still make you wanna wiggle a bit under the covers.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Sleepy",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Sleepy",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.93,
+            "evidence": "For when you're already in bed but you're not quite ready to surrender your day. Familiar, relatively mellow songs that still make you wanna wiggle a bit under the covers.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Groovy",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Groovy",
+            "source": "editorial",
+            "review": "enrichment",
+            "affinity": 0.57,
+            "evidence": "Familiar, relatively mellow songs that still make you wanna wiggle a bit under the covers.",
+            "weight": 0.5
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Warm",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Warm",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "For when you're already in bed but you're not quite ready to surrender your day. Familiar, relatively mellow songs that still make you wanna wiggle a bit under the covers.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Acoustic",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Acoustic",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "For when you're already in bed but you're not quite ready to surrender your day. Familiar, relatively mellow songs that still make you wanna wiggle a bit under the covers.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Poppy",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Poppy",
+            "source": "model",
+            "affinity": 0.48872000000000004,
+            "evidence": "Familiar, relatively mellow songs that still make you wanna wiggle a bit under the covers.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Intimate",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Intimate",
+            "source": "editorial",
+            "review": "enrichment",
+            "affinity": 0.57,
+            "evidence": "Familiar, relatively mellow songs that still make you wanna wiggle a bit under the covers.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Familiar",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Familiar",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.84,
+            "evidence": "For when you're already in bed but you're not quite ready to surrender your day. Familiar, relatively mellow songs that still make you wanna wiggle a bit under the covers.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Unhurried",
+          "decision": "confirmedProposals",
+          "previousExpandedStatus": "proposed"
+        },
+        {
+          "term": "Buoyant",
+          "decision": "additional",
+          "previousExpandedStatus": "proposed",
+          "definitionBasis": "validated under v1; pending v2 reassessment"
+        },
+        {
+          "term": "Texturally rich",
+          "decision": "rejected",
+          "previousExpandedStatus": "unresolved",
+          "source": "fletcher"
+        },
+        {
+          "term": "Anthemic",
+          "decision": "rejected",
+          "previousExpandedStatus": "unresolved",
+          "source": "fletcher"
+        }
+      ],
+      "basis": {
+        "selectionSha256": "aaad221fa879acf1f92c179a9d02c79897b632f7542f34a35cfcee6ad807d440",
+        "importedTrackCount": 10
+      }
+    },
+    "spotify-3jWSIntlZONot6uyDj54B4": {
+      "title": "8th grade sock hop",
+      "review": 44,
+      "associations": {
+        "reaffirmed": [
+          "Familiar",
+          "Danceable",
+          "Party",
+          "Communal"
+        ],
+        "additional": [
+          "Nostalgic",
+          "Retro",
+          "Sing-along",
+          "Energetic",
+          "Bouncy",
+          "Groovy",
+          "Funky",
+          "Playful",
+          "Bubbly",
+          "Mischievous",
+          "Carefree",
+          "Joyful",
+          "Optimistic",
+          "Euphoric",
+          "Confident",
+          "Empowering",
+          "Romantic",
+          "Bright",
+          "Warm",
+          "Catchy",
+          "Melodic",
+          "Poppy",
+          "Soulful",
+          "Theatrical",
+          "Electronic",
+          "Pop",
+          "Rock",
+          "Hip-hop",
+          "Anthemic",
+          "Sociable",
+          "Propulsive",
+          "Earnest"
+        ],
+        "confirmedProposals": [],
+        "notAccepted": {
+          "Swaggering": "Explicitly rejected in review 044.",
+          "Flirty": "Explicitly rejected in review 044.",
+          "Bass-driven": "Explicitly rejected in review 044.",
+          "Guitar-driven": "Explicitly rejected in review 044.",
+          "Buoyant": "Explicitly rejected. Wholesome excitement and bounce do not independently establish buoyancy."
+        }
+      },
+      "coverage": {
+        "Familiar": "collection",
+        "Communal": "collection",
+        "Party": "collection"
+      },
+      "descriptors": [
+        "Wholesome",
+        "Adolescent",
+        "Choreographed",
+        "Approachable",
+        "Lighthearted"
+      ],
+      "relationships": [
+        {
+          "terms": [
+            "Communal"
+          ],
+          "type": "manifestation",
+          "scope": "collection",
+          "summary": "Communal enjoyment manifests through prescribed choreography and recognizable musical cues.",
+          "source": "validation",
+          "examples": [
+            "example-1"
+          ]
+        },
+        {
+          "terms": [],
+          "textOnly": true,
+          "type": "coexistence",
+          "scope": "recurring",
+          "summary": "Musical excitement coexists with a relatively wholesome social atmosphere.",
+          "source": "validation"
+        },
+        {
+          "terms": [],
+          "textOnly": true,
+          "type": "manifestation",
+          "scope": "collection",
+          "summary": "Nostalgia manifests through formative recreational experiences.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Romantic"
+          ],
+          "type": "mechanism",
+          "scope": "recurring",
+          "summary": "Romantic expression remains compatible with adolescent innocence.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Playful"
+          ],
+          "type": "coexistence",
+          "scope": "recurring",
+          "summary": "Funkiness and rhythmic movement coexist with lighthearted playfulness.",
+          "source": "validation",
+          "examples": [
+            "example-2"
+          ]
+        },
+        {
+          "terms": [
+            "Theatrical"
+          ],
+          "type": "mechanism",
+          "scope": "recurring",
+          "summary": "Theatrical performances encourage collective physical participation.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Familiar"
+          ],
+          "type": "mechanism",
+          "scope": "recurring",
+          "summary": "Familiar mainstream music accommodates varying levels of social confidence and dancing ability.",
+          "source": "validation"
+        }
+      ],
+      "trackEvidence": {
+        "example-1": {
+          "focus": "Communal",
+          "tracks": [
+            "Cha Cha Slide",
+            "Thriller",
+            "Get'cha Head In The Game"
+          ],
+          "source": "interpretation"
+        },
+        "example-2": {
+          "focus": "Playful",
+          "tracks": [
+            "All Star",
+            "Greased Lightning"
+          ],
+          "source": "interpretation"
+        },
+        "example-3": {
+          "focus": "Funky",
+          "tracks": [
+            "Treasure",
+            "Forget You"
+          ],
+          "source": "interpretation"
+        },
+        "example-4": {
+          "focus": "Anthemic",
+          "tracks": [
+            "All Star",
+            "Shake It Off"
+          ],
+          "source": "interpretation"
+        },
+        "example-5": {
+          "focus": "Mischievous",
+          "tracks": [
+            "Forget You",
+            "Greased Lightning"
+          ],
+          "source": "interpretation"
+        },
+        "example-6": {
+          "focus": "Nostalgic",
+          "tracks": [
+            "I Want Candy",
+            "Get'cha Head In The Game"
+          ],
+          "source": "interpretation"
+        },
+        "example-7": {
+          "focus": "Sociable",
+          "tracks": [
+            "Happy",
+            "Hey, Soul Sister",
+            "Treasure"
+          ],
+          "source": "interpretation"
+        }
+      },
+      "observations": [
+        {
+          "field": "trackCountEvidence",
+          "value": {
+            "confirmedCount": 12
+          },
+          "status": "current",
+          "source": "observation"
+        },
+        {
+          "field": "descriptorNotPromoted",
+          "value": {
+            "label": "Innocently flirtatious",
+            "status": "preliminary interpretation only after Flirty rejection"
+          },
+          "source": "fletcher",
+          "status": "current"
+        },
+        {
+          "field": "specificity",
+          "value": "“If everything is buoyant, nothing is.”",
+          "source": "fletcher",
+          "status": "current"
+        }
+      ],
+      "reconciliation": [
+        {
+          "term": "Familiar",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Familiar",
+            "source": "editorial",
+            "review": "enrichment",
+            "affinity": 0.72,
+            "evidence": "Familiar, age-appropriate party songs and obligatory group dances.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Danceable",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Danceable",
+            "source": "model",
+            "affinity": 0.44444,
+            "evidence": "Familiar, age-appropriate party songs and obligatory group dances.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Party",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Party",
+            "source": "model",
+            "affinity": 0.4592,
+            "evidence": "Familiar, age-appropriate party songs and obligatory group dances.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Communal",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Communal",
+            "source": "editorial",
+            "review": "enrichment",
+            "affinity": 0.57,
+            "evidence": "Familiar, age-appropriate party songs and obligatory group dances.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Swaggering",
+          "decision": "rejected",
+          "previousProduction": {
+            "label": "Swaggering",
+            "source": "model",
+            "affinity": 0,
+            "evidence": "Familiar, age-appropriate party songs and obligatory group dances.",
+            "weight": 1
+          },
+          "previousModel": {
+            "affinity": 92,
+            "excerpt": "Familiar, age-appropriate party songs and obligatory group dances."
+          },
+          "source": "fletcher"
+        },
+        {
+          "term": "Flirty",
+          "decision": "rejected",
+          "previousProduction": {
+            "label": "Flirty",
+            "source": "model",
+            "affinity": 0.11480000000000003,
+            "evidence": "You're at a middle school dance, with all the wholesome excitement and slightly awkward enthusiasm that entails.",
+            "weight": 1
+          },
+          "previousModel": {
+            "affinity": 270,
+            "excerpt": "You're at a middle school dance, with all the wholesome excitement and slightly awkward enthusiasm that entails."
+          },
+          "source": "fletcher"
+        },
+        {
+          "term": "Bass-driven",
+          "decision": "rejected",
+          "previousProduction": {
+            "label": "Bass-driven",
+            "source": "model",
+            "affinity": 0.12136000000000004,
+            "evidence": "Familiar, age-appropriate party songs and obligatory group dances.",
+            "weight": 1
+          },
+          "previousModel": {
+            "affinity": 274,
+            "excerpt": "Familiar, age-appropriate party songs and obligatory group dances."
+          },
+          "source": "fletcher"
+        },
+        {
+          "term": "Guitar-driven",
+          "decision": "rejected",
+          "previousProduction": {
+            "label": "Guitar-driven",
+            "source": "model",
+            "affinity": 0,
+            "evidence": "Familiar, age-appropriate party songs and obligatory group dances.",
+            "weight": 1
+          },
+          "previousModel": {
+            "affinity": 142,
+            "excerpt": "Familiar, age-appropriate party songs and obligatory group dances."
+          },
+          "source": "fletcher"
+        },
+        {
+          "term": "Buoyant",
+          "decision": "rejected",
+          "previousExpandedStatus": "proposed",
+          "source": "fletcher"
+        }
+      ],
+      "basis": {
+        "selectionSha256": "ffde3fd395a1779d248ec16326c946008f3c34970b6a96757d6601786744de16",
+        "importedTrackCount": 12
+      }
+    },
+    "spotify-5QjQKyVbh5SbgP2q6WCoP5": {
+      "title": "80s pop hype",
+      "review": 45,
+      "associations": {
+        "reaffirmed": [
+          "Energetic",
+          "Groovy",
+          "Shimmering",
+          "Catchy",
+          "Electronic",
+          "Retro",
+          "Danceable",
+          "Pop"
+        ],
+        "additional": [
+          "Bright",
+          "Poppy",
+          "Melodic",
+          "Bouncy",
+          "Funky",
+          "Fast",
+          "Intense",
+          "Explosive",
+          "Bass-driven",
+          "Guitar-driven",
+          "Rock",
+          "Soulful",
+          "Playful",
+          "Mischievous",
+          "Bubbly",
+          "Carefree",
+          "Joyful",
+          "Optimistic",
+          "Euphoric",
+          "Empowering",
+          "Confident",
+          "Swaggering",
+          "Theatrical",
+          "Flirty",
+          "Sexy",
+          "Sensual",
+          "Romantic",
+          "Yearning",
+          "Heartbroken",
+          "Nostalgic",
+          "Familiar",
+          "Sing-along",
+          "Communal",
+          "Party",
+          "Warm",
+          "Propulsive",
+          "Defiant",
+          "Angular"
+        ],
+        "confirmedProposals": [
+          "Anthemic"
+        ],
+        "notAccepted": {
+          "Bittersweet": "Explicitly rejected in review 045.",
+          "Irreverent": "Explicitly rejected in review 045."
+        }
+      },
+      "coverage": {
+        "Retro": "collection",
+        "Electronic": "collection",
+        "Danceable": "collection"
+      },
+      "descriptors": [
+        "Colorful",
+        "Exuberant",
+        "Synth-forward",
+        "Flamboyant",
+        "Period-evocative",
+        "Stylized"
+      ],
+      "relationships": [
+        {
+          "terms": [
+            "Shimmering",
+            "Electronic"
+          ],
+          "type": "manifestation",
+          "scope": "collection",
+          "summary": "Shimmering manifests through luminous synthesizers and distinctive electronic production.",
+          "source": "validation",
+          "examples": [
+            "example-1"
+          ]
+        },
+        {
+          "terms": [],
+          "textOnly": true,
+          "type": "mechanism",
+          "scope": "recurring",
+          "summary": "Nostalgia arises through recognizable production aesthetics independently of personal memories.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Theatrical"
+          ],
+          "type": "manifestation",
+          "scope": "recurring",
+          "summary": "Theatricality manifests through flamboyant musical personalities and exaggerated arrangements.",
+          "source": "validation",
+          "examples": [
+            "example-5"
+          ]
+        },
+        {
+          "terms": [
+            "Romantic",
+            "Yearning"
+          ],
+          "type": "coexistence",
+          "scope": "recurring",
+          "summary": "Romantic disappointment and yearning coexist with emphatic dance rhythms without independently establishing Bittersweet.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Melodic",
+            "Playful"
+          ],
+          "type": "coexistence",
+          "scope": "recurring",
+          "summary": "Swagger and confidence coexist with playful melodic accessibility.",
+          "source": "validation"
+        },
+        {
+          "terms": [],
+          "textOnly": true,
+          "type": "mechanism",
+          "scope": "collection",
+          "summary": "Period-associated musical characteristics establish compatibility beyond literal release dates.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Anthemic"
+          ],
+          "type": "coexistence",
+          "scope": "examples",
+          "summary": "Anthemic expression and individual physical enjoyment coexist within a dance-oriented identity.",
+          "source": "validation",
+          "examples": [
+            "example-2"
+          ]
+        }
+      ],
+      "trackEvidence": {
+        "example-1": {
+          "focus": "Shimmering",
+          "tracks": [
+            "Rio",
+            "Gimme! Gimme! Gimme!",
+            "Heart Of Glass"
+          ],
+          "source": "interpretation"
+        },
+        "example-2": {
+          "focus": "Anthemic",
+          "tracks": [
+            "We Built This City",
+            "Kids In America",
+            "Celebration"
+          ],
+          "source": "interpretation"
+        },
+        "example-3": {
+          "focus": "Propulsive",
+          "tracks": [
+            "You Spin Me Round",
+            "The Power",
+            "Jump"
+          ],
+          "source": "interpretation"
+        },
+        "example-4": {
+          "focus": "Funky",
+          "tracks": [
+            "Rhythm Of The Night",
+            "Celebration"
+          ],
+          "source": "interpretation"
+        },
+        "example-5": {
+          "focus": "Theatrical",
+          "tracks": [
+            "Material Girl",
+            "The Safety Dance"
+          ],
+          "source": "interpretation"
+        },
+        "example-6": {
+          "focus": "Defiant",
+          "tracks": [
+            "Break My Stride",
+            "The Safety Dance"
+          ],
+          "source": "interpretation"
+        },
+        "example-7": {
+          "focus": "Mischievous",
+          "tracks": [
+            "Does Your Mother Know",
+            "Material Girl"
+          ],
+          "source": "interpretation"
+        }
+      },
+      "observations": [
+        {
+          "field": "trackCountEvidence",
+          "value": {
+            "observedCount": 19,
+            "recordedCount": 15
+          },
+          "status": "current",
+          "source": "observation"
+        },
+        {
+          "field": "unproposedTerm",
+          "value": {
+            "term": "Buoyant",
+            "definitionVersion": 2,
+            "previousScreenStatus": "proposed",
+            "status": "deliberately unproposed; not an explicit rejection"
+          },
+          "source": "validation",
+          "status": "current"
+        }
+      ],
+      "reconciliation": [
+        {
+          "term": "Energetic",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Energetic",
+            "source": "editorial",
+            "review": "enrichment",
+            "affinity": 0.72,
+            "evidence": "The colorful, energetic side of 80s pop.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Groovy",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Groovy",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "The colorful, energetic side of 80s pop. Big synths, enthusiastic choruses and songs that make you wanna dance like you're in an 80s music video.",
+            "weight": 0.5
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Shimmering",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Shimmering",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "The colorful, energetic side of 80s pop. Big synths, enthusiastic choruses and songs that make you wanna dance like you're in an 80s music video.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Catchy",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Catchy",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "The colorful, energetic side of 80s pop. Big synths, enthusiastic choruses and songs that make you wanna dance like you're in an 80s music video.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Electronic",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Electronic",
+            "source": "editorial",
+            "review": "enrichment",
+            "affinity": 0.72,
+            "evidence": "Big synths, enthusiastic choruses and songs that make you wanna dance like you're in an 80s music video.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Retro",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Retro",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "The colorful, energetic side of 80s pop. Big synths, enthusiastic choruses and songs that make you wanna dance like you're in an 80s music video.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Danceable",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Danceable",
+            "source": "editorial",
+            "review": "enrichment",
+            "affinity": 0.72,
+            "evidence": "Big synths, enthusiastic choruses and songs that make you wanna dance like you're in an 80s music video.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Pop",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Pop",
+            "source": "editorial",
+            "review": "enrichment",
+            "affinity": 0.72,
+            "evidence": "The colorful, energetic side of 80s pop.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Anthemic",
+          "decision": "confirmedProposals",
+          "previousExpandedStatus": "proposed"
+        },
+        {
+          "term": "Bittersweet",
+          "decision": "rejected",
+          "previousExpandedStatus": "unresolved",
+          "source": "fletcher"
+        },
+        {
+          "term": "Irreverent",
+          "decision": "rejected",
+          "previousExpandedStatus": "unresolved",
+          "source": "fletcher"
+        }
+      ],
+      "basis": {
+        "selectionSha256": "6ff7d97becc2ce4e3cba750fe94d2918cc49ecff505d57e08eaae7554a7b9b9f",
+        "importedTrackCount": 15
+      }
+    },
+    "spotify-6sowWVfV5jympYcvme040q": {
+      "title": "Closet Hype",
+      "review": 46,
+      "associations": {
+        "reaffirmed": [
+          "Bass-driven",
+          "Catchy",
+          "Electronic",
+          "Nostalgic",
+          "Sing-along",
+          "Pop",
+          "Queer"
+        ],
+        "additional": [
+          "Energetic",
+          "Intense",
+          "Explosive",
+          "Fast",
+          "Bouncy",
+          "Groovy",
+          "Funky",
+          "Heavy",
+          "Gritty",
+          "Bright",
+          "Shimmering",
+          "Melodic",
+          "Poppy",
+          "Hip-hop",
+          "R&B",
+          "Danceable",
+          "Party",
+          "Communal",
+          "Familiar",
+          "Playful",
+          "Mischievous",
+          "Wild",
+          "Carefree",
+          "Joyful",
+          "Euphoric",
+          "Confident",
+          "Swaggering",
+          "Empowering",
+          "Theatrical",
+          "Feminine",
+          "Sexy",
+          "Sensual",
+          "Anthemic",
+          "Propulsive",
+          "Defiant",
+          "Irreverent"
+        ],
+        "confirmedProposals": [],
+        "notAccepted": {
+          "Angular": "Explicitly rejected in review 046.",
+          "Visceral": "Explicitly rejected in review 046."
+        }
+      },
+      "coverage": {
+        "Queer": "collection",
+        "Nostalgic": "collection",
+        "Danceable": "collection"
+      },
+      "descriptors": [
+        "Unapologetic",
+        "Performative",
+        "Club-oriented",
+        "Identity-associated",
+        "Commanding",
+        "Culturally recognizable"
+      ],
+      "relationships": [
+        {
+          "terms": [
+            "Queer"
+          ],
+          "type": "mechanism",
+          "scope": "collection",
+          "summary": "Queer cultural significance emerges retrospectively from formative listening experiences.",
+          "source": "validation"
+        },
+        {
+          "terms": [],
+          "textOnly": true,
+          "type": "coexistence",
+          "scope": "recurring",
+          "summary": "Mainstream musical accessibility coexists with personally significant identity expression.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Theatrical"
+          ],
+          "type": "manifestation",
+          "scope": "recurring",
+          "summary": "Femininity manifests through commanding delivery, sexual agency and theatrical confidence.",
+          "source": "validation",
+          "examples": [
+            "example-5"
+          ]
+        },
+        {
+          "terms": [
+            "Playful"
+          ],
+          "type": "coexistence",
+          "scope": "recurring",
+          "summary": "Swagger and empowerment coexist with playful physical expression.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Anthemic"
+          ],
+          "type": "mechanism",
+          "scope": "recurring",
+          "summary": "Anthemic participation arises through recognizable club refrains and rhythmic hooks.",
+          "source": "validation",
+          "examples": [
+            "example-2"
+          ]
+        },
+        {
+          "terms": [],
+          "textOnly": true,
+          "type": "mechanism",
+          "scope": "collection",
+          "summary": "Nostalgia encompasses musical recognition and retrospective self-recognition.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Electronic"
+          ],
+          "type": "manifestation",
+          "scope": "recurring",
+          "summary": "Physical excitement manifests through emphatic bass, electronic production and rhythmic propulsion.",
+          "source": "validation"
+        }
+      ],
+      "trackEvidence": {
+        "example-1": {
+          "focus": "Swaggering",
+          "tracks": [
+            "Work Bitch",
+            "GDFR",
+            "23"
+          ],
+          "source": "interpretation"
+        },
+        "example-2": {
+          "focus": "Anthemic",
+          "tracks": [
+            "Party Rock Anthem",
+            "I Love It",
+            "Bang Bang"
+          ],
+          "source": "interpretation"
+        },
+        "example-3": {
+          "focus": "Defiant",
+          "tracks": [
+            "Bad Girls",
+            "I Love It",
+            "Hollaback Girl"
+          ],
+          "source": "interpretation"
+        },
+        "example-4": {
+          "focus": "Propulsive",
+          "tracks": [
+            "Pump It",
+            "Don't Stop The Music"
+          ],
+          "source": "interpretation"
+        },
+        "example-5": {
+          "focus": "Theatrical",
+          "tracks": [
+            "Work Bitch",
+            "Bang Bang",
+            "Dark Horse"
+          ],
+          "source": "interpretation"
+        },
+        "example-6": {
+          "focus": "Irreverent",
+          "tracks": [
+            "Bad Girls",
+            "I Love It"
+          ],
+          "source": "interpretation"
+        },
+        "example-7": {
+          "focus": "Sensual",
+          "tracks": [
+            "Shut Up And Drive",
+            "He Said She Said"
+          ],
+          "source": "interpretation"
+        },
+        "example-8": {
+          "focus": "Nostalgic",
+          "tracks": [
+            "Just Dance",
+            "4 Minutes",
+            "Glad You Came"
+          ],
+          "source": "interpretation"
+        }
+      },
+      "observations": [
+        {
+          "field": "trackCountEvidence",
+          "value": {
+            "confirmedCount": 18
+          },
+          "status": "current",
+          "source": "observation"
+        }
+      ],
+      "reconciliation": [
+        {
+          "term": "Bass-driven",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Bass-driven",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "The stuff you listened to growing up as a closeted queer kid. Mainstream dance-pop and club hits from your adolescence that, in retrospect, might've been a bit of a giveaway. If this was your shit in high school, you're gay, sorry.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Catchy",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Catchy",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "The stuff you listened to growing up as a closeted queer kid. Mainstream dance-pop and club hits from your adolescence that, in retrospect, might've been a bit of a giveaway. If this was your shit in high school, you're gay, sorry.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Electronic",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Electronic",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "The stuff you listened to growing up as a closeted queer kid. Mainstream dance-pop and club hits from your adolescence that, in retrospect, might've been a bit of a giveaway. If this was your shit in high school, you're gay, sorry.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Nostalgic",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Nostalgic",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.85,
+            "evidence": "The stuff you listened to growing up as a closeted queer kid. Mainstream dance-pop and club hits from your adolescence",
+            "weight": 0.5
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Sing-along",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Sing-along",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "The stuff you listened to growing up as a closeted queer kid. Mainstream dance-pop and club hits from your adolescence that, in retrospect, might've been a bit of a giveaway. If this was your shit in high school, you're gay, sorry.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Pop",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Pop",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.92,
+            "evidence": "The stuff you listened to growing up as a closeted queer kid. Mainstream dance-pop and club hits from your adolescence",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Queer",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Queer",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.95,
+            "evidence": "The stuff you listened to growing up as a closeted queer kid. Mainstream dance-pop and club hits from your adolescence",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Anthemic",
+          "decision": "additional",
+          "previousExpandedStatus": "unresolved"
+        },
+        {
+          "term": "Angular",
+          "decision": "rejected",
+          "previousExpandedStatus": "unresolved",
+          "source": "fletcher"
+        },
+        {
+          "term": "Visceral",
+          "decision": "rejected",
+          "previousExpandedStatus": "unresolved",
+          "source": "fletcher"
+        }
+      ],
+      "basis": {
+        "selectionSha256": "58f889bba91b0ae20c6124f2a007d1e5d4046a1e9dc07a9a5d6b680c2554cddb",
+        "importedTrackCount": 18
+      }
+    },
+    "spotify-4Ekp4K1RQdsXONOxAgMxba": {
+      "title": "Ultra queer",
+      "review": 47,
+      "associations": {
+        "reaffirmed": [
+          "Empowering",
+          "Electronic",
+          "Theatrical",
+          "Danceable",
+          "Sing-along",
+          "Party",
+          "Pop",
+          "Queer"
+        ],
+        "additional": [
+          "Feminine",
+          "Confident",
+          "Swaggering",
+          "Sexy",
+          "Sensual",
+          "Flirty",
+          "Playful",
+          "Mischievous",
+          "Wild",
+          "Carefree",
+          "Joyful",
+          "Euphoric",
+          "Cathartic",
+          "Yearning",
+          "Heartbroken",
+          "Angry",
+          "Dark",
+          "Eerie",
+          "Energetic",
+          "Intense",
+          "Explosive",
+          "Chaotic",
+          "Bouncy",
+          "Groovy",
+          "Funky",
+          "Heavy",
+          "Distorted",
+          "Bass-driven",
+          "Bright",
+          "Shimmering",
+          "Melodic",
+          "Catchy",
+          "Poppy",
+          "Nostalgic",
+          "Familiar",
+          "Defiant",
+          "Irreverent",
+          "Hypnotic",
+          "Angular",
+          "Propulsive"
+        ],
+        "confirmedProposals": [
+          "Anthemic",
+          "Visceral"
+        ],
+        "notAccepted": {
+          "Romantic": "Explicitly rejected in review 047.",
+          "Bittersweet": "Explicitly rejected in review 047.",
+          "Immersive": "Explicitly rejected in review 047.",
+          "Earnest": "Explicitly rejected in review 047."
+        }
+      },
+      "coverage": {
+        "Queer": "collection",
+        "Theatrical": "collection",
+        "Danceable": "collection"
+      },
+      "descriptors": [
+        "Camp",
+        "Flamboyant",
+        "Performative",
+        "Provocative",
+        "Liberated",
+        "Diva-like",
+        "Unapologetic"
+      ],
+      "relationships": [
+        {
+          "terms": [
+            "Queer"
+          ],
+          "type": "manifestation",
+          "scope": "collection",
+          "summary": "Queerness manifests through explicit identity expression, cultural recognition and performative self-expression.",
+          "source": "validation",
+          "examples": [
+            "example-1"
+          ]
+        },
+        {
+          "terms": [
+            "Theatrical"
+          ],
+          "type": "manifestation",
+          "scope": "recurring",
+          "summary": "Femininity manifests through sexual agency, theatrical authority and commanding delivery.",
+          "source": "validation",
+          "examples": [
+            "example-2"
+          ]
+        },
+        {
+          "terms": [],
+          "textOnly": true,
+          "type": "mechanism",
+          "scope": "recurring",
+          "summary": "Camp accommodates deliberate exaggeration and expressive vulnerability without independently establishing Earnest.",
+          "source": "validation"
+        },
+        {
+          "terms": [],
+          "textOnly": true,
+          "type": "manifestation",
+          "scope": "examples",
+          "summary": "Empowerment manifests through liberation, defiance and unapologetic individuality.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Sensual"
+          ],
+          "type": "coexistence",
+          "scope": "recurring",
+          "summary": "Sensuality coexists with humor, provocation and irreverence independently of romance.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Electronic",
+            "Hypnotic"
+          ],
+          "type": "mechanism",
+          "scope": "recurring",
+          "summary": "Hypnotic electronic repetition sustains physical engagement without establishing Immersive.",
+          "source": "validation",
+          "examples": [
+            "example-6"
+          ]
+        },
+        {
+          "terms": [],
+          "textOnly": true,
+          "type": "coexistence",
+          "scope": "recurring",
+          "summary": "Emotional vulnerability coexists with flamboyant musical expression without necessarily establishing Bittersweet.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Queer"
+          ],
+          "type": "mechanism",
+          "scope": "collection",
+          "summary": "Established queer cultural staples and contemporary music share a recognizable expressive identity.",
+          "source": "validation",
+          "examples": [
+            "example-1"
+          ]
+        }
+      ],
+      "trackEvidence": {
+        "example-1": {
+          "focus": "Queer",
+          "tracks": [
+            "Born This Way",
+            "Girls Like Girls",
+            "Pink Pony Club"
+          ],
+          "source": "interpretation"
+        },
+        "example-2": {
+          "focus": "Theatrical",
+          "tracks": [
+            "Circus",
+            "Applause",
+            "Judas"
+          ],
+          "source": "interpretation"
+        },
+        "example-3": {
+          "focus": "Defiant",
+          "tracks": [
+            "Born This Way",
+            "Femininomenon",
+            "God is a woman"
+          ],
+          "source": "interpretation"
+        },
+        "example-4": {
+          "focus": "Irreverent",
+          "tracks": [
+            "If U Seek Amy",
+            "Anaconda",
+            "Hot Wet Delirious"
+          ],
+          "source": "interpretation"
+        },
+        "example-5": {
+          "focus": "Anthemic",
+          "tracks": [
+            "The Edge Of Glory",
+            "Pink Pony Club",
+            "Only Girl (In The World)"
+          ],
+          "source": "interpretation"
+        },
+        "example-6": {
+          "focus": "Hypnotic",
+          "tracks": [
+            "Can't Get You out of My Head",
+            "Gimme More",
+            "365"
+          ],
+          "source": "interpretation"
+        },
+        "example-7": {
+          "focus": "Angular",
+          "tracks": [
+            "Sugar Water Cyanide",
+            "365"
+          ],
+          "source": "interpretation"
+        },
+        "example-8": {
+          "focus": "Visceral",
+          "tracks": [
+            "Blow",
+            "Hot Wet Delirious",
+            "On The Floor"
+          ],
+          "source": "interpretation"
+        }
+      },
+      "observations": [
+        {
+          "field": "trackCountEvidence",
+          "value": {
+            "recordedCount": 54,
+            "completeVisibleEntries": 48,
+            "partialTrackNumbers": [
+              49
+            ],
+            "sample": "incomplete; no revised total"
+          },
+          "status": "current",
+          "source": "observation"
+        },
+        {
+          "field": "canonicalDescriptionRevision",
+          "value": {
+            "before": "Power queer shit. Iconic pop divas and gay nightclub staples with a theatrical, unapologetically queer energy. You'll be doing death drops and performing entire choreographies to an imaginary audience.",
+            "after": "Power queer shit. Iconic pop divas and gay nightclub staples with a theatrical, unapologetically queer energy."
+          },
+          "source": "fletcher",
+          "status": "current"
+        }
+      ],
+      "reconciliation": [
+        {
+          "term": "Empowering",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Empowering",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "Power queer shit. Iconic pop divas and gay nightclub staples with a theatrical, unapologetically queer energy. You'll be doing death drops and performing entire choreographies to an imaginary audience.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Electronic",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Electronic",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "Power queer shit. Iconic pop divas and gay nightclub staples with a theatrical, unapologetically queer energy. You'll be doing death drops and performing entire choreographies to an imaginary audience.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Theatrical",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Theatrical",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.96,
+            "evidence": "Iconic pop divas and gay nightclub staples with a theatrical, unapologetically queer energy.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Danceable",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Danceable",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "Power queer shit. Iconic pop divas and gay nightclub staples with a theatrical, unapologetically queer energy. You'll be doing death drops and performing entire choreographies to an imaginary audience.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Sing-along",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Sing-along",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "Power queer shit. Iconic pop divas and gay nightclub staples with a theatrical, unapologetically queer energy. You'll be doing death drops and performing entire choreographies to an imaginary audience.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Party",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Party",
+            "source": "editorial",
+            "review": "enrichment",
+            "affinity": 0.72,
+            "evidence": "Iconic pop divas and gay nightclub staples with a theatrical, unapologetically queer energy.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Pop",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Pop",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.84,
+            "evidence": "Iconic pop divas and gay nightclub staples with a theatrical, unapologetically queer energy.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Queer",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Queer",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.98,
+            "evidence": "Iconic pop divas and gay nightclub staples with a theatrical, unapologetically queer energy.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Anthemic",
+          "decision": "confirmedProposals",
+          "previousExpandedStatus": "proposed"
+        },
+        {
+          "term": "Visceral",
+          "decision": "confirmedProposals",
+          "previousExpandedStatus": "proposed"
+        },
+        {
+          "term": "Romantic",
+          "decision": "rejected",
+          "previousProduction": {
+            "label": "Romantic",
+            "source": "model",
+            "affinity": 0,
+            "evidence": "Iconic pop divas and gay nightclub staples with a theatrical, unapologetically queer energy.",
+            "weight": 1
+          },
+          "previousModel": {
+            "affinity": 160,
+            "excerpt": "Iconic pop divas and gay nightclub staples with a theatrical, unapologetically queer energy."
+          },
+          "source": "fletcher"
+        },
+        {
+          "term": "Bittersweet",
+          "decision": "rejected",
+          "previousExpandedStatus": "unresolved",
+          "source": "fletcher"
+        },
+        {
+          "term": "Immersive",
+          "decision": "rejected",
+          "previousExpandedStatus": "unresolved",
+          "source": "fletcher"
+        },
+        {
+          "term": "Earnest",
+          "decision": "rejected",
+          "previousExpandedStatus": "unresolved",
+          "source": "fletcher"
+        }
+      ],
+      "basis": {
+        "selectionSha256": "830c21f6749c32b7b1e8e30ce9a7bf023ff3e9aee92349a60e99d69f755779f5",
+        "importedTrackCount": 54
+      }
+    },
+    "spotify-4Ly4U8w1tUlL9T8CqpBFMv": {
+      "title": "Soda Hype",
+      "review": 48,
+      "associations": {
+        "reaffirmed": [
+          "Energetic",
+          "Bouncy",
+          "Melodic",
+          "Catchy",
+          "Guitar-driven",
+          "Electronic",
+          "Poppy",
+          "Familiar",
+          "Sing-along",
+          "Background",
+          "Workout",
+          "Party",
+          "Pop",
+          "Rock"
+        ],
+        "additional": [
+          "Bohemian",
+          "Reflective",
+          "Playful",
+          "Mischievous",
+          "Theatrical",
+          "Confident",
+          "Swaggering",
+          "Empowering",
+          "Carefree",
+          "Joyful",
+          "Optimistic",
+          "Euphoric",
+          "Cathartic",
+          "Angry",
+          "Romantic",
+          "Yearning",
+          "Heartbroken",
+          "Tender",
+          "Flirty",
+          "Sexy",
+          "Sensual",
+          "Groovy",
+          "Funky",
+          "Danceable",
+          "Communal",
+          "Intense",
+          "Bright",
+          "Warm",
+          "Shimmering",
+          "Gritty",
+          "Bass-driven",
+          "Acoustic",
+          "Tropical",
+          "Hip-hop",
+          "Folk",
+          "Nostalgic",
+          "Irreverent",
+          "Earnest",
+          "Bittersweet",
+          "Texturally rich",
+          "Defiant",
+          "Anthemic",
+          "Sociable",
+          "Spiteful"
+        ],
+        "confirmedProposals": [
+          "Propulsive"
+        ],
+        "notAccepted": {
+          "Mellow": "Explicitly rejected in review 048.",
+          "Salsa": "Explicitly rejected in review 048.",
+          "Emo": "Explicitly rejected in review 048.",
+          "Angular": "Explicit rejection. Syncopation, inventive rhythms and unconventional phrasing do not independently establish angularity."
+        }
+      },
+      "coverage": {
+        "Bohemian": "collection",
+        "Energetic": "collection"
+      },
+      "descriptors": [
+        "Eclectic",
+        "Witty",
+        "Culturally rooted",
+        "Artistically individualistic",
+        "Rhythmically inventive",
+        "Expressively eccentric"
+      ],
+      "relationships": [
+        {
+          "terms": [
+            "Energetic",
+            "Bohemian"
+          ],
+          "type": "mechanism",
+          "scope": "collection",
+          "summary": "Bohemian expression remains compatible with energetic, physically engaging listening.",
+          "source": "validation",
+          "examples": [
+            "example-1"
+          ]
+        },
+        {
+          "terms": [],
+          "textOnly": true,
+          "type": "manifestation",
+          "scope": "recurring",
+          "summary": "Intellectual stimulation manifests through wit, social commentary and unconventional songwriting.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Melodic",
+            "Romantic",
+            "Earnest"
+          ],
+          "type": "coexistence",
+          "scope": "recurring",
+          "summary": "Irreverence coexists with melodic accessibility and romantic earnestness.",
+          "source": "validation",
+          "examples": [
+            "example-3"
+          ]
+        },
+        {
+          "terms": [
+            "Electronic",
+            "Sensual"
+          ],
+          "type": "manifestation",
+          "scope": "recurring",
+          "summary": "Sensuality manifests through organic instrumentation, electronic production and rhythmic interplay.",
+          "source": "validation",
+          "examples": [
+            "example-5"
+          ]
+        },
+        {
+          "terms": [],
+          "textOnly": true,
+          "type": "coexistence",
+          "scope": "collection",
+          "summary": "Textural and compositional diversity coexist with recognizable cultural continuity.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Romantic"
+          ],
+          "type": "coexistence",
+          "scope": "recurring",
+          "summary": "Romantic disappointment and emotional vulnerability coexist with danceability and instrumental momentum.",
+          "source": "validation"
+        },
+        {
+          "terms": [],
+          "textOnly": true,
+          "type": "mechanism",
+          "scope": "examples",
+          "summary": "Stylistic individuality contributes to excitement independently of musical intensity.",
+          "source": "validation"
+        }
+      ],
+      "trackEvidence": {
+        "example-1": {
+          "focus": "Bohemian",
+          "tracks": [
+            "Bombay",
+            "Canela en Rama",
+            "Suin Romanticon"
+          ],
+          "source": "interpretation"
+        },
+        "example-2": {
+          "focus": "Irreverent",
+          "tracks": [
+            "Mal Bicho",
+            "Mírenme",
+            "No Hay Nadie Como Tú"
+          ],
+          "source": "interpretation"
+        },
+        "example-3": {
+          "focus": "Earnest",
+          "tracks": [
+            "Volverte A Ver",
+            "No Se Va",
+            "Cómo Te Atreves"
+          ],
+          "source": "interpretation"
+        },
+        "example-4": {
+          "focus": "Bittersweet",
+          "tracks": [
+            "Cómo Te Atreves",
+            "Para no olvidar"
+          ],
+          "source": "interpretation"
+        },
+        "example-5": {
+          "focus": "Sensual",
+          "tracks": [
+            "Tocarte",
+            "Pa Dentro",
+            "Bailar Contigo"
+          ],
+          "source": "interpretation"
+        },
+        "example-6": {
+          "focus": "Texturally rich",
+          "tracks": [
+            "Bombay",
+            "Suin Romanticon"
+          ],
+          "source": "interpretation"
+        },
+        "example-7": {
+          "focus": "Propulsive",
+          "tracks": [
+            "Cualquier Otra Parte",
+            "Mal Bicho",
+            "Auto Rojo"
+          ],
+          "source": "interpretation"
+        }
+      },
+      "observations": [
+        {
+          "field": "trackCountEvidence",
+          "value": {
+            "confirmedCount": 31
+          },
+          "status": "current",
+          "source": "observation"
+        },
+        {
+          "field": "unproposedTerm",
+          "value": {
+            "term": "Buoyant",
+            "definitionVersion": 2,
+            "previousScreenStatus": "proposed",
+            "status": "deliberately unproposed; not an explicit rejection"
+          },
+          "source": "validation",
+          "status": "current"
+        }
+      ],
+      "reconciliation": [
+        {
+          "term": "Energetic",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Energetic",
+            "source": "editorial",
+            "review": "enrichment",
+            "affinity": 0.72,
+            "evidence": "Energetic Spanish-language pop-rock and alternative music, with some Latin and electronic influences.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Bouncy",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Bouncy",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "Energetic Spanish-language pop-rock and alternative music, with some Latin and electronic influences. Familiar, catchy songs with enough hype to get you singing and moving.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Melodic",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Melodic",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "Energetic Spanish-language pop-rock and alternative music, with some Latin and electronic influences. Familiar, catchy songs with enough hype to get you singing and moving.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Catchy",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Catchy",
+            "source": "editorial",
+            "review": "enrichment",
+            "affinity": 0.72,
+            "evidence": "Familiar, catchy songs with enough hype to get you singing and moving.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Guitar-driven",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Guitar-driven",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "Energetic Spanish-language pop-rock and alternative music, with some Latin and electronic influences. Familiar, catchy songs with enough hype to get you singing and moving.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Electronic",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Electronic",
+            "source": "editorial",
+            "review": "enrichment",
+            "affinity": 0.72,
+            "evidence": "Energetic Spanish-language pop-rock and alternative music, with some Latin and electronic influences.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Poppy",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Poppy",
+            "source": "model",
+            "affinity": 0.49364,
+            "evidence": "Energetic Spanish-language pop-rock and alternative music, with some Latin and electronic influences.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Familiar",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Familiar",
+            "source": "editorial",
+            "review": "enrichment",
+            "affinity": 0.72,
+            "evidence": "Familiar, catchy songs with enough hype to get you singing and moving.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Sing-along",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Sing-along",
+            "source": "model",
+            "affinity": 0.47888000000000003,
+            "evidence": "Familiar, catchy songs with enough hype to get you singing and moving.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Background",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Background",
+            "source": "model",
+            "affinity": 0.48216000000000003,
+            "evidence": "Energetic Spanish-language pop-rock and alternative music, with some Latin and electronic influences.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Workout",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Workout",
+            "source": "model",
+            "affinity": 0.5362800000000001,
+            "evidence": "Energetic Spanish-language pop-rock and alternative music, with some Latin and electronic influences.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Party",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Party",
+            "source": "model",
+            "affinity": 0.45592,
+            "evidence": "Energetic Spanish-language pop-rock and alternative music, with some Latin and electronic influences.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Pop",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Pop",
+            "source": "editorial",
+            "review": "enrichment",
+            "affinity": 0.72,
+            "evidence": "Energetic Spanish-language pop-rock and alternative music, with some Latin and electronic influences.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Rock",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Rock",
+            "source": "editorial",
+            "review": "enrichment",
+            "affinity": 0.72,
+            "evidence": "Energetic Spanish-language pop-rock and alternative music, with some Latin and electronic influences.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Propulsive",
+          "decision": "confirmedProposals",
+          "previousExpandedStatus": "proposed"
+        },
+        {
+          "term": "Mellow",
+          "decision": "rejected",
+          "previousProduction": {
+            "label": "Mellow",
+            "source": "model",
+            "affinity": 0.49692000000000003,
+            "evidence": "Energetic Spanish-language pop-rock and alternative music, with some Latin and electronic influences.",
+            "weight": 0.5
+          },
+          "previousModel": {
+            "affinity": 503,
+            "excerpt": "Energetic Spanish-language pop-rock and alternative music, with some Latin and electronic influences."
+          },
+          "source": "fletcher"
+        },
+        {
+          "term": "Salsa",
+          "decision": "rejected",
+          "previousProduction": {
+            "label": "Salsa",
+            "source": "model",
+            "affinity": 0.47068000000000004,
+            "evidence": "Energetic Spanish-language pop-rock and alternative music, with some Latin and electronic influences.",
+            "weight": 1
+          },
+          "previousModel": {
+            "affinity": 487,
+            "excerpt": "Energetic Spanish-language pop-rock and alternative music, with some Latin and electronic influences."
+          },
+          "source": "fletcher"
+        },
+        {
+          "term": "Emo",
+          "decision": "rejected",
+          "previousProduction": {
+            "label": "Emo",
+            "source": "model",
+            "affinity": 0.5149600000000001,
+            "evidence": "Energetic Spanish-language pop-rock and alternative music, with some Latin and electronic influences.",
+            "weight": 1
+          },
+          "previousModel": {
+            "affinity": 514,
+            "excerpt": "Energetic Spanish-language pop-rock and alternative music, with some Latin and electronic influences."
+          },
+          "source": "fletcher"
+        },
+        {
+          "term": "Angular",
+          "decision": "rejected",
+          "previousExpandedStatus": "unresolved",
+          "source": "fletcher"
+        }
+      ],
+      "basis": {
+        "selectionSha256": "ad810d0b890c1827acc90bd0722b5a245e39e3c04ca7a9d3cd89e9eb7c1c911c",
+        "importedTrackCount": 31
+      }
+    },
+    "spotify-39N2lNXi8ueG9XVcJWDAUB": {
+      "title": "Picky Hype",
+      "review": 49,
+      "associations": {
+        "reaffirmed": [
+          "Optimistic",
+          "Energetic",
+          "Bright",
+          "Melodic",
+          "Catchy",
+          "Poppy",
+          "Bubbly",
+          "Sing-along"
+        ],
+        "additional": [
+          "Intense",
+          "Fast",
+          "Explosive",
+          "Chaotic",
+          "Tense",
+          "Bouncy",
+          "Groovy",
+          "Funky",
+          "Heavy",
+          "Gritty",
+          "Distorted",
+          "Shimmering",
+          "Bass-driven",
+          "Guitar-driven",
+          "Electronic",
+          "Acoustic",
+          "Soulful",
+          "Playful",
+          "Mischievous",
+          "Wild",
+          "Carefree",
+          "Confident",
+          "Swaggering",
+          "Empowering",
+          "Joyful",
+          "Euphoric",
+          "Hopeful",
+          "Cathartic",
+          "Reflective",
+          "Angry",
+          "Anguished",
+          "Sad",
+          "Melancholy",
+          "Heartbroken",
+          "Yearning",
+          "Romantic",
+          "Flirty",
+          "Sexy",
+          "Sensual",
+          "Dark",
+          "Eerie",
+          "Nostalgic",
+          "Familiar",
+          "Danceable",
+          "Workout",
+          "Pop",
+          "Rock",
+          "Hip-hop",
+          "R&B",
+          "Emo",
+          "Tropical",
+          "Queer",
+          "Feminine",
+          "Masculine",
+          "Propulsive",
+          "Anthemic",
+          "Abrasive",
+          "Irreverent",
+          "Hypnotic",
+          "Earnest",
+          "Visceral",
+          "Angular"
+        ],
+        "confirmedProposals": [
+          "Bittersweet"
+        ],
+        "notAccepted": {
+          "Mellow": "Explicitly rejected in review 049.",
+          "Theatrical": "Explicitly rejected in review 049.",
+          "Party": "Explicitly rejected in review 049.",
+          "Spiteful": "Explicitly rejected in review 049.",
+          "Texturally rich": "Explicitly rejected in review 049.",
+          "Defiant": "Explicitly rejected in review 049."
+        }
+      },
+      "coverage": {
+        "Optimistic": "collection",
+        "Poppy": "collection",
+        "Energetic": "collection"
+      },
+      "descriptors": [
+        "Crispy",
+        "Treble-forward",
+        "Electrically stimulating",
+        "Melodically vital",
+        "Expressively diverse",
+        "High-contrast"
+      ],
+      "relationships": [
+        {
+          "terms": [],
+          "textOnly": true,
+          "type": "mechanism",
+          "scope": "collection",
+          "summary": "Musical optimism persists across substantially different emotional subjects.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Bright",
+            "Abrasive"
+          ],
+          "type": "coexistence",
+          "scope": "recurring",
+          "summary": "Treble-forward brightness coexists with bass weight, distortion and abrasive textures.",
+          "source": "validation",
+          "examples": [
+            "example-5"
+          ]
+        },
+        {
+          "terms": [
+            "Electronic",
+            "Rock",
+            "Hip-hop"
+          ],
+          "type": "mechanism",
+          "scope": "collection",
+          "summary": "Poppiness provides continuity across electronic, rock, hip-hop and alternative musical traditions.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Melodic"
+          ],
+          "type": "manifestation",
+          "scope": "recurring",
+          "summary": "Physical excitement manifests through melodic vitality as well as rhythmic force.",
+          "source": "validation"
+        },
+        {
+          "terms": [],
+          "textOnly": true,
+          "type": "coexistence",
+          "scope": "recurring",
+          "summary": "Emotional pain can coexist with musical exhilaration without compromising Picky character.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Melodic",
+            "Sensual"
+          ],
+          "type": "coexistence",
+          "scope": "recurring",
+          "summary": "Provocation, sensuality and irreverence coexist with melodic accessibility.",
+          "source": "validation"
+        },
+        {
+          "terms": [],
+          "textOnly": true,
+          "type": "mechanism",
+          "scope": "recurring",
+          "summary": "Complex production and unconventional arrangements can reinforce catchiness without establishing Texturally rich.",
+          "source": "validation"
+        },
+        {
+          "terms": [],
+          "textOnly": true,
+          "type": "mechanism",
+          "scope": "collection",
+          "summary": "High energy constitutes a selection constraint layered onto the broader Picky disposition.",
+          "source": "validation"
+        }
+      ],
+      "trackEvidence": {
+        "example-1": {
+          "focus": "Poppy",
+          "tracks": [
+            "A-Punk",
+            "Kiss You",
+            "JOYRIDE"
+          ],
+          "source": "interpretation"
+        },
+        "example-2": {
+          "focus": "Bittersweet",
+          "tracks": [
+            "Pink Pony Club",
+            "Fourth Of July",
+            "Born With a Broken Heart"
+          ],
+          "source": "interpretation"
+        },
+        "example-3": {
+          "focus": "Propulsive",
+          "tracks": [
+            "Can't Hold Us",
+            "Untouched",
+            "Dog Days Are Over"
+          ],
+          "source": "interpretation"
+        },
+        "example-4": {
+          "focus": "Anthemic",
+          "tracks": [
+            "Pompeii",
+            "Unwritten",
+            "This Is Gospel"
+          ],
+          "source": "interpretation"
+        },
+        "example-5": {
+          "focus": "Abrasive",
+          "tracks": [
+            "Amsterdam",
+            "Alpha Dog",
+            "365"
+          ],
+          "source": "interpretation"
+        },
+        "example-6": {
+          "focus": "Irreverent",
+          "tracks": [
+            "Girls",
+            "JOYRIDE",
+            "Fergalicious"
+          ],
+          "source": "interpretation"
+        },
+        "example-7": {
+          "focus": "Shimmering",
+          "tracks": [
+            "Golden Skans",
+            "Seeing Stars",
+            "Summer"
+          ],
+          "source": "interpretation"
+        },
+        "example-8": {
+          "focus": "Hypnotic",
+          "tracks": [
+            "Rapture",
+            "Alors On Danse",
+            "Danse en France"
+          ],
+          "source": "interpretation"
+        },
+        "example-9": {
+          "focus": "Earnest",
+          "tracks": [
+            "This Is Gospel",
+            "Pink Pony Club",
+            "Unwritten"
+          ],
+          "source": "interpretation"
+        },
+        "example-10": {
+          "focus": "Angular",
+          "tracks": [
+            "A-Punk",
+            "JOYRIDE",
+            "Chia-Like, I Shall Grow"
+          ],
+          "source": "interpretation"
+        }
+      },
+      "observations": [
+        {
+          "field": "trackCountEvidence",
+          "value": {
+            "recordedCount": 124,
+            "minimumVisiblePosition": 129,
+            "sample": "incomplete; exact total unconfirmed"
+          },
+          "status": "current",
+          "source": "observation"
+        },
+        {
+          "field": "unproposedTerm",
+          "value": {
+            "term": "Buoyant",
+            "definitionVersion": 2,
+            "previousScreenStatus": "unresolved",
+            "status": "deliberately unproposed; not an explicit rejection"
+          },
+          "source": "validation",
+          "status": "current"
+        }
+      ],
+      "reconciliation": [
+        {
+          "term": "Optimistic",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Optimistic",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.93,
+            "evidence": "High-energy music with a poppy, crispy, treble-heavy quality. There's an inherent optimism to the sound, even when the subject matter isn't particularly happy.",
+            "weight": 0.5
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Energetic",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Energetic",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.94,
+            "evidence": "High-energy music with a poppy, crispy, treble-heavy quality. There's an inherent optimism to the sound, even when the subject matter isn't particularly happy.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Bright",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Bright",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.91,
+            "evidence": "High-energy music with a poppy, crispy, treble-heavy quality. There's an inherent optimism to the sound, even when the subject matter isn't particularly happy.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Melodic",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Melodic",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "High-energy music with a poppy, crispy, treble-heavy quality. There's an inherent optimism to the sound, even when the subject matter isn't particularly happy.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Catchy",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Catchy",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "High-energy music with a poppy, crispy, treble-heavy quality. There's an inherent optimism to the sound, even when the subject matter isn't particularly happy.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Poppy",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Poppy",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.9,
+            "evidence": "High-energy music with a poppy, crispy, treble-heavy quality. There's an inherent optimism to the sound, even when the subject matter isn't particularly happy.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Bubbly",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Bubbly",
+            "source": "model",
+            "affinity": 0.49200000000000005,
+            "evidence": "High-energy music with a poppy, crispy, treble-heavy quality.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Sing-along",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Sing-along",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "High-energy music with a poppy, crispy, treble-heavy quality. There's an inherent optimism to the sound, even when the subject matter isn't particularly happy.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Bittersweet",
+          "decision": "confirmedProposals",
+          "previousExpandedStatus": "proposed"
+        },
+        {
+          "term": "Mellow",
+          "decision": "rejected",
+          "previousProduction": {
+            "label": "Mellow",
+            "source": "model",
+            "affinity": 0.6232,
+            "evidence": "High-energy music with a poppy, crispy, treble-heavy quality.",
+            "weight": 0.5
+          },
+          "previousModel": {
+            "affinity": 580,
+            "excerpt": "High-energy music with a poppy, crispy, treble-heavy quality."
+          },
+          "source": "fletcher"
+        },
+        {
+          "term": "Theatrical",
+          "decision": "rejected",
+          "previousProduction": {
+            "label": "Theatrical",
+            "source": "model",
+            "affinity": 0.14759999999999995,
+            "evidence": "There's an inherent optimism to the sound, even when the subject matter isn't particularly happy.",
+            "weight": 1
+          },
+          "previousModel": {
+            "affinity": 290,
+            "excerpt": "There's an inherent optimism to the sound, even when the subject matter isn't particularly happy."
+          },
+          "source": "fletcher"
+        },
+        {
+          "term": "Party",
+          "decision": "rejected",
+          "previousProduction": {
+            "label": "Party",
+            "source": "model",
+            "affinity": 0.38212,
+            "evidence": "High-energy music with a poppy, crispy, treble-heavy quality.",
+            "weight": 1
+          },
+          "previousModel": {
+            "affinity": 433,
+            "excerpt": "High-energy music with a poppy, crispy, treble-heavy quality."
+          },
+          "source": "fletcher"
+        },
+        {
+          "term": "Spiteful",
+          "decision": "rejected",
+          "previousExpandedStatus": "unresolved",
+          "source": "fletcher"
+        },
+        {
+          "term": "Texturally rich",
+          "decision": "rejected",
+          "previousExpandedStatus": "unresolved",
+          "source": "fletcher"
+        },
+        {
+          "term": "Defiant",
+          "decision": "rejected",
+          "previousExpandedStatus": "unresolved",
+          "source": "fletcher"
+        }
+      ],
+      "basis": {
+        "selectionSha256": "d765f1810893234401780dca3e9513937981cdf3b8ecadb80e504ed5c93a9d40",
+        "importedTrackCount": 124
+      }
+    },
+    "spotify-6sFJf4NwAVG3ambagUaMte": {
+      "title": "The Rave",
+      "review": 50,
+      "associations": {
+        "reaffirmed": [
+          "Intense",
+          "Fast",
+          "Bass-driven",
+          "Electronic",
+          "Dark"
+        ],
+        "additional": [
+          "Energetic",
+          "Explosive",
+          "Chaotic",
+          "Tense",
+          "Heavy",
+          "Gritty",
+          "Distorted",
+          "Bouncy",
+          "Groovy",
+          "Eerie",
+          "Wild",
+          "Euphoric",
+          "Cathartic",
+          "Mystical",
+          "Melodic",
+          "Danceable",
+          "Communal",
+          "Party",
+          "Workout",
+          "Hypnotic",
+          "Propulsive",
+          "Visceral",
+          "Abrasive",
+          "Ceremonial"
+        ],
+        "confirmedProposals": [
+          "Immersive"
+        ],
+        "notAccepted": {
+          "Shimmering": "Explicitly rejected in review 050."
+        }
+      },
+      "coverage": {
+        "Hypnotic": "collection",
+        "Immersive": "collection",
+        "Intense": "collection"
+      },
+      "descriptors": [
+        "Relentless",
+        "Encompassing",
+        "Pulsating",
+        "Sensory-overwhelming",
+        "Trance-inducing",
+        "Physically consuming"
+      ],
+      "relationships": [
+        {
+          "terms": [
+            "Hypnotic"
+          ],
+          "type": "mechanism",
+          "scope": "collection",
+          "summary": "Hypnotic repetition can sustain extreme physical intensity rather than induce relaxation.",
+          "source": "validation",
+          "examples": [
+            "example-1"
+          ]
+        },
+        {
+          "terms": [],
+          "textOnly": true,
+          "type": "mechanism",
+          "scope": "collection",
+          "summary": "Initial sensory overwhelm can transform into immersion through sustained musical continuity.",
+          "source": "validation"
+        },
+        {
+          "terms": [],
+          "textOnly": true,
+          "type": "manifestation",
+          "scope": "collection",
+          "summary": "Propulsion manifests through persistent rhythmic pressure.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Dark",
+            "Abrasive"
+          ],
+          "type": "mechanism",
+          "scope": "recurring",
+          "summary": "Euphoria can emerge within dark, abrasive sonic environments.",
+          "source": "validation",
+          "examples": [
+            "example-5",
+            "example-8"
+          ]
+        },
+        {
+          "terms": [
+            "Visceral"
+          ],
+          "type": "mechanism",
+          "scope": "recurring",
+          "summary": "Visceral impact arises through repeated physical stimulation.",
+          "source": "validation",
+          "examples": [
+            "example-4"
+          ]
+        },
+        {
+          "terms": [],
+          "textOnly": true,
+          "type": "mechanism",
+          "scope": "recurring",
+          "summary": "Collective movement can acquire a ritual-like character through rhythmic synchronization.",
+          "source": "validation"
+        },
+        {
+          "terms": [],
+          "textOnly": true,
+          "type": "mechanism",
+          "scope": "recurring",
+          "summary": "Repetition reduces the need for conscious anticipation while maintaining physical engagement.",
+          "source": "validation"
+        }
+      ],
+      "trackEvidence": {
+        "example-1": {
+          "focus": "Hypnotic",
+          "tracks": [
+            "Closer",
+            "Sabie Sunset",
+            "Downslide"
+          ],
+          "source": "provisional"
+        },
+        "example-2": {
+          "focus": "Immersive",
+          "tracks": [
+            "Predator",
+            "Flatline",
+            "Lights Up"
+          ],
+          "source": "provisional"
+        },
+        "example-3": {
+          "focus": "Propulsive",
+          "tracks": [
+            "Techno Accelerator",
+            "Now Is The Time"
+          ],
+          "source": "provisional"
+        },
+        "example-4": {
+          "focus": "Visceral",
+          "tracks": [
+            "HeadBangers",
+            "Bones & Stones"
+          ],
+          "source": "provisional"
+        },
+        "example-5": {
+          "focus": "Abrasive",
+          "tracks": [
+            "Predator",
+            "HeadBangers"
+          ],
+          "source": "provisional"
+        },
+        "example-6": {
+          "focus": "Communal",
+          "tracks": [
+            "We Are Ravers",
+            "RAVE BITCH"
+          ],
+          "source": "provisional"
+        },
+        "example-7": {
+          "focus": "Euphoric",
+          "tracks": [
+            "Now Is The Time",
+            "Festa"
+          ],
+          "source": "provisional"
+        },
+        "example-8": {
+          "focus": "Dark",
+          "tracks": [
+            "Predator",
+            "WANT U IN THE DARK"
+          ],
+          "source": "provisional"
+        }
+      },
+      "observations": [
+        {
+          "field": "trackCountEvidence",
+          "value": {
+            "recordedCount": 15,
+            "observedCount": 16
+          },
+          "status": "current",
+          "source": "observation"
+        },
+        {
+          "field": "trackEvidenceQualification",
+          "value": "Track-specific examples are more provisional than the validated playlist-level decisions.",
+          "source": "provisional",
+          "status": "current"
+        }
+      ],
+      "reconciliation": [
+        {
+          "term": "Intense",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Intense",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.51,
+            "evidence": "You're suddenly at a rave. You're attacked by the atmosphere, but only briefly because then it takes you and suddenly RAVE RAVE RAVE RAVE (glow stick).",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Fast",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Fast",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.51,
+            "evidence": "You're suddenly at a rave. You're attacked by the atmosphere, but only briefly because then it takes you and suddenly RAVE RAVE RAVE RAVE (glow stick).",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Bass-driven",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Bass-driven",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.51,
+            "evidence": "You're suddenly at a rave. You're attacked by the atmosphere, but only briefly because then it takes you and suddenly RAVE RAVE RAVE RAVE (glow stick).",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Electronic",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Electronic",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.51,
+            "evidence": "You're suddenly at a rave. You're attacked by the atmosphere, but only briefly because then it takes you and suddenly RAVE RAVE RAVE RAVE (glow stick).",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Dark",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Dark",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.51,
+            "evidence": "You're suddenly at a rave. You're attacked by the atmosphere, but only briefly because then it takes you and suddenly RAVE RAVE RAVE RAVE (glow stick).",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Hypnotic",
+          "decision": "additional",
+          "previousExpandedStatus": "unresolved"
+        },
+        {
+          "term": "Immersive",
+          "decision": "confirmedProposals",
+          "previousExpandedStatus": "proposed"
+        },
+        {
+          "term": "Shimmering",
+          "decision": "rejected",
+          "previousProduction": {
+            "label": "Shimmering",
+            "source": "model",
+            "affinity": 0.28536,
+            "evidence": "You're attacked by the atmosphere, but only briefly because then it takes you and suddenly RAVE RAVE RAVE RAVE (glow stick).",
+            "weight": 1
+          },
+          "previousModel": {
+            "affinity": 374,
+            "excerpt": "You're attacked by the atmosphere, but only briefly because then it takes you and suddenly RAVE RAVE RAVE RAVE (glow stick)."
+          },
+          "source": "fletcher"
+        }
+      ],
+      "basis": {
+        "selectionSha256": "945107bd6e48888291470f549fac34e7e2c8ece688a624b1191e297c756558fd",
+        "importedTrackCount": 15
+      }
+    },
+    "spotify-041rnvduFgLhZ58UZSsPgq": {
+      "title": "Unhinged Hype",
+      "review": 51,
+      "associations": {
+        "reaffirmed": [
+          "Energetic",
+          "Intense",
+          "Explosive",
+          "Chaotic",
+          "Heavy",
+          "Gritty",
+          "Distorted",
+          "Bass-driven",
+          "Wild",
+          "Emo"
+        ],
+        "additional": [
+          "Fast",
+          "Tense",
+          "Bouncy",
+          "Groovy",
+          "Guitar-driven",
+          "Electronic",
+          "Melodic",
+          "Catchy",
+          "Poppy",
+          "Bright",
+          "Dark",
+          "Eerie",
+          "Playful",
+          "Mischievous",
+          "Theatrical",
+          "Confident",
+          "Swaggering",
+          "Empowering",
+          "Angry",
+          "Anguished",
+          "Cathartic",
+          "Euphoric",
+          "Carefree",
+          "Sexy",
+          "Sensual",
+          "Masculine",
+          "Feminine",
+          "Rock",
+          "Pop",
+          "Hip-hop",
+          "Reggaetón",
+          "Danceable",
+          "Workout",
+          "Angular",
+          "Irreverent",
+          "Defiant",
+          "Propulsive",
+          "Anthemic",
+          "Spiteful",
+          "Hypnotic",
+          "Texturally rich"
+        ],
+        "confirmedProposals": [
+          "Abrasive",
+          "Visceral"
+        ],
+        "notAccepted": {
+          "Mellow": "Explicitly rejected in review 051."
+        }
+      },
+      "coverage": {
+        "Visceral": "collection",
+        "Intense": "collection",
+        "Chaotic": "collection"
+      },
+      "descriptors": [
+        "Frenetic",
+        "Uninhibited",
+        "Ferocious",
+        "Sensory-overwhelming",
+        "Unpredictable",
+        "Absurd",
+        "Confrontational"
+      ],
+      "relationships": [
+        {
+          "terms": [],
+          "textOnly": true,
+          "type": "mechanism",
+          "scope": "collection",
+          "summary": "Physical overstimulation provides continuity across substantially different genres.",
+          "source": "validation"
+        },
+        {
+          "terms": [],
+          "textOnly": true,
+          "type": "manifestation",
+          "scope": "recurring",
+          "summary": "Chaos manifests through abrupt transitions, rhythmic disruptions and unpredictable compositional development.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Playful"
+          ],
+          "type": "coexistence",
+          "scope": "recurring",
+          "summary": "Aggression coexists with humor, playfulness and sexual confidence.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Distorted",
+            "Electronic",
+            "Abrasive"
+          ],
+          "type": "manifestation",
+          "scope": "recurring",
+          "summary": "Abrasiveness manifests through distorted organic instrumentation and unconventional electronic production.",
+          "source": "validation",
+          "examples": [
+            "example-2"
+          ]
+        },
+        {
+          "terms": [
+            "Bright"
+          ],
+          "type": "mechanism",
+          "scope": "recurring",
+          "summary": "Musical brightness and poppiness remain compatible with overwhelming sensory intensity.",
+          "source": "validation"
+        },
+        {
+          "terms": [],
+          "textOnly": true,
+          "type": "mechanism",
+          "scope": "recurring",
+          "summary": "Catharsis arises through emotional aggression or physical exhilaration.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Angular"
+          ],
+          "type": "manifestation",
+          "scope": "recurring",
+          "summary": "Angularity manifests through pronounced changes in rhythmic and compositional direction rather than merely syncopation.",
+          "source": "validation",
+          "examples": [
+            "example-3"
+          ]
+        },
+        {
+          "terms": [
+            "Visceral"
+          ],
+          "type": "mechanism",
+          "scope": "collection",
+          "summary": "Visceral impact constitutes a selection criterion independently of lyrical content.",
+          "source": "validation",
+          "examples": [
+            "example-1"
+          ]
+        }
+      ],
+      "trackEvidence": {
+        "example-1": {
+          "focus": "Visceral",
+          "tracks": [
+            "Break Stuff",
+            "BOOGIE",
+            "Bulls On Parade"
+          ],
+          "source": "interpretation"
+        },
+        "example-2": {
+          "focus": "Abrasive",
+          "tracks": [
+            "Freak On a Leash",
+            "Pass The Nirvana"
+          ],
+          "source": "interpretation"
+        },
+        "example-3": {
+          "focus": "Angular",
+          "tracks": [
+            "SAOKO",
+            "I-E-A-I-A-I-O",
+            "B.Y.O.B"
+          ],
+          "source": "interpretation"
+        },
+        "example-4": {
+          "focus": "Irreverent",
+          "tracks": [
+            "JOYRIDE",
+            "BIZCOCHITO",
+            "Nookie"
+          ],
+          "source": "interpretation"
+        },
+        "example-5": {
+          "focus": "Defiant",
+          "tracks": [
+            "My Way",
+            "Bulls On Parade",
+            "Bad Girls"
+          ],
+          "source": "interpretation"
+        },
+        "example-6": {
+          "focus": "Propulsive",
+          "tracks": [
+            "Rollin'",
+            "EoO",
+            "BOOGIE"
+          ],
+          "source": "interpretation"
+        },
+        "example-7": {
+          "focus": "Theatrical",
+          "tracks": [
+            "Abracadabra",
+            "King For A Day"
+          ],
+          "source": "interpretation"
+        },
+        "example-8": {
+          "focus": "Cathartic",
+          "tracks": [
+            "One Step Closer",
+            "Last Resort",
+            "I'm Not Okay"
+          ],
+          "source": "interpretation"
+        },
+        "example-9": {
+          "focus": "Mischievous",
+          "tracks": [
+            "JOYRIDE",
+            "BIZCOCHITO",
+            "Alter Ego"
+          ],
+          "source": "interpretation"
+        }
+      },
+      "observations": [
+        {
+          "field": "trackCountEvidence",
+          "value": {
+            "recordedCount": 25,
+            "observedCount": 29
+          },
+          "status": "current",
+          "source": "observation"
+        },
+        {
+          "field": "naturalUseA",
+          "value": {
+            "query": [
+              "Gentle",
+              "Eerie",
+              "Explosive"
+            ],
+            "acceptedFirst": "Unhinged Hype",
+            "supports": [
+              "Eerie",
+              "Explosive"
+            ],
+            "notProposed": [
+              "Gentle"
+            ],
+            "note": "A successful recommendation can have incomplete facet coverage."
+          },
+          "source": "validation",
+          "status": "current"
+        }
+      ],
+      "reconciliation": [
+        {
+          "term": "Energetic",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Energetic",
+            "source": "editorial",
+            "review": "enrichment",
+            "affinity": 0.72,
+            "evidence": "Aggressive, chaotic or outrageously energetic songs that make you feel like you're gonna tear out of your SKIN.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Intense",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Intense",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.95,
+            "evidence": "Aggressive, chaotic or outrageously energetic songs that make you feel like you're gonna tear out of your SKIN.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Explosive",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Explosive",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.91,
+            "evidence": "Aggressive, chaotic or outrageously energetic songs that make you feel like you're gonna tear out of your SKIN.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Chaotic",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Chaotic",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.95,
+            "evidence": "Aggressive, chaotic or outrageously energetic songs that make you feel like you're gonna tear out of your SKIN.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Heavy",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Heavy",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "For when you need the music to physically rattle you. Aggressive, chaotic or outrageously energetic songs that make you feel like you're gonna tear out of your SKIN.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Gritty",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Gritty",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "For when you need the music to physically rattle you. Aggressive, chaotic or outrageously energetic songs that make you feel like you're gonna tear out of your SKIN.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Distorted",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Distorted",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "For when you need the music to physically rattle you. Aggressive, chaotic or outrageously energetic songs that make you feel like you're gonna tear out of your SKIN.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Bass-driven",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Bass-driven",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "For when you need the music to physically rattle you. Aggressive, chaotic or outrageously energetic songs that make you feel like you're gonna tear out of your SKIN.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Wild",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Wild",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.87,
+            "evidence": "Aggressive, chaotic or outrageously energetic songs that make you feel like you're gonna tear out of your SKIN.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Emo",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Emo",
+            "source": "model",
+            "affinity": 0.46412000000000003,
+            "evidence": "Aggressive, chaotic or outrageously energetic songs that make you feel like you're gonna tear out of your SKIN.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Abrasive",
+          "decision": "confirmedProposals",
+          "previousExpandedStatus": "proposed"
+        },
+        {
+          "term": "Visceral",
+          "decision": "confirmedProposals",
+          "previousExpandedStatus": "proposed"
+        },
+        {
+          "term": "Mellow",
+          "decision": "rejected",
+          "previousProduction": {
+            "label": "Mellow",
+            "source": "model",
+            "affinity": 0.50512,
+            "evidence": "Aggressive, chaotic or outrageously energetic songs that make you feel like you're gonna tear out of your SKIN.",
+            "weight": 0.5
+          },
+          "previousModel": {
+            "affinity": 508,
+            "excerpt": "Aggressive, chaotic or outrageously energetic songs that make you feel like you're gonna tear out of your SKIN."
+          },
+          "source": "fletcher"
+        }
+      ],
+      "basis": {
+        "selectionSha256": "1796fb266879334f254ef203f66124786140f53841bf0608445670550447b79c",
+        "importedTrackCount": 25
+      }
+    },
+    "spotify-3It32Y2Mts2zAGBWIJRrzo": {
+      "title": "Jompin Jompin",
+      "review": 52,
+      "associations": {
+        "reaffirmed": [
+          "Bouncy",
+          "Groovy",
+          "Bass-driven",
+          "Danceable",
+          "Workout",
+          "Hip-hop"
+        ],
+        "additional": [
+          "Energetic",
+          "Intense",
+          "Explosive",
+          "Heavy",
+          "Funky",
+          "Electronic",
+          "Pop",
+          "R&B",
+          "Catchy",
+          "Poppy",
+          "Playful",
+          "Mischievous",
+          "Wild",
+          "Carefree",
+          "Confident",
+          "Swaggering",
+          "Sexy",
+          "Sensual",
+          "Flirty",
+          "Joyful",
+          "Euphoric",
+          "Party",
+          "Communal",
+          "Sing-along",
+          "Familiar",
+          "Nostalgic",
+          "Visceral",
+          "Anthemic"
+        ],
+        "confirmedProposals": [
+          "Propulsive"
+        ],
+        "notAccepted": {
+          "Hypnotic": "Explicit rejection. Repetition supports activity without establishing absorption.",
+          "Irreverent": "Explicitly rejected in review 052."
+        }
+      },
+      "coverage": {
+        "Bouncy": "collection",
+        "Workout": "collection"
+      },
+      "descriptors": [
+        "Rebounding",
+        "Vertically oriented",
+        "Percussive",
+        "Physically insistent",
+        "Cheeky",
+        "Rhythmically emphatic"
+      ],
+      "relationships": [
+        {
+          "terms": [],
+          "textOnly": true,
+          "type": "manifestation",
+          "scope": "collection",
+          "summary": "Rhythmic bounce manifests through repeated vertical physical movement.",
+          "source": "validation"
+        },
+        {
+          "terms": [],
+          "textOnly": true,
+          "type": "mechanism",
+          "scope": "collection",
+          "summary": "Physical exertion constitutes a selection criterion independently of emotional content.",
+          "source": "validation"
+        },
+        {
+          "terms": [],
+          "textOnly": true,
+          "type": "mechanism",
+          "scope": "recurring",
+          "summary": "Bass and percussion establish predictable patterns for repeated bodily movement.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Playful",
+            "Sensual"
+          ],
+          "type": "coexistence",
+          "scope": "recurring",
+          "summary": "Swagger and sensuality coexist with exaggerated, playful physical expression.",
+          "source": "validation"
+        },
+        {
+          "terms": [],
+          "textOnly": true,
+          "type": "mechanism",
+          "scope": "recurring",
+          "summary": "Repetition sustains physical activity without independently establishing hypnotic absorption.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Hip-hop",
+            "Electronic",
+            "R&B"
+          ],
+          "type": "mechanism",
+          "scope": "recurring",
+          "summary": "Hip-hop, R&B and electronic dance production achieve compatible physical effects through different rhythmic mechanisms.",
+          "source": "validation"
+        },
+        {
+          "terms": [],
+          "textOnly": true,
+          "type": "mechanism",
+          "scope": "collection",
+          "summary": "Musical bounce is independent of floating, gently carried movement associated with buoyancy.",
+          "source": "validation"
+        }
+      ],
+      "trackEvidence": {
+        "example-1": {
+          "focus": "Bouncy",
+          "tracks": [
+            "Jump Around",
+            "Ms. New Booty"
+          ],
+          "source": "interpretation"
+        },
+        "example-2": {
+          "focus": "Swaggering",
+          "tracks": [
+            "Money Maker",
+            "Sexy And I Know It"
+          ],
+          "source": "interpretation"
+        },
+        "example-3": {
+          "focus": "Mischievous",
+          "tracks": [
+            "Shake",
+            "Ms. New Booty"
+          ],
+          "source": "interpretation"
+        },
+        "example-4": {
+          "focus": "Visceral",
+          "tracks": [
+            "Shots",
+            "Blitz",
+            "Jump Around"
+          ],
+          "source": "interpretation"
+        },
+        "example-5": {
+          "focus": "Communal",
+          "tracks": [
+            "Shots",
+            "OMG",
+            "Party Like A Rock Star"
+          ],
+          "source": "interpretation"
+        },
+        "example-6": {
+          "focus": "Funky",
+          "tracks": [
+            "Money Maker",
+            "Jumpin', Jumpin'"
+          ],
+          "source": "interpretation"
+        }
+      },
+      "observations": [
+        {
+          "field": "trackCountEvidence",
+          "value": {
+            "confirmedCount": 11
+          },
+          "status": "current",
+          "source": "observation"
+        },
+        {
+          "field": "unproposedTerm",
+          "value": {
+            "term": "Buoyant",
+            "definitionVersion": 2,
+            "previousScreenStatus": "unresolved",
+            "status": "deliberately unproposed; not an explicit rejection"
+          },
+          "source": "validation",
+          "status": "current"
+        }
+      ],
+      "reconciliation": [
+        {
+          "term": "Bouncy",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Bouncy",
+            "source": "editorial",
+            "review": "enrichment",
+            "affinity": 0.72,
+            "evidence": "Songs with a pronounced, bouncy rhythm that make you wanna physically jump.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Groovy",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Groovy",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "Songs with a pronounced, bouncy rhythm that make you wanna physically jump. I originally made this playlist to accompany my hopping and toe raises, both to expend excess energy and to strengthen my calves and ankles.",
+            "weight": 0.5
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Bass-driven",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Bass-driven",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "Songs with a pronounced, bouncy rhythm that make you wanna physically jump. I originally made this playlist to accompany my hopping and toe raises, both to expend excess energy and to strengthen my calves and ankles.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Danceable",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Danceable",
+            "source": "model",
+            "affinity": 0.5280800000000001,
+            "evidence": "Songs with a pronounced, bouncy rhythm that make you wanna physically jump.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Workout",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Workout",
+            "source": "editorial",
+            "review": "enrichment",
+            "affinity": 0.72,
+            "evidence": "I originally made this playlist to accompany my hopping and toe raises, both to expend excess energy and to strengthen my calves and ankles.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Hip-hop",
+          "decision": "reaffirmed",
+          "previousProduction": {
+            "label": "Hip-hop",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "Songs with a pronounced, bouncy rhythm that make you wanna physically jump. I originally made this playlist to accompany my hopping and toe raises, both to expend excess energy and to strengthen my calves and ankles.",
+            "weight": 1
+          },
+          "handoffReaffirmation": true
+        },
+        {
+          "term": "Propulsive",
+          "decision": "confirmedProposals",
+          "previousExpandedStatus": "proposed"
+        },
+        {
+          "term": "Hypnotic",
+          "decision": "rejected",
+          "previousExpandedStatus": "unresolved",
+          "source": "fletcher"
+        },
+        {
+          "term": "Irreverent",
+          "decision": "rejected",
+          "previousExpandedStatus": "unresolved",
+          "source": "fletcher"
+        }
+      ],
+      "basis": {
+        "selectionSha256": "91f503df395c10d646881a03451013fcb9e6aa55d383fe05a31ef9760a92a4a3",
+        "importedTrackCount": 11
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "aspect": "Relationship with energy",
+      "manifestations": {
+        "spotify-7MoOjphVduFlgyHMjkqbHe": "Residual engagement while resting",
+        "spotify-4M7TUy5tmdu8UIzXfDTxoR": "Energetic movement through rounded, soft-edged textures",
+        "spotify-6UFB8abtyhbhoxh0nYB2kC": "Comfortable listening with optional attentiveness"
+      }
+    },
+    {
+      "aspect": "Formative and social participation",
+      "manifestations": {
+        "spotify-3jWSIntlZONot6uyDj54B4": "Wholesome and coordinated adolescent participation",
+        "spotify-5ZFS0ctT7tuXYfqnh5wtGn": "Mainstream adult celebration and cheekiness",
+        "spotify-5CCJWR7bDdAKU3AZDDc1ky": "Athletic excitement and rhythmic participation",
+        "spotify-6uoYn6SST5pShAc1KXtpLT": "Formative media and narrative recognition"
+      }
+    },
+    {
+      "aspect": "Pop spectacle and motivation",
+      "manifestations": {
+        "spotify-5QjQKyVbh5SbgP2q6WCoP5": "Flamboyant period aesthetics, synth-forward excitement and dancing",
+        "spotify-14Fw1b2JDVAFatLdRfpL9w": "Achievement symbolism, personal triumph and motivational expression"
+      }
+    },
+    {
+      "aspect": "Formative musical memory",
+      "manifestations": {
+        "spotify-6sowWVfV5jympYcvme040q": "Retrospective identity recognition, club nostalgia and performative confidence",
+        "spotify-6uoYn6SST5pShAc1KXtpLT": "Formative media recognition, soundtrack aesthetics and adolescent emotion"
+      }
+    },
+    {
+      "aspect": "Queer cultural expression",
+      "manifestations": {
+        "spotify-6sowWVfV5jympYcvme040q": "Retrospective queer self-recognition and mainstream nostalgia",
+        "spotify-4Ekp4K1RQdsXONOxAgMxba": "Active queer expression, performative liberation, camp and evolving culture"
+      }
+    },
+    {
+      "aspect": "Soda and social purpose",
+      "manifestations": {
+        "spotify-4HGO1wblaOOWhan9MAYgkH": "Festive cultural familiarity and shared dance",
+        "spotify-4Ly4U8w1tUlL9T8CqpBFMv": "Artistic individuality, eclectic physical expression and distinctive songwriting",
+        "playlist-2dd76a3eadfdc380": "Broad expressive character, with Soda Hype selecting for more energetic engagement"
+      }
+    },
+    {
+      "aspect": "Treble-forward energy and texture",
+      "manifestations": {
+        "spotify-0eCnNf1s8BE9miDBntpARK": "Treble-forward optimism across energy levels",
+        "spotify-39N2lNXi8ueG9XVcJWDAUB": "Picky disposition constrained to high energy",
+        "spotify-4582MAgzLaWiWcztYTsdX2": "Upper-frequency stimulation through sharpness and attack",
+        "spotify-4M7TUy5tmdu8UIzXfDTxoR": "Energy through rounded, soft-edged textures"
+      }
+    },
+    {
+      "aspect": "Motion and attention",
+      "manifestations": {
+        "spotify-6sFJf4NwAVG3ambagUaMte": "Surrender to a relentless atmosphere",
+        "spotify-4KpkRQ2wh58aH4Zr4uT9jc": "Anticipation through withheld release",
+        "playlist-39733c2f24ad9893": "Hypnotic and ritual-like immersion across styles",
+        "spotify-1Dj2DoBfFGhJy6H1Qjbe3b": "Physical compulsion through force and sensual expression"
+      }
+    },
+    {
+      "aspect": "Sensory intensity",
+      "manifestations": {
+        "spotify-041rnvduFgLhZ58UZSsPgq": "Overwhelming physical and sensory stimulation",
+        "spotify-7KwpKIvZSvFhPIhss5WSz5": "Aggressive expression of injury",
+        "spotify-7knL63mJG1p0JPZ2H38qfp": "Unrestrained instinct",
+        "spotify-6sFJf4NwAVG3ambagUaMte": "Sustained rhythmic intensity and immersion",
+        "spotify-4582MAgzLaWiWcztYTsdX2": "Treble-forward stimulation",
+        "spotify-1Dj2DoBfFGhJy6H1Qjbe3b": "Compulsive rhythmic force"
+      }
+    },
+    {
+      "aspect": "Physical movement",
+      "manifestations": {
+        "spotify-3It32Y2Mts2zAGBWIJRrzo": "Repeated vertical movement and rebound",
+        "spotify-5hOoQOPMIQw9zdnwOyAeSf": "Sustained physical momentum",
+        "spotify-1Dj2DoBfFGhJy6H1Qjbe3b": "Compulsive, forceful dancing",
+        "spotify-5x2gvTNrnBkyuA43L2aR6c": "Movement prompted by rhythmic entrances",
+        "spotify-6sFJf4NwAVG3ambagUaMte": "Sustained stimulation and absorption"
+      },
+      "externalReferences": [
+        "spotify-5x2gvTNrnBkyuA43L2aR6c"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "case": "I",
+  "query": [
+    "Communal",
+    "Gritty",
+    "Hip-hop"
+  ],
+  "attribution": "Fletcher’s natural-use report; George 82 found the first result understandable. Fletcher supplied no expected result list or individual endorsement.",
+  "overall": "Fletcher reacted negatively to the overall results.",
+  "results": [
+    {
+      "title": "Block Party",
+      "displayed": "Communal and Hip-hop established; Gritty unsupported."
+    },
+    {
+      "title": "Sexy Rock Solle",
+      "displayed": "Gritty established; Communal and Hip-hop unsupported."
+    },
+    {
+      "title": "Picky Folk",
+      "displayed": "Possible Communal; Gritty and Hip-hop unsupported."
+    }
+  ]
+}

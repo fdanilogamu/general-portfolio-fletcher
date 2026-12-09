@@ -1,0 +1,615 @@
+{
+  "version": 2,
+  "status": "approved vocabulary, offline specification",
+  "total": 107,
+  "liveTotal": 87,
+  "terms": [
+    {
+      "label": "Sad",
+      "meaning": "low mood, emotionally down or sorrowful"
+    },
+    {
+      "label": "Melancholy",
+      "meaning": "quiet lingering sadness, subdued reflective sorrow"
+    },
+    {
+      "label": "Wistful",
+      "meaning": "tender bittersweet reflection on what once was or might have been",
+      "family": "reflection"
+    },
+    {
+      "label": "Heartbroken",
+      "meaning": "pain after a breakup, romantic loss or betrayal"
+    },
+    {
+      "label": "Yearning",
+      "meaning": "longing, wanting or missing someone or something"
+    },
+    {
+      "label": "Lonely",
+      "meaning": "isolation or lack of companionship"
+    },
+    {
+      "label": "Angry",
+      "meaning": "anger, indignation, resentment or rage"
+    },
+    {
+      "label": "Anguished",
+      "meaning": "acute emotional suffering and desperation"
+    },
+    {
+      "label": "Tender",
+      "meaning": "gentle affection, emotional vulnerability and care"
+    },
+    {
+      "label": "Romantic",
+      "meaning": "love, affection and infatuation"
+    },
+    {
+      "label": "Flirty",
+      "meaning": "playful teasing attraction and courtship"
+    },
+    {
+      "label": "Sensual",
+      "meaning": "sensory warmth, groove or bodily pleasure"
+    },
+    {
+      "label": "Sexy",
+      "meaning": "sexual appeal, seduction or desire, subtle or overt"
+    },
+    {
+      "label": "Joyful",
+      "meaning": "genuine happiness and delight"
+    },
+    {
+      "label": "Hopeful",
+      "meaning": "belief that something better is possible",
+      "family": "outlook"
+    },
+    {
+      "label": "Optimistic",
+      "meaning": "an inherently positive outlook or sound even with sad subject matter",
+      "family": "outlook"
+    },
+    {
+      "label": "Empowering",
+      "meaning": "an experience of gaining agency or confidence"
+    },
+    {
+      "label": "Cathartic",
+      "meaning": "releasing built-up emotional pain or tension"
+    },
+    {
+      "label": "Relaxed",
+      "meaning": "an easy low-pressure listening experience",
+      "family": "laid-back"
+    },
+    {
+      "label": "Mellow",
+      "meaning": "softened and low-key musical energy",
+      "family": "laid-back"
+    },
+    {
+      "label": "Gentle",
+      "meaning": "delicate sound or soft delivery with little force"
+    },
+    {
+      "label": "Sleepy",
+      "meaning": "drowsy bedtime energy and winding down"
+    },
+    {
+      "label": "Energetic",
+      "meaning": "lively activating energy without implying speed"
+    },
+    {
+      "label": "Intense",
+      "meaning": "strong emotional or sensory force"
+    },
+    {
+      "label": "Fast",
+      "meaning": "rapid pace, fast delivery or quick instrumental motion"
+    },
+    {
+      "label": "Bouncy",
+      "meaning": "springy recurring rhythms that invite bouncing"
+    },
+    {
+      "label": "Groovy",
+      "meaning": "rhythmic feel that makes movement effortless",
+      "family": "groove"
+    },
+    {
+      "label": "Funky",
+      "meaning": "expressive basslines and playful syncopated interplay",
+      "family": "groove"
+    },
+    {
+      "label": "Tense",
+      "meaning": "sustained unease or anticipation"
+    },
+    {
+      "label": "Explosive",
+      "meaning": "a sudden forceful release or an overwhelming burst of energy"
+    },
+    {
+      "label": "Chaotic",
+      "meaning": "wildly irregular, tumultuous or overwhelming energy"
+    },
+    {
+      "label": "Warm",
+      "meaning": "full-bodied, inviting tone or warm vocal texture"
+    },
+    {
+      "label": "Smooth",
+      "meaning": "fluid, polished sound and effortless groove"
+    },
+    {
+      "label": "Bright",
+      "meaning": "crisp treble or clear, luminous instrumental tone"
+    },
+    {
+      "label": "Shimmering",
+      "meaning": "sparkling or glimmering sonic textures"
+    },
+    {
+      "label": "Heavy",
+      "meaning": "weight, force or density in the sound"
+    },
+    {
+      "label": "Gritty",
+      "meaning": "rough-edged, dirty or grainy textures"
+    },
+    {
+      "label": "Distorted",
+      "meaning": "warped, distorted or deliberately destabilized sound"
+    },
+    {
+      "label": "Bass-driven",
+      "meaning": "prominent basslines or a pronounced low-end rhythmic foundation"
+    },
+    {
+      "label": "Melodic",
+      "meaning": "melody with an audible, central shaping role"
+    },
+    {
+      "label": "Catchy",
+      "meaning": "memorable hooks or tunes that stick"
+    },
+    {
+      "label": "Acoustic",
+      "meaning": "acoustic sound or instrumental texture"
+    },
+    {
+      "label": "Guitar-driven",
+      "meaning": "guitar as the main instrumental character"
+    },
+    {
+      "label": "Electronic",
+      "meaning": "synthesized, computer-produced or electronic sounds"
+    },
+    {
+      "label": "Soulful",
+      "meaning": "expressive soulful vocals or delivery"
+    },
+    {
+      "label": "Poppy",
+      "meaning": "pop-like accessibility, melodic hooks or brightness across genres"
+    },
+    {
+      "label": "Playful",
+      "meaning": "lighthearted, spirited musical humor or motion"
+    },
+    {
+      "label": "Bubbly",
+      "meaning": "effervescent, buoyant sound texture though the mood need not be joyful"
+    },
+    {
+      "label": "Mischievous",
+      "meaning": "teasing, impish or playfully transgressive attitude"
+    },
+    {
+      "label": "Dark",
+      "meaning": "shadowy, sinister or somber mood"
+    },
+    {
+      "label": "Eerie",
+      "meaning": "unsettling, uncanny or ominously strange atmosphere"
+    },
+    {
+      "label": "Wild",
+      "meaning": "untamed, feral or uninhibited energy"
+    },
+    {
+      "label": "Mystical",
+      "meaning": "an atmosphere of magic, ritual or the supernatural"
+    },
+    {
+      "label": "Dreamlike",
+      "meaning": "surreal, hazy or otherworldly imagery and atmosphere"
+    },
+    {
+      "label": "Theatrical",
+      "meaning": "heightened, expressive performance and drama"
+    },
+    {
+      "label": "Cinematic",
+      "meaning": "evokes a scene, narrative arc or film-like scale"
+    },
+    {
+      "label": "Intimate",
+      "meaning": "closeness, private atmosphere or quietly personal delivery"
+    },
+    {
+      "label": "Swaggering",
+      "meaning": "effortless strut, attitude or swagger"
+    },
+    {
+      "label": "Euphoric",
+      "meaning": "a rush of uplift or elation"
+    },
+    {
+      "label": "Tropical",
+      "meaning": "tropical rhythmic influences or atmosphere"
+    },
+    {
+      "label": "Feminine",
+      "meaning": "explicitly feminine-coded musical aesthetic or experience, independent of performer gender"
+    },
+    {
+      "label": "Masculine",
+      "meaning": "explicitly masculine-coded musical aesthetic or experience, independent of performer gender"
+    },
+    {
+      "label": "Carefree",
+      "meaning": "free of worry and low-stakes enjoyment"
+    },
+    {
+      "label": "Confident",
+      "meaning": "assured, self-possessed attitude"
+    },
+    {
+      "label": "Bohemian",
+      "meaning": "artsy, unconventional and relaxed atmosphere"
+    },
+    {
+      "label": "Nostalgic",
+      "meaning": "personal or cultural recollection of the past",
+      "family": "reflection"
+    },
+    {
+      "label": "Familiar",
+      "meaning": "recognizable favorites or music described as well known to its audience"
+    },
+    {
+      "label": "Retro",
+      "meaning": "musical style associated with a past era"
+    },
+    {
+      "label": "Danceable",
+      "meaning": "rhythm naturally suited to dancing"
+    },
+    {
+      "label": "Sing-along",
+      "meaning": "music that invites singing along"
+    },
+    {
+      "label": "Background",
+      "meaning": "music suitable for other activities or conversation"
+    },
+    {
+      "label": "Driving",
+      "meaning": "music for a drive or a road-trip experience"
+    },
+    {
+      "label": "Workout",
+      "meaning": "music for exercise or physical exertion"
+    },
+    {
+      "label": "Party",
+      "meaning": "music for a social gathering or a party atmosphere"
+    },
+    {
+      "label": "Communal",
+      "meaning": "collective participation or warmth shared by a group"
+    },
+    {
+      "label": "Reflective",
+      "meaning": "thoughtful, introspective or contemplative quality"
+    },
+    {
+      "label": "Pop",
+      "meaning": "pop, dance-pop or mainstream pop as a musical genre"
+    },
+    {
+      "label": "Rock",
+      "meaning": "rock or explicitly rock-adjacent genres or idioms"
+    },
+    {
+      "label": "Folk",
+      "meaning": "folk music or explicitly folk-adjacent styles"
+    },
+    {
+      "label": "Hip-hop",
+      "meaning": "hip-hop or rap as a musical idiom"
+    },
+    {
+      "label": "R&B",
+      "meaning": "rhythm and blues or contemporary R&B as a musical idiom"
+    },
+    {
+      "label": "Reggaetón",
+      "meaning": "reggaetón, perreo or closely connected rhythms"
+    },
+    {
+      "label": "Reggae",
+      "meaning": "reggae or clearly reggae-influenced forms"
+    },
+    {
+      "label": "Salsa",
+      "meaning": "salsa as a Latin dance music idiom"
+    },
+    {
+      "label": "Ballads",
+      "meaning": "ballads, baladas or their recognizable song form"
+    },
+    {
+      "label": "Emo",
+      "meaning": "emo music or the explicitly emo musical aesthetic"
+    },
+    {
+      "label": "Queer",
+      "meaning": "explicitly queer cultural scene or listening experience, independent of performer identity"
+    },
+    {
+      "label": "Abrasive",
+      "meaning": "Sound or delivery with a harsh, frictional edge that presses against the ear.",
+      "closestExistingTerms": [
+        "Gritty",
+        "Distorted",
+        "Heavy"
+      ],
+      "distinction": "Names the friction or attack of a texture or vocal delivery, including unprocessed sounds.",
+      "ambiguity": "Listening tolerance differs. Require concrete cues rather than a dislike judgment."
+    },
+    {
+      "label": "Angular",
+      "meaning": "Sharp rhythmic or melodic corners and unusual changes of direction.",
+      "closestExistingTerms": [
+        "Bouncy",
+        "Gritty",
+        "Tense"
+      ],
+      "distinction": "Describes shape of motion and phrasing.",
+      "ambiguity": "Potentially too technical or visual without good examples."
+    },
+    {
+      "label": "Anthemic",
+      "meaning": "An expansive arrangement or refrain that invites emphatic emotional identification.",
+      "closestExistingTerms": [
+        "Sing-along",
+        "Theatrical",
+        "Cathartic"
+      ],
+      "distinction": "Scale and collective emotional lift can matter even without familiar lyrics or release.",
+      "ambiguity": "Big choruses alone may not be anthemic."
+    },
+    {
+      "label": "Bittersweet",
+      "meaning": "Musical or emotional expression in which pleasure, beauty, affection or appreciation coexist with sadness, longing or emotional pain.",
+      "closestExistingTerms": [
+        "Melancholy",
+        "Wistful",
+        "Euphoric",
+        "Cathartic"
+      ],
+      "distinction": "Requires positive and painful qualities to coexist. A primarily sad mood, longing for what might be, uplift alone, or the release of tension can occur separately.",
+      "ambiguity": "Contrasts across separate songs or sequential emotional states do not themselves establish coexistence. Check whether the positive part is in the sound, lyric, or listening experience."
+    },
+    {
+      "label": "Buoyant",
+      "meaning": "Music that conveys a sense of effortless flotation, gently carried by its rhythmic or melodic movement.",
+      "closestExistingTerms": [
+        "Bouncy",
+        "Bubbly",
+        "Bright"
+      ],
+      "distinction": "Effortless suspension, gentle sway and movement through being carried. Bouncy describes repeated rebound, and bright or springy music need not float.",
+      "ambiguity": "Check a sense of floating rather than upward impact, lively motion, bright tone or optimism on its own.",
+      "definitionVersion": 2
+    },
+    {
+      "label": "Ceremonial",
+      "meaning": "Music that evokes ritual through patterned repetition, delivery or collective movement.",
+      "closestExistingTerms": [
+        "Mystical",
+        "Communal",
+        "Theatrical"
+      ],
+      "distinction": "Names ritual structure or participation, with no requirement of magic or spectacle.",
+      "ambiguity": "Avoid inferring a literal religious practice or context."
+    },
+    {
+      "label": "Defiant",
+      "meaning": "Expression that pushes back against a pressure, expectation or restriction.",
+      "closestExistingTerms": [
+        "Angry",
+        "Empowering",
+        "Confident"
+      ],
+      "distinction": "Names resistance as a stance, even without rage, assuredness or a transformative outcome.",
+      "ambiguity": "Distinguish defiance in delivery or lyrics from the singer’s real-world intent."
+    },
+    {
+      "label": "Earnest",
+      "meaning": "Openly sincere, emotionally invested expression with little protective distance.",
+      "closestExistingTerms": [
+        "Tender",
+        "Intimate",
+        "Reflective"
+      ],
+      "distinction": "Sincerity and commitment can be forceful, theatrical or exuberant.",
+      "ambiguity": "Can be mistaken for authenticity or intensity. Apply to the expressive stance."
+    },
+    {
+      "label": "Ethereal",
+      "meaning": "Airy, delicate or nearly weightless sonic texture.",
+      "closestExistingTerms": [
+        "Shimmering",
+        "Dreamlike",
+        "Gentle"
+      ],
+      "distinction": "Specifies weightlessness or air rather than luster, surreal imagery or soft attack.",
+      "ambiguity": "Can be confused with Mystical. Tie it to a sensory texture."
+    },
+    {
+      "label": "Hypnotic",
+      "meaning": "Repeated figures or grooves that hold attention and deepen absorption.",
+      "closestExistingTerms": [
+        "Groovy",
+        "Dreamlike",
+        "Tense"
+      ],
+      "distinction": "Emphasizes sustained capture through repetition, even when tense or forceful.",
+      "ambiguity": "Repetition by itself may be merely repetitive."
+    },
+    {
+      "label": "Immersive",
+      "meaning": "Sound or atmosphere that rewards sustained attention and feels absorbing.",
+      "closestExistingTerms": [
+        "Cinematic",
+        "Dreamlike",
+        "Intense"
+      ],
+      "distinction": "Names depth of involvement rather than film-like scale, imagery or force.",
+      "ambiguity": "Some uses describe a listener’s response rather than a fixed recording property."
+    },
+    {
+      "label": "Irreverent",
+      "meaning": "Playfully disregarding expectations, conventions or solemnity.",
+      "closestExistingTerms": [
+        "Mischievous",
+        "Playful",
+        "Wild"
+      ],
+      "distinction": "Names what the play pushes against, with room for wit and genre subversion.",
+      "ambiguity": "Overlap with Defiant when resistance is central; use stance and humor to separate."
+    },
+    {
+      "label": "Propulsive",
+      "meaning": "Rhythm or development that steadily pushes the listening experience forward.",
+      "closestExistingTerms": [
+        "Fast",
+        "Energetic",
+        "Groovy",
+        "Driving"
+      ],
+      "distinction": "Momentum can operate at moderate tempo, and Driving is a listening situation.",
+      "ambiguity": "Avoid interpreting every danceable beat as forward pressure."
+    },
+    {
+      "label": "Restrained",
+      "meaning": "Controlled or held-back musical force, delivery or release.",
+      "closestExistingTerms": [
+        "Gentle",
+        "Mellow",
+        "Tense"
+      ],
+      "distinction": "Force can be present but withheld, or expression can be deliberately contained.",
+      "ambiguity": "Softness alone is insufficient; distinguish withholding from simple low energy."
+    },
+    {
+      "label": "Sociable",
+      "meaning": "Easy to share while interacting with other people.",
+      "closestExistingTerms": [
+        "Communal",
+        "Party",
+        "Background"
+      ],
+      "distinction": "Can name interpersonal comfort without active group participation.",
+      "ambiguity": "Overlaps with listening context; not all party music is sociable this way."
+    },
+    {
+      "label": "Spiteful",
+      "meaning": "The sharp satisfaction of rejecting, mocking or getting back at someone.",
+      "closestExistingTerms": [
+        "Angry",
+        "Mischievous",
+        "Cathartic"
+      ],
+      "distinction": "Combines directed resentment and enjoyment, with release possible but optional.",
+      "ambiguity": "The clearest evidence is supplementary. Do not infer hostility from satire or anger alone."
+    },
+    {
+      "label": "Texturally rich",
+      "meaning": "Several distinct musical surfaces or layers available to attend to.",
+      "closestExistingTerms": [
+        "Shimmering",
+        "Gritty",
+        "Electronic"
+      ],
+      "distinction": "Names plurality and layering, irrespective of specific texture.",
+      "ambiguity": "Multiword and diffuse. Encourages general-purpose matches."
+    },
+    {
+      "label": "Unhurried",
+      "meaning": "Easy musical pacing that does not push the listener toward urgency.",
+      "closestExistingTerms": [
+        "Relaxed",
+        "Mellow",
+        "Groovy"
+      ],
+      "distinction": "Separates pace from energy or listening comfort.",
+      "ambiguity": "Likely overlaps with Restrained and Relaxed in simple selections."
+    },
+    {
+      "label": "Visceral",
+      "meaning": "Direct physical or gut-level impact.",
+      "closestExistingTerms": [
+        "Intense",
+        "Heavy",
+        "Sensual"
+      ],
+      "distinction": "Names bodily experience across different sorts of force.",
+      "ambiguity": "Broad and prone to reinforcing Intense in practice."
+    },
+    {
+      "label": "Viscous",
+      "meaning": "Thick, slow-flowing or elastic movement in musical texture and pacing.",
+      "closestExistingTerms": [
+        "Smooth",
+        "Heavy",
+        "Mellow"
+      ],
+      "distinction": "Conveys the felt resistance or flow of motion rather than polish, mass or energy.",
+      "ambiguity": "A metaphor with several textures; define plainly and check wording with visitors."
+    }
+  ],
+  "implementationNotes": {
+    "deferred": [
+      "Poetic"
+    ],
+    "glossaryCandidate": [
+      "Yeehaw"
+    ],
+    "completeSelection": "Derive completeness from the canonical vocabulary length and selected canonical IDs; complete selection returns Road trip alone."
+  },
+  "revisionHistory": [
+    {
+      "term": "Buoyant",
+      "priorDefinition": {
+        "label": "Buoyant",
+        "meaning": "Light, lifting rhythmic or melodic movement.",
+        "closestExistingTerms": [
+          "Bouncy",
+          "Bubbly",
+          "Bright"
+        ],
+        "distinction": "Can describe lift without obvious bounce or effervescence.",
+        "ambiguity": "Hard to explain the boundary from Bouncy consistently."
+      },
+      "priorVersion": 1,
+      "source": "Fletcher’s approval in Catalogue-wide Batch 002",
+      "change": "Substantive change from springy upward lift or rebound to floating and gentle sway."
+    }
+  ]
+}

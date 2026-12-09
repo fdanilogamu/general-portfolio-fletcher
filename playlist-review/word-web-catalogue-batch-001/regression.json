@@ -1,0 +1,701 @@
+{
+  "queries": 84,
+  "rankChanged": [
+    {
+      "query": [
+        "Romantic",
+        "Groovy",
+        "Bubbly"
+      ],
+      "before": 152,
+      "after": 141
+    },
+    {
+      "query": [
+        "Sad",
+        "Yearning",
+        "Intense"
+      ],
+      "before": 137,
+      "after": 67
+    },
+    {
+      "query": [
+        "Relaxed",
+        "Groovy",
+        "Driving"
+      ],
+      "before": 164,
+      "after": 142
+    },
+    {
+      "query": [
+        "Sad",
+        "Relaxed",
+        "Energetic",
+        "Bright"
+      ],
+      "before": 161,
+      "after": 132
+    },
+    {
+      "query": [
+        "Relaxed",
+        "Mellow",
+        "Gentle"
+      ],
+      "before": 164,
+      "after": 161
+    },
+    {
+      "query": [
+        "Wistful",
+        "Nostalgic",
+        "Retro"
+      ],
+      "before": 162,
+      "after": 139
+    },
+    {
+      "query": [
+        "Sleepy",
+        "Gritty",
+        "Electronic",
+        "Retro",
+        "Reggae"
+      ],
+      "before": 165,
+      "after": 149
+    },
+    {
+      "query": [
+        "Sleepy",
+        "Explosive",
+        "Cinematic",
+        "Feminine",
+        "Masculine",
+        "Ballads",
+        "Queer"
+      ],
+      "before": 160,
+      "after": 148
+    },
+    {
+      "query": [
+        "Groovy"
+      ],
+      "before": 119,
+      "after": 103
+    },
+    {
+      "query": [
+        "Romantic",
+        "Groovy"
+      ],
+      "before": 131,
+      "after": 118
+    },
+    {
+      "query": [
+        "Romantic",
+        "Groovy",
+        "Warm",
+        "Bubbly"
+      ],
+      "before": 153,
+      "after": 144
+    },
+    {
+      "query": [
+        "Romantic",
+        "Groovy",
+        "Warm",
+        "Bubbly",
+        "Danceable"
+      ],
+      "before": 158,
+      "after": 155
+    },
+    {
+      "query": [
+        "Romantic",
+        "Sensual",
+        "Groovy",
+        "Warm",
+        "Bubbly",
+        "Danceable"
+      ],
+      "before": 158,
+      "after": 155
+    },
+    {
+      "query": [
+        "Romantic",
+        "Sensual",
+        "Groovy",
+        "Warm",
+        "Smooth",
+        "Bubbly",
+        "Danceable"
+      ],
+      "before": 158,
+      "after": 155
+    },
+    {
+      "query": [
+        "Romantic",
+        "Flirty",
+        "Sensual",
+        "Groovy",
+        "Warm",
+        "Smooth",
+        "Bubbly",
+        "Danceable"
+      ],
+      "before": 158,
+      "after": 155
+    },
+    {
+      "query": [
+        "Romantic",
+        "Flirty",
+        "Sensual",
+        "Groovy",
+        "Warm",
+        "Smooth",
+        "Bubbly",
+        "Intimate",
+        "Danceable"
+      ],
+      "before": 158,
+      "after": 155
+    },
+    {
+      "query": [
+        "Gentle",
+        "Sleepy",
+        "Tense",
+        "Explosive",
+        "Heavy",
+        "Poppy",
+        "Eerie",
+        "Mystical",
+        "Dreamlike"
+      ],
+      "before": 164,
+      "after": 160
+    },
+    {
+      "query": [
+        "Gentle",
+        "Sleepy",
+        "Tense",
+        "Explosive",
+        "Heavy",
+        "Poppy",
+        "Eerie",
+        "Mystical",
+        "Dreamlike",
+        "Background"
+      ],
+      "before": 164,
+      "after": 161
+    },
+    {
+      "query": [
+        "Gentle",
+        "Sleepy",
+        "Tense",
+        "Explosive",
+        "Heavy",
+        "Poppy",
+        "Eerie",
+        "Mystical",
+        "Dreamlike",
+        "Background",
+        "Driving"
+      ],
+      "before": 164,
+      "after": 156
+    },
+    {
+      "query": [
+        "Cathartic",
+        "Gentle",
+        "Sleepy",
+        "Tense",
+        "Explosive",
+        "Heavy",
+        "Poppy",
+        "Eerie",
+        "Mystical",
+        "Dreamlike",
+        "Background",
+        "Driving"
+      ],
+      "before": 164,
+      "after": 149
+    },
+    {
+      "query": [
+        "Relaxed",
+        "Warm",
+        "Bright",
+        "Melodic",
+        "Acoustic",
+        "Guitar-driven",
+        "Driving",
+        "Folk"
+      ],
+      "before": 145,
+      "after": 141
+    },
+    {
+      "query": [
+        "Relaxed",
+        "Warm",
+        "Bright",
+        "Melodic",
+        "Acoustic",
+        "Guitar-driven",
+        "Nostalgic",
+        "Driving",
+        "Folk"
+      ],
+      "before": 146,
+      "after": 143
+    },
+    {
+      "query": [
+        "Wistful",
+        "Relaxed",
+        "Warm",
+        "Bright",
+        "Melodic",
+        "Acoustic",
+        "Guitar-driven",
+        "Nostalgic",
+        "Driving",
+        "Folk"
+      ],
+      "before": 146,
+      "after": 141
+    },
+    {
+      "query": [
+        "Wistful",
+        "Relaxed",
+        "Warm",
+        "Bright",
+        "Melodic",
+        "Acoustic",
+        "Guitar-driven",
+        "Nostalgic",
+        "Retro",
+        "Driving",
+        "Folk"
+      ],
+      "before": 153,
+      "after": 146
+    },
+    {
+      "query": [
+        "Wistful",
+        "Relaxed",
+        "Warm",
+        "Bright",
+        "Melodic",
+        "Acoustic",
+        "Guitar-driven",
+        "Nostalgic",
+        "Retro",
+        "Driving",
+        "Reflective",
+        "Folk"
+      ],
+      "before": 154,
+      "after": 139
+    },
+    {
+      "query": [
+        "Sad",
+        "Wistful",
+        "Yearning",
+        "Angry",
+        "Tender",
+        "Flirty",
+        "Sexy",
+        "Hopeful",
+        "Empowering",
+        "Relaxed",
+        "Gentle",
+        "Energetic",
+        "Fast",
+        "Groovy",
+        "Tense",
+        "Chaotic",
+        "Smooth",
+        "Shimmering",
+        "Gritty",
+        "Bass-driven",
+        "Catchy",
+        "Guitar-driven",
+        "Soulful",
+        "Playful",
+        "Mischievous",
+        "Eerie",
+        "Mystical",
+        "Theatrical",
+        "Intimate",
+        "Euphoric",
+        "Feminine",
+        "Carefree",
+        "Bohemian",
+        "Familiar",
+        "Danceable",
+        "Background",
+        "Workout",
+        "Communal",
+        "Pop",
+        "Folk",
+        "R&B",
+        "Reggae",
+        "Ballads",
+        "Queer"
+      ],
+      "before": 163,
+      "after": 148
+    },
+    {
+      "query": [
+        "Mellow",
+        "Acoustic"
+      ],
+      "before": 162,
+      "after": 158
+    },
+    {
+      "query": [
+        "Mellow",
+        "Warm",
+        "Acoustic",
+        "Driving",
+        "Reflective",
+        "Folk"
+      ],
+      "before": 164,
+      "after": 143
+    },
+    {
+      "query": [
+        "Heartbroken",
+        "Relaxed",
+        "Groovy",
+        "Warm",
+        "Tropical",
+        "Danceable",
+        "Reflective",
+        "Reggaetón"
+      ],
+      "before": 163,
+      "after": 146
+    },
+    {
+      "query": [
+        "Bouncy",
+        "Groovy",
+        "Theatrical"
+      ],
+      "before": 78,
+      "after": 70
+    },
+    {
+      "query": [
+        "Anguished",
+        "Euphoric",
+        "Familiar"
+      ],
+      "before": 159,
+      "after": 50
+    },
+    {
+      "query": [
+        "Gentle",
+        "Eerie",
+        "Masculine",
+        "Reflective"
+      ],
+      "before": 149,
+      "after": 63
+    },
+    {
+      "query": [
+        "Gentle",
+        "Reflective"
+      ],
+      "before": 137,
+      "after": 33
+    },
+    {
+      "query": [
+        "Wistful",
+        "Yearning",
+        "Tender",
+        "Mellow",
+        "Gentle",
+        "Warm",
+        "Acoustic",
+        "Intimate",
+        "Reflective",
+        "Folk"
+      ],
+      "before": 164,
+      "after": 143
+    },
+    {
+      "query": [
+        "Gentle",
+        "Tense",
+        "Chaotic",
+        "Warm",
+        "Bright",
+        "Shimmering",
+        "Melodic",
+        "Dark",
+        "Eerie",
+        "Dreamlike",
+        "Danceable",
+        "Reflective"
+      ],
+      "before": 164,
+      "after": 157
+    },
+    {
+      "query": [
+        "Sad",
+        "Melancholy",
+        "Wistful",
+        "Heartbroken",
+        "Yearning",
+        "Lonely",
+        "Angry",
+        "Anguished",
+        "Tender",
+        "Romantic",
+        "Flirty",
+        "Sensual",
+        "Sexy",
+        "Joyful",
+        "Hopeful",
+        "Optimistic",
+        "Empowering",
+        "Cathartic",
+        "Relaxed",
+        "Mellow",
+        "Gentle",
+        "Sleepy",
+        "Energetic",
+        "Intense",
+        "Fast",
+        "Bouncy",
+        "Groovy",
+        "Funky",
+        "Tense",
+        "Explosive",
+        "Chaotic",
+        "Warm",
+        "Smooth",
+        "Bright",
+        "Shimmering",
+        "Heavy",
+        "Gritty",
+        "Distorted",
+        "Bass-driven",
+        "Melodic",
+        "Catchy",
+        "Acoustic",
+        "Guitar-driven",
+        "Electronic",
+        "Soulful",
+        "Poppy",
+        "Playful",
+        "Bubbly",
+        "Mischievous",
+        "Dark",
+        "Eerie",
+        "Wild",
+        "Mystical",
+        "Dreamlike",
+        "Theatrical",
+        "Cinematic",
+        "Intimate",
+        "Swaggering",
+        "Euphoric",
+        "Tropical",
+        "Feminine",
+        "Masculine",
+        "Carefree",
+        "Confident",
+        "Bohemian",
+        "Nostalgic",
+        "Familiar",
+        "Retro",
+        "Danceable",
+        "Sing-along",
+        "Background",
+        "Driving",
+        "Workout",
+        "Party",
+        "Communal",
+        "Reflective",
+        "Pop",
+        "Rock",
+        "Folk",
+        "Hip-hop",
+        "R&B",
+        "Reggaetón",
+        "Reggae",
+        "Salsa",
+        "Ballads",
+        "Emo"
+      ],
+      "before": 165,
+      "after": 142
+    },
+    {
+      "query": [
+        "Warm",
+        "Reflective"
+      ],
+      "before": 148,
+      "after": 66
+    },
+    {
+      "query": [
+        "Wistful",
+        "Gentle",
+        "Acoustic",
+        "Folk"
+      ],
+      "before": 161,
+      "after": 146
+    },
+    {
+      "query": [
+        "Anguished",
+        "Bright",
+        "Catchy"
+      ],
+      "before": 164,
+      "after": 148
+    },
+    {
+      "query": [
+        "Flirty",
+        "Sensual",
+        "Groovy",
+        "Mischievous"
+      ],
+      "before": 135,
+      "after": 124
+    },
+    {
+      "query": [
+        "Mellow",
+        "Warm",
+        "Shimmering",
+        "Melodic",
+        "Electronic",
+        "Tropical",
+        "Danceable"
+      ],
+      "before": 167,
+      "after": 166
+    },
+    {
+      "query": [
+        "Hopeful",
+        "Gentle",
+        "Funky",
+        "Tense",
+        "Heavy",
+        "Acoustic",
+        "Confident",
+        "Familiar",
+        "Reflective"
+      ],
+      "before": 164,
+      "after": 128
+    },
+    {
+      "query": [
+        "Sad",
+        "Lonely",
+        "Warm",
+        "Smooth",
+        "Dark",
+        "Eerie",
+        "Dreamlike",
+        "Intimate",
+        "Nostalgic",
+        "Driving",
+        "Reflective",
+        "Folk"
+      ],
+      "before": 166,
+      "after": 130
+    },
+    {
+      "query": [
+        "Communal",
+        "Gritty",
+        "Hip-hop"
+      ],
+      "before": 165,
+      "after": 128
+    }
+  ],
+  "changedTopTen": [],
+  "changedTopThree": [],
+  "observed": {
+    "case": "I",
+    "query": [
+      "Communal",
+      "Gritty",
+      "Hip-hop"
+    ],
+    "attribution": "Fletcher’s natural-use report; George 82 found the first result understandable. Fletcher supplied no expected result list or individual endorsement.",
+    "overall": "Fletcher reacted negatively to the overall results.",
+    "results": [
+      {
+        "title": "Block Party",
+        "displayed": "Communal and Hip-hop established; Gritty unsupported."
+      },
+      {
+        "title": "Sexy Rock Solle",
+        "displayed": "Gritty established; Communal and Hip-hop unsupported."
+      },
+      {
+        "title": "Picky Folk",
+        "displayed": "Possible Communal; Gritty and Hip-hop unsupported."
+      }
+    ]
+  },
+  "replay": [
+    {
+      "id": "spotify-7stQgXa0mCAD46Cxdf9irc",
+      "title": "Block Party",
+      "score": 0.5655371135025048
+    },
+    {
+      "id": "playlist-d8e8a9232df2ec06",
+      "title": "Sexy Rock Solle",
+      "score": 0.3464386597806881
+    },
+    {
+      "id": "playlist-cb122c8da5338240",
+      "title": "Picky Folk",
+      "score": 0.25829570371792326
+    }
+  ]
+}

@@ -64,8 +64,26 @@ Generate the final six dossiers with `node scripts/playlist/audit-word-web-richn
 
 Fletcher proposed evaluating whether particularly successful queries can usefully return five recommendations instead of three. Check whether three strong leading matches indicate additional relevant candidates, whether positions four and five hold up individually, whether those candidates add distinct musical interpretations, and whether presenting them improves discovery. No cutoff, count policy or interface change has been established. The existing three-result behavior and complete-selection Road trip exception remain in effect.
 
-## Systematic enrichment complete
+## Initial systematic enrichment complete
 
 Internal batch 006 closes the planned secondary round and adds one explicitly marked supplementary review. Across all 32 reviews, the layer holds 1,070 additional validated associations and 166 reaffirmations or retained positives. `associationQualifications` can mark a retained association with a different validation status, attributed evidence and group references. Early 2k Hip Hop and R&B's Rock illustrates this case. The original operational evidence is preserved and the corrected representative tracks are available for later design.
+
+## Catalogue-wide contextual review
+
+Internal batch 007 begins the catalogue-wide reviews and uses the approved offline 107-word specification. Retain existing descriptors even when an approved word now shares a label. A descriptor supplies contextual evidence and carries no automatic association. `confirmedProposals` records approval of an existing unscored proposal separately from a new link or an existing production reaffirmation. `reconciliation` preserves prior evidence and proposal status for resolved or rejected decisions. The approved additional words remain outside the live selector and ranker.
+
+The [completion register](../../../playlist-review/word-web-catalogue-batch-001/register.json) separates the 32 earlier records awaiting their expanded-vocabulary review, the ten completed full reviews, and the 125 pending full reviews. Use existing catalogue order and exclude completed reviews when preparing the next ten. A small final remainder can be absorbed into the preceding batch.
+
+The [development register](catalogue-development-register.json) records calibration contrasts, deferred nominations and relative-prominence illustrations without activating them. Ridiculous requires a separate catalogue sweep after enrichment. The [natural-use observation](../../../playlist-review/word-web-catalogue-batch-001/observation-i.json) supplies a joint-coverage test with no curator-expected ranking.
+
+Corporate Hype's approved description was imported from the corrected workbook copy at Sheet1 D7. Carry this revision into the editable master along with earlier corrections before a subsequent export. The scoped semantic refresh adopted regenerated evidence only for Corporate Hype. The prior profile and description are preserved in the [archive](../../../playlist-review/word-web-catalogue-batch-001/corporate-hype-archived-evidence.json).
+
+### Catalogue-wide Batch 002
+
+Internal batch 008 covers reviews 043–052. The [latest register](../../../playlist-review/word-web-catalogue-batch-002/register.json) has 20 completed full reviews, 32 earlier records awaiting expanded review, and 115 pending full reviews. Numeric scores remain outside the contextual layer. Track examples for The Rave carry provisional, style-informed attribution. Ultra queer and Picky Hype are incomplete screenshot samples.
+
+The [approved v2 specification](../../../playlist-review/word-web-expanded-inventory/vocabulary-107-v2.json) changes only Buoyant. The archived v1 specification and expansion screen retain their original definitions and provenance. The [reassessment inventory](../../../playlist-review/word-web-catalogue-batch-002/buoyant-reassessment.md) separates v1 proposals, v1 validations, unresolved leads, rejections and deliberate non-nominations. Later review should distinguish flotation from rebound. Preserve Angular's definition and refine attribution. The [Batch 002 calibration record](catalogue-calibration-batch-002.json) records the contrasts.
+
+Ultra queer’s description was imported from Sheet1 D22 of the corrected workbook copy. The scoped refresh adopted only its regenerated production profiles. The [archived prior description and evidence](../../../playlist-review/word-web-catalogue-batch-002/ultra-queer-archived-evidence.json) and [regression report](../../../playlist-review/word-web-catalogue-batch-002/regression.json) preserve the baseline. Carry that description into the editable master before another export. Screenshot count discrepancies remain pending reconciliation.
 
 Run `node scripts/playlist/build-word-web-vocabulary-discovery.mjs` to regenerate the full relationship inventory, consolidated descriptors and comparisons, and evidence-backed word proposals. The 13 proposed additions are discovery only. Keep definitions, eventual evidence gathering across the 167 playlists, implementation, and ranking calibration subject to separate review. Preserve the dynamically determined Road trip complete-selection behavior when the vocabulary eventually changes. Relative prominence and adaptive recommendation count remain future retrieval work.

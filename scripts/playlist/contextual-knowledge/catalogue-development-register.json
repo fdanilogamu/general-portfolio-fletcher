@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "approvedVocabularySize": 107,
+  "deferredNominations": [
+    {
+      "term": "Ridiculous",
+      "provisionalMeaning": "Music whose absurdity, exaggeration or unexpected musical character contributes to its enjoyment.",
+      "nominatedBy": "Fletcher",
+      "examplesForFutureReview": [
+        {"id": "spotify-1TsWSkf7aMWDaonk8T7uXl", "source": "Fletcher explicitly identified an applicable example"},
+        {"id": "spotify-1XSeRcxDKcB5hMg5FMj1c7", "source": "George 82 nominated this example for future consideration"}
+      ],
+      "status": "deferred nomination; no association generation"
+    }
+  ],
+  "relativeProminenceExamples": [
+    {"id": "playlist-471d027ead4f928d", "term": "Bouncy", "value": 0.5, "source": "Fletcher, primary Batch 003"},
+    {"id": "spotify-0MxgeACTPofOJmqq44MStI", "term": "Familiar", "value": 1, "source": "Fletcher, primary Batch 003"},
+    {"id": "spotify-0MxgeACTPofOJmqq44MStI", "term": "Tropical", "value": 0.5, "source": "Fletcher, primary Batch 003"},
+    {"id": "spotify-7KwpKIvZSvFhPIhss5WSz5", "term": "Spiteful", "value": 0.5, "source": "Fletcher, catalogue-wide review 038"}
+  ],
+  "calibration": [
+    {"term": "Buoyant", "rule": "Bounce, brightness, springiness, energy and melodic optimism do not establish buoyancy by themselves. Retain the approved definition while calibration continues.", "positiveReviews": [33, 34, 39], "rejectedReviews": [35, 36, 37, 40, 42]},
+    {"term": "Abrasive", "rule": "Grit, distortion and angularity do not independently establish frictional attack.", "positiveReviews": [35, 38], "rejectedReviews": [40, 41]},
+    {"term": "Hypnotic", "rule": "Rhythmic repetition can sustain athletic excitement without inducing hypnotic absorption.", "rejectedReviews": [37]},
+    {"term": "Defiant", "rule": "Determination, confidence, triumph and irreverence do not establish resistance on their own.", "rejectedReviews": [36, 42]},
+    {"term": "Earnest", "rule": "Earnest individual songs can coexist with an overall theatrical or irreverent selection without establishing Earnest at playlist level.", "rejectedReviews": [35]}
+  ]
+}

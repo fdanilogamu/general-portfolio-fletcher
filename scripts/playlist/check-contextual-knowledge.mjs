@@ -5,7 +5,10 @@ import fs from 'node:fs';
 const root = new URL('../../', import.meta.url);
 const read = path => JSON.parse(fs.readFileSync(new URL(path, root)));
 const catalogue = new Map(read('_data/playlists.json').map(row => [row.id, row]));
-const vocabulary = new Set(read('_data/word_web_terms.json').map(row => row.label));
+const liveTerms = read('_data/word_web_terms.json');
+const approvedTerms = read('playlist-review/word-web-expanded-inventory/vocabulary-107-v2.json').terms;
+assert.deepEqual(approvedTerms.slice(0, liveTerms.length), liveTerms);
+const vocabulary = new Set(approvedTerms.map(row => row.label));
 const editorial = read('_data/word_web_editorial.json').associations;
 const location = new URL('scripts/playlist/contextual-knowledge/', root);
 const files = fs.readdirSync(location).filter(name => /^batch-\d+\.json$/.test(name)).sort();
@@ -21,7 +24,7 @@ for (const file of files) {
   const batch = JSON.parse(fs.readFileSync(url));
   assert.equal(batch.schemaVersion, 1);
   assert.equal(file, `batch-${batch.batch}.json`);
-  const counts = { reaffirmed: 0, additional: 0, notAccepted: 0, retainedNegative: 0, relationships: 0,
+  const counts = { reaffirmed: 0, additional: 0, confirmedProposals: 0, notAccepted: 0, retainedNegative: 0, relationships: 0,
     evidenceGroups: 0, descriptors: 0 };
   let sealed = false;
   for (const [id, record] of Object.entries(batch.records)) {
@@ -34,7 +37,12 @@ for (const file of files) {
       sealed = true;
     }
     assert.deepEqual(record.basis, basis, `${id}: selection or track-count basis changed. Recheck the record against the reviewed evidence.`);
-    const positive = [...record.associations.reaffirmed, ...record.associations.additional];
+    const positive = [...record.associations.reaffirmed, ...record.associations.additional,
+      ...(record.associations.confirmedProposals || [])];
+    for (const term of record.associations.confirmedProposals || []) {
+      assert(record.reconciliation?.some(entry =>
+        entry.term === term && entry.decision === 'confirmedProposals' && entry.previousExpandedStatus === 'proposed'), id);
+    }
     for (const [term, qualification] of Object.entries(record.associationQualifications || {})) {
       assert(record.associations.reaffirmed.includes(term) && qualification.status, id);
       assert(batch.provenance[qualification.source] && qualification.evidenceGroups.length, id);
@@ -57,11 +65,14 @@ for (const file of files) {
     for (const [term, scope] of Object.entries(record.coverage || {})) {
       assert(positive.includes(term) && coverage.has(scope), `${id}: ${term}`);
     }
-    for (const descriptor of record.descriptors || []) assert(!vocabulary.has(descriptor), descriptor);
+    // A reviewed internal descriptor may later become approved vocabulary.
+    // Keep the original descriptor and require a separate association decision.
+    for (const descriptor of record.descriptors || []) assert(typeof descriptor === 'string' && descriptor.trim(), id);
     for (const relation of record.relationships) {
       assert(['coexistence', 'contrast', 'mechanism', 'manifestation', 'comparison'].includes(relation.type), id);
       assert(coverage.has(relation.scope) && relation.summary, id);
-      assert((relation.terms.length || relation.descriptors?.length) && relation.terms.every(term => positive.includes(term)), id);
+      assert((relation.terms.length || relation.descriptors?.length || relation.textOnly === true) &&
+        relation.terms.every(term => positive.includes(term)), id);
       assert((relation.descriptors || []).every(term => record.descriptors?.includes(term)), id);
       assert((relation.examples || []).every(ref => Object.hasOwn(record.trackEvidence, ref)), id);
       assert(batch.provenance[relation.source ?? 'validation'], id);
@@ -98,6 +109,7 @@ for (const file of files) {
     }
     counts.reaffirmed += record.associations.reaffirmed.length;
     counts.additional += record.associations.additional.length;
+    counts.confirmedProposals += record.associations.confirmedProposals?.length || 0;
     counts.notAccepted += notAccepted.length;
     counts.retainedNegative += negative.length;
     counts.relationships += record.relationships.length;

@@ -1,0 +1,24 @@
+{
+  "batch": "008",
+  "source": "Fletcher and George 82, catalogue-wide Batch 002 handoff",
+  "specificity": {
+    "quote": "If everything is buoyant, nothing is.",
+    "rule": "Presence of an element does not independently establish a useful, discriminating playlist association. This is not a quota."
+  },
+  "buoyantCuratorClarification": [
+    "You're thinking of buoyant like you've held down a buoy and it's just shooting up and it's so damn bouncy.",
+    "That's not the only interpretation.",
+    "For me buoyant is the buoy on the surface, just letting itself be carried gently by the waves and swaying.",
+    "I think your way is entirely wrong because it's not the natural state of the buoy."
+  ],
+  "contrasts": [
+    {"term": "Buoyant", "approvedDefinitionVersion": 2, "rule": "Effortless flotation and gentle sway rather than springiness, bounce or active lift.", "previousPositiveReviews": [33, 34, 39, 43], "previousExplicitRejections": [35, 36, 37, 40, 42, 44], "deliberatelyUnproposedUnderV2": [45, 48, 49, 52], "status": "Earlier decisions retained; reassessment pending."},
+    {"term": "Angular", "rule": "Rhythmic inventiveness, unconventional phrasing and syncopation do not establish a distinctly angular sensation. Definition unchanged.", "positiveReviews": [49, 51], "rejectedReviews": [46, 48]},
+    {"term": "Texturally rich", "rule": "Layering, complexity and expressive diversity do not independently establish perceptible textural variety.", "positiveReviews": [48], "rejectedReviews": [43, 49]},
+    {"term": "Anthemic", "rule": "Expansive emotion and cathartic escalation do not independently establish anthem-like identification.", "rejectedReviews": [43]},
+    {"term": "Hypnotic", "rule": "Repetition and physical engagement can occur without hypnotic absorption.", "positiveReviews": [50], "rejectedReviews": [52]},
+    {"term": "Irreverent", "rule": "Cheekiness, flamboyance, swagger and sexual expression do not alone establish disregard for convention.", "rejectedReviews": [45, 52]},
+    {"term": "Visceral", "rule": "Physical excitement does not independently establish gut-level impact.", "positiveReviews": [50, 51], "rejectedReviews": [46]},
+    {"terms": ["Bass-driven", "Guitar-driven"], "rule": "Prominence of an instrument does not automatically make it the organizing musical force.", "rejectedReviews": [44]}
+  ]
+}
