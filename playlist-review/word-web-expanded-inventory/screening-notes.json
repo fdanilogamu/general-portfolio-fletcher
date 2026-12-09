@@ -1,0 +1,578 @@
+{
+  "reviewed": {
+    "Jack jams": "Er1 He3",
+    "Stifled Hype": "Jr2 Nc1,6 Ge4 Me5",
+    "Rush Jams for Bois": "Hr3 Cr5 Mr1 De2,6",
+    "Heartwrenching shit": "De3,4,6 Kr1,5 He3",
+    "Camilo Yearn": "De1,2 Ee2 He3",
+    "Soda Monito": "Ie4 Rr6 Ne1,2 Du2,5",
+    "Perreo despechoso": "De1,2,4 Ge3,6 Se4",
+    "Modern American Cowboy": "Ne2 Rr3 Iu4",
+    "Elven Party": "Br5 Ie1,5 Ee2,5 Fu1",
+    "Forest afterparty": "Fc1 Jr7 Kr2,7 Se2,4 Me4",
+    "Soda Mono": "Le4 Oe7 Qe2,3",
+    "One tree hill girls": "Ar1 Ge2 Le3 Bu1,4",
+    "Electrovegan": "Qr1,5,7 Oc4,6 Kr3,7 Ie7 Ju6 Re6",
+    "Suburban Creatures": "Gr1,5,6 Lr5 Nr2 He6,8",
+    "Rush Jams": "Mc1,6,7 Gr5 Ce4 Se2,3 Ae4",
+    "Creatures": "Sr1,2,5 Ae4 Fe6 Je5,6 Ne5",
+    "Marshmallow Hype": "Er1,2,3 De4 Nu1",
+    "acousticky guitarry jams": "Qe3,4 Me2,6 Iu3",
+    "Hype Sad": "Dc1,3,4 Mr2,6 Ce5 Ke5",
+    "Picky": "De1,6 Ae2 Ne4 Qe2,7",
+    "Strength potion": "Ge3 Ce4,6,7 Me7 Du1,6",
+    "Multi-cultural Grunge": "Ar1,2,5 Le3,4 He2,6 Bu3",
+    "Rush Jams for Girls": "Cr3,6 Ge1,7 Mr2,7 De2,5 He1,3",
+    "Critical Thinking at the Club": "Le4,7 Ou2,5 Ge3,7",
+    "Perreo Violento": "Sc1,2,3 Mr1,3,4 Le5,6 Au1,2",
+    "Hoedown party": "Lr1,4 Ee5 Ou3,6",
+    "A little bit party": "Oc1,3,7 Er2,4,6 Re4",
+    "Lava Lamp": "Tc1,4,6 Rr2,6 Ju1,6 Du7",
+    "One Tree Hill Boys": "Hr1,3,7 Ce2,4 De2,6 Ae3",
+    "Hello Mellow": "Kr2,4,8 Qr2,4,8 Ru1,7 He3 Du3",
+    "Early 2k Hip Hop and R&B": "Ce2 Ne3 Le7 Ou2",
+    "Songs to hate your ex to": "Pc1,2,4,7 Gr3,6 Le1 Du4,6,7"
+  },
+  "remaining": {
+    "Shrek B-Side": {
+      "signals": "?",
+      "reason": "A proposed soundtrack premise supplies no shared musical texture."
+    },
+    "Corporate Christmas party vibes": {
+      "signals": "O",
+      "reason": "Punch-bowl office mixing suggests shared low-pressure company; playlist’s actual pacing needs review."
+    },
+    "Tweaky Hype": {
+      "signals": "E?",
+      "reason": "Treble focus and exciting songs do not establish light lift or angular rhythm."
+    },
+    "Corporate Hype": {
+      "signals": "C",
+      "reason": "Victory anthem and final countdown frame an over-the-top celebratory arrangement."
+    },
+    "Middle/High school basketball": {
+      "signals": "M?",
+      "reason": "Gym associations alone do not establish continuous momentum in the tracks."
+    },
+    "Hardcore Pain": {
+      "signals": "A,S",
+      "reason": "Screamed expression and physical release support harsh attack and gut-level impact."
+    },
+    "Teenage TV Music": {
+      "signals": "C?",
+      "reason": "Youth-TV familiarity is not evidence of anthemic scale or identification."
+    },
+    "Grown-up basketball": {
+      "signals": "M,E",
+      "reason": "The rhythmically punchy, playful athletic brief suggests both forward movement and springy lift."
+    },
+    "ATL jams": {
+      "signals": "C?",
+      "reason": "Pop-punk chorus inference is plausible but artist inclusion alone does not establish an anthem-like cut."
+    },
+    "Español Hype-ish": {
+      "signals": "E,O",
+      "reason": "Light movement and passive enjoyment coexist in the lively but moderated social range."
+    },
+    "Sleepy Hype": {
+      "signals": "E,R",
+      "reason": "Soft bedtime movement has lift without requiring urgency."
+    },
+    "8th grade sock hop": {
+      "signals": "E",
+      "reason": "Wholesome excitement and movement suggest light energy; the dance setting does not establish Sociable."
+    },
+    "80s pop hype": {
+      "signals": "C,E",
+      "reason": "Enthusiastic refrains and colorful dance-pop support anthem-like lift and buoyancy."
+    },
+    "Closet Hype": {
+      "signals": "C?",
+      "reason": "Familiar club hits and personal queer recognition could be anthemic but biography is not proof."
+    },
+    "Ultra queer": {
+      "signals": "C,S",
+      "reason": "The staged, choreographed club-performance framing suggests anthemic identification and bodily expression."
+    },
+    "Soda Hype": {
+      "signals": "E,M",
+      "reason": "Familiar alternative pop intended to get people singing and moving suggests rhythmic lift and possible propulsion."
+    },
+    "Picky Hype": {
+      "signals": "D",
+      "reason": "Optimistic bright sound can coexist with less positive lyrics; bittersweet applies only to examples of genuine painful-positive coexistence."
+    },
+    "The Rave": {
+      "signals": "K,J?",
+      "reason": "The atmosphere taking over suggests immersion; repetitive devices need confirming across tracks."
+    },
+    "Unhinged Hype": {
+      "signals": "A,S",
+      "reason": "Aggressive sensory overload and physical rattling support harsh attack and bodily effect, without inferring either from speed."
+    },
+    "Jompin Jompin": {
+      "signals": "M,E?",
+      "reason": "The prescribed hopping supplies propulsion; being bouncy does not guarantee light buoyancy."
+    },
+    "Bad B***h Jams": {
+      "signals": "S,G?",
+      "reason": "Heavy strut suggests physical impact; confidence alone does not prove opposition."
+    },
+    "Fast hype": {
+      "signals": "M",
+      "reason": "Rapid delivery can drive forward movement; high BPM by itself would be insufficient."
+    },
+    "FUCK": {
+      "signals": "A,S",
+      "reason": "Screamo and overwhelming sensory stimulus indicate harsh attack and visceral impact."
+    },
+    "Forest Party": {
+      "signals": "F?,O?",
+      "reason": "Communal bonfire dancing and slight mysticism suggest but do not establish ritual or easy conversation."
+    },
+    "Don't stop the paaaaarty": {
+      "signals": "C",
+      "reason": "Nightclub anthems and shared exuberance support emphatic collective identification."
+    },
+    "Block Party": {
+      "signals": "C,O?",
+      "reason": "Familiar words and shared moves suggest anthem-like participation; conversation comfort remains unknown."
+    },
+    "Beep Boops": {
+      "signals": "B?",
+      "reason": "Robot-band metaphor indicates electronic timbre, not angular phrasing."
+    },
+    "Español X": {
+      "signals": "O?",
+      "reason": "Driving background and optional dancing do not establish a sociable listening intention."
+    },
+    "Strawberry Hype": {
+      "signals": "C?,L?",
+      "reason": "Theatrical expressiveness and the Mean Girls framing do not settle anthemic scale or stylistic irreverence."
+    },
+    "Bad bunny hype": {
+      "signals": "S?",
+      "reason": "High energy across a single artist does not imply direct bodily impact for the selected tracks."
+    },
+    "2k4evr Prow test": {
+      "signals": "K",
+      "reason": "Its emphasis on thought and emotional response supports possible absorption rather than repetition."
+    },
+    "Euro-American 90s Party": {
+      "signals": "E",
+      "reason": "Primary-color party framing and prior Eurodance cues support a springy subset."
+    },
+    "DIGITAL stuff": {
+      "signals": "Q?",
+      "reason": "Computer-made sound alone does not establish multiple perceptible layers."
+    },
+    "Middle/high school rock": {
+      "signals": "D?,A?",
+      "reason": "Painful listener memories and emo-adjacent roster do not establish either contrast or attack within tracks."
+    },
+    "Hype AND Reggaeton": {
+      "signals": "M?",
+      "reason": "High energy and reggaetón labels provide no documented forward-pressure mechanism."
+    },
+    "Fun Poppy Shit": {
+      "signals": "E",
+      "reason": "Catchy caffeinated lightness and pop/dance rhythms suggest lift."
+    },
+    "Camilo uh-huh": {
+      "signals": "H?",
+      "reason": "Known Camilo styles do not establish sincerity across a broad personal selection."
+    },
+    "Picky Naby": {
+      "signals": "O,E",
+      "reason": "Easy shared chores and intermittent smiles/dancing support low-pressure company and momentary lift."
+    },
+    "Camilo recent jams": {
+      "signals": "?",
+      "reason": "A rotation rule provides no stable sonic trait for the whole selection."
+    },
+    "PickySolle/SollePicky": {
+      "signals": "E?,R?",
+      "reason": "Brightness and background suitability alone do not establish lift or unhurried pace."
+    },
+    "El Solle": {
+      "signals": "O",
+      "reason": "Conversation with friends alongside intermittent singing or movement directly supports sociability."
+    },
+    "Sway on the drop": {
+      "signals": "M",
+      "reason": "Satisfying rhythmic entrances and hard-to-resist movement support momentum; no assumption of an anthemic chorus."
+    },
+    "Solle Hype": {
+      "signals": "E?",
+      "reason": "Attention can shift toward motion, but hype and broad usability alone do not specify light lift."
+    },
+    "Digital creatures": {
+      "signals": "A,B?",
+      "reason": "Unnatural processing allows harsh textures in some electronic examples; angular phrasing remains unestablished."
+    },
+    "Hype melting pot": {
+      "signals": "?",
+      "reason": "The aggregation rule is high energy and variety, without a specific manifestation of the new words."
+    },
+    "Saturday Playlist": {
+      "signals": "C,E",
+      "reason": "Familiar loud singing and excitement over an unplanned free day suggest anthem-like lift."
+    },
+    "Camilo Hype": {
+      "signals": "E?",
+      "reason": "The higher-energy artist subset may range beyond buoyant material."
+    },
+    "Corporate Pizza Party": {
+      "signals": "O?",
+      "reason": "A celebration explains origin, without establishing interpersonal listening character."
+    },
+    "Shakira Hype": {
+      "signals": "M?",
+      "reason": "Energetic artist subset does not establish a shared forward-pressure mechanism."
+    },
+    "Lime Hype": {
+      "signals": "E,L?",
+      "reason": "Playful citrus sharpness suggests lift; cockiness need not disregard convention."
+    },
+    "Sexy Rock Solle": {
+      "signals": "A",
+      "reason": "Dirty rock instrumentation and intensity suggest friction in the guitar attack."
+    },
+    "Karaoke time, bitch": {
+      "signals": "C?",
+      "reason": "Personal singability and changes of vocal range do not imply arrangement scale."
+    },
+    "Sexy Smooth Solle": {
+      "signals": "R",
+      "reason": "Warm smooth groove works at low urgency even with active listening."
+    },
+    "Bad b***h break up": {
+      "signals": "G,P?",
+      "reason": "Independence after heartbreak supports resistance; the evidence does not establish pleasure in directed mockery."
+    },
+    "Sexy Hype Solle": {
+      "signals": "E,L?",
+      "reason": "Playful physical expressiveness suggests light motion, with irreverence still unconfirmed."
+    },
+    "Camilo Romanticoso": {
+      "signals": "H,E",
+      "reason": "Tender delight and affectionate playfulness support sincere expression and light lift without a painful counterpart."
+    },
+    "Guilty Pleasures": {
+      "signals": "L,O?",
+      "reason": "Self-aware celebration of embarrassment supports irreverence; passing the aux does not establish music that accommodates conversation."
+    },
+    "Pure Christmas": {
+      "signals": "F?",
+      "reason": "A seasonal tradition is not by itself a musical ritual structure."
+    },
+    "Road trip": {
+      "signals": "?",
+      "reason": "Extensive personal archive and long drive are inclusion context, not shared new qualities."
+    },
+    "Lerololelole": {
+      "signals": "?",
+      "reason": "A broad Shakira catch-all is not a claim about common phrasing or attack."
+    },
+    "Picky urban": {
+      "signals": "E,B?",
+      "reason": "Cheeky, treble-forward rhythmic lift suggests buoyancy; angular shapes need direct evidence."
+    },
+    "Pain songs": {
+      "signals": "S?,D?",
+      "reason": "Varied pain, genres and intensity do not establish bodily impact or enjoyment alongside pain."
+    },
+    "R I P Canceled Artists": {
+      "signals": "?",
+      "reason": "Disenchantment with the roster is a curatorial condition, not evidence of musical defiance or spite."
+    },
+    "Picky pain": {
+      "signals": "D,C",
+      "reason": "Poppy melodic suffering can retain positive experience; emphatic singing offers a possible anthemic subset."
+    },
+    "A good time overall": {
+      "signals": "O",
+      "reason": "Music supports friends who are already enjoying themselves without forcing the room’s attention."
+    },
+    "White people wedding": {
+      "signals": "O,C",
+      "reason": "Reception participation and recognizable choruses suggest approachable company and anthem-like identification in some tracks."
+    },
+    "Español despechoso": {
+      "signals": "D",
+      "reason": "Enjoying dramatic singing or dance while the lyrics carry heartbreak warrants bittersweet examples."
+    },
+    "Surfer Chic": {
+      "signals": "R,E",
+      "reason": "Reggae-infused ease and sun-drenched pop-rock suggest easy pace and light rhythmic lift."
+    },
+    "Early 2k forest party": {
+      "signals": "C,F?",
+      "reason": "Collective loud singing supports anthemic identification; the woodland premise does not establish ritual."
+    },
+    "Slut Core": {
+      "signals": "L?,S?",
+      "reason": "Provocation and desire alone do not establish a stance toward conventions or a gut-level bodily effect."
+    },
+    "Jerry 2": {
+      "signals": "H?,D?",
+      "reason": "The reunion narrative gives emotional context without establishing a shared sincere or bittersweet sound."
+    },
+    "Music we don't know": {
+      "signals": "?",
+      "reason": "Shared discovery is the selection method; no common sound is established."
+    },
+    "Duets": {
+      "signals": "C?",
+      "reason": "Multiple voices and a singable roster do not alone establish anthem-like scale."
+    },
+    "Songs I can actually sing": {
+      "signals": "?",
+      "reason": "Vocal-range fitness does not support a shared new sonic quality."
+    },
+    "Bumpin' Somethin'": {
+      "signals": "M,E",
+      "reason": "Immediate sustained rhythm and celebratory bounce suggest both propulsion and light lift."
+    },
+    "Salsita Sabrosa": {
+      "signals": "?",
+      "reason": "Catch-all genre membership alone does not determine musical motion or social fit."
+    },
+    "Funky jams": {
+      "signals": "M",
+      "reason": "Interacting rhythmic parts and deliberately irresistible motion support continuous propulsion in a subset."
+    },
+    "The king of Pawp": {
+      "signals": "C?,E?",
+      "reason": "An artist-spanning catch-all could contain anthems and buoyant tracks without establishing scope."
+    },
+    "Evil Boy Playlist": {
+      "signals": "L,G?",
+      "reason": "Playful evildoing explicitly bends norms; the joking stance does not automatically establish resistance or spite."
+    },
+    "Español romanticon": {
+      "signals": "H,E",
+      "reason": "Affectionate serenading and warmth support sincere delivery; energetic joy is available in some dance selections."
+    },
+    "Weyo weyo": {
+      "signals": "R",
+      "reason": "The reggae-like rhythmic test can yield easy pacing in observed-style inferences without generalizing to all dancehall."
+    },
+    "Picky Joy": {
+      "signals": "E",
+      "reason": "Bubbly bright ease and ordinary enjoyment support light lift; Joyful is mainly affect."
+    },
+    "French music": {
+      "signals": "?",
+      "reason": "Language is the only shared criterion documented."
+    },
+    "Early 2k Spanish": {
+      "signals": "O?",
+      "reason": "Hair-salon listening suggests shared surroundings, but nostalgia and singability do not guarantee conversation fit."
+    },
+    "Young Lovers Road Trip": {
+      "signals": "E,H",
+      "reason": "Romantic openness and youthful forward optimism suggest lift and sincerity, not distress."
+    },
+    "90s spanish": {
+      "signals": "H?,D?",
+      "reason": "Romantic ballads and childhood connection leave overlap of pain and positive expression unresolved."
+    },
+    "Picky Hipster": {
+      "signals": "E,Q?",
+      "reason": "Bright catchy indie pop suggests lift; cinematic imagery does not establish a layered sonic surface."
+    },
+    "Picky romantic": {
+      "signals": "H,E",
+      "reason": "Tender affection and optimistic infatuation suggest emotional openness and lightness."
+    },
+    "Español Yearn": {
+      "signals": "H,D?",
+      "reason": "Romantic wanting supports emotionally open examples, but longing alone cannot establish bittersweet coexistence."
+    },
+    "Trap": {
+      "signals": "?",
+      "reason": "Genre membership only; neither loud impact nor hypnosis is established."
+    },
+    "Alternative Rock": {
+      "signals": "A?,H?",
+      "reason": "Broad sound with contrasting references warrants narrower listening evidence before inferring either quality."
+    },
+    "Nothing but Fall Out Boy": {
+      "signals": "C?",
+      "reason": "The two-artist inclusion rule does not establish anthemic delivery."
+    },
+    "Every fall out boy song ever": {
+      "signals": "C?",
+      "reason": "The broad artist catch-all could contain anthems; scope is unresolved."
+    },
+    "Don't Say just Anything": {
+      "signals": "L?",
+      "reason": "The artist's broad identity cannot establish irreverence across an unconstrained catch-all."
+    },
+    "Rocksito Popsudo": {
+      "signals": "O",
+      "reason": "Conversation, dramatic singing and air guitar can share the same social room."
+    },
+    "Emo": {
+      "signals": "H,S?",
+      "reason": "Melodic emotional vulnerability and desperate delivery support earnest examples; anguish does not imply bodily impact."
+    },
+    "Shorties": {
+      "signals": "?",
+      "reason": "Duration is the inclusion rule, not musical content."
+    },
+    "With or Without you": {
+      "signals": "?",
+      "reason": "Phrase-based novelty does not establish emotional or arrangement overlap."
+    },
+    "Closer and that's it": {
+      "signals": "?",
+      "reason": "Shared song title is the only documented criterion."
+    },
+    "I don't wanna": {
+      "signals": "?",
+      "reason": "Lyrical unwillingness as a selection token is not automatically Defiant or Spiteful."
+    },
+    "Wanna...?": {
+      "signals": "L?",
+      "reason": "Suggestive words are insufficient to establish stylistic irreverence."
+    },
+    "A thousand million things": {
+      "signals": "?",
+      "reason": "Novelty of numerical references does not imply playful sonic stance."
+    },
+    "Redemption arc": {
+      "signals": "G,C",
+      "reason": "The narrative turn toward action suggests resistance and anthem-like identification; it does not establish all stages in each track."
+    },
+    "#Despecho": {
+      "signals": "D?",
+      "reason": "The experience of sitting with pain is explicit; appreciation or pleasure coexisting within that state needs separate evidence."
+    },
+    "Picky Sad": {
+      "signals": "D",
+      "reason": "Poppy optimism against sad content provides a clear review case for mixed positive-painful expression."
+    },
+    "Straight up sad": {
+      "signals": "H,D?",
+      "reason": "Vulnerability can be sincerely delivered; sadness alone cannot establish Bittersweet."
+    },
+    "Early 2k rock": {
+      "signals": "C?,A?",
+      "reason": "The era archive includes screaming and softer singing, requiring track scope for either proposal."
+    },
+    "Perreo early 2020s": {
+      "signals": "M?",
+      "reason": "Regional and period identity alone do not establish forward pressure."
+    },
+    "Perreo late 2020s": {
+      "signals": "E?",
+      "reason": "Tropical influence alone does not establish light lift, especially across varied rhythms."
+    },
+    "Babbonee": {
+      "signals": "L?,G?",
+      "reason": "Artist catch-all gives no sampling proof of irreverence or resistance."
+    },
+    "Bichotax": {
+      "signals": "G?",
+      "reason": "Artist catch-all and confidence of a performer cannot stand in for selection evidence."
+    },
+    "Perreo romanticoso": {
+      "signals": "H,D?",
+      "reason": "Lyrics directed toward someone may be sincere; desire and tenderness need independent evidence of pain to qualify as Bittersweet."
+    },
+    "Perreito Sabroso": {
+      "signals": "M?,R?",
+      "reason": "Broad catch-all explicitly permits softer genre edges, and no one pace can be assumed."
+    },
+    "Simp Anthems": {
+      "signals": "H,C?",
+      "reason": "Overt devotion supports sincerity; the title does not by itself establish anthem-like scale."
+    },
+    "Soda Poppy": {
+      "signals": "O,Q",
+      "reason": "A warm café imagined for conversation supports social fit; multiple textures across the described influences support a layering hypothesis."
+    },
+    "Early 2k pop": {
+      "signals": "C?",
+      "reason": "Store-memory familiarity is not by itself musical anthem evidence."
+    },
+    "Fun poppy shit for girls": {
+      "signals": "E",
+      "reason": "Carefree catchiness and play support light lift."
+    },
+    "Twenty tens": {
+      "signals": "D,C",
+      "reason": "The euphoria/melancholy intersection supports bittersweet examples; established anthemic electronic peaks remain track-dependent."
+    },
+    "Fun poppy shit for boys": {
+      "signals": "E",
+      "reason": "Goofy enthusiasm and playful rhythmic swing support lift without generalizing Masculine from artists."
+    },
+    "Picky Español": {
+      "signals": "E?,D?",
+      "reason": "Bright optimism gives a lead, but neither lift nor coexistence with pain can be assumed across languages and genres."
+    },
+    "TV romance": {
+      "signals": "D,K",
+      "reason": "Cinematic love and heartbreak suggest experience mixing affection and pain, with a possible immersive narrative effect."
+    },
+    "Fish, chips, and guitar picks": {
+      "signals": "E?,A?",
+      "reason": "British guitar-pop identity alone does not establish lift or attack."
+    },
+    "Picky smooth": {
+      "signals": "Q,K",
+      "reason": "Detail in relaxed arrangements supports layering and potential absorption; relaxation does not imply unhurried pacing."
+    },
+    "Gooey Distortion": {
+      "signals": "T,A",
+      "reason": "Honey moving over percussion suggests viscosity, while the faulty display suggests distinct textural friction."
+    },
+    "Midnight Molasses": {
+      "signals": "T,R",
+      "reason": "Molasses-like smoothness explicitly suggests slow-flowing movement; swagger remains compatible with unhurried pace."
+    },
+    "Sexy Mellow": {
+      "signals": "H,N",
+      "reason": "Earnest reverence is explicit; quiet sensual intensity suggests held-back delivery."
+    },
+    "Oldies": {
+      "signals": "?",
+      "reason": "Language and period group alone do not establish one sonic trait."
+    },
+    "90s pop/rock": {
+      "signals": "C?",
+      "reason": "Childhood nostalgia and broad genre identity do not establish anthem-like scale across the collection."
+    },
+    "Viejitas": {
+      "signals": "?",
+      "reason": "Language and period group alone do not establish one sonic trait."
+    },
+    "Solle Chill": {
+      "signals": "K?",
+      "reason": "Intermittent engagement and relaxed mood are explicit; sustained absorption remains unconfirmed."
+    },
+    "Bossa novita": {
+      "signals": "R,E?",
+      "reason": "The bossa aesthetic and guitar-based pacing support easy movement in some examples, while buoyancy needs specific tracks."
+    },
+    "Camilo Depresso": {
+      "signals": "D?,H?",
+      "reason": "Devastation and a humorous recovery prescription do not establish pleasure-pain coexistence or vocal stance across the selection."
+    },
+    "Chill hype": {
+      "signals": "M,R",
+      "reason": "The notes directly pair rhythmic momentum with laid-back delivery; both can be present without speed."
+    },
+    "Picky Folk": {
+      "signals": "D,E",
+      "reason": "Bright folk instrumentation can accompany melancholic subject matter; lift and mixed affect need scoped examples."
+    },
+    "Picky acoustic": {
+      "signals": "Q,E?",
+      "reason": "Melodic brightness and partially acoustic texture support candidate layers; a bright attack need not lift rhythm."
+    }
+  }
+}

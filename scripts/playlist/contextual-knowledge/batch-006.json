@@ -1,0 +1,2044 @@
+{
+  "schemaVersion": 1,
+  "batch": "006",
+  "round": "secondary",
+  "roundBatch": "002",
+  "provenance": {
+    "validation": "Fletcher validated the collaborative findings in the final contextual enrichment handoff.",
+    "interpretation": "George 82 interpreted Fletcher’s Spotify screenshots using musical knowledge, with subsequent Fletcher validation except where a qualified status is recorded.",
+    "observation": "Screenshot observations as reported in the final handoff.",
+    "fletcher": "Explicit nomination, clarification or metadata confirmation from Fletcher.",
+    "existingEvidence": "Previously recorded catalogue metadata, audit and operational association evidence."
+  },
+  "records": {
+    "spotify-1XSeRcxDKcB5hMg5FMj1c7": {
+      "title": "Hoedown party",
+      "associations": {
+        "reaffirmed": [
+          "Pop",
+          "Hip-hop"
+        ],
+        "additional": [
+          "Bouncy",
+          "Groovy",
+          "Funky",
+          "Playful",
+          "Mischievous",
+          "Party",
+          "Communal",
+          "Danceable",
+          "Catchy",
+          "Poppy",
+          "Melodic",
+          "Energetic",
+          "Carefree",
+          "Joyful",
+          "Confident",
+          "Swaggering",
+          "Theatrical",
+          "Nostalgic",
+          "Familiar",
+          "Sing-along",
+          "Guitar-driven",
+          "Bass-driven",
+          "Folk",
+          "Electronic",
+          "Bright",
+          "Wild"
+        ]
+      },
+      "coverage": {
+        "Party": "collection",
+        "Bouncy": "recurring",
+        "Groovy": "recurring",
+        "Communal": "recurring",
+        "Swaggering": "examples",
+        "Nostalgic": "examples"
+      },
+      "descriptors": [
+        "Yeehaw",
+        "Twangy",
+        "Stomping",
+        "Cheeky",
+        "Irreverent",
+        "Genre-crossing",
+        "Rhythmically exaggerated"
+      ],
+      "relationships": [
+        {
+          "type": "manifestation",
+          "scope": "collection",
+          "terms": [
+            "Pop",
+            "Hip-hop"
+          ],
+          "examples": [
+            "yeehaw"
+          ],
+          "summary": "Country-associated musical gestures can exist independently of conventional country genre membership.",
+          "source": "fletcher"
+        },
+        {
+          "type": "manifestation",
+          "scope": "examples",
+          "terms": [
+            "Swaggering",
+            "Confident"
+          ],
+          "examples": [
+            "swagger"
+          ],
+          "summary": "Swagger manifests through confident vocal delivery, rhythmic exaggeration and emphatic musical accents."
+        },
+        {
+          "type": "mechanism",
+          "scope": "recurring",
+          "terms": [
+            "Communal",
+            "Danceable"
+          ],
+          "examples": [
+            "movement"
+          ],
+          "summary": "Recognizable rhythmic patterns encourage coordinated communal movement."
+        },
+        {
+          "type": "manifestation",
+          "scope": "recurring",
+          "terms": [
+            "Mischievous",
+            "Playful"
+          ],
+          "examples": [
+            "mischief"
+          ],
+          "summary": "Mischievousness manifests partly through the unexpected coexistence of hoedown characteristics and non-country musical identities."
+        },
+        {
+          "type": "coexistence",
+          "scope": "examples",
+          "terms": [
+            "Bouncy",
+            "Groovy",
+            "Electronic"
+          ],
+          "examples": [
+            "organic",
+            "bounce"
+          ],
+          "summary": "Acoustic instrumentation and synthetic pop production can produce compatible forms of bounce and groove."
+        },
+        {
+          "type": "mechanism",
+          "scope": "collection",
+          "terms": [
+            "Familiar",
+            "Communal"
+          ],
+          "examples": [
+            "nostalgia",
+            "movement"
+          ],
+          "summary": "Familiar songs acquire a different collective identity through their curatorial context."
+        }
+      ],
+      "trackEvidence": {
+        "bounce": {
+          "focus": "Rhythmic bounce",
+          "tracks": [
+            "I Want Candy",
+            "Country Grammar",
+            "Pop"
+          ]
+        },
+        "yeehaw": {
+          "focus": "Yeehaw character",
+          "tracks": [
+            "Square Dance",
+            "Hoedown Throwdown",
+            "Wild Wild West"
+          ]
+        },
+        "movement": {
+          "focus": "Communal movement",
+          "tracks": [
+            "Electric Slide",
+            "Hoedown Throwdown"
+          ]
+        },
+        "mischief": {
+          "focus": "Mischievousness",
+          "tracks": [
+            "Square Dance",
+            "Country Grammar",
+            "Pop"
+          ]
+        },
+        "organic": {
+          "focus": "Organic groove",
+          "tracks": [
+            "Rodeo Clowns"
+          ]
+        },
+        "swagger": {
+          "focus": "Swagger",
+          "tracks": [
+            "Wild Wild West",
+            "Country Grammar",
+            "Square Dance"
+          ]
+        },
+        "nostalgia": {
+          "focus": "Nostalgia",
+          "tracks": [
+            "Pop",
+            "I Want Candy",
+            "Wild Wild West"
+          ]
+        }
+      },
+      "observations": [
+        {
+          "field": "visibleTrackEntries",
+          "value": 8,
+          "status": "current",
+          "source": "observation"
+        },
+        {
+          "field": "glossaryCandidate",
+          "value": "Yeehaw",
+          "status": "current",
+          "source": "fletcher"
+        }
+      ],
+      "identity": "Yeehaw is a cross-genre musical quality expressed through instrumentation, rhythmic gestures, vocal cadence, dance patterns or theatrical attitude. Fletcher explicitly affirmed this defining interpretation.",
+      "basis": {
+        "selectionSha256": "ea2892a6bb6b426125239f44c01bee348e5d0a68b7b62b0de191adcf4e64368d",
+        "importedTrackCount": 8
+      }
+    },
+    "playlist-03a8c0800b420e8c": {
+      "title": "A little bit party",
+      "associations": {
+        "reaffirmed": [
+          "Party"
+        ],
+        "additional": [
+          "Carefree",
+          "Playful",
+          "Bubbly",
+          "Bouncy",
+          "Groovy",
+          "Funky",
+          "Danceable",
+          "Communal",
+          "Background",
+          "Familiar",
+          "Nostalgic",
+          "Catchy",
+          "Melodic",
+          "Sing-along",
+          "Poppy",
+          "Pop",
+          "Bright",
+          "Warm",
+          "Joyful",
+          "Optimistic",
+          "Euphoric",
+          "Relaxed",
+          "Smooth",
+          "Sexy",
+          "Sensual",
+          "Flirty",
+          "Confident",
+          "Swaggering",
+          "Mischievous",
+          "Feminine",
+          "Tropical",
+          "R&B",
+          "Hip-hop",
+          "Electronic",
+          "Bass-driven",
+          "Shimmering",
+          "Energetic"
+        ],
+        "notAccepted": {
+          "Romantic": "Explicitly not accepted.",
+          "Reggae": "Explicitly not accepted."
+        }
+      },
+      "coverage": {
+        "Party": "collection",
+        "Communal": "recurring",
+        "Background": "recurring",
+        "Relaxed": "recurring",
+        "Energetic": "examples",
+        "Sensual": "examples"
+      },
+      "descriptors": [
+        "Unpretentious",
+        "Sociable",
+        "Casual",
+        "Approachable",
+        "Low-exertion",
+        "Lighthearted",
+        "Effortless"
+      ],
+      "relationships": [
+        {
+          "type": "coexistence",
+          "scope": "collection",
+          "terms": [
+            "Party",
+            "Relaxed",
+            "Danceable"
+          ],
+          "examples": [
+            "rhythm"
+          ],
+          "summary": "Party atmosphere coexists with the absence of an obligation to dance or exert oneself physically."
+        },
+        {
+          "type": "mechanism",
+          "scope": "recurring",
+          "terms": [
+            "Familiar",
+            "Catchy",
+            "Communal",
+            "Sing-along"
+          ],
+          "examples": [
+            "familiarity"
+          ],
+          "summary": "Familiar hooks encourage spontaneous communal recognition, singing and movement."
+        },
+        {
+          "type": "manifestation",
+          "scope": "examples",
+          "terms": [
+            "Sensual",
+            "Playful",
+            "Communal"
+          ],
+          "examples": [
+            "sensuality",
+            "playfulness"
+          ],
+          "summary": "Sensuality manifests through casual playfulness and socially comfortable physical expression."
+        },
+        {
+          "type": "mechanism",
+          "scope": "examples",
+          "terms": [
+            "Energetic",
+            "Danceable",
+            "Relaxed"
+          ],
+          "examples": [
+            "rhythm",
+            "uplift"
+          ],
+          "summary": "More energetic tracks encourage intermittent movement without creating a continuous sense of urgency."
+        },
+        {
+          "type": "manifestation",
+          "scope": "recurring",
+          "terms": [
+            "Nostalgic",
+            "Familiar",
+            "Pop"
+          ],
+          "examples": [
+            "familiarity"
+          ],
+          "summary": "Nostalgia manifests through recognizable mainstream popular culture across different eras."
+        },
+        {
+          "type": "coexistence",
+          "scope": "recurring",
+          "terms": [
+            "Confident",
+            "Swaggering",
+            "Carefree"
+          ],
+          "examples": [
+            "carefree",
+            "playfulness"
+          ],
+          "summary": "Confidence and swagger coexist with carefreeness and lighthearted enjoyment."
+        },
+        {
+          "type": "mechanism",
+          "scope": "collection",
+          "terms": [
+            "Background",
+            "Communal",
+            "Party"
+          ],
+          "examples": [
+            "familiarity",
+            "rhythm"
+          ],
+          "summary": "Music alternates between accompanying social interaction and briefly becoming its focus."
+        }
+      ],
+      "trackEvidence": {
+        "carefree": {
+          "focus": "Carefreeness",
+          "tracks": [
+            "Buzzin'",
+            "Stars Are Blind",
+            "Skinny Genes"
+          ]
+        },
+        "familiarity": {
+          "focus": "Familiarity",
+          "tracks": [
+            "Believe",
+            "Genie In A Bottle",
+            "Hips Don't Lie"
+          ]
+        },
+        "sensuality": {
+          "focus": "Sensuality",
+          "tracks": [
+            "Buttons",
+            "The Way I Are",
+            "Say It Right"
+          ]
+        },
+        "playfulness": {
+          "focus": "Playfulness",
+          "tracks": [
+            "My Humps",
+            "Apple",
+            "Mon Amour"
+          ]
+        },
+        "warmth": {
+          "focus": "Tropical warmth",
+          "tracks": [
+            "Buenos Días",
+            "Stars Are Blind",
+            "Hips Don't Lie"
+          ]
+        },
+        "femininity": {
+          "focus": "Femininity",
+          "tracks": [
+            "Genie In A Bottle",
+            "Buttons",
+            "Jenny from the Block"
+          ]
+        },
+        "rhythm": {
+          "focus": "Rhythmic accessibility",
+          "tracks": [
+            "Rock DJ",
+            "All That She Wants",
+            "The Way I Are"
+          ]
+        },
+        "uplift": {
+          "focus": "Emotional uplift",
+          "tracks": [
+            "Pocketful of Sunshine",
+            "Accidentally In Love",
+            "I Wanna Dance with Somebody"
+          ]
+        }
+      },
+      "observations": [
+        {
+          "field": "visibleNumberedEntries",
+          "value": 19,
+          "status": "current",
+          "source": "observation"
+        },
+        {
+          "field": "metadataStatus",
+          "value": "Track-count observation for the metadata workflow. Full count has not been independently reconciled.",
+          "status": "current",
+          "source": "observation"
+        }
+      ],
+      "basis": {
+        "selectionSha256": "b877e6d78a436acf32bd59da8dd1e413dda4a82cc43f0684dc435dab28dd8678",
+        "importedTrackCount": null
+      }
+    },
+    "spotify-6qyQgukHUt4eNjP4lrKNf9": {
+      "title": "Lava Lamp",
+      "associations": {
+        "reaffirmed": [
+          "Bass-driven",
+          "Groovy",
+          "Smooth",
+          "Hip-hop",
+          "R&B"
+        ],
+        "additional": [
+          "Funky",
+          "Warm",
+          "Sensual",
+          "Sexy",
+          "Swaggering",
+          "Confident",
+          "Relaxed",
+          "Mellow",
+          "Shimmering",
+          "Electronic",
+          "Soulful",
+          "Melodic",
+          "Catchy",
+          "Danceable",
+          "Playful",
+          "Mischievous",
+          "Flirty",
+          "Dreamlike",
+          "Nostalgic",
+          "Familiar",
+          "Sing-along",
+          "Poppy",
+          "Pop",
+          "Tropical",
+          "Reggaetón",
+          "Dark",
+          "Intimate",
+          "Bouncy"
+        ],
+        "notAccepted": {
+          "Carefree": "Explicitly not accepted."
+        }
+      },
+      "coverage": {
+        "Groovy": "collection",
+        "Bass-driven": "recurring",
+        "Smooth": "recurring",
+        "Relaxed": "recurring",
+        "Shimmering": "examples",
+        "Sensual": "examples"
+      },
+      "descriptors": [
+        "Viscous",
+        "Elastic",
+        "Fluid",
+        "Hypnotic",
+        "Rounded",
+        "Unhurried",
+        "Supple",
+        "Effortlessly stylish"
+      ],
+      "relationships": [
+        {
+          "type": "manifestation",
+          "scope": "collection",
+          "terms": [
+            "Bass-driven",
+            "Groovy",
+            "Smooth"
+          ],
+          "examples": [
+            "viscosity"
+          ],
+          "summary": "Viscosity manifests through bass movement, rhythmic pacing and flowing or elastic musical textures."
+        },
+        {
+          "type": "manifestation",
+          "scope": "recurring",
+          "terms": [
+            "Swaggering",
+            "Relaxed"
+          ],
+          "examples": [
+            "swagger"
+          ],
+          "summary": "Swagger manifests through effortless vocal delivery and rhythmic control without urgency."
+        },
+        {
+          "type": "manifestation",
+          "scope": "examples",
+          "terms": [
+            "Sensual",
+            "Bass-driven",
+            "Smooth"
+          ],
+          "examples": [
+            "sensuality"
+          ],
+          "summary": "Sensuality manifests through fluid transitions, bass movement and vocal phrasing."
+        },
+        {
+          "type": "coexistence",
+          "scope": "recurring",
+          "terms": [
+            "Groovy",
+            "Smooth"
+          ],
+          "examples": [
+            "funk",
+            "viscosity"
+          ],
+          "summary": "Clearly articulated rhythmic patterns coexist with a loose and fluid musical disposition."
+        },
+        {
+          "type": "contrast",
+          "scope": "examples",
+          "terms": [
+            "Shimmering",
+            "Melodic",
+            "Electronic",
+            "Bass-driven"
+          ],
+          "examples": [
+            "shimmer"
+          ],
+          "summary": "Luminous melodic and electronic details coexist with rounded, substantial low-end textures."
+        },
+        {
+          "type": "mechanism",
+          "scope": "collection",
+          "terms": [
+            "Groovy",
+            "Relaxed"
+          ],
+          "examples": [
+            "viscosity"
+          ],
+          "summary": "Musical movement can feel continuous without acceleration or urgency. Perceived slowness concerns the character of movement rather than necessarily the tempo."
+        },
+        {
+          "type": "coexistence",
+          "scope": "examples",
+          "terms": [
+            "Warm",
+            "Soulful",
+            "Intimate"
+          ],
+          "examples": [
+            "warmth",
+            "contrast"
+          ],
+          "summary": "Warm, soulful and accessible arrangements accommodate emotional vulnerability and complexity."
+        }
+      ],
+      "trackEvidence": {
+        "viscosity": {
+          "focus": "Viscosity",
+          "tracks": [
+            "Stylo",
+            "Hypnotize",
+            "So Fresh, So Clean"
+          ]
+        },
+        "swagger": {
+          "focus": "Swagger",
+          "tracks": [
+            "Drop It Like It's Hot",
+            "What's Yo Name",
+            "Coco Chanel"
+          ]
+        },
+        "sensuality": {
+          "focus": "Sensuality",
+          "tracks": [
+            "You Rock My World",
+            "Girlfriend",
+            "Brillo"
+          ]
+        },
+        "warmth": {
+          "focus": "Warmth",
+          "tracks": [
+            "Killing Me Softly With His Song",
+            "It Was A Good Day",
+            "No Diggity"
+          ]
+        },
+        "funk": {
+          "focus": "Funkiness",
+          "tracks": [
+            "COOK",
+            "Let Me Blow Ya Mind",
+            "So Fresh, So Clean"
+          ]
+        },
+        "shimmer": {
+          "focus": "Shimmering",
+          "tracks": [
+            "Flashing Lights",
+            "Stylo",
+            "Brillo"
+          ]
+        },
+        "contrast": {
+          "focus": "Emotional contrast",
+          "tracks": [
+            "Tummy Hurts",
+            "Killing Me Softly With His Song"
+          ]
+        },
+        "mischief": {
+          "focus": "Mischievousness",
+          "tracks": [
+            "Rich Girl",
+            "COOK",
+            "Drop It Like It's Hot"
+          ]
+        }
+      },
+      "observations": [
+        {
+          "field": "visibleTrackEntries",
+          "value": 17,
+          "status": "current",
+          "source": "observation"
+        }
+      ],
+      "basis": {
+        "selectionSha256": "4502c4583ef3eea08c99c46318affd808765a95283a602b9a5d0a7bdedde7864",
+        "importedTrackCount": 17
+      }
+    },
+    "playlist-0619c94eaa5d6afe": {
+      "title": "One Tree Hill Boys",
+      "associations": {
+        "reaffirmed": [
+          "Emo",
+          "Guitar-driven",
+          "Anguished",
+          "Melodic"
+        ],
+        "additional": [
+          "Masculine",
+          "Romantic",
+          "Heartbroken",
+          "Yearning",
+          "Sad",
+          "Melancholy",
+          "Wistful",
+          "Lonely",
+          "Tender",
+          "Intimate",
+          "Reflective",
+          "Intense",
+          "Energetic",
+          "Explosive",
+          "Cathartic",
+          "Euphoric",
+          "Hopeful",
+          "Empowering",
+          "Angry",
+          "Tense",
+          "Gritty",
+          "Distorted",
+          "Rock",
+          "Pop",
+          "Poppy",
+          "Hip-hop",
+          "Catchy",
+          "Sing-along",
+          "Nostalgic",
+          "Familiar",
+          "Theatrical",
+          "Cinematic",
+          "Playful",
+          "Bouncy",
+          "Confident",
+          "Swaggering",
+          "Driving"
+        ],
+        "notAccepted": {
+          "Shimmering": "Explicitly not accepted."
+        }
+      },
+      "coverage": {
+        "Emo": "collection",
+        "Masculine": "recurring",
+        "Anguished": "recurring",
+        "Melodic": "recurring",
+        "Euphoric": "examples",
+        "Swaggering": "examples"
+      },
+      "descriptors": [
+        "Earnest",
+        "Adolescent",
+        "Vulnerable",
+        "Melodramatic",
+        "Lovesick",
+        "Anthemic",
+        "Emotionally unguarded",
+        "Sentimental"
+      ],
+      "relationships": [
+        {
+          "type": "manifestation",
+          "scope": "recurring",
+          "terms": [
+            "Masculine",
+            "Romantic",
+            "Intense"
+          ],
+          "examples": [
+            "masculinity",
+            "anguish"
+          ],
+          "summary": "Masculinity manifests through emotional earnestness, vulnerability, romantic attachment and unguarded emotional intensity."
+        },
+        {
+          "type": "contrast",
+          "scope": "recurring",
+          "terms": [
+            "Anguished",
+            "Melodic",
+            "Catchy",
+            "Energetic"
+          ],
+          "examples": [
+            "anguish",
+            "optimism"
+          ],
+          "summary": "Anguish and emotionally painful subject matter coexist with melodic optimism, catchiness and energetic arrangements."
+        },
+        {
+          "type": "manifestation",
+          "scope": "examples",
+          "terms": [
+            "Tender",
+            "Romantic",
+            "Distorted",
+            "Guitar-driven"
+          ],
+          "examples": [
+            "anguish",
+            "urgency"
+          ],
+          "summary": "Romantic vulnerability and tenderness can manifest through distorted guitars and forceful vocal delivery."
+        },
+        {
+          "type": "mechanism",
+          "scope": "recurring",
+          "terms": [
+            "Cathartic",
+            "Intense",
+            "Guitar-driven"
+          ],
+          "examples": [
+            "catharsis"
+          ],
+          "summary": "Catharsis arises through emotional exposure, expressive singing and instrumental escalation."
+        },
+        {
+          "type": "manifestation",
+          "scope": "recurring",
+          "terms": [
+            "Nostalgic",
+            "Familiar",
+            "Emo"
+          ],
+          "examples": [
+            "nostalgia"
+          ],
+          "summary": "Nostalgia manifests through period-specific musical aesthetics and recognizable adolescent experiences."
+        },
+        {
+          "type": "contrast",
+          "scope": "examples",
+          "terms": [
+            "Confident",
+            "Energetic",
+            "Yearning"
+          ],
+          "examples": [
+            "confidence",
+            "anguish"
+          ],
+          "summary": "Youthful enthusiasm and confidence coexist with romantic uncertainty and emotional vulnerability."
+        },
+        {
+          "type": "manifestation",
+          "scope": "examples",
+          "terms": [
+            "Theatrical",
+            "Romantic",
+            "Anguished"
+          ],
+          "examples": [
+            "theatricality"
+          ],
+          "summary": "Theatricality manifests through sincere, heightened emotional expression rather than necessarily through irony or spectacle."
+        }
+      ],
+      "trackEvidence": {
+        "masculinity": {
+          "focus": "Masculinity",
+          "tracks": [
+            "Car Underwater",
+            "Niki Fm",
+            "Until the Day I Die"
+          ]
+        },
+        "anguish": {
+          "focus": "Romantic anguish",
+          "tracks": [
+            "Miserable At Best",
+            "Ohio Is For Lovers",
+            "Swing, Swing"
+          ]
+        },
+        "urgency": {
+          "focus": "Emotional urgency",
+          "tracks": [
+            "Remember To Feel Real",
+            "Chicago Is So Two Years Ago",
+            "Until the Day I Die"
+          ]
+        },
+        "optimism": {
+          "focus": "Melodic optimism",
+          "tracks": [
+            "Everything Is Alright",
+            "Just the Girl",
+            "Alive With the Glory of Love"
+          ]
+        },
+        "confidence": {
+          "focus": "Youthful confidence",
+          "tracks": [
+            "Basketball",
+            "Champion",
+            "The City Is at War"
+          ]
+        },
+        "nostalgia": {
+          "focus": "Nostalgia",
+          "tracks": [
+            "Niki Fm",
+            "Swing, Swing",
+            "Just the Girl"
+          ]
+        },
+        "theatricality": {
+          "focus": "Theatricality",
+          "tracks": [
+            "Miserable At Best",
+            "Car Underwater",
+            "Ohio Is For Lovers"
+          ]
+        },
+        "catharsis": {
+          "focus": "Catharsis",
+          "tracks": [
+            "Until the Day I Die",
+            "Champion",
+            "Alive With the Glory of Love"
+          ]
+        }
+      },
+      "observations": [
+        {
+          "field": "visibleTrackEntries",
+          "value": 14,
+          "status": "current",
+          "source": "observation"
+        },
+        {
+          "field": "vocabularyNomination",
+          "value": "Earnest",
+          "status": "current",
+          "source": "fletcher"
+        }
+      ],
+      "identity": "Musical embodiment of fictional characters, rather than a representation of what those characters would listen to.",
+      "basis": {
+        "selectionSha256": "3247939333f970bf42fb12f8b85fb8709912bebc8063892a90eaf56eb3311240",
+        "importedTrackCount": 14
+      }
+    },
+    "spotify-6UFB8abtyhbhoxh0nYB2kC": {
+      "title": "Hello Mellow",
+      "associations": {
+        "reaffirmed": [
+          "Relaxed"
+        ],
+        "additional": [
+          "Mellow",
+          "Smooth",
+          "Gentle",
+          "Warm",
+          "Background",
+          "Familiar",
+          "Nostalgic",
+          "Reflective",
+          "Wistful",
+          "Melancholy",
+          "Tender",
+          "Intimate",
+          "Romantic",
+          "Yearning",
+          "Heartbroken",
+          "Sad",
+          "Lonely",
+          "Soulful",
+          "Sensual",
+          "Sexy",
+          "Flirty",
+          "Groovy",
+          "Funky",
+          "Bouncy",
+          "Playful",
+          "Mischievous",
+          "Catchy",
+          "Melodic",
+          "Poppy",
+          "Bright",
+          "Shimmering",
+          "Dreamlike",
+          "Mystical",
+          "Eerie",
+          "Dark",
+          "Bohemian",
+          "Acoustic",
+          "Guitar-driven",
+          "Bass-driven",
+          "Electronic",
+          "Distorted",
+          "Gritty",
+          "Folk",
+          "Rock",
+          "Pop",
+          "Hip-hop",
+          "R&B",
+          "Reggae",
+          "Reggaetón",
+          "Tropical",
+          "Ballads",
+          "Cinematic",
+          "Driving",
+          "Sing-along",
+          "Carefree",
+          "Confident",
+          "Swaggering",
+          "Danceable",
+          "Cathartic",
+          "Hopeful",
+          "Sleepy"
+        ],
+        "notAccepted": {
+          "Euphoric": "Not accepted at collection level.",
+          "Anguished": "Not accepted at collection level.",
+          "Energetic": "Not accepted at collection level. Relatively energetic individual tracks remain contextual evidence."
+        }
+      },
+      "coverage": {
+        "Relaxed": "collection",
+        "Background": "recurring",
+        "Familiar": "recurring",
+        "Shimmering": "examples",
+        "Eerie": "examples",
+        "Distorted": "examples"
+      },
+      "descriptors": [
+        "Immersive",
+        "Comfortable",
+        "Unhurried",
+        "Texturally diverse",
+        "Atmospheric",
+        "Earnest",
+        "Attention-flexible",
+        "Emotionally accommodating"
+      ],
+      "relationships": [
+        {
+          "type": "contrast",
+          "scope": "collection",
+          "terms": [
+            "Relaxed"
+          ],
+          "examples": [
+            "intensity"
+          ],
+          "summary": "A relaxed listening experience can accommodate individual tracks with substantial musical intensity."
+        },
+        {
+          "type": "mechanism",
+          "scope": "collection",
+          "terms": [
+            "Background",
+            "Relaxed"
+          ],
+          "examples": [
+            "texture",
+            "familiarity"
+          ],
+          "summary": "Music can remain comfortably in the background while rewarding deliberate attention to composition, texture or emotional substance."
+        },
+        {
+          "type": "coexistence",
+          "scope": "recurring",
+          "terms": [
+            "Sad",
+            "Tender",
+            "Yearning",
+            "Relaxed"
+          ],
+          "examples": [
+            "emotion",
+            "warmth"
+          ],
+          "summary": "Emotional diversity, including sadness, tenderness and romantic longing, coexists with listening comfort."
+        },
+        {
+          "type": "coexistence",
+          "scope": "recurring",
+          "terms": [
+            "Electronic",
+            "Acoustic",
+            "Background"
+          ],
+          "examples": [
+            "texture",
+            "warmth"
+          ],
+          "summary": "Intricate instrumentation and electronic production can remain compatible with undemanding listening."
+        },
+        {
+          "type": "manifestation",
+          "scope": "examples",
+          "terms": [
+            "Sensual",
+            "Warm",
+            "Groovy",
+            "Bass-driven",
+            "Intimate"
+          ],
+          "examples": [
+            "sensuality"
+          ],
+          "summary": "Sensuality manifests through warmth, fluid rhythms, bass movement and vocal intimacy."
+        },
+        {
+          "type": "mechanism",
+          "scope": "examples",
+          "terms": [
+            "Familiar",
+            "Relaxed"
+          ],
+          "examples": [
+            "familiarity",
+            "intensity"
+          ],
+          "summary": "Familiar musical experiences can contribute to comfort even when arrangements are relatively forceful."
+        },
+        {
+          "type": "coexistence",
+          "scope": "recurring",
+          "terms": [
+            "Groovy",
+            "Danceable",
+            "Relaxed"
+          ],
+          "examples": [
+            "rhythm"
+          ],
+          "summary": "Rhythmic engagement and physical movement remain available without becoming obligatory or the primary purpose."
+        },
+        {
+          "type": "coexistence",
+          "scope": "collection",
+          "terms": [
+            "Eerie",
+            "Dreamlike",
+            "Shimmering",
+            "Electronic",
+            "Acoustic"
+          ],
+          "examples": [
+            "otherworld",
+            "shimmer",
+            "warmth"
+          ],
+          "summary": "Eerie, dreamlike, luminous, electronic and organic textures coexist within the broad listening identity."
+        }
+      ],
+      "trackEvidence": {
+        "warmth": {
+          "focus": "Organic warmth",
+          "tracks": [
+            "Angel",
+            "The Moon Song",
+            "Passenger Seat"
+          ]
+        },
+        "familiarity": {
+          "focus": "Comfortable familiarity",
+          "tracks": [
+            "Wonderwall",
+            "Clocks",
+            "Come and Get Your Love"
+          ]
+        },
+        "texture": {
+          "focus": "Textural sophistication",
+          "tracks": [
+            "Hunger Of The Pine",
+            "Psyche",
+            "Season 2 Episode 3"
+          ]
+        },
+        "sensuality": {
+          "focus": "Sensuality",
+          "tracks": [
+            "Tadow",
+            "I'm Into You",
+            "Warm on a Cold Night"
+          ]
+        },
+        "emotion": {
+          "focus": "Emotional breadth",
+          "tracks": [
+            "Small Hands",
+            "Landfill",
+            "The Scientist"
+          ]
+        },
+        "otherworld": {
+          "focus": "Otherworldliness",
+          "tracks": [
+            "Paradise Circus",
+            "Hearing Damage",
+            "Hand Covers Bruise"
+          ]
+        },
+        "rhythm": {
+          "focus": "Rhythmic engagement",
+          "tracks": [
+            "Feel Good Inc.",
+            "Hotline Bling",
+            "UGH!"
+          ]
+        },
+        "shimmer": {
+          "focus": "Shimmering",
+          "tracks": [
+            "Bell's Harmonic",
+            "Midnight City",
+            "Times Like These"
+          ]
+        },
+        "earnestness": {
+          "focus": "Earnestness",
+          "tracks": [
+            "Lean on Me",
+            "Different Names for the Same Thing",
+            "Love On The Brain"
+          ]
+        },
+        "intensity": {
+          "focus": "Individual-track intensity contrasting with collection-level relaxation",
+          "tracks": [
+            "Smells Like Teen Spirit",
+            "Mountain at My Gates",
+            "Violet Hill"
+          ]
+        }
+      },
+      "observations": [
+        {
+          "field": "highestVisibleTrackPosition",
+          "value": 560,
+          "status": "current",
+          "source": "observation"
+        },
+        {
+          "field": "recordedTrackCount",
+          "value": 600,
+          "status": "current",
+          "source": "existingEvidence"
+        },
+        {
+          "field": "screenshotCoverage",
+          "value": "Sampled across portions; does not replace recorded count.",
+          "status": "current",
+          "source": "observation"
+        }
+      ],
+      "identity": "Defines a relaxed relationship between listener and music, with optional attentiveness and room for individual tracks that are not soft or low-energy.",
+      "basis": {
+        "selectionSha256": "461cdb4271513f9716da310448aed1cb8325f606bc0c08d8f589d3e242fa89e7",
+        "importedTrackCount": 600
+      }
+    },
+    "playlist-d2be1dbc785e32a8": {
+      "title": "Early 2k Hip Hop and R&B",
+      "associationQualifications": {
+        "Rock": {
+          "status": "qualified retention; not separately reaffirmed by Fletcher",
+          "source": "interpretation",
+          "evidenceGroups": ["rock"]
+        }
+      },
+      "associations": {
+        "reaffirmed": [
+          "Pop",
+          "Hip-hop",
+          "R&B",
+          "Bass-driven",
+          "Groovy",
+          "Melodic",
+          "Danceable",
+          "Rock"
+        ],
+        "additional": [
+          "Nostalgic",
+          "Familiar",
+          "Retro",
+          "Catchy",
+          "Sing-along",
+          "Communal",
+          "Party",
+          "Funky",
+          "Bouncy",
+          "Playful",
+          "Mischievous",
+          "Confident",
+          "Swaggering",
+          "Sexy",
+          "Sensual",
+          "Flirty",
+          "Masculine",
+          "Feminine",
+          "Warm",
+          "Smooth",
+          "Soulful",
+          "Romantic",
+          "Tender",
+          "Intimate",
+          "Yearning",
+          "Heartbroken",
+          "Melancholy",
+          "Sad",
+          "Reflective",
+          "Empowering",
+          "Cathartic",
+          "Euphoric",
+          "Joyful",
+          "Carefree",
+          "Energetic",
+          "Intense",
+          "Explosive",
+          "Heavy",
+          "Gritty",
+          "Driving",
+          "Electronic",
+          "Tropical",
+          "Reggae",
+          "Poppy",
+          "Bright",
+          "Wild",
+          "Angry",
+          "Theatrical"
+        ],
+        "notAccepted": {
+          "Shimmering": "Explicitly not accepted."
+        }
+      },
+      "coverage": {
+        "Nostalgic": "collection",
+        "Familiar": "recurring",
+        "Communal": "recurring",
+        "Groovy": "recurring",
+        "Sensual": "examples",
+        "Rock": "examples"
+      },
+      "descriptors": [
+        "Culturally familiar",
+        "Anthemic",
+        "Nostalgia-rich",
+        "Cross-genre",
+        "Unapologetic",
+        "Rhythmically distinctive",
+        "Hook-oriented",
+        "Era-evocative"
+      ],
+      "relationships": [
+        {
+          "type": "manifestation",
+          "scope": "collection",
+          "terms": [
+            "Nostalgic",
+            "Familiar",
+            "Retro"
+          ],
+          "examples": [
+            "familiarity"
+          ],
+          "summary": "Nostalgia manifests through consuming, sharing and discovering music within a listening culture, beyond release dates."
+        },
+        {
+          "type": "mechanism",
+          "scope": "recurring",
+          "terms": [
+            "Familiar",
+            "Communal",
+            "Sing-along",
+            "Danceable"
+          ],
+          "examples": [
+            "movement",
+            "familiarity"
+          ],
+          "summary": "Collective recognition of hooks, samples, dances and vocal phrases encourages spontaneous participation."
+        },
+        {
+          "type": "manifestation",
+          "scope": "examples",
+          "terms": [
+            "Sensual",
+            "R&B",
+            "Danceable",
+            "Intense"
+          ],
+          "examples": [
+            "sensuality",
+            "confidence"
+          ],
+          "summary": "Sensuality ranges from restrained R&B arrangements to forceful dance-oriented production."
+        },
+        {
+          "type": "coexistence",
+          "scope": "examples",
+          "terms": [
+            "Romantic",
+            "Tender",
+            "Heartbroken",
+            "Swaggering"
+          ],
+          "examples": [
+            "vulnerability",
+            "swagger"
+          ],
+          "summary": "Romantic attachment, vulnerability and heartbreak coexist with confident rhythmic and vocal expression."
+        },
+        {
+          "type": "coexistence",
+          "scope": "recurring",
+          "terms": [
+            "Hip-hop",
+            "R&B",
+            "Pop",
+            "Tropical"
+          ],
+          "examples": [
+            "tropical",
+            "texture"
+          ],
+          "summary": "Hip-hop, R&B, pop and Caribbean traditions intersect through collaborations, production and vocal arrangements."
+        },
+        {
+          "type": "coexistence",
+          "scope": "collection",
+          "terms": [
+            "Sad",
+            "Playful",
+            "Familiar"
+          ],
+          "examples": [
+            "vulnerability",
+            "reflection",
+            "playfulness"
+          ],
+          "summary": "Different emotional experiences coexist through shared cultural and musical continuity."
+        },
+        {
+          "type": "coexistence",
+          "scope": "examples",
+          "terms": [
+            "Playful",
+            "Mischievous",
+            "Groovy"
+          ],
+          "examples": [
+            "playfulness",
+            "texture"
+          ],
+          "summary": "Humor and provocative expression coexist with rhythmic sophistication."
+        },
+        {
+          "type": "mechanism",
+          "scope": "collection",
+          "terms": [
+            "Nostalgic",
+            "Familiar",
+            "Retro"
+          ],
+          "examples": [
+            "familiarity"
+          ],
+          "summary": "Recordings from before or after the central period can qualify through cultural and musical compatibility."
+        }
+      ],
+      "trackEvidence": {
+        "familiarity": {
+          "focus": "Cultural familiarity",
+          "tracks": [
+            "What's Luv?",
+            "Always On Time",
+            "Jenny from the Block"
+          ]
+        },
+        "swagger": {
+          "focus": "Swagger",
+          "tracks": [
+            "Still Fly",
+            "Stunt 101",
+            "E.I."
+          ]
+        },
+        "sensuality": {
+          "focus": "Sensuality",
+          "tracks": [
+            "Slow Jamz",
+            "Grind With Me",
+            "Me & U"
+          ]
+        },
+        "confidence": {
+          "focus": "Sexual confidence",
+          "tracks": [
+            "Promiscuous",
+            "Milkshake",
+            "SexyBack"
+          ]
+        },
+        "movement": {
+          "focus": "Communal movement",
+          "tracks": [
+            "Cupid Shuffle",
+            "Walk It Out",
+            "1, 2 Step"
+          ]
+        },
+        "force": {
+          "focus": "Rhythmic force",
+          "tracks": [
+            "Pump It Up",
+            "X Gon' Give It To Ya",
+            "Back That Azz Up"
+          ]
+        },
+        "vulnerability": {
+          "focus": "Romantic vulnerability",
+          "tracks": [
+            "So Sick",
+            "We Belong Together",
+            "No Air"
+          ]
+        },
+        "reflection": {
+          "focus": "Reflectiveness",
+          "tracks": [
+            "What Would You Do?",
+            "Where Is The Love?",
+            "Juicy"
+          ]
+        },
+        "playfulness": {
+          "focus": "Playfulness",
+          "tracks": [
+            "Because I Got High",
+            "My Humps",
+            "It Wasn't Me"
+          ]
+        },
+        "tropical": {
+          "focus": "Tropical character",
+          "tracks": [
+            "Turn Me On",
+            "Pon de Replay",
+            "Boombastic"
+          ]
+        },
+        "texture": {
+          "focus": "Textural experimentation",
+          "tracks": [
+            "Get Ur Freak On",
+            "Are You That Somebody",
+            "The Way I Are"
+          ]
+        },
+        "rock": {
+          "focus": "Secondary rock-related evidence",
+          "tracks": [
+            "Numb / Encore",
+            "Butterfly"
+          ],
+          "source": "interpretation"
+        }
+      },
+      "observations": [
+        {
+          "field": "highestVisibleTrackPosition",
+          "value": 379,
+          "status": "current",
+          "source": "observation"
+        },
+        {
+          "field": "recordedTrackCount",
+          "value": 379,
+          "status": "current",
+          "source": "existingEvidence"
+        },
+        {
+          "field": "screenshotCoverage",
+          "value": "Incomplete sample consistent with the recorded count.",
+          "status": "current",
+          "source": "observation"
+        },
+        {
+          "field": "evidenceCorrection",
+          "value": {
+            "term": "Rock",
+            "previous": "The canonical mention of the separate Early 2k rock playlist was used as evidence. That does not independently establish Rock.",
+            "correctedExamples": [
+              "Numb / Encore",
+              "Butterfly"
+            ],
+            "status": "qualified retention inferred by George 82; not separately reaffirmed by Fletcher."
+          },
+          "status": "current",
+          "source": "interpretation"
+        }
+      ],
+      "identity": "Shares the CD-wallet and giant-jukebox organizing principle with Early 2k rock. Approximate era establishes territory, listening culture establishes membership, and genre boundaries remain generous. Cultural and musical compatibility can outweigh literal release date.",
+      "playback": {
+        "mode": "shuffle",
+        "source": "validation",
+        "summary": "Shuffle recreates the giant jukebox assembled from the CD wallet."
+      },
+      "basis": {
+        "selectionSha256": "5d406712d83c9141c0cce7e8ed9dbe6d7f8dc8e7c3d7071d707f9d6047344302",
+        "importedTrackCount": 379
+      }
+    },
+    "spotify-1bpE9YHEAPWcKbJopNJxK6": {
+      "title": "Songs to hate your ex to",
+      "associations": {
+        "reaffirmed": [
+          "Angry",
+          "Cathartic",
+          "Gritty"
+        ],
+        "additional": [
+          "Anguished",
+          "Heartbroken",
+          "Empowering",
+          "Confident",
+          "Swaggering",
+          "Mischievous",
+          "Playful",
+          "Carefree",
+          "Joyful",
+          "Euphoric",
+          "Reflective",
+          "Sad",
+          "Melancholy",
+          "Intense",
+          "Energetic",
+          "Explosive",
+          "Distorted",
+          "Guitar-driven",
+          "Bass-driven",
+          "Rock",
+          "Emo",
+          "Pop",
+          "Poppy",
+          "Hip-hop",
+          "R&B",
+          "Reggaetón",
+          "Electronic",
+          "Tropical",
+          "Groovy",
+          "Danceable",
+          "Bouncy",
+          "Catchy",
+          "Melodic",
+          "Sing-along",
+          "Nostalgic",
+          "Familiar",
+          "Theatrical",
+          "Dark",
+          "Tense"
+        ]
+      },
+      "coverage": {
+        "Cathartic": "collection",
+        "Angry": "recurring",
+        "Empowering": "recurring",
+        "Mischievous": "recurring",
+        "Anguished": "examples",
+        "Poppy": "examples"
+      },
+      "descriptors": [
+        "Spiteful",
+        "Sarcastic",
+        "Resentful",
+        "Defiant",
+        "Dismissive",
+        "Irreverent",
+        "Liberated",
+        "Vindictive",
+        "Unapologetic"
+      ],
+      "relationships": [
+        {
+          "type": "manifestation",
+          "scope": "recurring",
+          "terms": [
+            "Angry",
+            "Mischievous",
+            "Playful"
+          ],
+          "examples": [
+            "anger",
+            "mischief"
+          ],
+          "summary": "Resentment and anger can manifest through sarcasm, ridicule and playful musical expression."
+        },
+        {
+          "type": "mechanism",
+          "scope": "collection",
+          "terms": [
+            "Angry",
+            "Cathartic"
+          ],
+          "examples": [
+            "anger",
+            "catharsis"
+          ],
+          "summary": "Expressing contempt, rejection or dismissiveness can provide cathartic release."
+        },
+        {
+          "type": "mechanism",
+          "scope": "collection",
+          "terms": [
+            "Empowering",
+            "Confident",
+            "Heartbroken"
+          ],
+          "examples": [
+            "empowerment"
+          ],
+          "summary": "Empowerment emerges through emotional detachment and rejection of an unwanted attachment."
+        },
+        {
+          "type": "contrast",
+          "scope": "examples",
+          "terms": [
+            "Poppy",
+            "Melodic",
+            "Angry"
+          ],
+          "examples": [
+            "contrast"
+          ],
+          "summary": "Poppy melodies and musically optimistic arrangements can accompany bitter or hostile sentiments."
+        },
+        {
+          "type": "manifestation",
+          "scope": "recurring",
+          "terms": [
+            "Swaggering",
+            "Confident"
+          ],
+          "examples": [
+            "swagger"
+          ],
+          "summary": "Swagger manifests through dismissiveness and withdrawal of emotional investment."
+        },
+        {
+          "type": "coexistence",
+          "scope": "examples",
+          "terms": [
+            "Anguished",
+            "Empowering"
+          ],
+          "examples": [
+            "anguish",
+            "empowerment"
+          ],
+          "summary": "Residual anguish can coexist with defiance and determination to move on."
+        },
+        {
+          "type": "mechanism",
+          "scope": "collection",
+          "terms": [
+            "Cathartic",
+            "Joyful",
+            "Angry"
+          ],
+          "examples": [
+            "mischief",
+            "catharsis"
+          ],
+          "summary": "Musical enjoyment arises partly through the unapologetic expression of negative emotions."
+        }
+      ],
+      "trackEvidence": {
+        "anger": {
+          "focus": "Anger",
+          "tracks": [
+            "I Don't Fuck With You",
+            "Fuck It (I Don't Want You Back)",
+            "29"
+          ]
+        },
+        "mischief": {
+          "focus": "Mischievousness and spiteful humor",
+          "tracks": [
+            "Gives You Hell",
+            "Fuck You",
+            "Stupid"
+          ]
+        },
+        "empowerment": {
+          "focus": "Empowerment",
+          "tracks": [
+            "Vete",
+            "El Ultimo Adios",
+            "I Don't Fuck With You"
+          ]
+        },
+        "swagger": {
+          "focus": "Swagger",
+          "tracks": [
+            "Soy Peor",
+            "911",
+            "No Se Perdona"
+          ]
+        },
+        "contrast": {
+          "focus": "Melodic contrast",
+          "tracks": [
+            "Changing of the Seasons",
+            "Everyday I Love You Less And Less",
+            "Hate (I Really Don't Like You)"
+          ]
+        },
+        "anguish": {
+          "focus": "Anguish",
+          "tracks": [
+            "Tell That Mick He Just Made My List",
+            "Tummy Hurts",
+            "29"
+          ]
+        },
+        "catharsis": {
+          "focus": "Catharsis",
+          "tracks": [
+            "Fuck It (I Don't Want You Back)",
+            "Gives You Hell",
+            "Nobody Puts Baby In The Corner"
+          ]
+        },
+        "rhythm": {
+          "focus": "Rhythmic accessibility",
+          "tracks": [
+            "Bad Day",
+            "No Se Perdona",
+            "Changing of the Seasons"
+          ]
+        }
+      },
+      "observations": [
+        {
+          "field": "trackCount",
+          "value": 21,
+          "status": "current",
+          "source": "fletcher"
+        },
+        {
+          "field": "associationReconciliation",
+          "value": {
+            "validated": 42,
+            "reaffirmed": [
+              "Angry",
+              "Cathartic",
+              "Gritty"
+            ],
+            "additional": 39,
+            "basis": "All three had explicit effective artist-pass evidence. Remaining validated terms have no prior qualifying or explicitly supported association."
+          },
+          "status": "current",
+          "source": "existingEvidence"
+        }
+      ],
+      "nomination": "supplementary",
+      "identity": "Cathartic, often spiteful rejection of a relationship that needed to end. Anger and residual pain coexist with the pleasure, confidence or liberation of ending it.",
+      "basis": {
+        "selectionSha256": "a396c63191028cd51be292f6db3dfa00d79bf085337266b6bd3c8f1de5a47586",
+        "importedTrackCount": 21
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "aspect": "Social character",
+      "manifestations": {
+        "playlist-03a8c0800b420e8c": "Casual and unpretentious",
+        "spotify-0MxgeACTPofOJmqq44MStI": "Stylish and sophisticated"
+      }
+    },
+    {
+      "aspect": "Accessibility",
+      "manifestations": {
+        "playlist-03a8c0800b420e8c": "Familiar hooks and recognizable songs",
+        "spotify-0MxgeACTPofOJmqq44MStI": "Engaging textures and grooves"
+      }
+    },
+    {
+      "aspect": "Physical movement",
+      "manifestations": {
+        "playlist-03a8c0800b420e8c": "Occasional shimmy",
+        "spotify-0MxgeACTPofOJmqq44MStI": "Subtle, sustained rhythmic engagement"
+      }
+    },
+    {
+      "term": "Sensual",
+      "manifestations": {
+        "playlist-03a8c0800b420e8c": "Playful and approachable",
+        "spotify-0MxgeACTPofOJmqq44MStI": "Textural and atmospheric"
+      }
+    },
+    {
+      "aspect": "Musical complexity",
+      "manifestations": {
+        "playlist-03a8c0800b420e8c": "Immediate melodic accessibility",
+        "spotify-0MxgeACTPofOJmqq44MStI": "Intricate production"
+      }
+    },
+    {
+      "aspect": "Atmosphere",
+      "manifestations": {
+        "playlist-03a8c0800b420e8c": "Lighthearted social enjoyment",
+        "spotify-0MxgeACTPofOJmqq44MStI": "Distinctive aesthetic immersion"
+      }
+    },
+    {
+      "aspect": "Musical viscosity",
+      "manifestations": {
+        "playlist-05742617b4b169b2": "Thick, adhesive instrumental textures",
+        "spotify-6r6K0yOaLEgJCFxdRa5IiU": "Slow, stretched-out forward movement",
+        "spotify-6qyQgukHUt4eNjP4lrKNf9": "Fluid, elastic movement suspended within a persistent groove"
+      },
+      "externalReferences": [
+        "playlist-05742617b4b169b2",
+        "spotify-6r6K0yOaLEgJCFxdRa5IiU"
+      ]
+    },
+    {
+      "aspect": "Gendered expression",
+      "manifestations": {
+        "playlist-0619c94eaa5d6afe": "Earnest and emotionally unguarded",
+        "playlist-471d027ead4f928d": "Assertive and provocatively independent"
+      }
+    },
+    {
+      "aspect": "Emotional volatility",
+      "manifestations": {
+        "playlist-0619c94eaa5d6afe": "Romantic anguish and insecurity",
+        "playlist-471d027ead4f928d": "Defiance, frustration and desire"
+      }
+    },
+    {
+      "aspect": "Musical abrasiveness",
+      "manifestations": {
+        "playlist-0619c94eaa5d6afe": "Amplifies emotional vulnerability",
+        "playlist-471d027ead4f928d": "Reinforces rebelliousness and agency"
+      }
+    },
+    {
+      "aspect": "Youthful confidence",
+      "manifestations": {
+        "playlist-0619c94eaa5d6afe": "Enthusiastic and sometimes insecure",
+        "playlist-471d027ead4f928d": "Self-possessed and irreverent"
+      }
+    },
+    {
+      "term": "Theatrical",
+      "manifestations": {
+        "playlist-0619c94eaa5d6afe": "Romantic melodrama",
+        "playlist-471d027ead4f928d": "Provocative expression"
+      }
+    },
+    {
+      "term": "Nostalgic",
+      "manifestations": {
+        "playlist-0619c94eaa5d6afe": "Mid-2000s emo and pop-punk culture",
+        "playlist-471d027ead4f928d": "Alternative rock and indie sleaze culture"
+      }
+    },
+    {
+      "aspect": "Character embodiment",
+      "manifestations": {
+        "playlist-0619c94eaa5d6afe": "Musical embodiment of fictional characters",
+        "playlist-471d027ead4f928d": "Musical embodiment of fictional characters"
+      }
+    },
+    {
+      "aspect": "Defining characteristic",
+      "manifestations": {
+        "spotify-6UFB8abtyhbhoxh0nYB2kC": "Relaxed listening disposition",
+        "spotify-0eCnNf1s8BE9miDBntpARK": "Poppy, treble-forward musical character"
+      }
+    },
+    {
+      "aspect": "Energy",
+      "manifestations": {
+        "spotify-6UFB8abtyhbhoxh0nYB2kC": "Accommodates individual-track intensity contrasts",
+        "spotify-0eCnNf1s8BE9miDBntpARK": "Spans different energy levels"
+      }
+    },
+    {
+      "aspect": "Attention",
+      "manifestations": {
+        "spotify-6UFB8abtyhbhoxh0nYB2kC": "Can remain peripheral or become immersive",
+        "spotify-0eCnNf1s8BE9miDBntpARK": "Frequently invites melodic or rhythmic engagement"
+      }
+    },
+    {
+      "aspect": "Emotional range",
+      "manifestations": {
+        "spotify-6UFB8abtyhbhoxh0nYB2kC": "Broad",
+        "spotify-0eCnNf1s8BE9miDBntpARK": "Broad"
+      }
+    },
+    {
+      "aspect": "Stylistic boundaries",
+      "manifestations": {
+        "spotify-6UFB8abtyhbhoxh0nYB2kC": "Generous",
+        "spotify-0eCnNf1s8BE9miDBntpARK": "Generous"
+      }
+    },
+    {
+      "aspect": "Musical continuity",
+      "manifestations": {
+        "spotify-6UFB8abtyhbhoxh0nYB2kC": "Listening compatibility",
+        "spotify-0eCnNf1s8BE9miDBntpARK": "Shared sonic disposition"
+      }
+    },
+    {
+      "aspect": "Emotional purpose",
+      "manifestations": {
+        "playlist-1487ad2e60214b70": "Romantic disappointment and lingering attachment",
+        "playlist-5aaa79358b7ec12e": "Progressing toward restored confidence",
+        "spotify-7KwpKIvZSvFhPIhss5WSz5": "Expressing pain through anger and aggression",
+        "spotify-1bpE9YHEAPWcKbJopNJxK6": "Cathartic, frequently spiteful rejection of an unwanted relationship",
+        "spotify-0F2lTyloFkG93nmXoKZSZk": "Enjoying music while inhabiting sadness"
+      },
+      "externalReferences": [
+        "spotify-7KwpKIvZSvFhPIhss5WSz5"
+      ]
+    }
+  ]
+}

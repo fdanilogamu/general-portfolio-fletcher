@@ -35,6 +35,11 @@ for (const file of files) {
     }
     assert.deepEqual(record.basis, basis, `${id}: selection or track-count basis changed. Recheck the record against the reviewed evidence.`);
     const positive = [...record.associations.reaffirmed, ...record.associations.additional];
+    for (const [term, qualification] of Object.entries(record.associationQualifications || {})) {
+      assert(record.associations.reaffirmed.includes(term) && qualification.status, id);
+      assert(batch.provenance[qualification.source] && qualification.evidenceGroups.length, id);
+      assert(qualification.evidenceGroups.every(ref => Object.hasOwn(record.trackEvidence, ref)), id);
+    }
     const notAccepted = Object.keys(record.associations.notAccepted || {});
     const negative = Object.keys(record.associations.retainedNegative || {});
     const all = [...positive, ...notAccepted, ...negative];

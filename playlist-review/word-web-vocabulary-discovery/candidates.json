@@ -1,0 +1,558 @@
+[
+  {
+    "label": "Earnest",
+    "definition": "Openly sincere, emotionally invested expression with little protective distance.",
+    "exactEvidence": [
+      [
+        "One Tree Hill Boys",
+        1
+      ],
+      [
+        "Rush Jams for Bois",
+        3
+      ],
+      [
+        "Multi-cultural Grunge",
+        2
+      ]
+    ],
+    "plausible": [
+      "Strength potion",
+      "Picky romantic"
+    ],
+    "nearest": "Tender, Intimate, Reflective",
+    "delta": "Sincerity and commitment can be forceful, theatrical or exuberant.",
+    "limit": "Can be mistaken for authenticity or intensity. Apply to the expressive stance.",
+    "rationale": "Fletcher nomination; distinguishes earnest emotional exposure across settings.",
+    "shortlisted": true
+  },
+  {
+    "label": "Hypnotic",
+    "definition": "Repeated figures or grooves that hold attention and deepen absorption.",
+    "exactEvidence": [
+      [
+        "Stifled Hype",
+        2
+      ],
+      [
+        "Forest afterparty",
+        7
+      ],
+      [
+        "Lava Lamp",
+        6
+      ]
+    ],
+    "plausible": [
+      "The Rave",
+      "Beep Boops"
+    ],
+    "nearest": "Groovy, Dreamlike, Tense",
+    "delta": "Emphasizes sustained capture through repetition, even when tense or forceful.",
+    "limit": "Repetition by itself may be merely repetitive.",
+    "rationale": "Captures a shared mechanism with contrasting energy and purposes.",
+    "shortlisted": true
+  },
+  {
+    "label": "Anthemic",
+    "definition": "An expansive arrangement or refrain that invites emphatic emotional identification.",
+    "exactEvidence": [
+      [
+        "Rush Jams for Bois",
+        5
+      ],
+      [
+        "Rush Jams for Girls",
+        3
+      ],
+      [
+        "Rush Jams",
+        4
+      ]
+    ],
+    "plausible": [
+      "Corporate Hype",
+      "Redemption arc"
+    ],
+    "nearest": "Sing-along, Theatrical, Cathartic",
+    "delta": "Scale and collective emotional lift can matter even without familiar lyrics or release.",
+    "limit": "Big choruses alone may not be anthemic.",
+    "rationale": "Distinguishes the character of a build or hook from ease of audience participation.",
+    "shortlisted": true
+  },
+  {
+    "label": "Defiant",
+    "definition": "Expression that pushes back against a pressure, expectation or restriction.",
+    "exactEvidence": [
+      [
+        "Rush Jams",
+        5
+      ],
+      [
+        "Stifled Hype",
+        4
+      ],
+      [
+        "Strength potion",
+        3
+      ],
+      [
+        "Suburban Creatures",
+        5
+      ]
+    ],
+    "plausible": [
+      "Bad b***h break up",
+      "Picky pain"
+    ],
+    "nearest": "Angry, Empowering, Confident",
+    "delta": "Names resistance as a stance, even without rage, assuredness or a transformative outcome.",
+    "limit": "Distinguish defiance in delivery or lyrics from the singer’s real-world intent.",
+    "rationale": "Useful across anger, empowerment and controlled swagger.",
+    "shortlisted": true
+  },
+  {
+    "label": "Ethereal",
+    "definition": "Airy, delicate or nearly weightless sonic texture.",
+    "exactEvidence": [
+      [
+        "Soda Monito",
+        4
+      ],
+      [
+        "Electrovegan",
+        7
+      ],
+      [
+        "Elven Party",
+        1
+      ]
+    ],
+    "plausible": [
+      "Forest Party",
+      "Picky smooth"
+    ],
+    "nearest": "Shimmering, Dreamlike, Gentle",
+    "delta": "Specifies weightlessness or air rather than luster, surreal imagery or soft attack.",
+    "limit": "Can be confused with Mystical. Tie it to a sensory texture.",
+    "rationale": "Adds a texture axis that cuts across acoustic and electronic sound.",
+    "shortlisted": true
+  },
+  {
+    "label": "Spiteful",
+    "definition": "The sharp satisfaction of rejecting, mocking or getting back at someone.",
+    "exactEvidence": [
+      [
+        "Songs to hate your ex to",
+        1
+      ],
+      [
+        "Songs to hate your ex to",
+        2
+      ],
+      [
+        "Songs to hate your ex to",
+        7
+      ],
+      [
+        "Perreo despechoso",
+        3
+      ]
+    ],
+    "plausible": [
+      "Bad b***h break up",
+      "Slut Core as a contrast, not a likely positive"
+    ],
+    "nearest": "Angry, Mischievous, Cathartic",
+    "delta": "Combines directed resentment and enjoyment, with release possible but optional.",
+    "limit": "The clearest evidence is supplementary. Do not infer hostility from satire or anger alone.",
+    "rationale": "High specificity despite sparse validated coverage.",
+    "shortlisted": true
+  },
+  {
+    "label": "Abrasive",
+    "definition": "Sound or delivery with a harsh, frictional edge that presses against the ear.",
+    "exactEvidence": [
+      [
+        "Creatures",
+        4
+      ],
+      [
+        "Multi-cultural Grunge",
+        2
+      ],
+      [
+        "One tree hill girls",
+        1
+      ]
+    ],
+    "plausible": [
+      "Hardcore Pain",
+      "Digital creatures"
+    ],
+    "nearest": "Gritty, Distorted, Heavy",
+    "delta": "Names the friction or attack of a texture or vocal delivery, including unprocessed sounds.",
+    "limit": "Listening tolerance differs. Require concrete cues rather than a dislike judgment.",
+    "rationale": "Separates abrasive attack from grain, signal processing and mass.",
+    "shortlisted": true
+  },
+  {
+    "label": "Restrained",
+    "definition": "Controlled or held-back musical force, delivery or release.",
+    "exactEvidence": [
+      [
+        "Stifled Hype",
+        1
+      ],
+      [
+        "Modern American Cowboy",
+        2
+      ],
+      [
+        "Marshmallow Hype",
+        1
+      ]
+    ],
+    "plausible": [
+      "Picky smooth",
+      "Solle Chill"
+    ],
+    "nearest": "Gentle, Mellow, Tense",
+    "delta": "Force can be present but withheld, or expression can be deliberately contained.",
+    "limit": "Softness alone is insufficient; distinguish withholding from simple low energy.",
+    "rationale": "Captures why Gentle and Intense can coexist without implying Explosive.",
+    "shortlisted": true
+  },
+  {
+    "label": "Immersive",
+    "definition": "Sound or atmosphere that rewards sustained attention and feels absorbing.",
+    "exactEvidence": [
+      [
+        "Forest afterparty",
+        7
+      ],
+      [
+        "Hello Mellow",
+        2
+      ],
+      [
+        "Electrovegan",
+        4
+      ]
+    ],
+    "plausible": [
+      "The Rave",
+      "Forest Party"
+    ],
+    "nearest": "Cinematic, Dreamlike, Intense",
+    "delta": "Names depth of involvement rather than film-like scale, imagery or force.",
+    "limit": "Some uses describe a listener’s response rather than a fixed recording property.",
+    "rationale": "Connects optional attentiveness to absorption without requiring one stylistic profile.",
+    "shortlisted": true
+  },
+  {
+    "label": "Propulsive",
+    "definition": "Rhythm or development that steadily pushes the listening experience forward.",
+    "exactEvidence": [
+      [
+        "Rush Jams",
+        1
+      ],
+      [
+        "Hype Sad",
+        2
+      ],
+      [
+        "Perreo Violento",
+        3
+      ]
+    ],
+    "plausible": [
+      "Sway on the drop",
+      "Fast hype"
+    ],
+    "nearest": "Fast, Energetic, Groovy, Driving",
+    "delta": "Momentum can operate at moderate tempo, and Driving is a listening situation.",
+    "limit": "Avoid interpreting every danceable beat as forward pressure.",
+    "rationale": "Distinguishes momentum from speed, loudness, and driving context.",
+    "shortlisted": true
+  },
+  {
+    "label": "Viscous",
+    "definition": "Thick, slow-flowing or elastic movement in musical texture and pacing.",
+    "exactEvidence": [
+      [
+        "Lava Lamp",
+        1
+      ],
+      [
+        "Lava Lamp",
+        6
+      ],
+      [
+        "Electrovegan",
+        7
+      ]
+    ],
+    "plausible": [
+      "Gooey Distortion",
+      "Midnight Molasses"
+    ],
+    "nearest": "Smooth, Heavy, Mellow",
+    "delta": "Conveys the felt resistance or flow of motion rather than polish, mass or energy.",
+    "limit": "A metaphor with several textures; define plainly and check wording with visitors.",
+    "rationale": "The validated viscosity comparison supplies distinct manifestations beyond one example.",
+    "shortlisted": true
+  },
+  {
+    "label": "Irreverent",
+    "definition": "Playfully disregarding expectations, conventions or solemnity.",
+    "exactEvidence": [
+      [
+        "Hoedown party",
+        4
+      ],
+      [
+        "Suburban Creatures",
+        5
+      ],
+      [
+        "Critical Thinking at the Club",
+        4
+      ],
+      [
+        "Soda Mono",
+        4
+      ]
+    ],
+    "plausible": [
+      "Soda Hype",
+      "Beep Boops"
+    ],
+    "nearest": "Mischievous, Playful, Wild",
+    "delta": "Names what the play pushes against, with room for wit and genre subversion.",
+    "limit": "Overlap with Defiant when resistance is central; use stance and humor to separate.",
+    "rationale": "Adds a transgressive social or stylistic stance without requiring anger.",
+    "shortlisted": true
+  },
+  {
+    "label": "Ceremonial",
+    "definition": "Music that evokes ritual through patterned repetition, delivery or collective movement.",
+    "exactEvidence": [
+      [
+        "Forest afterparty",
+        1
+      ],
+      [
+        "Creatures",
+        6
+      ]
+    ],
+    "plausible": [
+      "Forest Party",
+      "The Rave"
+    ],
+    "nearest": "Mystical, Communal, Theatrical",
+    "delta": "Names ritual structure or participation, with no requirement of magic or spectacle.",
+    "limit": "Avoid inferring a literal religious practice or context.",
+    "rationale": "Helps separate Forest afterparty’s ritual immersion from Elven Party’s eccentricity.",
+    "shortlisted": true
+  },
+  {
+    "label": "Buoyant",
+    "definition": "Light, lifting rhythmic or melodic movement.",
+    "exactEvidence": [
+      [
+        "Marshmallow Hype",
+        2
+      ],
+      [
+        "A little bit party",
+        4
+      ]
+    ],
+    "plausible": [
+      "Sleepy Hype"
+    ],
+    "nearest": "Bouncy, Bubbly, Bright",
+    "delta": "Can describe lift without obvious bounce or effervescence.",
+    "limit": "Hard to explain the boundary from Bouncy consistently.",
+    "rationale": "Reserve for further contrastive examples.",
+    "shortlisted": false
+  },
+  {
+    "label": "Visceral",
+    "definition": "Direct physical or gut-level impact.",
+    "exactEvidence": [
+      [
+        "Creatures",
+        1
+      ],
+      [
+        "Perreo Violento",
+        3
+      ],
+      [
+        "Forest afterparty",
+        2
+      ]
+    ],
+    "plausible": [
+      "Unhinged Hype"
+    ],
+    "nearest": "Intense, Heavy, Sensual",
+    "delta": "Names bodily experience across different sorts of force.",
+    "limit": "Broad and prone to reinforcing Intense in practice.",
+    "rationale": "Reserve until physical immersion and force can be distinguished reliably.",
+    "shortlisted": false
+  },
+  {
+    "label": "Poetic",
+    "definition": "Expression that draws attention to metaphor, imagery or carefully shaped language.",
+    "exactEvidence": [
+      [
+        "Soda Monito",
+        4
+      ],
+      [
+        "Soda Mono",
+        4
+      ],
+      [
+        "Critical Thinking at the Club",
+        6
+      ]
+    ],
+    "plausible": [
+      "Camilo Yearn"
+    ],
+    "nearest": "Reflective, Dreamlike, Melodic",
+    "delta": "Names a mode of language and expression.",
+    "limit": "Can mean literary merit or merely an abstract mood.",
+    "rationale": "Reserve pending clearer evidence of how visitors select it.",
+    "shortlisted": false
+  },
+  {
+    "label": "Angular",
+    "definition": "Sharp rhythmic or melodic corners and unusual changes of direction.",
+    "exactEvidence": [
+      [
+        "Elven Party",
+        5
+      ],
+      [
+        "One tree hill girls",
+        1
+      ]
+    ],
+    "plausible": [
+      "Digital creatures"
+    ],
+    "nearest": "Bouncy, Gritty, Tense",
+    "delta": "Describes shape of motion and phrasing.",
+    "limit": "Potentially too technical or visual without good examples.",
+    "rationale": "Reserve despite clear contrast with rounder textures.",
+    "shortlisted": false
+  },
+  {
+    "label": "Unhurried",
+    "definition": "Easy musical pacing that does not push the listener toward urgency.",
+    "exactEvidence": [
+      [
+        "Lava Lamp",
+        6
+      ],
+      [
+        "Soda Monito",
+        6
+      ],
+      [
+        "Modern American Cowboy",
+        3
+      ]
+    ],
+    "plausible": [
+      "Hello Mellow"
+    ],
+    "nearest": "Relaxed, Mellow, Groovy",
+    "delta": "Separates pace from energy or listening comfort.",
+    "limit": "Likely overlaps with Restrained and Relaxed in simple selections.",
+    "rationale": "Reserve in favor of the sharper control-versus-release distinction.",
+    "shortlisted": false
+  },
+  {
+    "label": "Yeehaw",
+    "definition": "A country-coded gesture in instrumentation, rhythm, dance, cadence or attitude across genres.",
+    "exactEvidence": [
+      [
+        "Hoedown party",
+        1
+      ],
+      [
+        "Hoedown party",
+        4
+      ]
+    ],
+    "plausible": [
+      "Surfer Chic as a contrast in cross-genre curation"
+    ],
+    "nearest": "Folk, Theatrical, Playful",
+    "delta": "Names a particular idiomatic gesture, irrespective of genre.",
+    "limit": "Needs explanation and may be read as a genre label or joke.",
+    "rationale": "Preserve for the Glossary of Musical Nonsense.",
+    "shortlisted": false
+  },
+  {
+    "label": "Texturally rich",
+    "definition": "Several distinct musical surfaces or layers available to attend to.",
+    "exactEvidence": [
+      [
+        "Hello Mellow",
+        4
+      ],
+      [
+        "Electrovegan",
+        1
+      ],
+      [
+        "acousticky guitarry jams",
+        4
+      ]
+    ],
+    "plausible": [
+      "Picky smooth",
+      "Gooey Distortion"
+    ],
+    "nearest": "Shimmering, Gritty, Electronic",
+    "delta": "Names plurality and layering, irrespective of specific texture.",
+    "limit": "Multiword and diffuse. Encourages general-purpose matches.",
+    "rationale": "Reserve until visitors can reliably distinguish it from broad production praise.",
+    "shortlisted": false
+  },
+  {
+    "label": "Sociable",
+    "definition": "Easy to share while interacting with other people.",
+    "exactEvidence": [
+      [
+        "A little bit party",
+        7
+      ],
+      [
+        "Electrovegan",
+        4
+      ],
+      [
+        "Hoedown party",
+        3
+      ]
+    ],
+    "plausible": [
+      "Corporate Pizza Party"
+    ],
+    "nearest": "Communal, Party, Background",
+    "delta": "Can name interpersonal comfort without active group participation.",
+    "limit": "Overlaps with listening context; not all party music is sociable this way.",
+    "rationale": "Reserve because existing combinations convey much of the meaning.",
+    "shortlisted": false
+  }
+]

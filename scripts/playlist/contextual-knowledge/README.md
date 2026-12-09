@@ -63,3 +63,9 @@ Generate the final six dossiers with `node scripts/playlist/audit-word-web-richn
 ### Future investigation: adaptive recommendation count
 
 Fletcher proposed evaluating whether particularly successful queries can usefully return five recommendations instead of three. Check whether three strong leading matches indicate additional relevant candidates, whether positions four and five hold up individually, whether those candidates add distinct musical interpretations, and whether presenting them improves discovery. No cutoff, count policy or interface change has been established. The existing three-result behavior and complete-selection Road trip exception remain in effect.
+
+## Systematic enrichment complete
+
+Internal batch 006 closes the planned secondary round and adds one explicitly marked supplementary review. Across all 32 reviews, the layer holds 1,070 additional validated associations and 166 reaffirmations or retained positives. `associationQualifications` can mark a retained association with a different validation status, attributed evidence and group references. Early 2k Hip Hop and R&B's Rock illustrates this case. The original operational evidence is preserved and the corrected representative tracks are available for later design.
+
+Run `node scripts/playlist/build-word-web-vocabulary-discovery.mjs` to regenerate the full relationship inventory, consolidated descriptors and comparisons, and evidence-backed word proposals. The 13 proposed additions are discovery only. Keep definitions, eventual evidence gathering across the 167 playlists, implementation, and ranking calibration subject to separate review. Preserve the dynamically determined Road trip complete-selection behavior when the vocabulary eventually changes. Relative prominence and adaptive recommendation count remain future retrieval work.
