@@ -17,7 +17,9 @@
     {"id": "playlist-471d027ead4f928d", "term": "Bouncy", "value": 0.5, "source": "Fletcher, primary Batch 003"},
     {"id": "spotify-0MxgeACTPofOJmqq44MStI", "term": "Familiar", "value": 1, "source": "Fletcher, primary Batch 003"},
     {"id": "spotify-0MxgeACTPofOJmqq44MStI", "term": "Tropical", "value": 0.5, "source": "Fletcher, primary Batch 003"},
-    {"id": "spotify-7KwpKIvZSvFhPIhss5WSz5", "term": "Spiteful", "value": 0.5, "source": "Fletcher, catalogue-wide review 038"}
+    {"id": "spotify-7KwpKIvZSvFhPIhss5WSz5", "term": "Spiteful", "value": 0.5, "source": "Fletcher, catalogue-wide review 038"},
+    {"id": "spotify-4OMEiE7Ov86Agrc8mLJ0qf", "term": "Tropical", "value": 0.5, "source": "Fletcher, catalogue-wide review 057"},
+    {"id": "spotify-0ZbFfYyAdfaHYExDVq79Dl", "term": "Tropical", "value": 1.5, "source": "Fletcher, catalogue-wide review 062"}
   ],
   "calibration": [
     {"term": "Buoyant", "rule": "Bounce, brightness, springiness, energy and melodic optimism do not establish buoyancy by themselves. Retain the approved definition while calibration continues.", "positiveReviews": [33, 34, 39], "rejectedReviews": [35, 36, 37, 40, 42]},

@@ -1,0 +1,105 @@
+{
+  "batch": "009",
+  "source": "Fletcher and George 82, catalogue-wide Batch 003 handoff",
+  "methodology": "Apply established distinctions before proposing associations. Separate credible collection-level or recurring qualities from incidental individual-track evidence. No association quotas.",
+  "contrasts": [
+    {
+      "term": "Tropical",
+      "rule": "Reggaetón genre, Caribbean influence, electronic production and Tropical musical character remain distinguishable. No replacement definition approved.",
+      "rejectedReviews": [
+        53
+      ],
+      "positiveReviews": [
+        57,
+        62
+      ]
+    },
+    {
+      "term": "Hypnotic",
+      "rule": "Rhythmic repetition alone does not establish absorption.",
+      "rejectedReviews": [
+        57
+      ]
+    },
+    {
+      "term": "Angular",
+      "rule": "Mechanical articulation alone does not establish angularity.",
+      "rejectedReviews": [
+        59
+      ]
+    },
+    {
+      "term": "Bubbly",
+      "rule": "Mechanical and synthetic instrumentation can convey a bubbly musical character.",
+      "positiveReviews": [
+        59
+      ]
+    },
+    {
+      "term": "Visceral",
+      "rule": "Pronounced bass, excitement and rhythmic engagement do not independently establish visceral impact.",
+      "rejectedReviews": [
+        58,
+        62
+      ]
+    },
+    {
+      "term": "Earnest",
+      "rule": "Earnest individual songs do not independently establish an earnest collection.",
+      "rejectedReviews": [
+        60
+      ]
+    },
+    {
+      "term": "Danceable",
+      "rule": "Physical stimulation and musical momentum do not independently establish danceability.",
+      "rejectedReviews": [
+        54
+      ]
+    },
+    {
+      "term": "Poppy",
+      "rule": "Melodic accessibility and familiar hooks do not independently establish poppiness.",
+      "rejectedReviews": [
+        58
+      ]
+    }
+  ],
+  "additionalRejections": [
+    {
+      "id": "playlist-29cf8c31372da18e",
+      "title": "Twenty tens",
+      "term": "Tropical",
+      "scope": "collection",
+      "status": "explicit curator rejection",
+      "source": "Fletcher, Batch 003 handoff",
+      "reason": "Fletcher explicitly identified the previous Tropical association as incorrect.",
+      "previousProduction": {
+        "label": "Tropical",
+        "source": "editorial",
+        "review": "enrichment",
+        "affinity": 0.72,
+        "evidence": "Lots of tropical house, electropop, indie electronic music and familiar radio hits, with that peculiar combination of euphoria and melancholy.",
+        "weight": 1
+      },
+      "previousModel": {
+        "affinity": 0.383,
+        "excerpt": "Lots of tropical house, electropop, indie electronic music and familiar radio hits, with that peculiar combination of euphoria and melancholy."
+      },
+      "previousEditorial": null,
+      "previousFirstPass": {
+        "strength": 0.72,
+        "evidence": "Lots of tropical house, electropop, indie electronic music and familiar radio hits, with that peculiar combination of euphoria and melancholy.",
+        "kind": "canonical",
+        "confidence": "high",
+        "source": [
+          "canonical vibe"
+        ],
+        "reason": "The playlist notes directly describe tropical.",
+        "review": "proposed"
+      },
+      "previousArtistInference": null,
+      "productionOverride": false
+    }
+  ]
+}
