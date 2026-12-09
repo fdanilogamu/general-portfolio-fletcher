@@ -1,0 +1,1883 @@
+{
+  "schemaVersion": 1,
+  "batch": "005",
+  "round": "secondary",
+  "roundBatch": "001",
+  "provenance": {
+    "validation": "Fletcher validated the collaborative findings in the Secondary Batch 001 handoff.",
+    "interpretation": "George 82 interpreted Fletcher’s supplied Spotify screenshots using musical knowledge. Fletcher subsequently validated the findings.",
+    "observation": "Spotify screenshot observations reported in the Secondary Batch 001 handoff.",
+    "fletcher": "Explicit clarification from Fletcher in the Secondary Batch 001 handoff.",
+    "existingMetadata": "Previously recorded exhibition or dossier metadata."
+  },
+  "records": {
+    "spotify-0eCnNf1s8BE9miDBntpARK": {
+      "title": "Picky",
+      "associations": {
+        "reaffirmed": [
+          "Optimistic",
+          "Bright",
+          "Poppy"
+        ],
+        "additional": [
+          "Melodic",
+          "Catchy",
+          "Playful",
+          "Bouncy",
+          "Bubbly",
+          "Groovy",
+          "Funky",
+          "Shimmering",
+          "Familiar",
+          "Nostalgic",
+          "Sing-along",
+          "Energetic",
+          "Danceable",
+          "Gentle",
+          "Warm",
+          "Smooth",
+          "Relaxed",
+          "Soulful",
+          "Acoustic",
+          "Guitar-driven",
+          "Bass-driven",
+          "Electronic",
+          "Distorted",
+          "Gritty",
+          "Pop",
+          "Rock",
+          "Folk",
+          "Hip-hop",
+          "R&B",
+          "Reggae",
+          "Tropical",
+          "Emo",
+          "Romantic",
+          "Tender",
+          "Intimate",
+          "Flirty",
+          "Sexy",
+          "Sensual",
+          "Yearning",
+          "Wistful",
+          "Melancholy",
+          "Heartbroken",
+          "Reflective",
+          "Cathartic",
+          "Euphoric",
+          "Joyful",
+          "Hopeful",
+          "Empowering",
+          "Confident",
+          "Swaggering",
+          "Mischievous",
+          "Carefree",
+          "Intense",
+          "Explosive",
+          "Dreamlike",
+          "Driving",
+          "Party",
+          "Feminine",
+          "Masculine",
+          "Queer",
+          "Anguished",
+          "Sad",
+          "Theatrical"
+        ],
+        "notAccepted": {
+          "Eerie": "Explicitly not accepted.",
+          "Angry": "Explicitly not accepted."
+        }
+      },
+      "coverage": {
+        "Optimistic": "collection",
+        "Bright": "collection",
+        "Poppy": "collection",
+        "Sad": "examples",
+        "Anguished": "examples",
+        "Distorted": "examples",
+        "Bass-driven": "examples",
+        "Acoustic": "examples",
+        "Electronic": "examples",
+        "Rock": "examples"
+      },
+      "descriptors": [
+        "Treble-forward",
+        "Melodically vital",
+        "Hook-oriented",
+        "Crisp",
+        "Expressive",
+        "Eclectic",
+        "Musically optimistic"
+      ],
+      "relationships": [
+        {
+          "type": "contrast",
+          "scope": "collection",
+          "terms": [
+            "Optimistic",
+            "Sad",
+            "Anguished",
+            "Heartbroken"
+          ],
+          "examples": [
+            "optimism",
+            "emotional"
+          ],
+          "summary": "Musical optimism can coexist with sadness, anguish and romantic disappointment."
+        },
+        {
+          "type": "contrast",
+          "scope": "examples",
+          "terms": [
+            "Bright",
+            "Melodic",
+            "Distorted"
+          ],
+          "examples": [
+            "treble",
+            "abrasion"
+          ],
+          "summary": "Upper-register clarity, brightness and melodic vitality can coexist with heavy distortion and aggressive instrumentation."
+        },
+        {
+          "type": "coexistence",
+          "scope": "examples",
+          "terms": [
+            "Bass-driven",
+            "Bright"
+          ],
+          "examples": [
+            "treble",
+            "accessibility"
+          ],
+          "summary": "A pronounced low-end presence can coexist with a treble-forward musical character."
+        },
+        {
+          "type": "manifestation",
+          "scope": "examples",
+          "terms": [
+            "Melodic",
+            "Acoustic",
+            "Electronic",
+            "Rock"
+          ],
+          "examples": [
+            "gentle",
+            "abrasion"
+          ],
+          "summary": "Melodic vitality can occur in restrained acoustic arrangements and expansive electronic or rock arrangements."
+        },
+        {
+          "type": "manifestation",
+          "scope": "collection",
+          "terms": [
+            "Poppy"
+          ],
+          "examples": [
+            "accessibility"
+          ],
+          "summary": "Poppiness describes a musical disposition rather than membership in the pop genre."
+        },
+        {
+          "type": "coexistence",
+          "scope": "collection",
+          "terms": [
+            "Poppy",
+            "Optimistic"
+          ],
+          "examples": [
+            "optimism",
+            "emotional"
+          ],
+          "summary": "Different emotional experiences share a recognizable musical character."
+        },
+        {
+          "type": "coexistence",
+          "scope": "recurring",
+          "terms": [
+            "Melodic",
+            "Catchy",
+            "Playful"
+          ],
+          "examples": [
+            "rhythm",
+            "accessibility"
+          ],
+          "summary": "Compositional and rhythmic complexity can coexist with immediate accessibility."
+        }
+      ],
+      "trackEvidence": {
+        "optimism": {
+          "focus": "Musical optimism",
+          "tracks": [
+            "Float On",
+            "Agnes",
+            "The Sound Of Settling"
+          ]
+        },
+        "treble": {
+          "focus": "Treble character",
+          "tracks": [
+            "Never Meant",
+            "Bell's Harmonic",
+            "A-Punk"
+          ]
+        },
+        "rhythm": {
+          "focus": "Rhythmic playfulness",
+          "tracks": [
+            "Superfast Jellyfish",
+            "UGH!",
+            "Toothbrush"
+          ]
+        },
+        "accessibility": {
+          "focus": "Melodic accessibility",
+          "tracks": [
+            "Still D.R.E.",
+            "Buddy Holly",
+            "Starboy"
+          ]
+        },
+        "emotional": {
+          "focus": "Emotional contrast",
+          "tracks": [
+            "Everytime",
+            "Wrecking Ball",
+            "If I Get High"
+          ]
+        },
+        "abrasion": {
+          "focus": "Energetic abrasiveness",
+          "tracks": [
+            "Brianstorm",
+            "Bulls In The Bronx",
+            "Irresistible"
+          ]
+        },
+        "sensuality": {
+          "focus": "Sensuality",
+          "tracks": [
+            "Lost In Japan",
+            "That's What I Like",
+            "Hands To Myself"
+          ]
+        },
+        "gentle": {
+          "focus": "Gentle optimism",
+          "tracks": [
+            "Cupid",
+            "Angel",
+            "The Moon Song"
+          ]
+        },
+        "brightness": {
+          "focus": "Textural brightness",
+          "tracks": [
+            "Recycled Air",
+            "Are U There?",
+            "Bell's Harmonic"
+          ]
+        }
+      },
+      "observations": [
+        {
+          "field": "recordedTrackCount",
+          "value": 1111,
+          "status": "current",
+          "source": "existingMetadata"
+        },
+        {
+          "field": "screenshotCoverage",
+          "value": "Representative samples across different portions, with some apparently unavailable entries. Neither a complete review nor an updated full or playable count.",
+          "status": "current",
+          "source": "observation"
+        }
+      ],
+      "identity": "Defining disposition: poppy, treble-heavy and musically optimistic. Other supported qualities describe patterns or portions of the broad collection and need not define it.",
+      "selectionCriteria": {
+        "operator": "all",
+        "terms": [
+          "Poppy",
+          "Optimistic"
+        ],
+        "descriptors": [
+          "Treble-forward"
+        ],
+        "source": "validation"
+      },
+      "basis": {
+        "selectionSha256": "197d0d46594ffd8ef2fe573a4c5e6e675f0e6e845d09ed69f038ebf3866317f1",
+        "importedTrackCount": 1111
+      }
+    },
+    "playlist-5aaa79358b7ec12e": {
+      "title": "Strength potion",
+      "associations": {
+        "reaffirmed": [
+          "Empowering",
+          "Hopeful",
+          "Confident",
+          "Reflective",
+          "Theatrical",
+          "Soulful",
+          "Danceable",
+          "Cathartic"
+        ],
+        "additional": [
+          "Feminine",
+          "Queer",
+          "Sad",
+          "Anguished",
+          "Tender",
+          "Intimate",
+          "Optimistic",
+          "Joyful",
+          "Euphoric",
+          "Energetic",
+          "Intense",
+          "Explosive",
+          "Driving",
+          "Bouncy",
+          "Groovy",
+          "Funky",
+          "Bright",
+          "Poppy",
+          "Pop",
+          "Electronic",
+          "Bass-driven",
+          "Melodic",
+          "Catchy",
+          "Sing-along",
+          "Nostalgic",
+          "Familiar",
+          "Swaggering",
+          "Angry",
+          "Playful",
+          "Mischievous",
+          "Sexy",
+          "Communal",
+          "Party",
+          "Cinematic",
+          "Workout"
+        ],
+        "notAccepted": {
+          "Sensual": "Explicitly not accepted."
+        }
+      },
+      "coverage": {
+        "Empowering": "collection",
+        "Cathartic": "collection",
+        "Sad": "examples",
+        "Anguished": "examples",
+        "Tender": "examples",
+        "Euphoric": "examples",
+        "Workout": "examples"
+      },
+      "descriptors": [
+        "Transformative",
+        "Affirming",
+        "Defiant",
+        "Liberating",
+        "Anthemic",
+        "Mobilizing",
+        "Sequential",
+        "Commanding"
+      ],
+      "relationships": [
+        {
+          "type": "mechanism",
+          "scope": "collection",
+          "terms": [
+            "Anguished",
+            "Empowering"
+          ],
+          "examples": [
+            "vulnerability",
+            "empowerment"
+          ],
+          "summary": "Acknowledging vulnerability and emotional pain precedes empowerment."
+        },
+        {
+          "type": "coexistence",
+          "scope": "examples",
+          "terms": [
+            "Tender",
+            "Hopeful",
+            "Empowering"
+          ],
+          "examples": [
+            "vulnerability",
+            "empowerment"
+          ],
+          "summary": "Tenderness, self-acceptance and determination reinforce one another."
+        },
+        {
+          "type": "mechanism",
+          "scope": "collection",
+          "terms": [
+            "Anguished",
+            "Empowering",
+            "Confident"
+          ],
+          "examples": [
+            "vulnerability",
+            "agency"
+          ],
+          "summary": "Anguish transforms into agency, defiance and independence."
+        },
+        {
+          "type": "mechanism",
+          "scope": "collection",
+          "terms": [
+            "Cathartic"
+          ],
+          "examples": [
+            "catharsis"
+          ],
+          "summary": "Catharsis develops through ordered musical progression across tracks."
+        },
+        {
+          "type": "manifestation",
+          "scope": "collection",
+          "terms": [
+            "Feminine",
+            "Tender",
+            "Confident"
+          ],
+          "examples": [
+            "agency",
+            "vulnerability"
+          ],
+          "summary": "Feminine expression evolves through vulnerability, reassurance and commanding self-determination."
+        },
+        {
+          "type": "coexistence",
+          "scope": "examples",
+          "terms": [
+            "Euphoric",
+            "Empowering"
+          ],
+          "examples": [
+            "catharsis",
+            "empowerment"
+          ],
+          "summary": "Euphoria accompanies liberation and the recovery of emotional agency."
+        },
+        {
+          "type": "mechanism",
+          "scope": "collection",
+          "terms": [
+            "Confident",
+            "Energetic",
+            "Workout"
+          ],
+          "examples": [
+            "activation"
+          ],
+          "summary": "Confidence progresses beyond reassurance into physical and behavioral activation."
+        }
+      ],
+      "trackEvidence": {
+        "agency": {
+          "focus": "Feminine agency",
+          "tracks": [
+            "Stronger",
+            "Fighter",
+            "Work Bitch"
+          ]
+        },
+        "vulnerability": {
+          "focus": "Vulnerability",
+          "tracks": [
+            "My Day Will Come",
+            "Beautiful"
+          ]
+        },
+        "empowerment": {
+          "focus": "Empowerment",
+          "tracks": [
+            "Beautiful",
+            "Strong Enough",
+            "I Will Survive"
+          ]
+        },
+        "catharsis": {
+          "focus": "Catharsis",
+          "tracks": [
+            "Fighter",
+            "Proud Mary"
+          ]
+        },
+        "theatrical": {
+          "focus": "Theatricality",
+          "tracks": [
+            "Fighter",
+            "What You Waiting For?"
+          ]
+        },
+        "activation": {
+          "focus": "Physical activation",
+          "tracks": [
+            "Proud Mary",
+            "That's Not My Name",
+            "Work Bitch"
+          ]
+        },
+        "familiarity": {
+          "focus": "Familiarity",
+          "tracks": [
+            "Stronger",
+            "Beautiful",
+            "I Will Survive"
+          ]
+        }
+      },
+      "observations": [
+        {
+          "field": "visibleTrackEntries",
+          "value": 10,
+          "status": "current",
+          "source": "observation"
+        }
+      ],
+      "identity": "Ordered progression from despair through reassurance and agency to action. The intended experience depends on track order.",
+      "playback": {
+        "mode": "ordered",
+        "source": "validation",
+        "summary": "Listen in order without shuffling. Vulnerability, reassurance, determination and release shape the progression, with no requirement that sonic energy rise monotonically. Stage qualities may be transient rather than simultaneous.",
+        "stages": [
+          {
+            "title": "Despair and vulnerability",
+            "context": "Acknowledges emotional pain and exposed vulnerability.",
+            "terms": [
+              "Sad",
+              "Anguished"
+            ],
+            "tracks": [
+              {
+                "position": 1,
+                "title": "My Day Will Come",
+                "artists": [
+                  "James Francies",
+                  "Yebba"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Rediscovering self-worth",
+            "context": "Moves toward reassurance, tenderness and renewed self-worth.",
+            "terms": [
+              "Tender",
+              "Hopeful",
+              "Empowering"
+            ],
+            "tracks": [
+              {
+                "position": 2,
+                "title": "Stronger",
+                "artists": [
+                  "Britney Spears"
+                ]
+              },
+              {
+                "position": 3,
+                "title": "Beautiful",
+                "artists": [
+                  "Christina Aguilera"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Reclaiming agency",
+            "context": "Converts pain to defiance, independence and determination.",
+            "terms": [
+              "Empowering",
+              "Confident"
+            ],
+            "tracks": [
+              {
+                "position": 4,
+                "title": "Fighter",
+                "artists": [
+                  "Christina Aguilera"
+                ]
+              },
+              {
+                "position": 5,
+                "title": "Strong Enough",
+                "artists": [
+                  "Cher"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Liberation and celebration",
+            "context": "Celebration and emotional release accompany recovery of agency.",
+            "terms": [
+              "Euphoric",
+              "Cathartic"
+            ],
+            "tracks": [
+              {
+                "position": 6,
+                "title": "Proud Mary",
+                "artists": [
+                  "Tina Turner"
+                ]
+              },
+              {
+                "position": 7,
+                "title": "I Will Survive",
+                "artists": [
+                  "Gloria Gaynor"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Mobilization",
+            "context": "Expressed confidence gives way to physical and behavioral activation.",
+            "terms": [
+              "Confident",
+              "Energetic"
+            ],
+            "tracks": [
+              {
+                "position": 8,
+                "title": "That's Not My Name",
+                "artists": [
+                  "The Ting Tings"
+                ]
+              },
+              {
+                "position": 9,
+                "title": "What You Waiting For?",
+                "artists": [
+                  "Gwen Stefani"
+                ]
+              },
+              {
+                "position": 10,
+                "title": "Work Bitch",
+                "artists": [
+                  "Britney Spears"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "basis": {
+        "selectionSha256": "7ec66bb15bffade685bb5fc3fa53ef58ca675460a495a200926a808116930650",
+        "importedTrackCount": 10
+      }
+    },
+    "playlist-89e420ec8ea3e5d8": {
+      "title": "Multi-cultural Grunge",
+      "associations": {
+        "reaffirmed": [
+          "Gritty",
+          "Melodic",
+          "Guitar-driven",
+          "Intense",
+          "Anguished"
+        ],
+        "additional": [
+          "Rock",
+          "Emo",
+          "Pop",
+          "Poppy",
+          "Acoustic",
+          "Distorted",
+          "Soulful",
+          "Catchy",
+          "Sing-along",
+          "Energetic",
+          "Explosive",
+          "Cathartic",
+          "Reflective",
+          "Angry",
+          "Sad",
+          "Heartbroken",
+          "Yearning",
+          "Wistful",
+          "Melancholy",
+          "Romantic",
+          "Tender",
+          "Intimate",
+          "Playful",
+          "Mischievous",
+          "Confident",
+          "Swaggering",
+          "Sensual",
+          "Sexy",
+          "Theatrical",
+          "Cinematic",
+          "Nostalgic",
+          "Familiar",
+          "Bouncy",
+          "Groovy",
+          "Shimmering",
+          "Bohemian",
+          "Feminine",
+          "Masculine",
+          "Dark",
+          "Tense"
+        ]
+      },
+      "coverage": {
+        "Gritty": "recurring",
+        "Melodic": "recurring",
+        "Anguished": "recurring",
+        "Tender": "examples",
+        "Playful": "examples",
+        "Reflective": "examples"
+      },
+      "descriptors": [
+        "Raw",
+        "Irreverent",
+        "Conversational",
+        "Compositional",
+        "Emotionally articulate",
+        "Sarcastic",
+        "Rebellious",
+        "Unpolished",
+        "Expressive"
+      ],
+      "relationships": [
+        {
+          "type": "coexistence",
+          "scope": "recurring",
+          "terms": [
+            "Gritty",
+            "Melodic"
+          ],
+          "examples": [
+            "abrasion",
+            "playfulness"
+          ],
+          "summary": "Gritty textures and unconventional vocal delivery coexist with strong melodic and compositional structures."
+        },
+        {
+          "type": "contrast",
+          "scope": "recurring",
+          "terms": [
+            "Tender",
+            "Intimate",
+            "Gritty"
+          ],
+          "examples": [
+            "vulnerability",
+            "abrasion"
+          ],
+          "summary": "Vulnerability and tenderness coexist with expressive abrasiveness."
+        },
+        {
+          "type": "coexistence",
+          "scope": "examples",
+          "terms": [
+            "Anguished",
+            "Playful",
+            "Melodic"
+          ],
+          "examples": [
+            "anguish",
+            "playfulness"
+          ],
+          "summary": "Anguish can coexist with rhythmic wit, sarcasm, compositional playfulness and melodic vitality."
+        },
+        {
+          "type": "manifestation",
+          "scope": "examples",
+          "terms": [
+            "Reflective",
+            "Angry",
+            "Playful"
+          ],
+          "examples": [
+            "intellectual",
+            "irreverence"
+          ],
+          "summary": "Intellectual and social commentary can manifest through confrontational or playful songwriting."
+        },
+        {
+          "type": "contrast",
+          "scope": "recurring",
+          "terms": [
+            "Poppy",
+            "Melodic",
+            "Gritty",
+            "Distorted"
+          ],
+          "examples": [
+            "abrasion",
+            "dynamics"
+          ],
+          "summary": "Poppiness and melodic accessibility coexist with grunginess, distortion and unconventional arrangements."
+        },
+        {
+          "type": "coexistence",
+          "scope": "collection",
+          "terms": [
+            "Melodic",
+            "Anguished"
+          ],
+          "examples": [
+            "anguish",
+            "vulnerability"
+          ],
+          "summary": "Different languages, genres and cultural backgrounds can accommodate similar compositional and emotional mechanisms."
+        },
+        {
+          "type": "mechanism",
+          "scope": "collection",
+          "terms": [],
+          "examples": [
+            "dynamics"
+          ],
+          "summary": "Musical compatibility persists independently of listening sequence.",
+          "descriptors": [
+            "Compositional"
+          ],
+          "source": "fletcher"
+        }
+      ],
+      "trackEvidence": {
+        "abrasion": {
+          "focus": "Expressive abrasiveness",
+          "tracks": [
+            "Inevitable",
+            "The Futile",
+            "Woe"
+          ]
+        },
+        "playfulness": {
+          "focus": "Compositional playfulness",
+          "tracks": [
+            "Ciega, Sordomuda",
+            "Chia-Like, I Shall Grow",
+            "Shiksa (Girlfriend)"
+          ]
+        },
+        "vulnerability": {
+          "focus": "Romantic vulnerability",
+          "tracks": [
+            "Antología",
+            "I Want to Know Your Plans",
+            "A Walk Through Hell"
+          ]
+        },
+        "intellectual": {
+          "focus": "Intellectual character",
+          "tracks": [
+            "Octavo Día",
+            "Admit It!!",
+            "Pies Descalzos, Sueños Blancos"
+          ]
+        },
+        "anguish": {
+          "focus": "Melodic anguish",
+          "tracks": [
+            "Si Te Vas",
+            "Total Revenge",
+            "Colorblind"
+          ]
+        },
+        "dynamics": {
+          "focus": "Dynamic expressiveness",
+          "tracks": [
+            "Sombra de Ti",
+            "The Writhing South",
+            "Belt"
+          ]
+        },
+        "irreverence": {
+          "focus": "Irreverence",
+          "tracks": [
+            "Hate Everyone",
+            "Wow, I Can Get Sexual Too",
+            "Te lo agradezco, pero no"
+          ]
+        },
+        "nostalgia": {
+          "focus": "Nostalgia",
+          "tracks": [
+            "Estoy Aquí",
+            "Alive With the Glory of Love",
+            "Dónde Están los Ladrones"
+          ]
+        }
+      },
+      "observations": [
+        {
+          "field": "highestVisibleTrackPosition",
+          "value": 51,
+          "status": "current",
+          "source": "observation"
+        },
+        {
+          "field": "recordedTrackCount",
+          "value": 62,
+          "status": "current",
+          "source": "existingMetadata"
+        },
+        {
+          "field": "screenshotCoverage",
+          "value": "Incomplete sample. Full count pending independent verification.",
+          "status": "current",
+          "source": "observation"
+        }
+      ],
+      "identity": "Hypothetical mutual-cover compatibility between Shakira and Say Anything, with the poppier exceptions established in the canonical description. The compatibility is compositional, textural and expressive across language and genre.",
+      "playback": {
+        "mode": "shuffle",
+        "source": "fletcher",
+        "summary": "Compatibility between constituents carries the identity independently of sequence. Listen on shuffle."
+      },
+      "trackComparisons": [
+        {
+          "tracks": [
+            "Inevitable",
+            "Woe"
+          ],
+          "summary": "Melodic vulnerability alongside increasingly forceful expression.",
+          "type": "illustrative mutual-cover compatibility"
+        },
+        {
+          "tracks": [
+            "Si Te Vas",
+            "Total Revenge"
+          ],
+          "summary": "Romantic frustration through abrasive emotional energy.",
+          "type": "illustrative mutual-cover compatibility"
+        },
+        {
+          "tracks": [
+            "Antología",
+            "I Want to Know Your Plans"
+          ],
+          "summary": "Intimate, direct and relatively exposed romantic songwriting.",
+          "type": "illustrative mutual-cover compatibility"
+        },
+        {
+          "tracks": [
+            "Octavo Día",
+            "Admit It!!"
+          ],
+          "summary": "Critical observation delivered through distinctive vocal personality.",
+          "type": "illustrative mutual-cover compatibility"
+        },
+        {
+          "tracks": [
+            "Ciega, Sordomuda",
+            "Shiksa (Girlfriend)"
+          ],
+          "summary": "Rhythmic playfulness and emotionally expressive melodic construction.",
+          "type": "illustrative mutual-cover compatibility"
+        }
+      ],
+      "basis": {
+        "selectionSha256": "5e56f51238f9ced8f0ef1ebe4d664f03e65a2f29395368603fc863ee89d208b2",
+        "importedTrackCount": 62
+      }
+    },
+    "playlist-ab224cd51fd0d066": {
+      "title": "Rush Jams for Girls",
+      "associations": {
+        "reaffirmed": [
+          "Feminine",
+          "Workout",
+          "Tense"
+        ],
+        "additional": [
+          "Energetic",
+          "Intense",
+          "Explosive",
+          "Driving",
+          "Fast",
+          "Cathartic",
+          "Euphoric",
+          "Empowering",
+          "Confident",
+          "Swaggering",
+          "Angry",
+          "Anguished",
+          "Heartbroken",
+          "Yearning",
+          "Wistful",
+          "Melancholy",
+          "Reflective",
+          "Hopeful",
+          "Joyful",
+          "Sexy",
+          "Sensual",
+          "Flirty",
+          "Wild",
+          "Mischievous",
+          "Playful",
+          "Danceable",
+          "Groovy",
+          "Bouncy",
+          "Catchy",
+          "Melodic",
+          "Sing-along",
+          "Bright",
+          "Shimmering",
+          "Poppy",
+          "Pop",
+          "Rock",
+          "Electronic",
+          "Guitar-driven",
+          "Bass-driven",
+          "Gritty",
+          "Distorted",
+          "Theatrical",
+          "Cinematic",
+          "Nostalgic",
+          "Familiar",
+          "Queer",
+          "Soulful"
+        ]
+      },
+      "coverage": {
+        "Workout": "collection",
+        "Feminine": "recurring",
+        "Cathartic": "recurring",
+        "Energetic": "recurring",
+        "Heartbroken": "examples",
+        "Euphoric": "examples",
+        "Sensual": "examples"
+      },
+      "descriptors": [
+        "Anthemic",
+        "Defiant",
+        "Emotionally exposed",
+        "Assertive",
+        "Liberating",
+        "Vocally expressive",
+        "Determined"
+      ],
+      "relationships": [
+        {
+          "type": "manifestation",
+          "scope": "recurring",
+          "terms": [
+            "Feminine",
+            "Confident",
+            "Empowering"
+          ],
+          "examples": [
+            "agency",
+            "vulnerability"
+          ],
+          "summary": "Femininity manifests through emotional assertiveness, vulnerability, strength and agency."
+        },
+        {
+          "type": "coexistence",
+          "scope": "examples",
+          "terms": [
+            "Heartbroken",
+            "Energetic",
+            "Driving"
+          ],
+          "examples": [
+            "vulnerability",
+            "urgency"
+          ],
+          "summary": "Heartbreak and romantic pain can sustain physical momentum alongside determination."
+        },
+        {
+          "type": "manifestation",
+          "scope": "recurring",
+          "terms": [
+            "Cathartic",
+            "Sing-along",
+            "Intense"
+          ],
+          "examples": [
+            "catharsis"
+          ],
+          "summary": "Catharsis manifests through powerful choruses, emphatic singing and vocal expression."
+        },
+        {
+          "type": "manifestation",
+          "scope": "examples",
+          "terms": [
+            "Sensual",
+            "Sexy",
+            "Confident"
+          ],
+          "examples": [
+            "sensuality"
+          ],
+          "summary": "Sensuality manifests through self-possession, physical confidence and sexual expression alongside independence."
+        },
+        {
+          "type": "contrast",
+          "scope": "examples",
+          "terms": [
+            "Euphoric",
+            "Anguished"
+          ],
+          "examples": [
+            "euphoria",
+            "vulnerability"
+          ],
+          "summary": "Musical euphoria can coexist with emotional distress."
+        },
+        {
+          "type": "manifestation",
+          "scope": "recurring",
+          "terms": [
+            "Nostalgic",
+            "Familiar",
+            "Pop",
+            "Rock"
+          ],
+          "examples": [
+            "nostalgia"
+          ],
+          "summary": "Nostalgia draws on shared cultural recognition of feminine pop and alternative rock anthems."
+        },
+        {
+          "type": "coexistence",
+          "scope": "collection",
+          "terms": [
+            "Workout",
+            "Empowering",
+            "Tense"
+          ],
+          "examples": [
+            "defiance",
+            "urgency"
+          ],
+          "summary": "Physical exertion accompanies empowerment, vulnerability, frustration and determination."
+        }
+      ],
+      "trackEvidence": {
+        "agency": {
+          "focus": "Feminine agency",
+          "tracks": [
+            "It's My Life",
+            "Rehab",
+            "Stronger (What Doesn't Kill You)"
+          ]
+        },
+        "vulnerability": {
+          "focus": "Emotional vulnerability",
+          "tracks": [
+            "Torn",
+            "Wrecking Ball",
+            "Behind These Hazel Eyes"
+          ]
+        },
+        "defiance": {
+          "focus": "Defiance",
+          "tracks": [
+            "Since U Been Gone",
+            "My Happy Ending",
+            "Zombie"
+          ]
+        },
+        "euphoria": {
+          "focus": "Euphoria",
+          "tracks": [
+            "Only Girl (In The World)",
+            "I Wanna Dance with Somebody",
+            "Hung Up"
+          ]
+        },
+        "catharsis": {
+          "focus": "Catharsis",
+          "tracks": [
+            "Elastic Heart",
+            "Bring Me To Life",
+            "Wrecking Ball"
+          ]
+        },
+        "sensuality": {
+          "focus": "Sensuality",
+          "tracks": [
+            "Maneater",
+            "Hot Wet Delirious",
+            "Whenever, Wherever"
+          ]
+        },
+        "nostalgia": {
+          "focus": "Nostalgia",
+          "tracks": [
+            "I'm Like A Bird",
+            "Torn",
+            "My Happy Ending"
+          ]
+        },
+        "urgency": {
+          "focus": "Emotional urgency",
+          "tracks": [
+            "All The Things She Said",
+            "Behind These Hazel Eyes",
+            "Bring Me To Life"
+          ]
+        }
+      },
+      "observations": [
+        {
+          "field": "visibleNumberedEntries",
+          "value": 20,
+          "status": "current",
+          "source": "observation"
+        },
+        {
+          "field": "recordedTrackCount",
+          "value": 22,
+          "status": "current",
+          "source": "existingMetadata"
+        },
+        {
+          "field": "screenshotCoverage",
+          "value": "Visible entry count differs from the existing dossier. Complete count pending reconciliation.",
+          "status": "current",
+          "source": "observation"
+        }
+      ],
+      "basis": {
+        "selectionSha256": "0e6ce8297b6c495eae21598331991948d332b0a99ebefc2310ab125bfff1432e",
+        "importedTrackCount": 22
+      }
+    },
+    "spotify-3S8RY6mo2a9JIUpmSa7GAo": {
+      "title": "Critical Thinking at the Club",
+      "associations": {
+        "reaffirmed": [
+          "Hip-hop",
+          "Reflective",
+          "Groovy",
+          "Bass-driven"
+        ],
+        "additional": [
+          "Confident",
+          "Swaggering",
+          "Empowering",
+          "Communal",
+          "Danceable",
+          "Party",
+          "Funky",
+          "Bouncy",
+          "Catchy",
+          "Melodic",
+          "Soulful",
+          "Electronic",
+          "R&B",
+          "Intense",
+          "Energetic",
+          "Mischievous",
+          "Playful",
+          "Angry",
+          "Anguished",
+          "Hopeful",
+          "Optimistic",
+          "Cathartic",
+          "Theatrical",
+          "Cinematic",
+          "Gritty",
+          "Dark",
+          "Tense",
+          "Sexy",
+          "Masculine",
+          "Feminine",
+          "Familiar",
+          "Nostalgic",
+          "Sing-along",
+          "Poppy"
+        ],
+        "notAccepted": {
+          "Sensual": "Explicitly not accepted. Sexy remains supported.",
+          "Euphoric": "Explicitly not accepted."
+        }
+      },
+      "coverage": {
+        "Reflective": "collection",
+        "Groovy": "collection",
+        "Swaggering": "recurring",
+        "Confident": "recurring",
+        "Mischievous": "examples",
+        "Empowering": "examples"
+      },
+      "descriptors": [
+        "Intellectually stimulating",
+        "Socially conscious",
+        "Observational",
+        "Argumentative",
+        "Witty",
+        "Subversive",
+        "Assertive",
+        "Lyrically intricate"
+      ],
+      "relationships": [
+        {
+          "type": "manifestation",
+          "scope": "collection",
+          "terms": [
+            "Reflective"
+          ],
+          "examples": [
+            "intellectual",
+            "reflection"
+          ],
+          "summary": "Reflectiveness manifests through intellectual stimulation, questioning, analysis and social observation, beyond emotional introspection."
+        },
+        {
+          "type": "coexistence",
+          "scope": "collection",
+          "terms": [
+            "Reflective",
+            "Groovy",
+            "Danceable"
+          ],
+          "examples": [
+            "intellectual",
+            "rhythm"
+          ],
+          "summary": "Rhythmic enjoyment and thought-provoking lyrics coexist within individual tracks."
+        },
+        {
+          "type": "mechanism",
+          "scope": "recurring",
+          "terms": [
+            "Swaggering",
+            "Confident",
+            "Reflective"
+          ],
+          "examples": [
+            "swagger",
+            "intellectual"
+          ],
+          "summary": "Swagger and confidence reinforce the delivery of arguments, observations and cultural commentary."
+        },
+        {
+          "type": "manifestation",
+          "scope": "examples",
+          "terms": [
+            "Mischievous",
+            "Playful"
+          ],
+          "examples": [
+            "mischief"
+          ],
+          "summary": "Mischievousness manifests through wit, irony, sarcasm and provocative wordplay."
+        },
+        {
+          "type": "mechanism",
+          "scope": "examples",
+          "terms": [
+            "Familiar",
+            "Communal",
+            "Empowering"
+          ],
+          "examples": [
+            "collective"
+          ],
+          "summary": "Collective recognition and shared cultural experiences can contribute to empowerment and solidarity."
+        },
+        {
+          "type": "coexistence",
+          "scope": "recurring",
+          "terms": [
+            "Catchy",
+            "Groovy",
+            "Hip-hop"
+          ],
+          "examples": [
+            "rhythm"
+          ],
+          "summary": "Intricate phrasing and rhythmic production coexist with catchy hooks and musical accessibility."
+        },
+        {
+          "type": "contrast",
+          "scope": "examples",
+          "terms": [
+            "Angry",
+            "Hopeful",
+            "Optimistic",
+            "Cathartic"
+          ],
+          "examples": [
+            "contrast"
+          ],
+          "summary": "Social criticism and frustration can coexist with hopefulness, optimism and catharsis."
+        }
+      ],
+      "trackEvidence": {
+        "intellectual": {
+          "focus": "Intellectual engagement",
+          "tracks": [
+            "All Falls Down",
+            "Black SpiderMan",
+            "A.D.H.D."
+          ]
+        },
+        "swagger": {
+          "focus": "Swagger",
+          "tracks": [
+            "HUMBLE.",
+            "IV. Sweatpants",
+            "POWER"
+          ]
+        },
+        "collective": {
+          "focus": "Collective empowerment",
+          "tracks": [
+            "Alright",
+            "Formation",
+            "Jesus Walks"
+          ]
+        },
+        "rhythm": {
+          "focus": "Rhythmic sophistication",
+          "tracks": [
+            "I Gotcha",
+            "No Role Modelz",
+            "Clint Eastwood"
+          ]
+        },
+        "reflection": {
+          "focus": "Reflection",
+          "tracks": [
+            "Heard 'Em Say",
+            "Superstar",
+            "All Falls Down"
+          ]
+        },
+        "mischief": {
+          "focus": "Mischievousness",
+          "tracks": [
+            "IV. Sweatpants",
+            "HUMBLE.",
+            "I Gotcha"
+          ]
+        },
+        "contrast": {
+          "focus": "Emotional contrast",
+          "tracks": [
+            "Alright",
+            "Heard 'Em Say",
+            "Black SpiderMan"
+          ]
+        },
+        "theatrical": {
+          "focus": "Theatricality",
+          "tracks": [
+            "POWER",
+            "Jesus Walks",
+            "Formation"
+          ]
+        }
+      },
+      "observations": [
+        {
+          "field": "visibleTrackEntries",
+          "value": 14,
+          "status": "current",
+          "source": "observation"
+        }
+      ],
+      "identity": "Intellectual stimulation contributes directly to enjoyment and excitement.",
+      "basis": {
+        "selectionSha256": "9be6f2b2d0187d172690e0fba112a1447338d1c349c41000fcae6770a7ea2ea2",
+        "importedTrackCount": 14
+      }
+    },
+    "spotify-1Dj2DoBfFGhJy6H1Qjbe3b": {
+      "title": "Perreo Violento",
+      "associations": {
+        "reaffirmed": [
+          "Tropical",
+          "Bass-driven",
+          "Intense",
+          "Groovy",
+          "Danceable"
+        ],
+        "additional": [
+          "Reggaetón",
+          "Heavy",
+          "Energetic",
+          "Explosive",
+          "Driving",
+          "Fast",
+          "Tense",
+          "Wild",
+          "Chaotic",
+          "Gritty",
+          "Distorted",
+          "Electronic",
+          "Sexy",
+          "Sensual",
+          "Flirty",
+          "Confident",
+          "Swaggering",
+          "Masculine",
+          "Feminine",
+          "Mischievous",
+          "Playful",
+          "Bouncy",
+          "Catchy",
+          "Melodic",
+          "Sing-along",
+          "Party",
+          "Communal",
+          "Workout",
+          "Empowering",
+          "Euphoric",
+          "Cathartic",
+          "Carefree",
+          "Nostalgic",
+          "Familiar",
+          "Hip-hop",
+          "Dark",
+          "Funky"
+        ],
+        "notAccepted": {
+          "Poppy": "Explicitly not accepted. Catchy and Melodic remain supported independently."
+        }
+      },
+      "coverage": {
+        "Reggaetón": "collection",
+        "Intense": "collection",
+        "Danceable": "collection",
+        "Bass-driven": "collection",
+        "Heavy": "recurring",
+        "Groovy": "recurring",
+        "Swaggering": "recurring",
+        "Mischievous": "examples",
+        "Nostalgic": "examples",
+        "Sensual": "examples"
+      },
+      "descriptors": [
+        "Physically compelling",
+        "Percussive",
+        "Insistent",
+        "Visceral",
+        "Uninhibited",
+        "Commanding",
+        "Relentless",
+        "Provocative"
+      ],
+      "relationships": [
+        {
+          "type": "manifestation",
+          "scope": "recurring",
+          "terms": [
+            "Heavy",
+            "Bass-driven"
+          ],
+          "examples": [
+            "heavy",
+            "force"
+          ],
+          "summary": "Bass, rhythmic pressure and emphatic percussion convey heaviness without requiring distorted guitars."
+        },
+        {
+          "type": "manifestation",
+          "scope": "examples",
+          "terms": [
+            "Sensual",
+            "Sexy",
+            "Intense"
+          ],
+          "examples": [
+            "sexual"
+          ],
+          "summary": "Physical force, rhythmic aggression and commanding delivery can express sensuality and sexuality."
+        },
+        {
+          "type": "mechanism",
+          "scope": "collection",
+          "terms": [
+            "Intense",
+            "Groovy",
+            "Danceable"
+          ],
+          "examples": [
+            "force",
+            "dynamics"
+          ],
+          "summary": "Moderate tempos can produce exceptionally forceful physical experiences. Speed is one route to intensity."
+        },
+        {
+          "type": "manifestation",
+          "scope": "recurring",
+          "terms": [
+            "Swaggering",
+            "Confident"
+          ],
+          "examples": [
+            "swagger"
+          ],
+          "summary": "Swagger manifests through rhythmic authority, confident vocal phrasing and instrumental emphasis."
+        },
+        {
+          "type": "manifestation",
+          "scope": "examples",
+          "terms": [
+            "Wild",
+            "Chaotic",
+            "Danceable"
+          ],
+          "examples": [
+            "wildness"
+          ],
+          "summary": "Wildness manifests through uninhibited physical expression, rhythmic excess and irreverence."
+        },
+        {
+          "type": "coexistence",
+          "scope": "examples",
+          "terms": [
+            "Mischievous",
+            "Playful",
+            "Sexy"
+          ],
+          "examples": [
+            "mischief",
+            "sexual"
+          ],
+          "summary": "Provocative humor and mischief coexist with explicitness and assertive physical desire."
+        },
+        {
+          "type": "manifestation",
+          "scope": "examples",
+          "terms": [
+            "Nostalgic",
+            "Reggaetón",
+            "Familiar"
+          ],
+          "examples": [
+            "nostalgia"
+          ],
+          "summary": "Recognizable reggaetón rhythms persist across production styles and eras, creating nostalgia through cultural continuity."
+        }
+      ],
+      "trackEvidence": {
+        "force": {
+          "focus": "Rhythmic force",
+          "tracks": [
+            "Rakata",
+            "Rompe",
+            "Guaya Guaya"
+          ]
+        },
+        "heavy": {
+          "focus": "Heaviness",
+          "tracks": [
+            "PA' ROMPERLA",
+            "La Jumpa",
+            "RX"
+          ]
+        },
+        "sexual": {
+          "focus": "Sexual expression",
+          "tracks": [
+            "Bellacoso",
+            "Freakytona",
+            "En La Cama"
+          ]
+        },
+        "swagger": {
+          "focus": "Swagger",
+          "tracks": [
+            "Punto Y Aparte",
+            "Al Natural",
+            "SI SABE FERXXO"
+          ]
+        },
+        "wildness": {
+          "focus": "Wildness",
+          "tracks": [
+            "Safaera",
+            "Agárrale el Pantalón",
+            "EoO"
+          ]
+        },
+        "mischief": {
+          "focus": "Mischievousness",
+          "tracks": [
+            "Bichiyal",
+            "B de Bellako",
+            "Me Porto Bonito"
+          ]
+        },
+        "collective": {
+          "focus": "Collective energy",
+          "tracks": [
+            "Llegamos A La Disco",
+            "Siente El Boom",
+            "Party Amanecio"
+          ]
+        },
+        "nostalgia": {
+          "focus": "Nostalgia",
+          "tracks": [
+            "Baila Morena",
+            "Guatauba",
+            "El Teléfono"
+          ]
+        },
+        "dynamics": {
+          "focus": "Dynamic intensity",
+          "tracks": [
+            "Safaera",
+            "Tra Tra Tra Remix",
+            "CLAP!"
+          ]
+        }
+      },
+      "observations": [
+        {
+          "field": "highestVisibleTrackPosition",
+          "value": 63,
+          "status": "current",
+          "source": "observation"
+        },
+        {
+          "field": "recordedTrackCount",
+          "value": 64,
+          "status": "current",
+          "source": "existingMetadata"
+        },
+        {
+          "field": "partiallyHiddenTrackNumbers",
+          "value": [
+            24,
+            25
+          ],
+          "status": "current",
+          "source": "observation"
+        },
+        {
+          "field": "screenshotCoverage",
+          "value": "The full count remains pending reconciliation.",
+          "status": "current",
+          "source": "observation"
+        }
+      ],
+      "identity": "Physical compulsion is a defining listening experience and curatorial characteristic.",
+      "basis": {
+        "selectionSha256": "4b3fca4c904a1f49b969ea11462586f9ca530e63b280aa6098eb55a56a2a911f",
+        "importedTrackCount": 64
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "aspect": "Emotional disposition",
+      "manifestations": {
+        "spotify-5hOoQOPMIQw9zdnwOyAeSf": "Pressurized and defiant",
+        "spotify-4bUf9TaNWIh3usIMz3qvZo": "Earnest and determined",
+        "playlist-ab224cd51fd0d066": "Personally expressive and assertive"
+      }
+    },
+    {
+      "term": "Cathartic",
+      "manifestations": {
+        "spotify-5hOoQOPMIQw9zdnwOyAeSf": "Discharging tension",
+        "spotify-4bUf9TaNWIh3usIMz3qvZo": "Moving through tension",
+        "playlist-ab224cd51fd0d066": "Expressing tension"
+      }
+    },
+    {
+      "aspect": "Musical propulsion",
+      "manifestations": {
+        "spotify-5hOoQOPMIQw9zdnwOyAeSf": "Rhythmic force",
+        "spotify-4bUf9TaNWIh3usIMz3qvZo": "Anthemic momentum",
+        "playlist-ab224cd51fd0d066": "Vocal intensity and rhythmic movement"
+      }
+    },
+    {
+      "term": "Empowering",
+      "manifestations": {
+        "spotify-5hOoQOPMIQw9zdnwOyAeSf": "Resistance to pressure",
+        "spotify-4bUf9TaNWIh3usIMz3qvZo": "Perseverance",
+        "playlist-ab224cd51fd0d066": "Reclamation of agency"
+      }
+    },
+    {
+      "aspect": "Emotional vulnerability",
+      "manifestations": {
+        "spotify-5hOoQOPMIQw9zdnwOyAeSf": "Frequently abrasive",
+        "spotify-4bUf9TaNWIh3usIMz3qvZo": "Sentimental and earnest",
+        "playlist-ab224cd51fd0d066": "Exposed and emphatic"
+      }
+    },
+    {
+      "term": "Reflective",
+      "manifestations": {
+        "spotify-27l4eRSe8xCf7XHuy3ZSMj": "Philosophical observation through relaxed musical expression",
+        "playlist-8a9030a43788696d": "Sentimental, individualistic introspection",
+        "playlist-44792b7742effc2f": "Reflection on identity and belonging",
+        "playlist-9fe21c7c301871ea": "Deep emotional recognition",
+        "spotify-3S8RY6mo2a9JIUpmSa7GAo": "Active intellectual engagement and critical examination"
+      }
+    },
+    {
+      "term": "Danceable",
+      "manifestations": {
+        "spotify-1Dj2DoBfFGhJy6H1Qjbe3b": "Compelled by rhythmic force",
+        "playlist-1487ad2e60214b70": "Available despite emotional pain"
+      },
+      "sharedTrackEvidence": {
+        "tracks": [
+          "Porque Me Tratas Así?",
+          "ADIVINO"
+        ],
+        "summary": "The same tracks can meet distinct curatorial criteria through different aspects of their musical identity."
+      }
+    },
+    {
+      "term": "Sensual",
+      "manifestations": {
+        "spotify-1Dj2DoBfFGhJy6H1Qjbe3b": "Insistent and uninhibited",
+        "playlist-1487ad2e60214b70": "Entangled with longing and attachment"
+      }
+    },
+    {
+      "term": "Swaggering",
+      "manifestations": {
+        "spotify-1Dj2DoBfFGhJy6H1Qjbe3b": "Rhythmic authority",
+        "playlist-1487ad2e60214b70": "Sometimes emotional self-protection"
+      }
+    },
+    {
+      "aspect": "Intensity",
+      "manifestations": {
+        "spotify-1Dj2DoBfFGhJy6H1Qjbe3b": "Primarily physical and rhythmic",
+        "playlist-1487ad2e60214b70": "Frequently emotional and melodic"
+      }
+    },
+    {
+      "term": "Nostalgic",
+      "manifestations": {
+        "spotify-1Dj2DoBfFGhJy6H1Qjbe3b": "Continuity of perreo culture",
+        "playlist-1487ad2e60214b70": "Musical and romantic recollection"
+      }
+    },
+    {
+      "aspect": "Listening purpose",
+      "manifestations": {
+        "spotify-1Dj2DoBfFGhJy6H1Qjbe3b": "Experiencing physical propulsion",
+        "playlist-1487ad2e60214b70": "Inhabiting romantic disappointment"
+      }
+    },
+    {
+      "aspect": "Curatorial mechanism",
+      "manifestations": {
+        "spotify-0eCnNf1s8BE9miDBntpARK": "Shared musical disposition across disparate genres",
+        "playlist-5aaa79358b7ec12e": "Ordered emotional progression",
+        "playlist-89e420ec8ea3e5d8": "Cross-artist compositional and expressive compatibility"
+      }
+    }
+  ]
+}

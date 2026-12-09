@@ -1,0 +1,124 @@
+[
+  {
+    "title": "Picky",
+    "gap": "A core taxonomy anchor with only a few qualifying families. The description separates optimistic sound from happy subject matter, while the broad artist roster leaves the shared musical mechanism open.",
+    "diagnostic": "Defining criterion and manifestation",
+    "questions": [
+      "Which tracks share the same treble-heavy optimism while differing in emotional content? Which bright or poppy track would still fail the Picky test?"
+    ],
+    "basis": "Secondary audit hypothesis; requires Fletcher’s track-based validation.",
+    "priority": "Secondary batch 1"
+  },
+  {
+    "title": "Strength potion",
+    "gap": "The ordered climb from despair to confidence is strong evidence of purpose. Isolated affinities cannot tell which tracks belong to which stage of the arc.",
+    "diagnostic": "Emotional purpose and sequence",
+    "questions": [
+      "Which tracks mark the transition from despair to renewed confidence? Which qualities describe only the opening, middle, or ending?"
+    ],
+    "basis": "Secondary audit hypothesis; requires Fletcher’s track-based validation.",
+    "priority": "Secondary batch 1"
+  },
+  {
+    "title": "Multi-cultural Grunge",
+    "gap": "The shared writing and expressive logic of Shakira and Say Anything is the inclusion test. The current artist inferences suggest grit and melody without articulating what makes the pairing work.",
+    "diagnostic": "Cross-artist mechanism",
+    "questions": [
+      "Choose a pair of tracks that either artist could plausibly cover. What compositional, vocal or textural features pass the test, and which poppier tracks fail it?"
+    ],
+    "basis": "Secondary audit hypothesis; requires Fletcher’s track-based validation.",
+    "priority": "Secondary batch 1"
+  },
+  {
+    "title": "Rush Jams for Girls",
+    "gap": "The purpose and stress are clear. Musical manifestations of girlier motivation are not independently described. The primary review supplies useful comparisons for Rush Jams and Rush Jams for Bois.",
+    "diagnostic": "Comparative manifestation",
+    "questions": [
+      "Which tracks express motivation or femininity through their sound or attitude? How do their dynamics and emotional trajectory differ from the other Rush Jams lists?"
+    ],
+    "basis": "Secondary audit hypothesis; requires Fletcher’s track-based validation.",
+    "priority": "Secondary batch 1"
+  },
+  {
+    "title": "Critical Thinking at the Club",
+    "gap": "The club-debate metaphor points to a relationship between rhythmic energy and thought-provoking content. The roster offers a useful lead, but the relationship is thinly represented.",
+    "diagnostic": "Cross-dimensional relationship",
+    "questions": [
+      "Which tracks would work both as dance music and as an invitation to debate? Do thoughtfulness and bodily movement occur together or in different parts of the list?"
+    ],
+    "basis": "Secondary audit hypothesis; requires Fletcher’s track-based validation.",
+    "priority": "Secondary batch 1"
+  },
+  {
+    "title": "Perreo Violento",
+    "gap": "The forceful pulse is clearly documented. Its dynamic mechanism and possible overlap with controlled swagger or emotional restraint merit comparison with the physicality of Perreo despechoso.",
+    "diagnostic": "Rhythmic manifestation and contrast",
+    "questions": [
+      "Which examples make the beat feel physically insistent? How do pressure, sensuality and danceability differ from Perreo despechoso?"
+    ],
+    "basis": "Secondary audit hypothesis; requires Fletcher’s track-based validation.",
+    "priority": "Secondary batch 1"
+  },
+  {
+    "title": "Hoedown party",
+    "gap": "A genre-crossing selection is linked by a small dose of yeehaw. Artist or genre tags alone may miss which specific gesture belongs to the inclusion rule.",
+    "diagnostic": "Defining criterion across genres",
+    "questions": [
+      "Which instrumental, vocal or rhythmic gestures qualify a non-country track? Offer an example that sounds country-adjacent but still would not fit."
+    ],
+    "basis": "Secondary audit hypothesis; requires Fletcher’s track-based validation.",
+    "priority": "Secondary batch 2"
+  },
+  {
+    "title": "A little bit party",
+    "gap": "Party atmosphere with a desire to stay seated is already written into the notes. Only a narrow set of families is represented and the threshold between background company and movement remains uncertain.",
+    "diagnostic": "Listening purpose and attention",
+    "questions": [
+      "What preserves the party feeling at low exertion? Which tracks invite a shimmy and which work mainly as social background? Compare with Electrovegan if useful."
+    ],
+    "basis": "Secondary audit hypothesis; requires Fletcher’s track-based validation.",
+    "priority": "Secondary batch 2"
+  },
+  {
+    "title": "Lava Lamp",
+    "gap": "The metaphor supplies a strongly recognizable sense of movement but little literal sonic description. Artist-derived bass and groove leave open the shared texture, pacing and transitions.",
+    "diagnostic": "Metaphor to musical texture",
+    "questions": [
+      "Which tracks make the movement feel slow, suspended or viscous? Is the effect carried by bass, rhythm, vocal delivery or something else?"
+    ],
+    "basis": "Secondary audit hypothesis; requires Fletcher’s track-based validation.",
+    "priority": "Secondary batch 2"
+  },
+  {
+    "title": "One Tree Hill Boys",
+    "gap": "The notes describe embodiment of fictional characters, as in the already reviewed counterpart. Existing associations emphasize the emo roster and leave the character-to-sound interpretation sparse.",
+    "diagnostic": "Curatorial embodiment",
+    "questions": [
+      "What makes a track sound like the characters themselves? Which qualities overlap with the girls' playlist, and where does the analogy break?"
+    ],
+    "basis": "Secondary audit hypothesis; requires Fletcher’s track-based validation.",
+    "priority": "Secondary batch 2"
+  },
+  {
+    "title": "Hello Mellow",
+    "gap": "A broad relaxed catch-all explicitly rewards optional attention. Existing traits leave open which different instrumental, textural and emotional routes reliably qualify.",
+    "diagnostic": "Broad collection and attention",
+    "archive": "The historical Spotify header shows 601 songs and 39 hr 12 min. The exhibition has a separate count and duration. The header does not include track titles.",
+    "archiveFile": "images/hello_mellow.png",
+    "questions": [
+      "What can be distinctive, sad or energetic while still belonging here? Choose examples that work as background and others that reward close attention, then explain what they share."
+    ],
+    "basis": "Secondary audit hypothesis; requires Fletcher’s track-based validation.",
+    "priority": "Secondary batch 2"
+  },
+  {
+    "title": "Early 2k Hip Hop and R&B",
+    "gap": "The large time capsule names multiple traditions and emphasizes shuffling. It likely holds distinct kinds of familiarity and physical groove that a single genre or period summary flattens.",
+    "diagnostic": "Cultural familiarity and breadth",
+    "questions": [
+      "Which track clusters represent different eras, scenes or kinds of recognition? When is familiarity cultural, when is it personal, and which contrasts are valuable to retain?"
+    ],
+    "basis": "Secondary audit hypothesis; requires Fletcher’s track-based validation.",
+    "priority": "Secondary batch 2"
+  }
+]

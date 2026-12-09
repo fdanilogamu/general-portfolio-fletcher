@@ -1,0 +1,1110 @@
+{
+  "schemaVersion": 1,
+  "batch": "004",
+  "provenance": {
+    "validation": "Fletcher validated the collaborative findings as reported in the primary completion handoff.",
+    "interpretation": "George 82’s interpretation of Fletcher’s Spotify screenshots and musical knowledge, validated by Fletcher.",
+    "observation": "Spotify screenshot observations reported in the primary completion handoff.",
+    "fletcher": "Explicit clarification from Fletcher in the primary completion handoff.",
+    "fletcherJack": "Fletcher’s explicit shimmering examples from the Jack jams review, also present in this collection.",
+    "previousExhibition": "Existing exhibition metadata or runtime evidence status before the primary completion batch."
+  },
+  "records": {
+    "spotify-7knL63mJG1p0JPZ2H38qfp": {
+      "title": "Creatures",
+      "associations": {
+        "reaffirmed": [
+          "Dark",
+          "Wild",
+          "Sexy",
+          "Mischievous",
+          "Eerie",
+          "Gritty",
+          "Electronic",
+          "Intense"
+        ],
+        "additional": [
+          "Chaotic",
+          "Heavy",
+          "Distorted",
+          "Angry",
+          "Anguished",
+          "Tense",
+          "Explosive",
+          "Cathartic",
+          "Sensual",
+          "Confident",
+          "Swaggering",
+          "Bass-driven",
+          "Guitar-driven",
+          "Energetic",
+          "Driving",
+          "Theatrical",
+          "Cinematic",
+          "Mystical",
+          "Dreamlike",
+          "Rock",
+          "Hip-hop",
+          "Groovy",
+          "Danceable",
+          "Catchy",
+          "Melodic",
+          "Feminine",
+          "Masculine",
+          "Empowering",
+          "Playful",
+          "Lonely",
+          "Reflective"
+        ]
+      },
+      "coverage": {
+        "Wild": "collection",
+        "Mischievous": "recurring",
+        "Intense": "recurring",
+        "Sensual": "examples",
+        "Anguished": "examples",
+        "Heavy": "examples",
+        "Mystical": "examples"
+      },
+      "descriptors": [
+        "Feral",
+        "Primal",
+        "Visceral",
+        "Menacing",
+        "Predatory",
+        "Uninhibited",
+        "Abrasive",
+        "Instinctive",
+        "Hypnotic"
+      ],
+      "relationships": [
+        {
+          "type": "manifestation",
+          "scope": "collection",
+          "terms": [
+            "Wild",
+            "Intense"
+          ],
+          "examples": [
+            "aggression"
+          ],
+          "summary": "Wildness manifests through instinctive emotional and physical expression without conventional social restraint."
+        },
+        {
+          "type": "manifestation",
+          "scope": "examples",
+          "terms": [
+            "Sensual",
+            "Wild"
+          ],
+          "examples": [
+            "sensuality"
+          ],
+          "summary": "Sensuality can manifest through ferocity, aggression and uninhibited physical expression."
+        },
+        {
+          "type": "manifestation",
+          "scope": "recurring",
+          "terms": [
+            "Mischievous",
+            "Eerie"
+          ],
+          "examples": [
+            "mischief",
+            "eerie"
+          ],
+          "summary": "Mischievousness acquires an unsettling, provocative or menacing character."
+        },
+        {
+          "type": "manifestation",
+          "scope": "examples",
+          "terms": [
+            "Anguished",
+            "Gritty",
+            "Distorted"
+          ],
+          "examples": [
+            "anguish"
+          ],
+          "summary": "Anguish manifests through raw expression, including abrasive instrumentation and forceful vocals."
+        },
+        {
+          "type": "mechanism",
+          "scope": "examples",
+          "terms": [
+            "Heavy",
+            "Bass-driven",
+            "Dark",
+            "Tense"
+          ],
+          "examples": [
+            "heavy",
+            "hypnotic"
+          ],
+          "summary": "Bass weight, ominous textures and rhythmic insistence can create an imposing presence in relatively restrained arrangements. Loudness is optional."
+        },
+        {
+          "type": "manifestation",
+          "scope": "examples",
+          "terms": [
+            "Mystical",
+            "Theatrical"
+          ],
+          "examples": [
+            "eerie",
+            "theatrical",
+            "hypnotic"
+          ],
+          "summary": "Mysticism manifests through unfamiliar sonic environments, strange vocal textures, ritualistic repetition and dramatic arrangements."
+        },
+        {
+          "type": "coexistence",
+          "scope": "recurring",
+          "terms": [
+            "Confident",
+            "Swaggering",
+            "Wild"
+          ],
+          "examples": [
+            "mischief",
+            "aggression"
+          ],
+          "summary": "Confidence and swagger coexist with emotional volatility and uninhibited wildness."
+        }
+      ],
+      "trackEvidence": {
+        "aggression": {
+          "focus": "Instinctive aggression",
+          "tracks": [
+            "Bonfire",
+            "Last Resort",
+            "Crawling"
+          ]
+        },
+        "sensuality": {
+          "focus": "Feral sensuality",
+          "tracks": [
+            "Animals",
+            "bad guy",
+            "Spookie Coochie"
+          ]
+        },
+        "anguish": {
+          "focus": "Anguish",
+          "tracks": [
+            "u",
+            "The Kill",
+            "Crawling"
+          ]
+        },
+        "eerie": {
+          "focus": "Eeriness",
+          "tracks": [
+            "bury a friend",
+            "Rituel",
+            "Heathens"
+          ]
+        },
+        "heavy": {
+          "focus": "Musical heaviness",
+          "tracks": [
+            "Berghain",
+            "Crown On the Ground",
+            "Bring Me To Life"
+          ]
+        },
+        "mischief": {
+          "focus": "Mischievousness",
+          "tracks": [
+            "bad guy",
+            "Monster",
+            "Bonfire"
+          ]
+        },
+        "theatrical": {
+          "focus": "Theatricality",
+          "tracks": [
+            "Berghain",
+            "Bring Me To Life",
+            "My Songs Know What You Did In The Dark"
+          ]
+        },
+        "hypnotic": {
+          "focus": "Hypnotic intensity",
+          "tracks": [
+            "Seven Nation Army",
+            "Rituel",
+            "Sail"
+          ]
+        }
+      },
+      "observations": [
+        {
+          "field": "visibleTrackEntries",
+          "value": 19,
+          "status": "current",
+          "source": "observation"
+        }
+      ],
+      "basis": {
+        "selectionSha256": "6f5ace6652eb1b37bf112405b8b9a15bc0e65a28870b9fadebe6be017becf250",
+        "importedTrackCount": 19
+      }
+    },
+    "spotify-4M7TUy5tmdu8UIzXfDTxoR": {
+      "title": "Marshmallow Hype",
+      "associations": {
+        "reaffirmed": [
+          "Gentle",
+          "Bubbly",
+          "Poppy",
+          "Melodic",
+          "Shimmering"
+        ],
+        "additional": [
+          "Feminine",
+          "Queer",
+          "Bright",
+          "Playful",
+          "Bouncy",
+          "Catchy",
+          "Danceable",
+          "Energetic",
+          "Groovy",
+          "Smooth",
+          "Warm",
+          "Flirty",
+          "Sensual",
+          "Sexy",
+          "Confident",
+          "Carefree",
+          "Joyful",
+          "Romantic",
+          "Tender",
+          "Wistful",
+          "Yearning",
+          "Nostalgic",
+          "Familiar",
+          "Sing-along",
+          "Electronic",
+          "Pop",
+          "Bass-driven",
+          "Empowering",
+          "Mischievous",
+          "Dreamlike"
+        ],
+        "notAccepted": {
+          "Euphoric": "Explicitly not accepted. Joyful, Bright and Energetic remain supported independently."
+        }
+      },
+      "coverage": {
+        "Gentle": "collection",
+        "Energetic": "collection",
+        "Shimmering": "recurring",
+        "Feminine": "recurring",
+        "Sensual": "examples",
+        "Nostalgic": "examples"
+      },
+      "descriptors": [
+        "Fluffy",
+        "Rounded",
+        "Glossy",
+        "Buoyant",
+        "Effervescent",
+        "Soft-edged",
+        "Sweet"
+      ],
+      "relationships": [
+        {
+          "type": "coexistence",
+          "scope": "collection",
+          "terms": [
+            "Gentle",
+            "Energetic",
+            "Danceable"
+          ],
+          "examples": [
+            "gentle",
+            "rhythm"
+          ],
+          "summary": "Gentleness manifests through rounded, soft-edged textures alongside energetic rhythms and physical movement."
+        },
+        {
+          "type": "manifestation",
+          "scope": "recurring",
+          "terms": [
+            "Feminine",
+            "Melodic",
+            "Playful",
+            "Confident"
+          ],
+          "examples": [
+            "feminine",
+            "bubbly"
+          ],
+          "summary": "Femininity manifests through buoyancy, melodic sweetness, playfulness and self-assurance."
+        },
+        {
+          "type": "manifestation",
+          "scope": "examples",
+          "terms": [
+            "Sensual",
+            "Smooth",
+            "Groovy",
+            "Playful"
+          ],
+          "examples": [
+            "sensuality",
+            "rhythm"
+          ],
+          "summary": "Sensuality manifests through smoothness, movement and relatively light, playful physical expression."
+        },
+        {
+          "type": "contrast",
+          "scope": "examples",
+          "terms": [
+            "Bright",
+            "Yearning",
+            "Romantic"
+          ],
+          "examples": [
+            "contrast"
+          ],
+          "summary": "Bright arrangements can coexist with yearning, romantic disappointment and emotional complexity."
+        },
+        {
+          "type": "mechanism",
+          "scope": "recurring",
+          "terms": [
+            "Shimmering",
+            "Electronic",
+            "Melodic"
+          ],
+          "examples": [
+            "shimmer"
+          ],
+          "summary": "Luminous electronic textures and melodic layers contribute to the fluffy character."
+        },
+        {
+          "type": "manifestation",
+          "scope": "recurring",
+          "terms": [
+            "Confident",
+            "Empowering",
+            "Playful"
+          ],
+          "examples": [
+            "feminine",
+            "bubbly"
+          ],
+          "summary": "Confidence and empowerment can manifest through polished, playful expression without abrasive instrumentation."
+        },
+        {
+          "type": "manifestation",
+          "scope": "examples",
+          "terms": [
+            "Nostalgic",
+            "Familiar",
+            "Pop"
+          ],
+          "examples": [
+            "nostalgia"
+          ],
+          "summary": "Nostalgia manifests through recognizable pop melodies and production styles across generations."
+        }
+      ],
+      "trackEvidence": {
+        "gentle": {
+          "focus": "Gentleness",
+          "tracks": [
+            "BIRDS OF A FEATHER",
+            "The Way",
+            "BESO"
+          ]
+        },
+        "bubbly": {
+          "focus": "Bubbly character",
+          "tracks": [
+            "Somebody Loves You",
+            "Ready or Not",
+            "Apple"
+          ]
+        },
+        "feminine": {
+          "focus": "Femininity",
+          "tracks": [
+            "Lucky",
+            "no tears left to cry",
+            "Hurricane"
+          ]
+        },
+        "shimmer": {
+          "focus": "Shimmering",
+          "tracks": [
+            "Good Luck, Babe!",
+            "Somebody Loves You",
+            "Cool Kids"
+          ]
+        },
+        "sensuality": {
+          "focus": "Sensuality",
+          "tracks": [
+            "She's My Collar",
+            "Me Against the Music",
+            "7 rings"
+          ]
+        },
+        "contrast": {
+          "focus": "Emotional contrast",
+          "tracks": [
+            "Good Luck, Babe!",
+            "Lucky",
+            "Cool Kids"
+          ]
+        },
+        "nostalgia": {
+          "focus": "Nostalgia",
+          "tracks": [
+            "I'm Like A Bird",
+            "Love Song",
+            "Suddenly I See"
+          ]
+        },
+        "rhythm": {
+          "focus": "Rhythmic lightness",
+          "tracks": [
+            "Manhattan",
+            "Ready or Not",
+            "BESO"
+          ]
+        }
+      },
+      "observations": [
+        {
+          "field": "trackCount",
+          "value": 18,
+          "status": "historical",
+          "source": "previousExhibition"
+        },
+        {
+          "field": "visibleTrackEntries",
+          "value": 23,
+          "status": "current",
+          "source": "observation"
+        }
+      ],
+      "basis": {
+        "selectionSha256": "fc02f9eb20f8553326e1b9c410cc54da418b6db968570517a889e21d9e0128d6",
+        "importedTrackCount": 23
+      }
+    },
+    "spotify-0KB5Z2kKanP6I9NZ4pzarY": {
+      "title": "acousticky guitarry jams",
+      "associations": {
+        "reaffirmed": [
+          "Acoustic",
+          "Guitar-driven",
+          "Folk",
+          "Rock",
+          "Melodic",
+          "Warm",
+          "Reflective",
+          "Intimate"
+        ],
+        "additional": [
+          "Shimmering",
+          "Nostalgic",
+          "Familiar",
+          "Bohemian",
+          "Wistful",
+          "Melancholy",
+          "Tender",
+          "Gentle",
+          "Relaxed",
+          "Mellow",
+          "Soulful",
+          "Yearning",
+          "Romantic",
+          "Heartbroken",
+          "Anguished",
+          "Sad",
+          "Lonely",
+          "Cathartic",
+          "Euphoric",
+          "Energetic",
+          "Intense",
+          "Explosive",
+          "Playful",
+          "Bouncy",
+          "Groovy",
+          "Catchy",
+          "Sing-along",
+          "Poppy",
+          "Bright",
+          "Carefree",
+          "Dreamlike",
+          "Eerie",
+          "Gritty",
+          "Distorted",
+          "Driving",
+          "Communal",
+          "Hopeful",
+          "Mischievous"
+        ],
+        "notAccepted": {
+          "Sensual": "Explicitly not accepted."
+        }
+      },
+      "coverage": {
+        "Acoustic": "collection",
+        "Guitar-driven": "collection",
+        "Shimmering": "examples",
+        "Intimate": "examples",
+        "Gentle": "examples",
+        "Playful": "examples",
+        "Cathartic": "examples"
+      },
+      "descriptors": [
+        "Organic",
+        "Resonant",
+        "Earthy",
+        "Intricate",
+        "Expressive",
+        "Texturally rich",
+        "Poetic",
+        "Instrumentally eclectic"
+      ],
+      "relationships": [
+        {
+          "type": "mechanism",
+          "scope": "collection",
+          "terms": [
+            "Acoustic",
+            "Guitar-driven"
+          ],
+          "examples": [
+            "organic",
+            "guitar"
+          ],
+          "summary": "Acoustic character and guitar-driven character are independently sufficient selection criteria. Non-guitar acoustic textures and non-acoustic guitar-driven arrangements can both qualify.",
+          "source": "fletcher"
+        },
+        {
+          "type": "contrast",
+          "scope": "recurring",
+          "terms": [
+            "Acoustic",
+            "Gentle",
+            "Playful",
+            "Explosive"
+          ],
+          "examples": [
+            "organic",
+            "playfulness",
+            "catharsis"
+          ],
+          "summary": "Organic instrumentation contributes to gentleness, rhythmic playfulness or explosive release across different energy levels."
+        },
+        {
+          "type": "manifestation",
+          "scope": "examples",
+          "terms": [
+            "Shimmering",
+            "Acoustic",
+            "Guitar-driven"
+          ],
+          "examples": [
+            "shimmer",
+            "shimmer-fletcher"
+          ],
+          "summary": "Shimmering manifests through resonance, luminous strings, guitar tones and layered organic instrumentation."
+        },
+        {
+          "type": "coexistence",
+          "scope": "examples",
+          "terms": [
+            "Intimate",
+            "Acoustic"
+          ],
+          "examples": [
+            "vulnerability",
+            "organic"
+          ],
+          "summary": "Intimacy can coexist with intricate instrumental arrangements."
+        },
+        {
+          "type": "mechanism",
+          "scope": "examples",
+          "terms": [
+            "Cathartic",
+            "Acoustic",
+            "Intense"
+          ],
+          "examples": [
+            "catharsis"
+          ],
+          "summary": "Catharsis manifests through organic escalation and expressive vocal or instrumental performance."
+        },
+        {
+          "type": "manifestation",
+          "scope": "examples",
+          "terms": [
+            "Playful",
+            "Acoustic",
+            "Bouncy"
+          ],
+          "examples": [
+            "playfulness"
+          ],
+          "summary": "Rhythmic playfulness can arise through plucked strings, strumming and unconventional instrumental patterns."
+        },
+        {
+          "type": "coexistence",
+          "scope": "collection",
+          "terms": [
+            "Acoustic",
+            "Guitar-driven"
+          ],
+          "examples": [
+            "contrast"
+          ],
+          "summary": "Songs with substantially different emotional identities coexist through the collection's instrumental selection criteria."
+        }
+      ],
+      "trackEvidence": {
+        "organic": {
+          "focus": "Organic instrumentation",
+          "tracks": [
+            "Souverian",
+            "Armchairs",
+            "Skinny Love"
+          ]
+        },
+        "guitar": {
+          "focus": "Guitar-driven energy",
+          "tracks": [
+            "Ditmas",
+            "Naive",
+            "Little Lion Man"
+          ]
+        },
+        "shimmer": {
+          "focus": "Additional shimmering example",
+          "tracks": [
+            "Cataracts"
+          ]
+        },
+        "shimmer-fletcher": {
+          "focus": "Shimmering examples supplied by Fletcher during the Jack jams review and also present here",
+          "tracks": [
+            "All At Once",
+            "Crying Shame",
+            "Times Like These"
+          ],
+          "source": "fletcherJack"
+        },
+        "vulnerability": {
+          "focus": "Emotional vulnerability",
+          "tracks": [
+            "Small Hands",
+            "Nests",
+            "The Story"
+          ]
+        },
+        "playfulness": {
+          "focus": "Rhythmic playfulness",
+          "tracks": [
+            "Imitosis",
+            "Fitz and the Dizzyspells",
+            "Rodeo Clowns"
+          ]
+        },
+        "catharsis": {
+          "focus": "Catharsis",
+          "tracks": [
+            "White Blank Page",
+            "The Cave",
+            "The Story"
+          ]
+        },
+        "nostalgia": {
+          "focus": "Nostalgia",
+          "tracks": [
+            "Mr. Jones",
+            "5 Years Time",
+            "Riptide"
+          ]
+        },
+        "contrast": {
+          "focus": "Emotional contrast",
+          "tracks": [
+            "No Children",
+            "Fake Palindromes",
+            "Stolen Dance"
+          ]
+        },
+        "bohemian": {
+          "focus": "Bohemian character",
+          "tracks": [
+            "Darkmatter",
+            "Masterswarm",
+            "gun-shy"
+          ]
+        }
+      },
+      "observations": [
+        {
+          "field": "highestVisibleTrackPosition",
+          "value": 95,
+          "status": "current",
+          "source": "observation"
+        },
+        {
+          "field": "reaffirmedPriorEvidence",
+          "value": {
+            "term": "Melodic",
+            "status": "explanation evidence only",
+            "additionalAffinityIncrease": false
+          },
+          "status": "current",
+          "source": "previousExhibition"
+        }
+      ],
+      "identity": "Fletcher’s selection criterion is “acousticky and/or guitarry.” Each is independently sufficient. Other supported qualities describe experiences available within the collection without necessarily constituting selection criteria.",
+      "selectionCriteria": {
+        "operator": "any",
+        "terms": [
+          "Acoustic",
+          "Guitar-driven"
+        ],
+        "source": "fletcher"
+      },
+      "basis": {
+        "selectionSha256": "655631d51b67a0200d75a9b1e7c0523a75748f1ad149a748603e2c7668ea1440",
+        "importedTrackCount": 95
+      }
+    },
+    "spotify-0F2lTyloFkG93nmXoKZSZk": {
+      "title": "Hype Sad",
+      "associations": {
+        "reaffirmed": [
+          "Energetic",
+          "Intense",
+          "Sad"
+        ],
+        "additional": [
+          "Melancholy",
+          "Anguished",
+          "Heartbroken",
+          "Yearning",
+          "Wistful",
+          "Lonely",
+          "Reflective",
+          "Cathartic",
+          "Euphoric",
+          "Nostalgic",
+          "Familiar",
+          "Shimmering",
+          "Melodic",
+          "Catchy",
+          "Sing-along",
+          "Driving",
+          "Danceable",
+          "Groovy",
+          "Bouncy",
+          "Bright",
+          "Guitar-driven",
+          "Bass-driven",
+          "Electronic",
+          "Rock",
+          "Pop",
+          "Poppy",
+          "Emo",
+          "Salsa",
+          "Tropical",
+          "Soulful",
+          "Gritty",
+          "Distorted",
+          "Explosive",
+          "Tense",
+          "Theatrical",
+          "Cinematic",
+          "Tender",
+          "Dreamlike",
+          "Angry"
+        ]
+      },
+      "coverage": {
+        "Sad": "collection",
+        "Energetic": "collection",
+        "Melancholy": "recurring",
+        "Danceable": "recurring",
+        "Euphoric": "examples",
+        "Cathartic": "examples",
+        "Shimmering": "examples",
+        "Familiar": "examples"
+      },
+      "descriptors": [
+        "Bittersweet",
+        "Emotionally charged",
+        "Propulsive",
+        "Sentimental",
+        "Emotionally immersive",
+        "Anthemic"
+      ],
+      "relationships": [
+        {
+          "type": "coexistence",
+          "scope": "collection",
+          "terms": [
+            "Sad",
+            "Energetic"
+          ],
+          "examples": [
+            "momentum",
+            "dance"
+          ],
+          "summary": "Musical enjoyment can coexist with sadness without requiring the listener's emotional state to change."
+        },
+        {
+          "type": "mechanism",
+          "scope": "recurring",
+          "terms": [
+            "Melancholy",
+            "Energetic",
+            "Groovy"
+          ],
+          "examples": [
+            "momentum",
+            "dance"
+          ],
+          "summary": "Rhythmic momentum can sustain and accompany melancholy rather than interrupting it."
+        },
+        {
+          "type": "contrast",
+          "scope": "examples",
+          "terms": [
+            "Euphoric",
+            "Sad",
+            "Anguished"
+          ],
+          "examples": [
+            "euphoria",
+            "anguish"
+          ],
+          "summary": "Musical euphoria and emotional pain can coexist in one experience."
+        },
+        {
+          "type": "mechanism",
+          "scope": "recurring",
+          "terms": [
+            "Shimmering",
+            "Bright",
+            "Catchy",
+            "Melancholy"
+          ],
+          "examples": [
+            "shimmer"
+          ],
+          "summary": "Shimmering textures, bright instrumentation and catchy melodies can reinforce emotionally complicated experiences."
+        },
+        {
+          "type": "manifestation",
+          "scope": "examples",
+          "terms": [
+            "Cathartic",
+            "Intense",
+            "Sad"
+          ],
+          "examples": [
+            "catharsis"
+          ],
+          "summary": "Catharsis and expressive intensity can help the listener inhabit an emotional state without necessarily resolving it."
+        },
+        {
+          "type": "mechanism",
+          "scope": "collection",
+          "terms": [
+            "Salsa",
+            "Electronic",
+            "Rock",
+            "Danceable",
+            "Sad"
+          ],
+          "examples": [
+            "dance",
+            "momentum",
+            "anguish"
+          ],
+          "summary": "Salsa, indie electronic music and energetic rock provide different routes toward physically engaging sadness."
+        },
+        {
+          "type": "manifestation",
+          "scope": "examples",
+          "terms": [
+            "Familiar",
+            "Nostalgic",
+            "Sad"
+          ],
+          "examples": [
+            "nostalgia"
+          ],
+          "summary": "Familiarity can arise through recognition of musical qualities and relatable emotional experiences."
+        }
+      ],
+      "trackEvidence": {
+        "momentum": {
+          "focus": "Melancholic momentum",
+          "tracks": [
+            "The Ghosts of Beverly Drive",
+            "Trojans",
+            "The District Sleeps Alone Tonight"
+          ]
+        },
+        "anguish": {
+          "focus": "Anguish",
+          "tracks": [
+            "I'm So Sick",
+            "Scars",
+            "Cough Syrup"
+          ]
+        },
+        "dance": {
+          "focus": "Danceable sadness",
+          "tracks": [
+            "Como La Flor",
+            "Duele Más",
+            "Antes"
+          ]
+        },
+        "shimmer": {
+          "focus": "Shimmering",
+          "tracks": [
+            "Such Great Heights",
+            "I Dreamt We Spoke Again",
+            "Horchata"
+          ]
+        },
+        "catharsis": {
+          "focus": "Catharsis",
+          "tracks": [
+            "All These Things That I've Done",
+            "When You Were Young",
+            "The Clockwise Witness"
+          ]
+        },
+        "yearning": {
+          "focus": "Yearning",
+          "tracks": [
+            "fantasmas",
+            "Been Away",
+            "Antes"
+          ]
+        },
+        "euphoria": {
+          "focus": "Euphoria alongside sadness",
+          "tracks": [
+            "When You Were Young",
+            "Such Great Heights"
+          ]
+        },
+        "nostalgia": {
+          "focus": "Nostalgia",
+          "tracks": [
+            "Smile Like You Mean It",
+            "Como La Flor",
+            "Horchata"
+          ]
+        }
+      },
+      "observations": [
+        {
+          "field": "visibleTrackEntries",
+          "value": 22,
+          "status": "current",
+          "source": "observation"
+        },
+        {
+          "field": "trackAvailability",
+          "value": {
+            "title": "Family Portrait",
+            "observation": "Appears unavailable in the supplied screenshot. Permanent availability was not established."
+          },
+          "status": "current",
+          "source": "observation"
+        }
+      ],
+      "identity": "Enjoying emotionally compatible music while staying within an existing state of sadness.",
+      "basis": {
+        "selectionSha256": "b3aacfa27b091fbab9eb47440278186c151227a1b7b7fd5886422d9a49b39ed7",
+        "importedTrackCount": 22
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "term": "Wild",
+      "manifestations": {
+        "spotify-7knL63mJG1p0JPZ2H38qfp": "Instinctive expression",
+        "playlist-44792b7742effc2f": "Nonconformity under environmental constraint"
+      }
+    },
+    {
+      "term": "Mischievous",
+      "manifestations": {
+        "spotify-7knL63mJG1p0JPZ2H38qfp": "Feral provocation",
+        "playlist-44792b7742effc2f": "Social irreverence"
+      }
+    },
+    {
+      "term": "Eerie",
+      "manifestations": {
+        "spotify-7knL63mJG1p0JPZ2H38qfp": "Overtly unsettling qualities",
+        "playlist-44792b7742effc2f": "Unsettling qualities emerging within familiarity"
+      }
+    },
+    {
+      "aspect": "Emotional expression",
+      "manifestations": {
+        "spotify-7knL63mJG1p0JPZ2H38qfp": "Raw and visceral",
+        "playlist-44792b7742effc2f": "Complicated and introspective"
+      }
+    },
+    {
+      "aspect": "Rebelliousness",
+      "manifestations": {
+        "spotify-7knL63mJG1p0JPZ2H38qfp": "Disregard for social conventions",
+        "playlist-44792b7742effc2f": "Resistance to social conventions"
+      }
+    },
+    {
+      "aspect": "Instrumentation",
+      "manifestations": {
+        "spotify-7knL63mJG1p0JPZ2H38qfp": "Frequently abrasive and imposing",
+        "playlist-44792b7742effc2f": "Often familiar and accessible"
+      }
+    },
+    {
+      "term": "Gentle",
+      "manifestations": {
+        "spotify-27l4eRSe8xCf7XHuy3ZSMj": "Organic warmth and relaxed instrumentation",
+        "spotify-4KpkRQ2wh58aH4Zr4uT9jc": "Restrained musical elements alongside sustained tension",
+        "spotify-4t3mWYor5pECgIJWsYhfXg": "Intimate, emotionally expressive delivery",
+        "playlist-8a9030a43788696d": "Soft melodies within guitar-driven and sometimes gritty arrangements",
+        "spotify-4M7TUy5tmdu8UIzXfDTxoR": "Rounded, fluffy textures alongside buoyant energy"
+      }
+    },
+    {
+      "aspect": "Emotional purpose",
+      "externalReferences": [
+        "playlist-5aaa79358b7ec12e"
+      ],
+      "manifestations": {
+        "spotify-5hOoQOPMIQw9zdnwOyAeSf": "Physical exertion as an outlet for accumulated tension",
+        "playlist-9fe21c7c301871ea": "Experiencing overwhelming emotional intensity",
+        "playlist-5aaa79358b7ec12e": "Progressing through an emotional transformation",
+        "spotify-0F2lTyloFkG93nmXoKZSZk": "Enjoying music while remaining within an existing emotional state"
+      }
+    }
+  ]
+}

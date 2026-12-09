@@ -40,6 +40,13 @@ for (const file of files) {
     const all = [...positive, ...notAccepted, ...negative];
     assert.equal(new Set(all).size, all.length, id);
     assert(all.every(term => vocabulary.has(term)), id);
+    if (record.selectionCriteria) {
+      const { operator, terms, descriptors = [], source } = record.selectionCriteria;
+      assert(['any', 'all'].includes(operator) && terms.length > 0, id);
+      assert(terms.every(term => positive.includes(term) && record.coverage?.[term] === 'collection'), id);
+      assert(descriptors.every(descriptor => record.descriptors?.includes(descriptor)), id);
+      assert(batch.provenance[source ?? 'validation'], id);
+    }
     validatedTerms.set(id, new Set(positive));
     for (const term of negative) assert(editorial[id]?.[term]?.strength < 0, `${id}: ${term}`);
     for (const [term, scope] of Object.entries(record.coverage || {})) {
@@ -49,7 +56,7 @@ for (const file of files) {
     for (const relation of record.relationships) {
       assert(['coexistence', 'contrast', 'mechanism', 'manifestation', 'comparison'].includes(relation.type), id);
       assert(coverage.has(relation.scope) && relation.summary, id);
-      assert(relation.terms.length && relation.terms.every(term => positive.includes(term)), id);
+      assert((relation.terms.length || relation.descriptors?.length) && relation.terms.every(term => positive.includes(term)), id);
       assert((relation.descriptors || []).every(term => record.descriptors?.includes(term)), id);
       assert((relation.examples || []).every(ref => Object.hasOwn(record.trackEvidence, ref)), id);
       assert(batch.provenance[relation.source ?? 'validation'], id);
@@ -57,6 +64,27 @@ for (const file of files) {
     for (const group of Object.values(record.trackEvidence)) {
       assert(group.focus && group.tracks.length && group.tracks.every(title => typeof title === 'string' && title.trim()), id);
       assert(batch.provenance[group.source ?? 'interpretation'], id);
+    }
+    if (record.playback) {
+      const { mode, source, summary, stages } = record.playback;
+      assert(['ordered', 'shuffle'].includes(mode) && batch.provenance[source] && summary, id);
+      if (mode === 'ordered') {
+        let nextPosition = 1;
+        assert(stages?.length, id);
+        for (const stage of stages) {
+          assert(stage.title && stage.context && stage.tracks.length, id);
+          assert(stage.terms.every(term => positive.includes(term)), id);
+          for (const track of stage.tracks) {
+            assert.equal(track.position, nextPosition++, id);
+            assert(track.title && track.artists.length && track.artists.every(artist => typeof artist === 'string' && artist.trim()), id);
+          }
+        }
+      } else assert(!stages, id);
+    }
+    const representativeTracks = new Set(Object.values(record.trackEvidence).flatMap(group => group.tracks));
+    for (const pair of record.trackComparisons || []) {
+      assert(pair.type && pair.summary && pair.tracks.length === 2 && new Set(pair.tracks).size === 2, id);
+      assert(pair.tracks.every(track => representativeTracks.has(track)), id);
     }
     for (const observation of record.observations || []) {
       assert(['current', 'historical'].includes(observation.status), id);
@@ -72,13 +100,19 @@ for (const file of files) {
     counts.descriptors += record.descriptors?.length || 0;
   }
   const comparisons = batch.comparisons || [];
-  for (const { term, aspect, manifestations, source } of comparisons) {
+  for (const { term, aspect, manifestations, source, externalReferences = [], sharedTrackEvidence } of comparisons) {
     assert(Boolean(term) !== Boolean(aspect), 'A comparison needs one term or aspect');
     assert(term ? vocabulary.has(term) : typeof aspect === 'string' && aspect.trim(), term || aspect);
     assert(batch.provenance[source ?? 'validation'], term || aspect);
     assert(Object.keys(manifestations).length >= 2, term || aspect);
+    assert(externalReferences.every(id => aspect && catalogue.has(id) && Object.hasOwn(manifestations, id)), aspect);
+    if (sharedTrackEvidence) {
+      assert(sharedTrackEvidence.summary && sharedTrackEvidence.tracks.length, term || aspect);
+      assert(sharedTrackEvidence.tracks.every(track => typeof track === 'string' && track.trim()), term || aspect);
+      assert(batch.provenance[sharedTrackEvidence.source ?? 'interpretation'], term || aspect);
+    }
     for (const [id, text] of Object.entries(manifestations)) {
-      assert(validatedTerms.has(id), `${id}: unreviewed comparison playlist`);
+      assert(validatedTerms.has(id) || externalReferences.includes(id), `${id}: unreviewed comparison playlist`);
       if (term) assert(validatedTerms.get(id).has(term), `${id}: comparison term ${term} has not been validated`);
       assert(typeof text === 'string' && text.trim(), `${id}: ${term || aspect}`);
     }

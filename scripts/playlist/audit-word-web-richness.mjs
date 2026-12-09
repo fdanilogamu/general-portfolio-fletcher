@@ -4,10 +4,13 @@ import { enrichWordWeb } from '../../assets/js/word-web-enrichment.mjs';
 import { recommend } from '../../assets/js/word-web-ranking.mjs';
 
 const root = new URL('../../', import.meta.url);
-const output = new URL('playlist-review/word-web-richness-audit/', root);
+const finalSecondary = process.argv.includes('--secondary-final');
+const secondary = finalSecondary || process.argv.includes('--secondary');
+const output = new URL(secondary ? 'playlist-review/word-web-secondary-audit/' : 'playlist-review/word-web-richness-audit/', root);
 const requestedBatch = process.argv.find(argument => /^--batch-00[234]$/.test(argument))?.slice(8);
-const nextBatch = Boolean(requestedBatch);
-const batchPriority = { '002': 'Next batch', '003': 'Catalogue follow-up', '004': 'Targeted control' }[requestedBatch] || 'First batch';
+const nextBatch = Boolean(requestedBatch) || secondary;
+const batchPriority = finalSecondary ? 'Secondary batch 2' : secondary ? 'Secondary batch 1' :
+  { '002': 'Next batch', '003': 'Catalogue follow-up', '004': 'Targeted control' }[requestedBatch] || 'First batch';
 const read = path => JSON.parse(fs.readFileSync(new URL(path + '.json', root)));
 const data = name => read('_data/' + name);
 const rows = data('playlists');
@@ -23,7 +26,7 @@ const production = enrichWordWeb(raw);
 const legacy = read('scripts/playlist/legacy');
 const old = read('playlist-review/word-web-whole-query/results');
 const latest = read('playlist-review/word-web-candidate-context/results');
-const authorNotes = read('playlist-review/word-web-richness-audit/nominations');
+const authorNotes = read(secondary ? 'playlist-review/word-web-secondary-audit/nominations' : 'playlist-review/word-web-richness-audit/nominations');
 const key = query => [...query].sort().join('|');
 const historical = new Map(old.comparisons.map(x => [key(x.query), x]));
 const labels = raw.terms.map(x => x.label);
@@ -32,7 +35,7 @@ const all = new Map(recommend(production, labels, rows.length).map(x => [x.id, x
 assert.equal(rows.length, 167);
 assert.equal(labels.length, 87);
 assert.equal(latest.comparisons.length, 83);
-assert.equal(authorNotes.filter(x => x.priority === 'First batch').length, 5);
+if (!secondary) assert.equal(authorNotes.filter(x => x.priority === 'First batch').length, 5);
 assert(authorNotes.every(note => rows.some(row => row.title === note.title)));
 
 const queryRanks = latest.comparisons.map(query => {
@@ -160,7 +163,9 @@ if (!nextBatch) fs.writeFileSync(new URL('catalogue.md', output), catalogue);
 
 const nominationReport = ['# Prioritized review inventory', '',
   'Ordered by curatorial evidence, significance of the missing relationship, and the chance that a conversation can resolve it.', ''];
-const packageReport = [nextBatch ? `# Batch ${requestedBatch} playlist dossiers` : '# First five playlist dossiers', '',
+const packageReport = [finalSecondary ? '# Secondary review — final six playlist dossiers' :
+  secondary ? '# Secondary review — first six playlist dossiers' :
+  nextBatch ? `# Batch ${requestedBatch} playlist dossiers` : '# First five playlist dossiers', '',
   'For Fletcher and George 82. Review questions describe uncertainties. The descriptions are verbatim and association strengths are internal retrieval values.', ''];
 let dossierIndex = 0;
 for (const [index, note] of authorNotes.entries()) {
@@ -191,7 +196,7 @@ for (const [index, note] of authorNotes.entries()) {
     table(['Production', 'Whole-query hybrid 50', 'Compatibility contrast', 'Cross canonical', 'Cross documented', 'Cross definitions', 'Two-order cross', 'Combined'],
       [[q.current.production, q.prior.hybrid50, q.current.evidenceContrast, q.current.labelsCanonical,
         q.current.labelsEditorial, q.current.definitionsEnriched, q.current.symmetricCross, q.current.combined]]), '');
-  if (['003', '004'].includes(requestedBatch) && !x.visibility.judged.length) {
+  if ((secondary || ['003', '004'].includes(requestedBatch)) && !x.visibility.judged.length) {
     const best = x.visibility.production.best;
     const exampleIndex = queryRanks.findIndex(ranks => ranks.get(x.id) === best);
     packageReport.push(`**Exploratory retrieval.** Best observed production rank was ${best} for ${latest.comparisons[exampleIndex].query.join(' + ')}. No curator relevance judgment is recorded for this playlist in the suite. The rank is a visibility observation.`, '');
@@ -199,6 +204,6 @@ for (const [index, note] of authorNotes.entries()) {
   packageReport.push(note.gap, '', `**Status.** ${note.basis}`, '', ...note.questions.map(q => '- ' + q), '');
 }
 if (!nextBatch) fs.writeFileSync(new URL('priorities.md', output), nominationReport.join('\n'));
-assert.equal(dossierIndex, requestedBatch === '004' ? 4 : 5);
-fs.writeFileSync(new URL(`batch-${requestedBatch || '001'}.md`, output), packageReport.join('\n'));
+assert.equal(dossierIndex, secondary ? 6 : requestedBatch === '004' ? 4 : 5);
+fs.writeFileSync(new URL(finalSecondary ? 'batch-02.md' : secondary ? 'batch-01.md' : `batch-${requestedBatch || '001'}.md`, output), packageReport.join('\n'));
 if (!nextBatch) console.log(JSON.stringify(summary, null, 2));

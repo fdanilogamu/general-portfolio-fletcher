@@ -41,3 +41,25 @@ Fifteen of the 19 primary candidates are now integrated. Generate the remaining 
 ### Future investigation: relative association prominence
 
 Fletcher proposed a future way to express how characteristic an already supported quality is within a playlist. This is distinct from support, confidence, retrieval affinity, manifestation, and contextual relationships. His illustrative values are **One tree hill girls / Bouncy = 0.5**, **Electrovegan / Familiar = 1.0**, and **Electrovegan / Tropical = 0.5**. All three remain supported and unscored in the batch records. These are examples for future design, with no calibrated scoring or implementation in this phase.
+
+## Primary completion and secondary review
+
+Batch 004 completes the 19 primary reviews with 538 cumulative additional associations. Its optional `selectionCriteria` records the curator's independent acoustic and guitar-driven routes into acousticky guitarry jams. The remaining supported qualities can describe experiences available within the selection. An aspect comparison can explicitly identify an `externalReferences` playlist outside the reviewed records. Strength potion appears that way in the emotional-purpose comparison and receives no new association. Term comparisons still require a validated term for each participant.
+
+Marshmallow Hype's corrected workbook changes Sheet1 G20 from 18 to 23 and retains the earlier Stifled Hype correction. Carry both corrections into the editable master before the next export. Hype Sad's screenshot availability observation is time-bound.
+
+Run `node scripts/playlist/audit-secondary-context.mjs` to reproduce the secondary screen, candidate rationale, and primary inventory. Run `node scripts/playlist/audit-word-web-richness.mjs --secondary` to prepare the first six dossiers. The shortlist uses two batches of six. The primary context is used as diagnostic evidence, while historical production visibility is retained as a baseline. Comparative retrieval development follows secondary review and integration.
+
+## Secondary Batch 001 and retrieval roadmap
+
+The internal sequence continues at `batch-005.json`, marked secondary round batch 001. The optional `playback` field stores reviewed intent independently of retrieval. An ordered playlist has stage context, optional vocabulary references from the validated set, and numbered tracks with artists. A shuffle-intended playlist records the instruction without imposing stages. Strength potion's five stages run through ten positions and describe movement toward emotional states. The stage cues describe phases rather than making every listed quality simultaneous. Multi-cultural Grunge records shuffle and separately retains evidence-backed, illustrative track pairs. These pairs describe hypothetical mutual-cover compatibility and do not imply actual cover recordings.
+
+Optional `sharedTrackEvidence` on a comparison preserves supplied track examples shared by its playlist IDs. Perreo Violento and Perreo despechoso can use the same recording for different curatorial reasons. `selectionCriteria.descriptors` can name an internal defining quality alongside validated vocabulary, as with Picky's treble-forward character.
+
+Screenshot counts and canonical totals are stored as separate observations where they differ. Picky's 1,111 recorded tracks, Multi-cultural Grunge's 62, Rush Jams for Girls' 22, and Perreo Violento's 64 remain as imported. Representative samples, obscured rows and apparently unavailable entries supply no verified replacement totals.
+
+Generate the final six dossiers with `node scripts/playlist/audit-word-web-richness.mjs --secondary-final`. After that batch is reviewed and integrated, systematic contextual enrichment concludes and comparative retrieval development resumes.
+
+### Future investigation: adaptive recommendation count
+
+Fletcher proposed evaluating whether particularly successful queries can usefully return five recommendations instead of three. Check whether three strong leading matches indicate additional relevant candidates, whether positions four and five hold up individually, whether those candidates add distinct musical interpretations, and whether presenting them improves discovery. No cutoff, count policy or interface change has been established. The existing three-result behavior and complete-selection Road trip exception remain in effect.
