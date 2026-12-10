@@ -52,6 +52,9 @@ def import_workbook(path, sheet_name):
     editorial = read_json(ROOT / "scripts/playlist/editorial.json", {})
     title_ids = {key(title): identifier for title, identifier in editorial.get("title_ids", {}).items()}
     retired_legacy = set(editorial.get("retired_legacy_spotify_ids", []))
+    exhibition_exclusions = editorial.get("exhibition_exclusions", [])
+    excluded_ids = {entry["spotify_id"] for entry in exhibition_exclusions}
+    excluded_titles = {key(entry["title"]) for entry in exhibition_exclusions}
     workbook = load_workbook(path, data_only=True)
     sheet = workbook[sheet_name]
     columns = {key(cell.value): cell.column - 1 for cell in sheet[1] if cell.value}
@@ -91,6 +94,9 @@ def import_workbook(path, sheet_name):
             report.append(f"Row {number}: ambiguous legacy match for {row['title']!r}")
             candidates = []
         old = next(iter(candidates), None)
+        if (sid or (old and old["spotify_id"])) in excluded_ids or title_key in excluded_titles:
+            report.append(f"Row {number}: withheld exhibition exclusion {row['title']!r}")
+            continue
         if link and not sid:
             report.append(f"Row {number}: invalid direct link for {row['title']!r}")
         if (sid or (old and old["spotify_id"])) in retired_legacy:
@@ -160,6 +166,8 @@ def import_workbook(path, sheet_name):
     records = [row for row in records if row.get("spotify_id") not in excluded_legacy]
     for item in legacy:
         sid = item["spotify_id"]
+        if sid in excluded_ids or key(item["title"]) in excluded_titles:
+            continue
         if sid in retired_legacy:
             report.append(f"Withheld retired legacy playlist {item['title']!r} ({sid})")
             continue

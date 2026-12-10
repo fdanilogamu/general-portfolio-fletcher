@@ -1,0 +1,5187 @@
+{
+  "schemaVersion": 1,
+  "batch": "010",
+  "round": "catalogue-wide",
+  "roundBatch": "004",
+  "provenance": {
+    "validation": "Fletcher validated the screenshot-based reviews in the Catalogue-wide Batch 004 handoff.",
+    "interpretation": "George 82 interpreted Fletcher’s Spotify screenshots using musical knowledge. No direct audio analysis.",
+    "provisional": "Style-informed interpretation. Familiarity with the style exceeded familiarity with every individual recording.",
+    "observation": "Screenshot observations in the Batch 004 handoff.",
+    "fletcher": "Explicit curator statement or approval in the Batch 004 handoff.",
+    "existingEvidence": "Prior production, canonical or expanded-vocabulary evidence."
+  },
+  "records": {
+    "spotify-1TAm4Z0Xm5EIHfPGVEk1MU": {
+      "title": "2k4evr Prow test",
+      "review": 63,
+      "associations": {
+        "reaffirmed": [
+          "Soulful",
+          "Familiar",
+          "Sing-along",
+          "Reflective"
+        ],
+        "additional": [
+          "Angry",
+          "Anguished",
+          "Sad",
+          "Empowering",
+          "Cathartic",
+          "Hopeful",
+          "Confident",
+          "Intense",
+          "Energetic",
+          "Explosive",
+          "Heavy",
+          "Gritty",
+          "Distorted",
+          "Guitar-driven",
+          "Acoustic",
+          "Electronic",
+          "Melodic",
+          "Theatrical",
+          "Dark",
+          "Mischievous",
+          "Communal",
+          "Rock",
+          "Hip-hop",
+          "Folk",
+          "Pop",
+          "Defiant",
+          "Earnest",
+          "Anthemic",
+          "Visceral",
+          "Irreverent",
+          "Abrasive",
+          "Propulsive"
+        ],
+        "confirmedProposals": [
+          "Immersive"
+        ],
+        "notAccepted": {
+          "Mellow": "Explicit curator rejection in review 63.",
+          "Background": "Explicit curator rejection in review 63.",
+          "Emo": "Explicit curator rejection in review 63.",
+          "Tense": "Explicit curator rejection in review 63.",
+          "Bass-driven": "Explicit curator rejection in review 63."
+        }
+      },
+      "coverage": {},
+      "descriptors": [
+        "Politically conscious",
+        "Thought-provoking",
+        "Confrontational",
+        "Conviction-driven",
+        "Socially critical",
+        "Solidarity-oriented",
+        "Intellectually stimulating"
+      ],
+      "relationships": [
+        {
+          "terms": [
+            "Reflective",
+            "Intense"
+          ],
+          "type": "mechanism",
+          "scope": "collection",
+          "summary": "Intellectual stimulation contributes directly to emotional intensity.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Anguished",
+            "Angry",
+            "Communal"
+          ],
+          "type": "manifestation",
+          "scope": "recurring",
+          "summary": "Anguish and anger manifest through collective concerns rather than exclusively personal experiences.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Earnest"
+          ],
+          "type": "manifestation",
+          "scope": "recurring",
+          "summary": "Earnestness manifests through conviction and emotional investment in ideas.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Anthemic",
+            "Communal"
+          ],
+          "type": "mechanism",
+          "scope": "recurring",
+          "summary": "Anthemic expression reinforces solidarity and collective identification.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Irreverent"
+          ],
+          "type": "mechanism",
+          "scope": "recurring",
+          "summary": "Satire and irreverence provide mechanisms for serious social criticism.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Intense"
+          ],
+          "type": "mechanism",
+          "scope": "recurring",
+          "summary": "Emotional intensity arises through understated storytelling and aggressive musical expression.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Reflective",
+            "Anguished"
+          ],
+          "type": "mechanism",
+          "scope": "collection",
+          "summary": "Shared intellectual and emotional substance establishes compatibility across genres and languages.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Intense",
+            "Reflective"
+          ],
+          "type": "mechanism",
+          "scope": "recurring",
+          "summary": "Emotional urgency and intellectual stimulation do not independently establish musical tension.",
+          "source": "validation"
+        }
+      ],
+      "trackEvidence": {
+        "example-1": {
+          "focus": "Reflective",
+          "tracks": [
+            "Handlebars",
+            "This Is America",
+            "Peace Or Violence"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-2": {
+          "focus": "Defiant",
+          "tracks": [
+            "Killing In The Name",
+            "Uprising",
+            "Antipatriarca"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-3": {
+          "focus": "Earnest",
+          "tracks": [
+            "Canción Sin Miedo",
+            "Latinoamérica",
+            "NOT MAD ENOUGH"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-4": {
+          "focus": "Anthemic",
+          "tracks": [
+            "Alright",
+            "Somos Sur",
+            "Canción Sin Miedo"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-5": {
+          "focus": "Visceral",
+          "tracks": [
+            "Zombie",
+            "Killing In The Name",
+            "B.Y.O.B."
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-6": {
+          "focus": "Irreverent",
+          "tracks": [
+            "American Idiot",
+            "Frijolero",
+            "Can You Afford to Be An Individual?"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-7": {
+          "focus": "Cathartic",
+          "tracks": [
+            "labour",
+            "Mal Bicho",
+            "The Violence"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-8": {
+          "focus": "Abrasive",
+          "tracks": [
+            "Toxicity",
+            "B.Y.O.B.",
+            "Killing In The Name"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        }
+      },
+      "observations": [],
+      "reconciliation": [
+        {
+          "term": "Soulful",
+          "decision": "reaffirmed",
+          "submittedAs": "reaffirmed",
+          "previousProduction": {
+            "label": "Soulful",
+            "source": "model",
+            "affinity": 0.5002000000000001,
+            "evidence": "The most emotion-invoking and thought-provoking songs in my repertoire",
+            "weight": 1
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Familiar",
+          "decision": "reaffirmed",
+          "submittedAs": "reaffirmed",
+          "previousProduction": {
+            "label": "Familiar",
+            "source": "model",
+            "affinity": 0.48052000000000006,
+            "evidence": "The most emotion-invoking and thought-provoking songs in my repertoire",
+            "weight": 1
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Sing-along",
+          "decision": "reaffirmed",
+          "submittedAs": "reaffirmed",
+          "previousProduction": {
+            "label": "Sing-along",
+            "source": "model",
+            "affinity": 0.50512,
+            "evidence": "The most emotion-invoking and thought-provoking songs in my repertoire",
+            "weight": 1
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Reflective",
+          "decision": "reaffirmed",
+          "submittedAs": "reaffirmed",
+          "previousProduction": {
+            "label": "Reflective",
+            "source": "editorial",
+            "review": "enrichment",
+            "affinity": 0.72,
+            "evidence": "The most emotion-invoking and thought-provoking songs in my repertoire",
+            "weight": 1
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Angry",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Anguished",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Sad",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Empowering",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Cathartic",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Hopeful",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Confident",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Intense",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Energetic",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Explosive",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Heavy",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Gritty",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Distorted",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Guitar-driven",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Acoustic",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Electronic",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Melodic",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Theatrical",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Dark",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Mischievous",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Communal",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Rock",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Hip-hop",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Folk",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Pop",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Defiant",
+          "decision": "additional",
+          "submittedAs": "expanded",
+          "previousExpandedStatus": "unresolved",
+          "previousExpandedEvidence": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Earnest",
+          "decision": "additional",
+          "submittedAs": "expanded",
+          "previousExpandedStatus": "unresolved",
+          "previousExpandedEvidence": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Anthemic",
+          "decision": "additional",
+          "submittedAs": "expanded",
+          "previousExpandedStatus": "unresolved",
+          "previousExpandedEvidence": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Visceral",
+          "decision": "additional",
+          "submittedAs": "expanded",
+          "previousExpandedStatus": "unresolved",
+          "previousExpandedEvidence": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Irreverent",
+          "decision": "additional",
+          "submittedAs": "expanded",
+          "previousExpandedStatus": "unresolved",
+          "previousExpandedEvidence": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Abrasive",
+          "decision": "additional",
+          "submittedAs": "expanded",
+          "previousExpandedStatus": "unresolved",
+          "previousExpandedEvidence": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Immersive",
+          "decision": "confirmedProposals",
+          "submittedAs": "expanded",
+          "previousExpandedStatus": "proposed",
+          "previousExpandedEvidence": {
+            "status": "proposed",
+            "scope": "unspecified",
+            "validation": "Screening inference awaits curator review.",
+            "rationale": "Its emphasis on thought and emotional response supports possible absorption rather than repetition.",
+            "evidence": [
+              {
+                "kind": "canonical description",
+                "quote": "The most emotion-invoking and thought-provoking songs in my repertoire"
+              },
+              {
+                "kind": "representative roster, context only",
+                "names": "Kendrick Lamar, Green Day, The cranberries, Stromae, Calle 13"
+              }
+            ]
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Propulsive",
+          "decision": "additional",
+          "submittedAs": "expanded",
+          "previousExpandedStatus": "unresolved",
+          "previousExpandedEvidence": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Mellow",
+          "decision": "rejected",
+          "submittedAs": "rejected",
+          "previousProduction": {
+            "label": "Mellow",
+            "source": "model",
+            "affinity": 0.46576,
+            "evidence": "The most emotion-invoking and thought-provoking songs in my repertoire",
+            "weight": 0.5
+          },
+          "previousModel": {
+            "affinity": 484,
+            "excerpt": "The most emotion-invoking and thought-provoking songs in my repertoire"
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Background",
+          "decision": "rejected",
+          "submittedAs": "rejected",
+          "previousProduction": {
+            "label": "Background",
+            "source": "model",
+            "affinity": 0.46576,
+            "evidence": "The most emotion-invoking and thought-provoking songs in my repertoire",
+            "weight": 1
+          },
+          "previousModel": {
+            "affinity": 484,
+            "excerpt": "The most emotion-invoking and thought-provoking songs in my repertoire"
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Emo",
+          "decision": "rejected",
+          "submittedAs": "rejected",
+          "previousProduction": {
+            "label": "Emo",
+            "source": "model",
+            "affinity": 0.47888000000000003,
+            "evidence": "The most emotion-invoking and thought-provoking songs in my repertoire",
+            "weight": 1
+          },
+          "previousModel": {
+            "affinity": 492,
+            "excerpt": "The most emotion-invoking and thought-provoking songs in my repertoire"
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Tense",
+          "decision": "rejected",
+          "submittedAs": "rejected",
+          "previousProduction": {
+            "label": "Tense",
+            "source": "model",
+            "affinity": 0.08856,
+            "evidence": "The most emotion-invoking and thought-provoking songs in my repertoire",
+            "weight": 1
+          },
+          "previousModel": {
+            "affinity": 254,
+            "excerpt": "The most emotion-invoking and thought-provoking songs in my repertoire"
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Bass-driven",
+          "decision": "rejected",
+          "submittedAs": "rejected",
+          "previousProduction": {
+            "label": "Bass-driven",
+            "source": "model",
+            "affinity": 0.13939999999999997,
+            "evidence": "The most emotion-invoking and thought-provoking songs in my repertoire",
+            "weight": 1
+          },
+          "previousModel": {
+            "affinity": 285,
+            "excerpt": "The most emotion-invoking and thought-provoking songs in my repertoire"
+          },
+          "source": "validation"
+        }
+      ],
+      "basis": {
+        "selectionSha256": "2f0be8d63268336b7bdec6152470c018766ca48a45f86c2902dff1fdd92cd29c",
+        "importedTrackCount": 22
+      }
+    },
+    "spotify-1pQsFT1xFQb6ENtvNhfvlz": {
+      "title": "Euro-American 90s Party",
+      "review": 64,
+      "associations": {
+        "reaffirmed": [
+          "Fast",
+          "Bouncy",
+          "Catchy",
+          "Electronic",
+          "Retro"
+        ],
+        "additional": [
+          "Energetic",
+          "Groovy",
+          "Funky",
+          "Bright",
+          "Melodic",
+          "Poppy",
+          "Playful",
+          "Bubbly",
+          "Mischievous",
+          "Carefree",
+          "Joyful",
+          "Euphoric",
+          "Optimistic",
+          "Confident",
+          "Theatrical",
+          "Flirty",
+          "Sexy",
+          "Bass-driven",
+          "Nostalgic",
+          "Familiar",
+          "Sing-along",
+          "Danceable",
+          "Communal",
+          "Party",
+          "Pop",
+          "Propulsive",
+          "Anthemic",
+          "Irreverent"
+        ],
+        "confirmedProposals": [],
+        "notAccepted": {}
+      },
+      "coverage": {},
+      "descriptors": [
+        "Primary-colored",
+        "Camp",
+        "Novelty-oriented",
+        "Unpretentious",
+        "Exuberant",
+        "Period-evocative"
+      ],
+      "relationships": [
+        {
+          "terms": [
+            "Playful"
+          ],
+          "type": "manifestation",
+          "scope": "collection",
+          "summary": "Playfulness manifests through novelty, exaggerated expression and recognizable musical gestures.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Bubbly",
+            "Danceable"
+          ],
+          "type": "coexistence",
+          "scope": "recurring",
+          "summary": "Bubbly electronic textures coexist with emphatic dance rhythms.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Familiar",
+            "Communal"
+          ],
+          "type": "mechanism",
+          "scope": "recurring",
+          "summary": "Familiarity encourages collective enjoyment independently of musical sophistication.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Nostalgic",
+            "Party"
+          ],
+          "type": "manifestation",
+          "scope": "collection",
+          "summary": "Nostalgia manifests through a recognizable party aesthetic rather than strict chronological boundaries.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Flirty",
+            "Carefree"
+          ],
+          "type": "coexistence",
+          "scope": "recurring",
+          "summary": "Sexual cheekiness remains compatible with an uncomplicated, lighthearted atmosphere.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Theatrical"
+          ],
+          "type": "manifestation",
+          "scope": "recurring",
+          "summary": "Theatricality manifests through exaggerated musical personalities.",
+          "source": "validation"
+        }
+      ],
+      "trackEvidence": {
+        "example-1": {
+          "focus": "Playful",
+          "tracks": [
+            "Barbie Girl",
+            "Rock Lobster",
+            "Scatman"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-2": {
+          "focus": "Bubbly",
+          "tracks": [
+            "Blue (Da Ba Dee)",
+            "Barbie Girl",
+            "We Like To Party!"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-3": {
+          "focus": "Mischievous",
+          "tracks": [
+            "I'm Too Sexy",
+            "Sexbomb",
+            "Mambo No. 5"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-4": {
+          "focus": "Propulsive",
+          "tracks": [
+            "Sandstorm",
+            "What Is Love"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-5": {
+          "focus": "Theatrical",
+          "tracks": [
+            "Rock Me Amadeus",
+            "I'm Too Sexy"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-6": {
+          "focus": "Communal",
+          "tracks": [
+            "I'm Gonna Be (500 Miles)",
+            "Conga!"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-7": {
+          "focus": "Nostalgic",
+          "tracks": [
+            "Coco Jamboo",
+            "Karma Chameleon",
+            "Dragostea din tei"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        }
+      },
+      "observations": [
+        {
+          "field": "Buoyant",
+          "value": "Earlier v1 proposal not renewed; no rejection.",
+          "status": "current",
+          "source": "validation"
+        },
+        {
+          "field": "Ridiculous",
+          "value": "George 82 nominated an exploratory example; deferred.",
+          "status": "current",
+          "source": "interpretation"
+        }
+      ],
+      "reconciliation": [
+        {
+          "term": "Fast",
+          "decision": "reaffirmed",
+          "submittedAs": "reaffirmed",
+          "previousProduction": {
+            "label": "Fast",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "The gang's all here, the party's got primary colors and the punch is just punch",
+            "weight": 1
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Bouncy",
+          "decision": "reaffirmed",
+          "submittedAs": "reaffirmed",
+          "previousProduction": {
+            "label": "Bouncy",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "The gang's all here, the party's got primary colors and the punch is just punch",
+            "weight": 1
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Catchy",
+          "decision": "reaffirmed",
+          "submittedAs": "reaffirmed",
+          "previousProduction": {
+            "label": "Catchy",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "The gang's all here, the party's got primary colors and the punch is just punch",
+            "weight": 1
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Electronic",
+          "decision": "reaffirmed",
+          "submittedAs": "reaffirmed",
+          "previousProduction": {
+            "label": "Electronic",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "The gang's all here, the party's got primary colors and the punch is just punch",
+            "weight": 1
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Retro",
+          "decision": "reaffirmed",
+          "submittedAs": "reaffirmed",
+          "previousProduction": {
+            "label": "Retro",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "The gang's all here, the party's got primary colors and the punch is just punch",
+            "weight": 1
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Energetic",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Groovy",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Funky",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Bright",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Melodic",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Poppy",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Playful",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Bubbly",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Mischievous",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Carefree",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Joyful",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Euphoric",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Optimistic",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Confident",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Theatrical",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Flirty",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Sexy",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Bass-driven",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Nostalgic",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Familiar",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Sing-along",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Danceable",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Communal",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Party",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Pop",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Propulsive",
+          "decision": "additional",
+          "submittedAs": "expanded",
+          "previousExpandedStatus": "unresolved",
+          "previousExpandedEvidence": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Anthemic",
+          "decision": "additional",
+          "submittedAs": "expanded",
+          "previousExpandedStatus": "unresolved",
+          "previousExpandedEvidence": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Irreverent",
+          "decision": "additional",
+          "submittedAs": "expanded",
+          "previousExpandedStatus": "unresolved",
+          "previousExpandedEvidence": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "source": "validation"
+        }
+      ],
+      "basis": {
+        "selectionSha256": "5302fba5881b61d7c4d896a0118c322cc862ac4f6108531f501b9fcbbddba4dc",
+        "importedTrackCount": 17
+      }
+    },
+    "spotify-0JfpyWBKMgRuPLwYzZQZBA": {
+      "title": "DIGITAL stuff",
+      "review": 65,
+      "associations": {
+        "reaffirmed": [
+          "Groovy",
+          "Gritty",
+          "Distorted",
+          "Bass-driven",
+          "Electronic",
+          "Danceable"
+        ],
+        "additional": [
+          "Energetic",
+          "Intense",
+          "Fast",
+          "Bouncy",
+          "Funky",
+          "Heavy",
+          "Tense",
+          "Shimmering",
+          "Bright",
+          "Dark",
+          "Melodic",
+          "Catchy",
+          "Poppy",
+          "Playful",
+          "Mischievous",
+          "Confident",
+          "Swaggering",
+          "Party",
+          "Nostalgic",
+          "Hypnotic",
+          "Propulsive",
+          "Texturally rich",
+          "Immersive"
+        ],
+        "confirmedProposals": [],
+        "notAccepted": {}
+      },
+      "coverage": {},
+      "descriptors": [
+        "Synthetic",
+        "Mechanically textured",
+        "Production-oriented",
+        "Saturated",
+        "Pulsating",
+        "Digitally manipulated"
+      ],
+      "relationships": [
+        {
+          "terms": [
+            "Electronic"
+          ],
+          "type": "mechanism",
+          "scope": "collection",
+          "summary": "Digital manipulation constitutes a defining musical characteristic beyond electronic genre membership.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Gritty",
+            "Distorted",
+            "Electronic"
+          ],
+          "type": "manifestation",
+          "scope": "collection",
+          "summary": "Grittiness and distortion manifest through synthetic production rather than organic instrumentation.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Hypnotic",
+            "Texturally rich"
+          ],
+          "type": "coexistence",
+          "scope": "recurring",
+          "summary": "Hypnotic repetition coexists with evolving electronic textures.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Propulsive",
+            "Electronic"
+          ],
+          "type": "mechanism",
+          "scope": "recurring",
+          "summary": "Propulsion emerges through sustained rhythmic patterns and progressive manipulation of sound.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Playful",
+            "Electronic"
+          ],
+          "type": "manifestation",
+          "scope": "recurring",
+          "summary": "Musical playfulness manifests through processing, sampling and synthetic expression.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Texturally rich",
+            "Hypnotic"
+          ],
+          "type": "coexistence",
+          "scope": "recurring",
+          "summary": "Textural variety remains compatible with repetitive rhythmic structures.",
+          "source": "validation"
+        }
+      ],
+      "trackEvidence": {
+        "example-1": {
+          "focus": "Distorted",
+          "tracks": [
+            "Idealistic",
+            "Digitalism In Cairo"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-2": {
+          "focus": "Hypnotic",
+          "tracks": [
+            "Crowd Control",
+            "Stop It",
+            "Moving Blind"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-3": {
+          "focus": "Propulsive",
+          "tracks": [
+            "Blitz",
+            "Sandstorm",
+            "Five Hours"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-4": {
+          "focus": "Texturally rich",
+          "tracks": [
+            "Pogo (Digitalism's Robotic Remix)",
+            "Danse en France",
+            "Magnets"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-5": {
+          "focus": "Gritty",
+          "tracks": [
+            "Idealistic",
+            "La musique"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-6": {
+          "focus": "Mischievous",
+          "tracks": [
+            "À cause des garçons",
+            "Touch It / Technologic"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-7": {
+          "focus": "Shimmering",
+          "tracks": [
+            "Five Hours",
+            "Blitz"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        }
+      },
+      "observations": [],
+      "reconciliation": [
+        {
+          "term": "Groovy",
+          "decision": "reaffirmed",
+          "submittedAs": "reaffirmed",
+          "previousProduction": {
+            "label": "Groovy",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.51,
+            "evidence": "Stuff that was definitely made on a computer. but it sounds oh so good. Sounds like a robot DJ.",
+            "weight": 0.5
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Gritty",
+          "decision": "reaffirmed",
+          "submittedAs": "reaffirmed",
+          "previousProduction": {
+            "label": "Gritty",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.51,
+            "evidence": "Stuff that was definitely made on a computer. but it sounds oh so good. Sounds like a robot DJ.",
+            "weight": 1
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Distorted",
+          "decision": "reaffirmed",
+          "submittedAs": "reaffirmed",
+          "previousProduction": {
+            "label": "Distorted",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.51,
+            "evidence": "Stuff that was definitely made on a computer. but it sounds oh so good. Sounds like a robot DJ.",
+            "weight": 1
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Bass-driven",
+          "decision": "reaffirmed",
+          "submittedAs": "reaffirmed",
+          "previousProduction": {
+            "label": "Bass-driven",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.51,
+            "evidence": "Stuff that was definitely made on a computer. but it sounds oh so good. Sounds like a robot DJ.",
+            "weight": 1
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Electronic",
+          "decision": "reaffirmed",
+          "submittedAs": "reaffirmed",
+          "previousProduction": {
+            "label": "Electronic",
+            "source": "editorial",
+            "review": "enrichment",
+            "affinity": 0.57,
+            "evidence": "Stuff that was definitely made on a computer. but it sounds oh so good.",
+            "weight": 1
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Danceable",
+          "decision": "reaffirmed",
+          "submittedAs": "reaffirmed",
+          "previousProduction": {
+            "label": "Danceable",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.51,
+            "evidence": "Stuff that was definitely made on a computer. but it sounds oh so good. Sounds like a robot DJ.",
+            "weight": 1
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Energetic",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Intense",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Fast",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Bouncy",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Funky",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Heavy",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Tense",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Shimmering",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Bright",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Dark",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Melodic",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Catchy",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Poppy",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Playful",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Mischievous",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Confident",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Swaggering",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Party",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Nostalgic",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Hypnotic",
+          "decision": "additional",
+          "submittedAs": "expanded",
+          "previousExpandedStatus": "unresolved",
+          "previousExpandedEvidence": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Propulsive",
+          "decision": "additional",
+          "submittedAs": "expanded",
+          "previousExpandedStatus": "unresolved",
+          "previousExpandedEvidence": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Texturally rich",
+          "decision": "additional",
+          "submittedAs": "expanded",
+          "previousExpandedStatus": "unresolved",
+          "previousExpandedEvidence": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "validation": "Screening inference awaits curator review.",
+            "rationale": "Computer-made sound alone does not establish multiple perceptible layers.",
+            "evidence": [
+              {
+                "kind": "canonical description",
+                "quote": "Stuff that was definitely made on a computer. but it sounds oh so good. Sounds like a robot DJ."
+              },
+              {
+                "kind": "representative roster, context only",
+                "names": "Digitalism, FISHER, autoKratz, Fischerspooner"
+              },
+              {
+                "kind": "existing associations considered as context",
+                "entries": [
+                  {
+                    "term": "Electronic",
+                    "layer": "first pass",
+                    "review": "proposed",
+                    "source": [
+                      "canonical vibe"
+                    ],
+                    "excerpt": "Stuff that was definitely made on a computer. but it sounds oh so good.",
+                    "reason": "The notes describe computer-made or digitally shaped sound."
+                  },
+                  {
+                    "term": "Gritty",
+                    "layer": "artist pass",
+                    "review": "proposed",
+                    "source": "assistant musical knowledge",
+                    "excerpt": "Stuff that was definitely made on a computer. but it sounds oh so good. Sounds like a robot DJ.",
+                    "reason": "Digitalism, autoKratz and Fischerspooner bring buzzing synths and club rhythms to the robot-DJ premise."
+                  }
+                ]
+              }
+            ]
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Immersive",
+          "decision": "additional",
+          "submittedAs": "expanded",
+          "previousExpandedStatus": "unresolved",
+          "previousExpandedEvidence": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "source": "validation"
+        }
+      ],
+      "basis": {
+        "selectionSha256": "425873f6d60725d814a899b93dbab3a657d655e1957e219e23cc4c4bf7ef9907",
+        "importedTrackCount": 21
+      }
+    },
+    "spotify-1zHs46XGF2JsyzsyVIyrjK": {
+      "title": "Middle/high school rock",
+      "review": 66,
+      "associations": {
+        "reaffirmed": [
+          "Anguished",
+          "Cathartic",
+          "Melodic",
+          "Guitar-driven",
+          "Rock",
+          "Emo"
+        ],
+        "additional": [
+          "Angry",
+          "Sad",
+          "Heartbroken",
+          "Yearning",
+          "Lonely",
+          "Melancholy",
+          "Wistful",
+          "Tender",
+          "Romantic",
+          "Reflective",
+          "Hopeful",
+          "Empowering",
+          "Euphoric",
+          "Optimistic",
+          "Energetic",
+          "Intense",
+          "Fast",
+          "Explosive",
+          "Tense",
+          "Heavy",
+          "Gritty",
+          "Distorted",
+          "Bass-driven",
+          "Electronic",
+          "Bright",
+          "Shimmering",
+          "Catchy",
+          "Poppy",
+          "Pop",
+          "Playful",
+          "Mischievous",
+          "Confident",
+          "Masculine",
+          "Theatrical",
+          "Nostalgic",
+          "Familiar",
+          "Sing-along",
+          "Bouncy",
+          "Earnest",
+          "Anthemic",
+          "Defiant",
+          "Bittersweet",
+          "Abrasive",
+          "Irreverent",
+          "Propulsive",
+          "Visceral"
+        ],
+        "confirmedProposals": [],
+        "notAccepted": {}
+      },
+      "coverage": {},
+      "descriptors": [
+        "Adolescent",
+        "Alienated",
+        "Melodramatic",
+        "Emotionally exposed",
+        "Rebellious",
+        "Sentimental",
+        "Formative"
+      ],
+      "relationships": [
+        {
+          "terms": [
+            "Nostalgic"
+          ],
+          "type": "manifestation",
+          "scope": "collection",
+          "summary": "Nostalgia manifests through formative emotional experiences and adolescent listening culture.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Earnest",
+            "Irreverent"
+          ],
+          "type": "coexistence",
+          "scope": "recurring",
+          "summary": "Earnestness and emotional vulnerability coexist with rebelliousness and irreverence.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Optimistic",
+            "Anguished"
+          ],
+          "type": "coexistence",
+          "scope": "recurring",
+          "summary": "Melodic optimism remains compatible with alienation and anguish.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Abrasive",
+            "Anguished"
+          ],
+          "type": "mechanism",
+          "scope": "recurring",
+          "summary": "Abrasive instrumentation provides a means of expressing emotional distress.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Anthemic"
+          ],
+          "type": "mechanism",
+          "scope": "recurring",
+          "summary": "Anthemic arrangements amplify experiences of isolation, belonging and self-identification.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Cathartic",
+            "Familiar"
+          ],
+          "type": "manifestation",
+          "scope": "recurring",
+          "summary": "Catharsis manifests through emotional recognition and forceful musical expression.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Rock",
+            "Emo"
+          ],
+          "type": "coexistence",
+          "scope": "collection",
+          "summary": "Stylistic diversity remains compatible through a shared experiential and cultural identity.",
+          "source": "validation"
+        }
+      ],
+      "trackEvidence": {
+        "example-1": {
+          "focus": "Earnest",
+          "tracks": [
+            "Welcome to My Life",
+            "The Reason",
+            "Vindicated"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-2": {
+          "focus": "Anthemic",
+          "tracks": [
+            "Welcome to the Black Parade",
+            "Ocean Avenue",
+            "The Anthem"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-3": {
+          "focus": "Defiant",
+          "tracks": [
+            "American Idiot",
+            "Fat Lip",
+            "I Just Wanna Live"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-4": {
+          "focus": "Bittersweet",
+          "tracks": [
+            "Swing, Swing",
+            "Everything Is Alright",
+            "Alive With the Glory of Love"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-5": {
+          "focus": "Abrasive",
+          "tracks": [
+            "Freak On a Leash",
+            "One Step Closer",
+            "I'm So Sick"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-6": {
+          "focus": "Irreverent",
+          "tracks": [
+            "Girls & Boys",
+            "Wow, I Can Get Sexual Too",
+            "Lifestyles of the Rich & Famous"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-7": {
+          "focus": "Propulsive",
+          "tracks": [
+            "MakeDamnSure",
+            "In Too Deep",
+            "Until the Day I Die"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-8": {
+          "focus": "Nostalgic",
+          "tracks": [
+            "Ocean Avenue",
+            "1985",
+            "I'm Just a Kid"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        }
+      },
+      "observations": [],
+      "reconciliation": [
+        {
+          "term": "Anguished",
+          "decision": "reaffirmed",
+          "submittedAs": "reaffirmed",
+          "previousProduction": {
+            "label": "Anguished",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "The rock you were listening to on the bus while you were getting bullied",
+            "weight": 1
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Cathartic",
+          "decision": "reaffirmed",
+          "submittedAs": "reaffirmed",
+          "previousProduction": {
+            "label": "Cathartic",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "The rock you were listening to on the bus while you were getting bullied",
+            "weight": 1
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Melodic",
+          "decision": "reaffirmed",
+          "submittedAs": "reaffirmed",
+          "previousProduction": {
+            "label": "Melodic",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "The rock you were listening to on the bus while you were getting bullied",
+            "weight": 1
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Guitar-driven",
+          "decision": "reaffirmed",
+          "submittedAs": "reaffirmed",
+          "previousProduction": {
+            "label": "Guitar-driven",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "The rock you were listening to on the bus while you were getting bullied",
+            "weight": 1
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Rock",
+          "decision": "reaffirmed",
+          "submittedAs": "reaffirmed",
+          "previousProduction": {
+            "label": "Rock",
+            "source": "editorial",
+            "review": "enrichment",
+            "affinity": 0.72,
+            "evidence": "The rock you were listening to on the bus while you were getting bullied",
+            "weight": 1
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Emo",
+          "decision": "reaffirmed",
+          "submittedAs": "reaffirmed",
+          "previousProduction": {
+            "label": "Emo",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "The rock you were listening to on the bus while you were getting bullied",
+            "weight": 1
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Angry",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Sad",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Heartbroken",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Yearning",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Lonely",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Melancholy",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Wistful",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Tender",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Romantic",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Reflective",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Hopeful",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Empowering",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Euphoric",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Optimistic",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Energetic",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Intense",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Fast",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Explosive",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Tense",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Heavy",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Gritty",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Distorted",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Bass-driven",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Electronic",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Bright",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Shimmering",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Catchy",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Poppy",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Pop",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Playful",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Mischievous",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Confident",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Masculine",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Theatrical",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Nostalgic",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Familiar",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Sing-along",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Bouncy",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Earnest",
+          "decision": "additional",
+          "submittedAs": "expanded",
+          "previousExpandedStatus": "unresolved",
+          "previousExpandedEvidence": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Anthemic",
+          "decision": "additional",
+          "submittedAs": "expanded",
+          "previousExpandedStatus": "unresolved",
+          "previousExpandedEvidence": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Defiant",
+          "decision": "additional",
+          "submittedAs": "expanded",
+          "previousExpandedStatus": "unresolved",
+          "previousExpandedEvidence": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Bittersweet",
+          "decision": "additional",
+          "submittedAs": "expanded",
+          "previousExpandedStatus": "unresolved",
+          "previousExpandedEvidence": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "validation": "Screening inference awaits curator review.",
+            "rationale": "Painful listener memories and emo-adjacent roster do not establish either contrast or attack within tracks.",
+            "evidence": [
+              {
+                "kind": "canonical description",
+                "quote": "The rock you were listening to on the bus while you were getting bullied"
+              },
+              {
+                "kind": "representative roster, context only",
+                "names": "30 seonds to mars, yellowcard, good charlotte, taking back sunday"
+              }
+            ]
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Abrasive",
+          "decision": "additional",
+          "submittedAs": "expanded",
+          "previousExpandedStatus": "unresolved",
+          "previousExpandedEvidence": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "validation": "Screening inference awaits curator review.",
+            "rationale": "Painful listener memories and emo-adjacent roster do not establish either contrast or attack within tracks.",
+            "evidence": [
+              {
+                "kind": "canonical description",
+                "quote": "The rock you were listening to on the bus while you were getting bullied"
+              },
+              {
+                "kind": "representative roster, context only",
+                "names": "30 seonds to mars, yellowcard, good charlotte, taking back sunday"
+              }
+            ]
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Irreverent",
+          "decision": "additional",
+          "submittedAs": "expanded",
+          "previousExpandedStatus": "unresolved",
+          "previousExpandedEvidence": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Propulsive",
+          "decision": "additional",
+          "submittedAs": "expanded",
+          "previousExpandedStatus": "unresolved",
+          "previousExpandedEvidence": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Visceral",
+          "decision": "additional",
+          "submittedAs": "expanded",
+          "previousExpandedStatus": "unresolved",
+          "previousExpandedEvidence": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "source": "validation"
+        }
+      ],
+      "basis": {
+        "selectionSha256": "671b677b4f95f7d9e62019b9d0c9ee491283eae48eb702178f359bf16c8dfe5e",
+        "importedTrackCount": 132
+      }
+    },
+    "spotify-7GI3X5SbL0ST2cVd9Mz2mn": {
+      "title": "Hype AND Reggaeton",
+      "review": 67,
+      "associations": {
+        "reaffirmed": [
+          "Reggaetón"
+        ],
+        "additional": [
+          "Energetic",
+          "Intense",
+          "Explosive",
+          "Fast",
+          "Heavy",
+          "Bouncy",
+          "Bass-driven",
+          "Guitar-driven",
+          "Electronic",
+          "Gritty",
+          "Distorted",
+          "Bright",
+          "Shimmering",
+          "Melodic",
+          "Catchy",
+          "Poppy",
+          "Playful",
+          "Mischievous",
+          "Wild",
+          "Confident",
+          "Swaggering",
+          "Empowering",
+          "Sexy",
+          "Sensual",
+          "Carefree",
+          "Euphoric",
+          "Tropical",
+          "Hip-hop",
+          "Pop",
+          "Rock",
+          "R&B",
+          "Danceable",
+          "Party",
+          "Workout",
+          "Sing-along",
+          "Propulsive",
+          "Anthemic",
+          "Irreverent"
+        ],
+        "confirmedProposals": [],
+        "notAccepted": {
+          "Reggae": "Explicit curator rejection. Similar terminology does not establish genre membership.",
+          "Funky": "Explicit curator rejection in review 67.",
+          "Groovy": "Explicit curator rejection in review 67.",
+          "Hypnotic": "Explicit curator rejection in review 67."
+        }
+      },
+      "coverage": {},
+      "descriptors": [
+        "Rhythmically assertive",
+        "Cross-genre",
+        "Physically engaging",
+        "High-energy",
+        "Eclectic"
+      ],
+      "relationships": [
+        {
+          "terms": [
+            "Energetic",
+            "Reggaetón"
+          ],
+          "type": "mechanism",
+          "scope": "collection",
+          "summary": "Energetic compatibility establishes continuity across reggaetón and other genres.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Tropical",
+            "Electronic"
+          ],
+          "type": "coexistence",
+          "scope": "recurring",
+          "summary": "Tropical rhythmic expression coexists with comparatively industrial electronic textures.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Swaggering"
+          ],
+          "type": "mechanism",
+          "scope": "recurring",
+          "summary": "Swagger provides continuity across different rhythmic traditions and languages.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Heavy",
+            "Euphoric"
+          ],
+          "type": "coexistence",
+          "scope": "recurring",
+          "summary": "Heaviness and melodic exhilaration coexist within the broader hype identity.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Propulsive",
+            "Electronic"
+          ],
+          "type": "manifestation",
+          "scope": "recurring",
+          "summary": "Physical momentum manifests through sustained electronic development and pronounced rhythmic patterns.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Electronic"
+          ],
+          "type": "mechanism",
+          "scope": "recurring",
+          "summary": "Repeated electronic structures do not independently establish hypnotic absorption.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Reggaetón"
+          ],
+          "type": "mechanism",
+          "scope": "recurring",
+          "summary": "Rhythmic compatibility does not necessarily imply Groovy or Funky.",
+          "source": "validation"
+        }
+      ],
+      "trackEvidence": {
+        "example-1": {
+          "focus": "Propulsive",
+          "tracks": [
+            "Can't Hold Us",
+            "Propane Nightmares",
+            "Rompe"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-2": {
+          "focus": "Heavy",
+          "tracks": [
+            "PA' ROMPERLA",
+            "DJ Turn It Up",
+            "Bitch Better Have My Money"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-3": {
+          "focus": "Swaggering",
+          "tracks": [
+            "Boasty",
+            "Big Dawgs",
+            "IV. Sweatpants"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-4": {
+          "focus": "Tropical",
+          "tracks": [
+            "Flow Natural",
+            "Guaya Guaya",
+            "Calabria 2008"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-5": {
+          "focus": "Euphoric",
+          "tracks": [
+            "In the Name of Love",
+            "It Feels So Good",
+            "BREAK MY SOUL"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-6": {
+          "focus": "Mischievous",
+          "tracks": [
+            "Lalala",
+            "You Wish",
+            "Hollaback Girl"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-7": {
+          "focus": "Shimmering",
+          "tracks": [
+            "Nocturnal",
+            "In the Name of Love"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-8": {
+          "focus": "Anthemic",
+          "tracks": [
+            "All I Do Is Win",
+            "Mr. Brightside",
+            "Can't Hold Us"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        }
+      },
+      "observations": [],
+      "reconciliation": [
+        {
+          "term": "Reggaetón",
+          "decision": "reaffirmed",
+          "submittedAs": "reaffirmed",
+          "previousProduction": {
+            "label": "Reggaetón",
+            "source": "model",
+            "affinity": 0.64452,
+            "evidence": "A mix of general hype songs with general hype reggaeton",
+            "weight": 1
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Energetic",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Intense",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Explosive",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Fast",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Heavy",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Bouncy",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Bass-driven",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Guitar-driven",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Electronic",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Gritty",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Distorted",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Bright",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Shimmering",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Melodic",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Catchy",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Poppy",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Playful",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Mischievous",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Wild",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Confident",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Swaggering",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Empowering",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Sexy",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Sensual",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Carefree",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Euphoric",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Tropical",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Hip-hop",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Pop",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Rock",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "R&B",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Danceable",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Party",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Workout",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Sing-along",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Propulsive",
+          "decision": "additional",
+          "submittedAs": "expanded",
+          "previousExpandedStatus": "unresolved",
+          "previousExpandedEvidence": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "validation": "Screening inference awaits curator review.",
+            "rationale": "High energy and reggaetón labels provide no documented forward-pressure mechanism.",
+            "evidence": [
+              {
+                "kind": "canonical description",
+                "quote": "A mix of general hype songs with general hype reggaeton"
+              },
+              {
+                "kind": "representative roster, context only",
+                "names": "Dmitri vegas, timmy tumpet, jowell & randy, bbno$, boris brejcha, bad bunny"
+              }
+            ]
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Anthemic",
+          "decision": "additional",
+          "submittedAs": "expanded",
+          "previousExpandedStatus": "unresolved",
+          "previousExpandedEvidence": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Irreverent",
+          "decision": "additional",
+          "submittedAs": "expanded",
+          "previousExpandedStatus": "unresolved",
+          "previousExpandedEvidence": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Reggae",
+          "decision": "rejected",
+          "submittedAs": "rejected",
+          "previousProduction": {
+            "label": "Reggae",
+            "source": "model",
+            "affinity": 0.69044,
+            "evidence": "A mix of general hype songs with general hype reggaeton",
+            "weight": 1
+          },
+          "previousModel": {
+            "affinity": 621,
+            "excerpt": "A mix of general hype songs with general hype reggaeton"
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Funky",
+          "decision": "rejected",
+          "submittedAs": "rejected",
+          "previousProduction": {
+            "label": "Funky",
+            "source": "model",
+            "affinity": 0.18039999999999998,
+            "evidence": "A mix of general hype songs with general hype reggaeton",
+            "weight": 0.5
+          },
+          "previousModel": {
+            "affinity": 310,
+            "excerpt": "A mix of general hype songs with general hype reggaeton"
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Groovy",
+          "decision": "rejected",
+          "submittedAs": "rejected",
+          "previousProduction": {
+            "label": "Groovy",
+            "source": "model",
+            "affinity": 0.09676,
+            "evidence": "A mix of general hype songs with general hype reggaeton",
+            "weight": 0.5
+          },
+          "previousModel": {
+            "affinity": 259,
+            "excerpt": "A mix of general hype songs with general hype reggaeton"
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Hypnotic",
+          "decision": "rejected",
+          "submittedAs": "rejected",
+          "previousExpandedStatus": "unresolved",
+          "previousExpandedEvidence": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "source": "validation"
+        }
+      ],
+      "basis": {
+        "selectionSha256": "01edcb513ad094a9c19ee8608caf1a050fabb8376a51328de4e72ca43fc335cb",
+        "importedTrackCount": 173
+      }
+    },
+    "spotify-4RWyKUnYT1HWy5VUKRrusT": {
+      "title": "Fun Poppy Shit",
+      "review": 68,
+      "associations": {
+        "reaffirmed": [
+          "Bouncy",
+          "Groovy",
+          "Catchy",
+          "Guitar-driven",
+          "Poppy",
+          "Danceable",
+          "Pop",
+          "Rock"
+        ],
+        "additional": [
+          "Energetic",
+          "Bright",
+          "Shimmering",
+          "Melodic",
+          "Electronic",
+          "Bass-driven",
+          "Hip-hop",
+          "R&B",
+          "Playful",
+          "Bubbly",
+          "Mischievous",
+          "Carefree",
+          "Joyful",
+          "Optimistic",
+          "Euphoric",
+          "Confident",
+          "Swaggering",
+          "Empowering",
+          "Sexy",
+          "Sensual",
+          "Flirty",
+          "Romantic",
+          "Heartbroken",
+          "Feminine",
+          "Familiar",
+          "Nostalgic",
+          "Sing-along",
+          "Communal",
+          "Anthemic",
+          "Propulsive",
+          "Sociable"
+        ],
+        "confirmedProposals": [],
+        "notAccepted": {
+          "Bittersweet": "Explicit curator rejection in review 68.",
+          "Yearning": "Explicit curator rejection in review 68."
+        }
+      },
+      "coverage": {},
+      "descriptors": [
+        "Caffeinated",
+        "Mainstream",
+        "Infectiously catchy",
+        "Approachable",
+        "Lighthearted",
+        "Exuberant"
+      ],
+      "relationships": [
+        {
+          "terms": [
+            "Catchy",
+            "Playful"
+          ],
+          "type": "mechanism",
+          "scope": "collection",
+          "summary": "Catchiness and immediate enjoyment constitute primary selection criteria.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Poppy",
+            "Guitar-driven",
+            "Electronic",
+            "Hip-hop"
+          ],
+          "type": "manifestation",
+          "scope": "collection",
+          "summary": "Poppiness manifests across guitar-driven, electronic and hip-hop arrangements.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Optimistic",
+            "Heartbroken"
+          ],
+          "type": "coexistence",
+          "scope": "recurring",
+          "summary": "Musical optimism remains compatible with romantic disappointment without independently establishing Bittersweet.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Familiar",
+            "Sing-along"
+          ],
+          "type": "mechanism",
+          "scope": "recurring",
+          "summary": "Familiar hooks encourage spontaneous singing and shared physical expression.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Energetic",
+            "Catchy"
+          ],
+          "type": "mechanism",
+          "scope": "recurring",
+          "summary": "Musical excitement remains accessible without requiring abrasive sensory stimulation.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Playful",
+            "Flirty",
+            "Melodic"
+          ],
+          "type": "coexistence",
+          "scope": "recurring",
+          "summary": "Playfulness and sexual cheekiness coexist with mainstream melodic accessibility.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Nostalgic",
+            "Familiar"
+          ],
+          "type": "mechanism",
+          "scope": "recurring",
+          "summary": "Nostalgia emerges through recognizable popular culture rather than strict chronological boundaries.",
+          "source": "validation"
+        }
+      ],
+      "trackEvidence": {
+        "example-1": {
+          "focus": "Catchy",
+          "tracks": [
+            "Call Me Maybe",
+            "Everybody Talks",
+            "Stereo Hearts"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-2": {
+          "focus": "Carefree",
+          "tracks": [
+            "Party In The U.S.A.",
+            "TiK ToK",
+            "Lush Life"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-3": {
+          "focus": "Bubbly",
+          "tracks": [
+            "Your Love Is My Drug",
+            "Ready or Not",
+            "Skinny Genes"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-4": {
+          "focus": "Mischievous",
+          "tracks": [
+            "Cake By The Ocean",
+            "Blank Space",
+            "Good Girls Go Bad"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-5": {
+          "focus": "Euphoric",
+          "tracks": [
+            "Break Free",
+            "Wake Me Up",
+            "Wild Ones"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-6": {
+          "focus": "Anthemic",
+          "tracks": [
+            "Since U Been Gone",
+            "Only Girl (In The World)",
+            "Counting Stars"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        }
+      },
+      "observations": [
+        {
+          "field": "Buoyant",
+          "value": "Earlier v1 proposal not renewed; no rejection.",
+          "status": "current",
+          "source": "validation"
+        }
+      ],
+      "reconciliation": [
+        {
+          "term": "Bouncy",
+          "decision": "reaffirmed",
+          "submittedAs": "reaffirmed",
+          "previousProduction": {
+            "label": "Bouncy",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "A generous collection of ridiculously catchy pop, pop-rock and dance-pop, particularly from the 2000s and 2010s. You're visiting PacSun in a timeless mall after having had too much caffeine with your friends. It's exactly what it sounds like: the most fun poppy shit we've got to offer.",
+            "weight": 1
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Groovy",
+          "decision": "reaffirmed",
+          "submittedAs": "reaffirmed",
+          "previousProduction": {
+            "label": "Groovy",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "A generous collection of ridiculously catchy pop, pop-rock and dance-pop, particularly from the 2000s and 2010s. You're visiting PacSun in a timeless mall after having had too much caffeine with your friends. It's exactly what it sounds like: the most fun poppy shit we've got to offer.",
+            "weight": 0.5
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Catchy",
+          "decision": "reaffirmed",
+          "submittedAs": "reaffirmed",
+          "previousProduction": {
+            "label": "Catchy",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.96,
+            "evidence": "A generous collection of ridiculously catchy pop, pop-rock and dance-pop",
+            "weight": 1
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Guitar-driven",
+          "decision": "reaffirmed",
+          "submittedAs": "reaffirmed",
+          "previousProduction": {
+            "label": "Guitar-driven",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "A generous collection of ridiculously catchy pop, pop-rock and dance-pop, particularly from the 2000s and 2010s. You're visiting PacSun in a timeless mall after having had too much caffeine with your friends. It's exactly what it sounds like: the most fun poppy shit we've got to offer.",
+            "weight": 1
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Poppy",
+          "decision": "reaffirmed",
+          "submittedAs": "reaffirmed",
+          "previousProduction": {
+            "label": "Poppy",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.89,
+            "evidence": "A generous collection of ridiculously catchy pop, pop-rock and dance-pop",
+            "weight": 1
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Danceable",
+          "decision": "reaffirmed",
+          "submittedAs": "reaffirmed",
+          "previousProduction": {
+            "label": "Danceable",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "A generous collection of ridiculously catchy pop, pop-rock and dance-pop, particularly from the 2000s and 2010s. You're visiting PacSun in a timeless mall after having had too much caffeine with your friends. It's exactly what it sounds like: the most fun poppy shit we've got to offer.",
+            "weight": 1
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Pop",
+          "decision": "reaffirmed",
+          "submittedAs": "reaffirmed",
+          "previousProduction": {
+            "label": "Pop",
+            "source": "editorial",
+            "review": "proposed",
+            "affinity": 0.95,
+            "evidence": "A generous collection of ridiculously catchy pop, pop-rock and dance-pop",
+            "weight": 1
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Rock",
+          "decision": "reaffirmed",
+          "submittedAs": "reaffirmed",
+          "previousProduction": {
+            "label": "Rock",
+            "source": "editorial",
+            "review": "enrichment",
+            "affinity": 0.72,
+            "evidence": "A generous collection of ridiculously catchy pop, pop-rock and dance-pop, particularly from the 2000s and 2010s.",
+            "weight": 1
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Energetic",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Bright",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Shimmering",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Melodic",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Electronic",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Bass-driven",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Hip-hop",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "R&B",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Playful",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Bubbly",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Mischievous",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Carefree",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Joyful",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Optimistic",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Euphoric",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Confident",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Swaggering",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Empowering",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Sexy",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Sensual",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Flirty",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Romantic",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Heartbroken",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Feminine",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Familiar",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Nostalgic",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Sing-along",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Communal",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Anthemic",
+          "decision": "additional",
+          "submittedAs": "expanded",
+          "previousExpandedStatus": "unresolved",
+          "previousExpandedEvidence": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Propulsive",
+          "decision": "additional",
+          "submittedAs": "expanded",
+          "previousExpandedStatus": "unresolved",
+          "previousExpandedEvidence": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Sociable",
+          "decision": "additional",
+          "submittedAs": "expanded",
+          "previousExpandedStatus": "unresolved",
+          "previousExpandedEvidence": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Bittersweet",
+          "decision": "rejected",
+          "submittedAs": "rejected",
+          "previousExpandedStatus": "unresolved",
+          "previousExpandedEvidence": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Yearning",
+          "decision": "rejected",
+          "submittedAs": "rejected",
+          "previousProduction": {
+            "label": "Yearning",
+            "source": "model",
+            "affinity": 0,
+            "evidence": "You're visiting PacSun in a timeless mall after having had too much caffeine with your friends.",
+            "weight": 1
+          },
+          "previousModel": {
+            "affinity": 115,
+            "excerpt": "You're visiting PacSun in a timeless mall after having had too much caffeine with your friends."
+          },
+          "source": "validation"
+        }
+      ],
+      "basis": {
+        "selectionSha256": "9948fa116612ed333ddd62510fb1c977fc11012d9ba06af5d9332ae015bbc6ab",
+        "importedTrackCount": 136
+      }
+    },
+    "spotify-0KY9s00D7mZXMAs3FyrtHQ": {
+      "title": "Camilo uh-huh",
+      "review": 69,
+      "associations": {
+        "reaffirmed": [
+          "Tender",
+          "Romantic",
+          "Melodic",
+          "Catchy",
+          "Acoustic",
+          "Tropical"
+        ],
+        "additional": [
+          "Yearning",
+          "Heartbroken",
+          "Anguished",
+          "Sad",
+          "Melancholy",
+          "Wistful",
+          "Intimate",
+          "Reflective",
+          "Flirty",
+          "Sexy",
+          "Sensual",
+          "Joyful",
+          "Hopeful",
+          "Optimistic",
+          "Cathartic",
+          "Playful",
+          "Mischievous",
+          "Bubbly",
+          "Carefree",
+          "Confident",
+          "Warm",
+          "Bright",
+          "Gentle",
+          "Smooth",
+          "Mellow",
+          "Relaxed",
+          "Groovy",
+          "Bouncy",
+          "Energetic",
+          "Poppy",
+          "Guitar-driven",
+          "Electronic",
+          "Pop",
+          "Folk",
+          "Reggaetón",
+          "Danceable",
+          "Earnest",
+          "Bittersweet",
+          "Buoyant",
+          "Unhurried",
+          "Texturally rich",
+          "Sociable"
+        ],
+        "confirmedProposals": [],
+        "notAccepted": {}
+      },
+      "coverage": {},
+      "descriptors": [
+        "Affectionate",
+        "Emotionally unguarded",
+        "Whimsical",
+        "Organic",
+        "Expressively diverse",
+        "Sentimental"
+      ],
+      "relationships": [
+        {
+          "terms": [
+            "Earnest",
+            "Romantic",
+            "Yearning",
+            "Heartbroken"
+          ],
+          "type": "mechanism",
+          "scope": "collection",
+          "summary": "Earnestness provides expressive continuity across romantic affection, longing and heartbreak.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Romantic",
+            "Playful"
+          ],
+          "type": "coexistence",
+          "scope": "recurring",
+          "summary": "Romantic vulnerability coexists with playful, unconventional songwriting.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Tropical"
+          ],
+          "type": "manifestation",
+          "scope": "recurring",
+          "summary": "Tropical character manifests through diverse rhythmic and instrumental traditions.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Gentle",
+            "Intimate"
+          ],
+          "type": "mechanism",
+          "scope": "recurring",
+          "summary": "Emotional intensity arises through gentle, intimate arrangements.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Buoyant",
+            "Danceable"
+          ],
+          "type": "mechanism",
+          "scope": "recurring",
+          "summary": "Musical movement accommodates buoyant swaying and emphatic dance rhythms.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Texturally rich"
+          ],
+          "type": "coexistence",
+          "scope": "collection",
+          "summary": "Instrumental variety and collaborative production coexist with a recognizable artist-specific identity.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Melodic",
+            "Catchy"
+          ],
+          "type": "mechanism",
+          "scope": "collection",
+          "summary": "Melodic accessibility remains consistent across different emotional experiences.",
+          "source": "validation"
+        }
+      ],
+      "trackEvidence": {
+        "example-1": {
+          "focus": "Earnest",
+          "tracks": [
+            "Por Primera Vez",
+            "En Guerra",
+            "Querida Yo"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-2": {
+          "focus": "Tropical",
+          "tracks": [
+            "KESI",
+            "Vida de Rico",
+            "Baloncito Viejo"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-3": {
+          "focus": "Yearning",
+          "tracks": [
+            "Ambulancia",
+            "Si Me Dices Que Sí",
+            "Primer Avión"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-4": {
+          "focus": "Anguished",
+          "tracks": [
+            "El Mismo Aire",
+            "La Mitad",
+            "Una Vida Pasada"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-5": {
+          "focus": "Playful",
+          "tracks": [
+            "Ropa Cara",
+            "Pesadilla",
+            "Autodiagnóstico"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-6": {
+          "focus": "Bittersweet",
+          "tracks": [
+            "No Se Vale",
+            "Maldita Mudanza",
+            "Desamarte"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-7": {
+          "focus": "Buoyant",
+          "tracks": [
+            "Vida de Rico",
+            "Tutu",
+            "Pegao"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-8": {
+          "focus": "Texturally rich",
+          "tracks": [
+            "Mi Corazón",
+            "Sálvame",
+            "Palpita"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        }
+      },
+      "observations": [
+        {
+          "field": "Buoyant",
+          "value": "Validated under v2: effortlessness and swaying.",
+          "status": "current",
+          "source": "validation"
+        }
+      ],
+      "reconciliation": [
+        {
+          "term": "Tender",
+          "decision": "reaffirmed",
+          "submittedAs": "reaffirmed",
+          "previousProduction": {
+            "label": "Tender",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "My catch-all Camilo playlist, containing all the songs by him that I personally know and enjoy.",
+            "weight": 1
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Romantic",
+          "decision": "reaffirmed",
+          "submittedAs": "reaffirmed",
+          "previousProduction": {
+            "label": "Romantic",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "My catch-all Camilo playlist, containing all the songs by him that I personally know and enjoy.",
+            "weight": 1
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Melodic",
+          "decision": "reaffirmed",
+          "submittedAs": "reaffirmed",
+          "previousProduction": {
+            "label": "Melodic",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "My catch-all Camilo playlist, containing all the songs by him that I personally know and enjoy.",
+            "weight": 1
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Catchy",
+          "decision": "reaffirmed",
+          "submittedAs": "reaffirmed",
+          "previousProduction": {
+            "label": "Catchy",
+            "source": "model",
+            "affinity": 0.49528000000000005,
+            "evidence": "My catch-all Camilo playlist, containing all the songs by him that I personally know and enjoy.",
+            "weight": 1
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Acoustic",
+          "decision": "reaffirmed",
+          "submittedAs": "reaffirmed",
+          "previousProduction": {
+            "label": "Acoustic",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "My catch-all Camilo playlist, containing all the songs by him that I personally know and enjoy.",
+            "weight": 1
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Tropical",
+          "decision": "reaffirmed",
+          "submittedAs": "reaffirmed",
+          "previousProduction": {
+            "label": "Tropical",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "My catch-all Camilo playlist, containing all the songs by him that I personally know and enjoy.",
+            "weight": 1
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Yearning",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Heartbroken",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Anguished",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Sad",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Melancholy",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Wistful",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Intimate",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Reflective",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Flirty",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Sexy",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Sensual",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Joyful",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Hopeful",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Optimistic",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Cathartic",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Playful",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Mischievous",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Bubbly",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Carefree",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Confident",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Warm",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Bright",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Gentle",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Smooth",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Mellow",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Relaxed",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Groovy",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Bouncy",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Energetic",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Poppy",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Guitar-driven",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Electronic",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Pop",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Folk",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Reggaetón",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Danceable",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Earnest",
+          "decision": "additional",
+          "submittedAs": "expanded",
+          "previousExpandedStatus": "unresolved",
+          "previousExpandedEvidence": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "validation": "Screening inference awaits curator review.",
+            "rationale": "Known Camilo styles do not establish sincerity across a broad personal selection.",
+            "evidence": [
+              {
+                "kind": "canonical description",
+                "quote": "My catch-all Camilo playlist, containing all the songs by him that I personally know and enjoy."
+              },
+              {
+                "kind": "representative roster, context only",
+                "names": "Camilo"
+              },
+              {
+                "kind": "existing associations considered as context",
+                "entries": [
+                  {
+                    "term": "Tender",
+                    "layer": "artist pass",
+                    "review": "proposed",
+                    "source": "assistant musical knowledge",
+                    "excerpt": "My catch-all Camilo playlist, containing all the songs by him that I personally know and enjoy.",
+                    "reason": "Camilo’s repertoire frequently pairs acoustic strumming and an intimate melodic delivery with Latin pop rhythms, plausible threads in this catch-all."
+                  }
+                ]
+              }
+            ]
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Bittersweet",
+          "decision": "additional",
+          "submittedAs": "expanded",
+          "previousExpandedStatus": "unresolved",
+          "previousExpandedEvidence": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Buoyant",
+          "decision": "additional",
+          "submittedAs": "expanded",
+          "previousExpandedStatus": "unresolved",
+          "previousExpandedEvidence": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "definitionVersion": 2,
+          "source": "validation"
+        },
+        {
+          "term": "Unhurried",
+          "decision": "additional",
+          "submittedAs": "expanded",
+          "previousExpandedStatus": "unresolved",
+          "previousExpandedEvidence": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Texturally rich",
+          "decision": "additional",
+          "submittedAs": "expanded",
+          "previousExpandedStatus": "unresolved",
+          "previousExpandedEvidence": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Sociable",
+          "decision": "additional",
+          "submittedAs": "expanded",
+          "previousExpandedStatus": "unresolved",
+          "previousExpandedEvidence": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "source": "validation"
+        }
+      ],
+      "basis": {
+        "selectionSha256": "08029e2e2fdb078e52d02c384d1e19fc92c2338a3fb05a4a07f8b55060757b5b",
+        "importedTrackCount": 64
+      }
+    },
+    "spotify-0CCCO0IaJ1X8dq3dujYo0i": {
+      "title": "Camilo recent jams",
+      "review": 71,
+      "associations": {
+        "reaffirmed": [],
+        "additional": [
+          "Romantic",
+          "Tender",
+          "Intimate",
+          "Yearning",
+          "Heartbroken",
+          "Sad",
+          "Melancholy",
+          "Reflective",
+          "Hopeful",
+          "Joyful",
+          "Playful",
+          "Flirty",
+          "Sensual",
+          "Warm",
+          "Gentle",
+          "Smooth",
+          "Mellow",
+          "Relaxed",
+          "Bouncy",
+          "Bright",
+          "Melodic",
+          "Catchy",
+          "Poppy",
+          "Acoustic",
+          "Guitar-driven",
+          "Tropical",
+          "Pop",
+          "Folk",
+          "Danceable",
+          "Earnest",
+          "Bittersweet",
+          "Buoyant",
+          "Unhurried",
+          "Texturally rich"
+        ],
+        "confirmedProposals": [],
+        "notAccepted": {
+          "Groovy": "Explicit curator rejection in review 71."
+        }
+      },
+      "coverage": {
+        "Romantic": "unspecified",
+        "Tender": "unspecified",
+        "Intimate": "unspecified",
+        "Yearning": "unspecified",
+        "Heartbroken": "unspecified",
+        "Sad": "unspecified",
+        "Melancholy": "unspecified",
+        "Reflective": "unspecified",
+        "Hopeful": "unspecified",
+        "Joyful": "unspecified",
+        "Playful": "unspecified",
+        "Flirty": "unspecified",
+        "Sensual": "unspecified",
+        "Warm": "unspecified",
+        "Gentle": "unspecified",
+        "Smooth": "unspecified",
+        "Mellow": "unspecified",
+        "Relaxed": "unspecified",
+        "Bouncy": "unspecified",
+        "Bright": "unspecified",
+        "Melodic": "unspecified",
+        "Catchy": "unspecified",
+        "Poppy": "unspecified",
+        "Acoustic": "unspecified",
+        "Guitar-driven": "unspecified",
+        "Tropical": "unspecified",
+        "Pop": "unspecified",
+        "Folk": "unspecified",
+        "Danceable": "unspecified",
+        "Earnest": "unspecified",
+        "Bittersweet": "unspecified",
+        "Buoyant": "unspecified",
+        "Unhurried": "unspecified",
+        "Texturally rich": "unspecified"
+      },
+      "descriptors": [
+        "Affectionate",
+        "Organic",
+        "Sentimental",
+        "Whimsical",
+        "Collaborative",
+        "Temporally evolving"
+      ],
+      "relationships": [
+        {
+          "terms": [
+            "Earnest",
+            "Romantic",
+            "Heartbroken"
+          ],
+          "type": "mechanism",
+          "scope": "recurring",
+          "summary": "Earnestness provides continuity across affectionate and emotionally painful expression.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Romantic",
+            "Warm",
+            "Playful"
+          ],
+          "type": "coexistence",
+          "scope": "recurring",
+          "summary": "Romantic vulnerability coexists with rhythmic warmth and playful songwriting.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Acoustic",
+            "Tropical"
+          ],
+          "type": "mechanism",
+          "scope": "recurring",
+          "summary": "Organic instrumentation accommodates diverse cultural and rhythmic influences.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Buoyant"
+          ],
+          "type": "manifestation",
+          "scope": "recurring",
+          "summary": "Buoyant musical movement manifests through gentle swaying and effortless rhythmic flow.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Earnest"
+          ],
+          "type": "mechanism",
+          "scope": "recurring",
+          "summary": "Artist-specific expressive continuity persists despite changing repertoire.",
+          "source": "validation"
+        }
+      ],
+      "trackEvidence": {
+        "example-1": {
+          "focus": "Earnest",
+          "tracks": [
+            "El Árbol",
+            "For Eva",
+            "Si Tuviera Que Elegir"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-2": {
+          "focus": "Tropical",
+          "tracks": [
+            "Carteras Chinas",
+            "ESTA ES TU CASA NENA"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-3": {
+          "focus": "Bittersweet",
+          "tracks": [
+            "Desamarte",
+            "La Nieve"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-4": {
+          "focus": "Tender",
+          "tracks": [
+            "Chiquita",
+            "For Eva",
+            "La Medalla"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-5": {
+          "focus": "Playful",
+          "tracks": [
+            "Maldito ChatGPT",
+            "El Titiritero"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-6": {
+          "focus": "Unhurried",
+          "tracks": [
+            "Pinceles",
+            "Memories"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-7": {
+          "focus": "Texturally rich",
+          "tracks": [
+            "Carteras Chinas",
+            "Pinceles",
+            "Memories"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        }
+      },
+      "observations": [
+        {
+          "field": "Buoyant",
+          "value": "Validated under v2.",
+          "status": "current",
+          "source": "validation"
+        },
+        {
+          "field": "maintenance",
+          "value": "Rotating collection based on subjective recency. Review applies to the sampled repertoire and may need reassessment as membership evolves.",
+          "status": "current",
+          "source": "validation"
+        }
+      ],
+      "reconciliation": [
+        {
+          "term": "Romantic",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Tender",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Intimate",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Yearning",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Heartbroken",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Sad",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Melancholy",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Reflective",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Hopeful",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Joyful",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Playful",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Flirty",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Sensual",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Warm",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Gentle",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Smooth",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Mellow",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Relaxed",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Bouncy",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Bright",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Melodic",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Catchy",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Poppy",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Acoustic",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Guitar-driven",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Tropical",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Pop",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Folk",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Danceable",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Earnest",
+          "decision": "additional",
+          "submittedAs": "expanded",
+          "previousExpandedStatus": "unresolved",
+          "previousExpandedEvidence": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Bittersweet",
+          "decision": "additional",
+          "submittedAs": "expanded",
+          "previousExpandedStatus": "unresolved",
+          "previousExpandedEvidence": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Buoyant",
+          "decision": "additional",
+          "submittedAs": "expanded",
+          "previousExpandedStatus": "unresolved",
+          "previousExpandedEvidence": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "definitionVersion": 2,
+          "source": "validation"
+        },
+        {
+          "term": "Unhurried",
+          "decision": "additional",
+          "submittedAs": "expanded",
+          "previousExpandedStatus": "unresolved",
+          "previousExpandedEvidence": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Texturally rich",
+          "decision": "additional",
+          "submittedAs": "expanded",
+          "previousExpandedStatus": "unresolved",
+          "previousExpandedEvidence": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Groovy",
+          "decision": "rejected",
+          "submittedAs": "rejected",
+          "previousProduction": {
+            "label": "Groovy",
+            "source": "model",
+            "affinity": 0,
+            "evidence": "My rotating collection of Camilo's more recent music.",
+            "weight": 0.5
+          },
+          "previousModel": {
+            "affinity": 196,
+            "excerpt": "My rotating collection of Camilo's more recent music."
+          },
+          "source": "validation"
+        }
+      ],
+      "basis": {
+        "selectionSha256": "7b423621deab2eb3793cb237f0d9b78b81824ff64563c8d2b223c568a30a0ac0",
+        "importedTrackCount": 28
+      }
+    },
+    "spotify-2pLOiIOM8yMdpOn45PMX9n": {
+      "title": "PickySolle/SollePicky",
+      "review": 72,
+      "associations": {
+        "reaffirmed": [
+          "Mellow",
+          "Bright",
+          "Shimmering",
+          "Melodic",
+          "Guitar-driven",
+          "Poppy",
+          "Background",
+          "Pop"
+        ],
+        "additional": [
+          "Relaxed",
+          "Warm",
+          "Smooth",
+          "Groovy",
+          "Bouncy",
+          "Funky",
+          "Energetic",
+          "Catchy",
+          "Electronic",
+          "Bass-driven",
+          "Distorted",
+          "Playful",
+          "Mischievous",
+          "Confident",
+          "Swaggering",
+          "Carefree",
+          "Optimistic",
+          "Sensual",
+          "Sexy",
+          "Flirty",
+          "Romantic",
+          "Heartbroken",
+          "Melancholy",
+          "Reflective",
+          "Familiar",
+          "Nostalgic",
+          "Rock",
+          "Hip-hop",
+          "R&B",
+          "Sociable",
+          "Buoyant",
+          "Bittersweet",
+          "Unhurried",
+          "Texturally rich"
+        ],
+        "confirmedProposals": [],
+        "notAccepted": {
+          "Ballads": "Explicit curator rejection in review 72."
+        }
+      },
+      "coverage": {},
+      "descriptors": [
+        "Attention-flexible",
+        "Treble-forward",
+        "Socially accommodating",
+        "Eclectic",
+        "Melodically engaging",
+        "Low-pressure"
+      ],
+      "relationships": [
+        {
+          "terms": [
+            "Poppy",
+            "Relaxed"
+          ],
+          "type": "mechanism",
+          "scope": "collection",
+          "summary": "Picky and Solle describe independently applicable dimensions of musical compatibility.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Bright",
+            "Relaxed"
+          ],
+          "type": "coexistence",
+          "scope": "collection",
+          "summary": "Treble-forward brightness coexists with relaxed, undemanding listening.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Distorted",
+            "Background"
+          ],
+          "type": "coexistence",
+          "scope": "recurring",
+          "summary": "Distortion and forceful instrumentation remain compatible with background listening.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Groovy",
+            "Background"
+          ],
+          "type": "mechanism",
+          "scope": "recurring",
+          "summary": "Rhythmic engagement can temporarily draw attention without demanding sustained participation.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Optimistic",
+            "Heartbroken"
+          ],
+          "type": "coexistence",
+          "scope": "recurring",
+          "summary": "Melodic optimism coexists with emotionally complicated subject matter.",
+          "source": "validation"
+        },
+        {
+          "terms": [
+            "Poppy",
+            "Background"
+          ],
+          "type": "coexistence",
+          "scope": "collection",
+          "summary": "Stylistic diversity remains compatible through the intersection of sonic character and listening disposition.",
+          "source": "validation"
+        }
+      ],
+      "trackEvidence": {
+        "example-1": {
+          "focus": "Poppy",
+          "tracks": [
+            "Animal",
+            "As It Was",
+            "Beverly Hills"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-2": {
+          "focus": "Sociable",
+          "tracks": [
+            "Feels",
+            "So Fresh",
+            "So Clean",
+            "You Rock My World"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-3": {
+          "focus": "Shimmering",
+          "tracks": [
+            "Clark Gable",
+            "gun-shy",
+            "Over The Edge"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-4": {
+          "focus": "Buoyant",
+          "tracks": [
+            "Ojitos Lindos",
+            "Tormenta",
+            "Sweet Emotion"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-5": {
+          "focus": "Sensual",
+          "tracks": [
+            "The Way",
+            "Into You",
+            "Feedback"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-6": {
+          "focus": "Bittersweet",
+          "tracks": [
+            "Everybody's Changing",
+            "Colors",
+            "All I Have"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        },
+        "example-7": {
+          "focus": "Mischievous",
+          "tracks": [
+            "Balloon",
+            "King of Anything",
+            "Son Of A Gun"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        }
+      },
+      "observations": [
+        {
+          "field": "Buoyant",
+          "value": "Validated under v2; earlier v1 unresolved lead preserved.",
+          "status": "current",
+          "source": "validation"
+        },
+        {
+          "field": "curatorialMechanism",
+          "value": "Picky describes musical character. Solle describes the relationship between music and listener. The selection criterion requires both independently established dispositions.",
+          "status": "current",
+          "source": "validation"
+        }
+      ],
+      "reconciliation": [
+        {
+          "term": "Mellow",
+          "decision": "reaffirmed",
+          "submittedAs": "reaffirmed",
+          "previousProduction": {
+            "label": "Mellow",
+            "source": "editorial",
+            "review": "enrichment",
+            "affinity": 0.72,
+            "evidence": "A set of songs that are poppy and bright but also mellow and able to be background music to chill moments",
+            "weight": 0.5
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Bright",
+          "decision": "reaffirmed",
+          "submittedAs": "reaffirmed",
+          "previousProduction": {
+            "label": "Bright",
+            "source": "model",
+            "affinity": 0.47724000000000005,
+            "evidence": "A set of songs that are poppy and bright but also mellow and able to be background music to chill moments",
+            "weight": 1
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Shimmering",
+          "decision": "reaffirmed",
+          "submittedAs": "reaffirmed",
+          "previousProduction": {
+            "label": "Shimmering",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "A set of songs that are poppy and bright but also mellow and able to be background music to chill moments",
+            "weight": 1
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Melodic",
+          "decision": "reaffirmed",
+          "submittedAs": "reaffirmed",
+          "previousProduction": {
+            "label": "Melodic",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "A set of songs that are poppy and bright but also mellow and able to be background music to chill moments",
+            "weight": 1
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Guitar-driven",
+          "decision": "reaffirmed",
+          "submittedAs": "reaffirmed",
+          "previousProduction": {
+            "label": "Guitar-driven",
+            "source": "editorial",
+            "review": "artist-inference",
+            "affinity": 0.46,
+            "evidence": "A set of songs that are poppy and bright but also mellow and able to be background music to chill moments",
+            "weight": 1
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Poppy",
+          "decision": "reaffirmed",
+          "submittedAs": "reaffirmed",
+          "previousProduction": {
+            "label": "Poppy",
+            "source": "model",
+            "affinity": 0.7478400000000001,
+            "evidence": "A set of songs that are poppy and bright but also mellow and able to be background music to chill moments",
+            "weight": 1
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Background",
+          "decision": "reaffirmed",
+          "submittedAs": "reaffirmed",
+          "previousProduction": {
+            "label": "Background",
+            "source": "editorial",
+            "review": "enrichment",
+            "affinity": 0.72,
+            "evidence": "A set of songs that are poppy and bright but also mellow and able to be background music to chill moments",
+            "weight": 1
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Pop",
+          "decision": "reaffirmed",
+          "submittedAs": "reaffirmed",
+          "previousProduction": {
+            "label": "Pop",
+            "source": "model",
+            "affinity": 0.45428,
+            "evidence": "A set of songs that are poppy and bright but also mellow and able to be background music to chill moments",
+            "weight": 1
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Relaxed",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Warm",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Smooth",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Groovy",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Bouncy",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Funky",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Energetic",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Catchy",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Electronic",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Bass-driven",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Distorted",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Playful",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Mischievous",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Confident",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Swaggering",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Carefree",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Optimistic",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Sensual",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Sexy",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Flirty",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Romantic",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Heartbroken",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Melancholy",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Reflective",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Familiar",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Nostalgic",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Rock",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Hip-hop",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "R&B",
+          "decision": "additional",
+          "submittedAs": "original",
+          "source": "validation"
+        },
+        {
+          "term": "Sociable",
+          "decision": "additional",
+          "submittedAs": "expanded",
+          "previousExpandedStatus": "unresolved",
+          "previousExpandedEvidence": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Buoyant",
+          "decision": "additional",
+          "submittedAs": "expanded",
+          "previousExpandedStatus": "unresolved",
+          "previousExpandedEvidence": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "validation": "Screening inference awaits curator review.",
+            "rationale": "Brightness and background suitability alone do not establish lift or unhurried pace.",
+            "evidence": [
+              {
+                "kind": "canonical description",
+                "quote": "A set of songs that are poppy and bright but also mellow and able to be background music to chill moments"
+              },
+              {
+                "kind": "representative roster, context only",
+                "names": "The Postal Service, Halsey, The Killers, The Revivalists"
+              }
+            ]
+          },
+          "definitionVersion": 2,
+          "source": "validation"
+        },
+        {
+          "term": "Bittersweet",
+          "decision": "additional",
+          "submittedAs": "expanded",
+          "previousExpandedStatus": "unresolved",
+          "previousExpandedEvidence": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Unhurried",
+          "decision": "additional",
+          "submittedAs": "expanded",
+          "previousExpandedStatus": "unresolved",
+          "previousExpandedEvidence": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "validation": "Screening inference awaits curator review.",
+            "rationale": "Brightness and background suitability alone do not establish lift or unhurried pace.",
+            "evidence": [
+              {
+                "kind": "canonical description",
+                "quote": "A set of songs that are poppy and bright but also mellow and able to be background music to chill moments"
+              },
+              {
+                "kind": "representative roster, context only",
+                "names": "The Postal Service, Halsey, The Killers, The Revivalists"
+              },
+              {
+                "kind": "existing associations considered as context",
+                "entries": [
+                  {
+                    "term": "Mellow",
+                    "layer": "first pass",
+                    "review": "proposed",
+                    "source": [
+                      "canonical vibe"
+                    ],
+                    "excerpt": "A set of songs that are poppy and bright but also mellow and able to be background music to chill moments",
+                    "reason": "The playlist notes directly describe mellow."
+                  }
+                ]
+              }
+            ]
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Texturally rich",
+          "decision": "additional",
+          "submittedAs": "expanded",
+          "previousExpandedStatus": "unresolved",
+          "previousExpandedEvidence": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "source": "validation"
+        },
+        {
+          "term": "Ballads",
+          "decision": "rejected",
+          "submittedAs": "rejected",
+          "previousProduction": {
+            "label": "Ballads",
+            "source": "model",
+            "affinity": 0.46740000000000004,
+            "evidence": "A set of songs that are poppy and bright but also mellow and able to be background music to chill moments",
+            "weight": 1
+          },
+          "previousModel": {
+            "affinity": 485,
+            "excerpt": "A set of songs that are poppy and bright but also mellow and able to be background music to chill moments"
+          },
+          "source": "validation"
+        }
+      ],
+      "basis": {
+        "selectionSha256": "8a9bfbe98907a70c7cec315d0768050aff7498e5ba0b0cade8a6d7e3d98a7821",
+        "importedTrackCount": 62
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "aspect": "Intellectual engagement and emotional response",
+      "manifestations": {
+        "spotify-1TAm4Z0Xm5EIHfPGVEk1MU": "Intellectual stimulation is a source of emotional impact.",
+        "playlist-9fe21c7c301871ea": "Depth and reliability of emotional impact.",
+        "spotify-3S8RY6mo2a9JIUpmSa7GAo": "Intellectual stimulation alongside rhythmic enjoyment."
+      },
+      "externalReferences": [],
+      "source": "validation"
+    },
+    {
+      "aspect": "Party aesthetics",
+      "manifestations": {
+        "spotify-1pQsFT1xFQb6ENtvNhfvlz": "Colorful, camp, novelty-oriented celebration.",
+        "spotify-5QjQKyVbh5SbgP2q6WCoP5": "Flamboyant, synth-forward excitement.",
+        "spotify-4OMEiE7Ov86Agrc8mLJ0qf": "Commercial nightclub exhilaration.",
+        "spotify-3jWSIntlZONot6uyDj54B4": "Wholesome adolescent social excitement."
+      },
+      "externalReferences": [],
+      "source": "validation"
+    },
+    {
+      "aspect": "Electronic curatorial metaphors",
+      "manifestations": {
+        "spotify-4yZDZKG6FTZMSViWzgCUXT": "Robot band: synthetic musical expression.",
+        "spotify-0JfpyWBKMgRuPLwYzZQZBA": "Robot DJ: manipulation and production of electronic sound.",
+        "playlist-3cd39087743e9912": "Digitally mediated feral expression.",
+        "spotify-0MxgeACTPofOJmqq44MStI": "Sophisticated electronic groove and atmospheric detail.",
+        "spotify-6sFJf4NwAVG3ambagUaMte": "Relentless rhythmic intensity and absorption."
+      },
+      "externalReferences": [
+        "playlist-3cd39087743e9912"
+      ],
+      "source": "validation"
+    },
+    {
+      "aspect": "Formative listening",
+      "manifestations": {
+        "spotify-1zHs46XGF2JsyzsyVIyrjK": "Formative adolescent listening. The school bus and bullying establish an experiential context without requiring universal suffering.",
+        "playlist-70a1fa0782ab5c96": "Broader period-associated listening.",
+        "playlist-0619c94eaa5d6afe": "Musical embodiment of adolescent masculine characters.",
+        "spotify-2xSBXykurPoYZQe5yXQWly": "Artist-specific continuity.",
+        "spotify-7KwpKIvZSvFhPIhss5WSz5": "Aggressive expression of emotional injury."
+      },
+      "externalReferences": [
+        "playlist-70a1fa0782ab5c96"
+      ],
+      "source": "validation"
+    },
+    {
+      "aspect": "Energetic compatibility",
+      "manifestations": {
+        "spotify-7GI3X5SbL0ST2cVd9Mz2mn": "Shared energy unites general hype and energetic reggaetón without requiring sonic uniformity.",
+        "spotify-1Dj2DoBfFGhJy6H1Qjbe3b": "Compulsive movement through forceful perreo.",
+        "spotify-5hOoQOPMIQw9zdnwOyAeSf": "Momentum as an emotional outlet.",
+        "spotify-0ZbFfYyAdfaHYExDVq79Dl": "Artist-specific energy with pronounced tropical character."
+      },
+      "externalReferences": [],
+      "source": "validation"
+    },
+    {
+      "aspect": "Accessible excitement",
+      "manifestations": {
+        "spotify-4RWyKUnYT1HWy5VUKRrusT": "Immediate, accessible enjoyment.",
+        "spotify-39N2lNXi8ueG9XVcJWDAUB": "High-energy, treble-forward optimism.",
+        "spotify-4OMEiE7Ov86Agrc8mLJ0qf": "Nightclub exhilaration.",
+        "spotify-5ZFS0ctT7tuXYfqnh5wtGn": "Conventional occasion-specific celebration."
+      },
+      "externalReferences": [],
+      "source": "validation"
+    },
+    {
+      "aspect": "Camilo selection principles",
+      "manifestations": {
+        "spotify-0KY9s00D7mZXMAs3FyrtHQ": "Accumulative personal catch-all across the artist’s repertoire.",
+        "playlist-cff614c66dd5e397": "Romantic wanting and anticipation.",
+        "playlist-34c061f5302e8f7c": "Affection and romantic fulfillment.",
+        "playlist-800c885603c6d29d": "Emotional devastation.",
+        "playlist-b592f1bb42c9f02e": "Energetic expression.",
+        "spotify-0CCCO0IaJ1X8dq3dujYo0i": "A rotating selection of subjectively recent repertoire. Current associations describe the reviewed period."
+      },
+      "externalReferences": [
+        "playlist-34c061f5302e8f7c",
+        "playlist-800c885603c6d29d",
+        "playlist-b592f1bb42c9f02e"
+      ],
+      "source": "validation"
+    },
+    {
+      "aspect": "Musical character and listening disposition",
+      "manifestations": {
+        "spotify-0eCnNf1s8BE9miDBntpARK": "Poppy, treble-forward musical character.",
+        "spotify-0OYwYFAJ1vNFqStMAi0dqY": "Comfortable listening with optional engagement.",
+        "spotify-2pLOiIOM8yMdpOn45PMX9n": "Independent Picky and Solle criteria intersect.",
+        "spotify-196WyOnZXhI0anlP6gRSjQ": "Picky character through smooth musical textures.",
+        "spotify-6UFB8abtyhbhoxh0nYB2kC": "Relaxed listening without requiring Picky character."
+      },
+      "externalReferences": [
+        "spotify-0OYwYFAJ1vNFqStMAi0dqY",
+        "spotify-196WyOnZXhI0anlP6gRSjQ"
+      ],
+      "source": "validation"
+    }
+  ]
+}

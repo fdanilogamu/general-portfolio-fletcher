@@ -1,0 +1,1788 @@
+{
+  "definition": "Music that conveys a sense of effortless flotation, gently carried by its rhythmic or melodic movement.",
+  "historicalCounts": {
+    "priorProposals": 30,
+    "unresolvedLeads": 11,
+    "priorValidated": 4,
+    "rejected": 6,
+    "notProposed": 4,
+    "unique": 47
+  },
+  "currentEligibleRows": 48,
+  "batch010": [
+    {
+      "id": "spotify-1pQsFT1xFQb6ENtvNhfvlz",
+      "title": "Euro-American 90s Party",
+      "review": 64,
+      "status": "v1 proposal not renewed",
+      "definitionVersion": 1,
+      "currentReviewDefinitionVersion": 2,
+      "scope": "unspecified",
+      "priorScreen": {
+        "status": "proposed",
+        "scope": "unspecified",
+        "validation": "Screening inference awaits curator review.",
+        "rationale": "Primary-color party framing and prior Eurodance cues support a springy subset.",
+        "evidence": [
+          {
+            "kind": "canonical description",
+            "quote": "The gang's all here, the party's got primary colors and the punch is just punch"
+          },
+          {
+            "kind": "representative roster, context only",
+            "names": "Vengaboys, Darude, Aqua, Eiffel 65, Tom Jones"
+          },
+          {
+            "kind": "existing associations considered as context",
+            "entries": [
+              {
+                "term": "Bouncy",
+                "layer": "artist pass",
+                "review": "proposed",
+                "source": "assistant musical knowledge",
+                "excerpt": "The gang's all here, the party's got primary colors and the punch is just punch",
+                "reason": "Vengaboys, Darude and Aqua point to bright, insistent Eurodance and trance hooks for the primary-color party."
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Earlier v1 proposal not renewed; no rejection."
+      ],
+      "evidence": [],
+      "relationships": []
+    },
+    {
+      "id": "spotify-4RWyKUnYT1HWy5VUKRrusT",
+      "title": "Fun Poppy Shit",
+      "review": 68,
+      "status": "v1 proposal not renewed",
+      "definitionVersion": 1,
+      "currentReviewDefinitionVersion": 2,
+      "scope": "unspecified",
+      "priorScreen": {
+        "status": "proposed",
+        "scope": "unspecified",
+        "validation": "Screening inference awaits curator review.",
+        "rationale": "Catchy caffeinated lightness and pop/dance rhythms suggest lift.",
+        "evidence": [
+          {
+            "kind": "canonical description",
+            "quote": "A generous collection of ridiculously catchy pop, pop-rock and dance-pop, particularly from the 2000s and 2010s. You're visiting PacSun in a timeless mall after having had too much caffeine with your friends. It's exactly what it sounds like: the most fun poppy shit we've got to offer."
+          },
+          {
+            "kind": "representative roster, context only",
+            "names": "ok go, maroon 5, gym class herores, the wanted, neon trees"
+          },
+          {
+            "kind": "existing associations considered as context",
+            "entries": [
+              {
+                "term": "Bouncy",
+                "layer": "artist pass",
+                "review": "proposed",
+                "source": "assistant musical knowledge",
+                "excerpt": "A generous collection of ridiculously catchy pop, pop-rock and dance-pop, particularly from the 2000s and 2010s. You're visiting PacSun in a timeless mall after having had too much caffeine with your friends. It's exactly what it sounds like: the most fun poppy shit we've got to offer.",
+                "reason": "OK Go and Neon Trees bring punchy guitar hooks, while Maroon 5 adds the rhythmic pop crossover suggested by the mall setting."
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Earlier v1 proposal not renewed; no rejection."
+      ],
+      "evidence": [],
+      "relationships": []
+    },
+    {
+      "id": "spotify-0KY9s00D7mZXMAs3FyrtHQ",
+      "title": "Camilo uh-huh",
+      "review": 69,
+      "status": "validated v2",
+      "definitionVersion": 2,
+      "currentReviewDefinitionVersion": 2,
+      "scope": "unspecified",
+      "priorScreen": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "notes": [
+        "Validated under v2: effortlessness and swaying."
+      ],
+      "evidence": [
+        {
+          "focus": "Buoyant",
+          "tracks": [
+            "Vida de Rico",
+            "Tutu",
+            "Pegao"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        }
+      ],
+      "relationships": [
+        {
+          "terms": [
+            "Buoyant",
+            "Danceable"
+          ],
+          "type": "mechanism",
+          "scope": "recurring",
+          "summary": "Musical movement accommodates buoyant swaying and emphatic dance rhythms.",
+          "source": "validation"
+        }
+      ]
+    },
+    {
+      "id": "spotify-0CCCO0IaJ1X8dq3dujYo0i",
+      "title": "Camilo recent jams",
+      "review": 71,
+      "status": "validated v2",
+      "definitionVersion": 2,
+      "currentReviewDefinitionVersion": 2,
+      "scope": "unspecified",
+      "priorScreen": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "notes": [
+        "Validated under v2."
+      ],
+      "evidence": [],
+      "relationships": [
+        {
+          "terms": [
+            "Buoyant"
+          ],
+          "type": "manifestation",
+          "scope": "recurring",
+          "summary": "Buoyant musical movement manifests through gentle swaying and effortless rhythmic flow.",
+          "source": "validation"
+        }
+      ]
+    },
+    {
+      "id": "spotify-2pLOiIOM8yMdpOn45PMX9n",
+      "title": "PickySolle/SollePicky",
+      "review": 72,
+      "status": "validated v2",
+      "definitionVersion": 2,
+      "currentReviewDefinitionVersion": 2,
+      "scope": "unspecified",
+      "priorScreen": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "validation": "Screening inference awaits curator review.",
+        "rationale": "Brightness and background suitability alone do not establish lift or unhurried pace.",
+        "evidence": [
+          {
+            "kind": "canonical description",
+            "quote": "A set of songs that are poppy and bright but also mellow and able to be background music to chill moments"
+          },
+          {
+            "kind": "representative roster, context only",
+            "names": "The Postal Service, Halsey, The Killers, The Revivalists"
+          }
+        ]
+      },
+      "notes": [
+        "Validated under v2; earlier v1 unresolved lead preserved."
+      ],
+      "evidence": [
+        {
+          "focus": "Buoyant",
+          "tracks": [
+            "Ojitos Lindos",
+            "Tormenta",
+            "Sweet Emotion"
+          ],
+          "scope": "examples",
+          "source": "interpretation"
+        }
+      ],
+      "relationships": []
+    }
+  ],
+  "records": {
+    "spotify-1TsWSkf7aMWDaonk8T7uXl": {
+      "title": "Shrek B-Side",
+      "review": {
+        "batch": "007",
+        "review": 33,
+        "decision": "validated",
+        "definitionVersion": 1,
+        "recommendation": "Reassess under v2 without changing the prior decision."
+      }
+    },
+    "spotify-5ZFS0ctT7tuXYfqnh5wtGn": {
+      "title": "Corporate Christmas party vibes",
+      "review": {
+        "batch": "007",
+        "review": 34,
+        "decision": "validated",
+        "definitionVersion": 1,
+        "recommendation": "Reassess under v2 without changing the prior decision."
+      }
+    },
+    "spotify-4582MAgzLaWiWcztYTsdX2": {
+      "title": "Tweaky Hype",
+      "screen": {
+        "definitionVersion": 1,
+        "status": "unresolved",
+        "scope": "unspecified",
+        "validation": "Screening inference awaits curator review.",
+        "rationale": "Treble focus and exciting songs do not establish light lift or angular rhythm.",
+        "evidence": [
+          {
+            "kind": "canonical description",
+            "quote": "A hype playlist that's all about the tweeters above your speakers. It's got some exciting jams from the early 2000s"
+          },
+          {
+            "kind": "representative roster, context only",
+            "names": "K.Flay, Hellogoodbye, motion city soundtrack, cobra starship"
+          },
+          {
+            "kind": "existing associations considered as context",
+            "entries": [
+              {
+                "term": "Bouncy",
+                "layer": "artist pass",
+                "review": "proposed",
+                "source": "assistant musical knowledge",
+                "excerpt": "A hype playlist that's all about the tweeters above your speakers. It's got some exciting jams from the early 2000s",
+                "reason": "The bright synth hooks of Hellogoodbye, Motion City Soundtrack and Cobra Starship help explain the tweeter-focused rush."
+              }
+            ]
+          }
+        ]
+      },
+      "review": {
+        "batch": "007",
+        "review": 35,
+        "decision": "rejected",
+        "reason": "Fletcher ruled out buoyancy given the collection’s sharp character."
+      }
+    },
+    "spotify-14Fw1b2JDVAFatLdRfpL9w": {
+      "title": "Corporate Hype",
+      "review": {
+        "batch": "007",
+        "review": 36,
+        "decision": "rejected",
+        "reason": "Musical exuberance does not independently establish buoyancy."
+      }
+    },
+    "spotify-5CCJWR7bDdAKU3AZDDc1ky": {
+      "title": "Middle/High school basketball",
+      "review": {
+        "batch": "007",
+        "review": 37,
+        "decision": "rejected",
+        "reason": "Explicitly rejected. Emphatic bounce does not itself establish buoyancy."
+      }
+    },
+    "spotify-1XSeRcxDKcB5hMg5FMj1c7": {
+      "title": "Hoedown party",
+      "screen": {
+        "definitionVersion": 1,
+        "status": "proposed",
+        "scope": "examples",
+        "validation": "Prior evidence reviewed; the new association awaits curator review.",
+        "evidence": [
+          {
+            "kind": "validated contextual relationship",
+            "batch": "006",
+            "id": "spotify-1XSeRcxDKcB5hMg5FMj1c7",
+            "number": 5,
+            "quote": "Acoustic instrumentation and synthetic pop production can produce compatible forms of bounce and groove.",
+            "source": "Fletcher validated the collaborative findings in the final contextual enrichment handoff.",
+            "originalScope": "examples",
+            "exampleGroups": [
+              {
+                "key": "organic",
+                "focus": "Organic groove",
+                "tracks": [
+                  "Rodeo Clowns"
+                ],
+                "provenance": "George 82 interpreted Fletcher’s Spotify screenshots using musical knowledge, with subsequent Fletcher validation except where a qualified status is recorded."
+              },
+              {
+                "key": "bounce",
+                "focus": "Rhythmic bounce",
+                "tracks": [
+                  "I Want Candy",
+                  "Country Grammar",
+                  "Pop"
+                ],
+                "provenance": "George 82 interpreted Fletcher’s Spotify screenshots using musical knowledge, with subsequent Fletcher validation except where a qualified status is recorded."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "spotify-6uoYn6SST5pShAc1KXtpLT": {
+      "title": "Teenage TV Music",
+      "review": {
+        "batch": "007",
+        "review": 39,
+        "decision": "validated",
+        "definitionVersion": 1,
+        "recommendation": "Reassess under v2 without changing the prior decision."
+      }
+    },
+    "spotify-41MEpMiZs0XbgamnBjVruh": {
+      "title": "Grown-up basketball",
+      "screen": {
+        "definitionVersion": 1,
+        "status": "proposed",
+        "scope": "unspecified",
+        "validation": "Screening inference awaits curator review.",
+        "rationale": "The rhythmically punchy, playful athletic brief suggests both forward movement and springy lift.",
+        "evidence": [
+          {
+            "kind": "canonical description",
+            "quote": "We're still playing basketball but we're older and cooler (although some things never change). Energetic, rhythmically punchy songs with a playful swagger and a more eclectic musical taste than we had as teenagers."
+          },
+          {
+            "kind": "representative roster, context only",
+            "names": "Maroon 5, Fall Out Boy, Beyoncé, Junior Senior, The Ting Tings"
+          }
+        ]
+      },
+      "review": {
+        "batch": "007",
+        "review": 40,
+        "decision": "rejected",
+        "reason": "Bounce and melodic brightness are supported without establishing Buoyant."
+      }
+    },
+    "spotify-4HGO1wblaOOWhan9MAYgkH": {
+      "title": "Español Hype-ish",
+      "screen": {
+        "definitionVersion": 1,
+        "status": "proposed",
+        "scope": "unspecified",
+        "validation": "Screening inference awaits curator review.",
+        "rationale": "Light movement and passive enjoyment coexist in the lively but moderated social range.",
+        "evidence": [
+          {
+            "kind": "canonical description",
+            "quote": "A culturally familiar and somewhat nostalgic mix of Latin music across genres, for when you want a lively Spanish-language soundtrack without going full hype. You can sing along, dance a little or just enjoy having it on."
+          },
+          {
+            "kind": "representative roster, context only",
+            "names": "La Makina, aterciopelados, silvestre dangond, shakira, ekhymosis"
+          }
+        ]
+      },
+      "review": {
+        "batch": "007",
+        "review": 42,
+        "decision": "rejected",
+        "reason": "Irreverence and mischievousness remain supported without establishing spite or defiance."
+      }
+    },
+    "spotify-7MoOjphVduFlgyHMjkqbHe": {
+      "title": "Sleepy Hype",
+      "screen": {
+        "definitionVersion": 1,
+        "status": "proposed",
+        "scope": "unspecified",
+        "validation": "Screening inference awaits curator review.",
+        "rationale": "Soft bedtime movement has lift without requiring urgency.",
+        "evidence": [
+          {
+            "kind": "canonical description",
+            "quote": "For when you're already in bed but you're not quite ready to surrender your day. Familiar, relatively mellow songs that still make you wanna wiggle a bit under the covers."
+          },
+          {
+            "kind": "representative roster, context only",
+            "names": "Jack Johnson, Train, George Ezra, Elton John"
+          }
+        ]
+      },
+      "review": {
+        "batch": "008",
+        "review": 43,
+        "decision": "validated",
+        "definitionVersion": 1,
+        "recommendation": "Reassess under v2 without changing the prior decision."
+      }
+    },
+    "spotify-3jWSIntlZONot6uyDj54B4": {
+      "title": "8th grade sock hop",
+      "screen": {
+        "definitionVersion": 1,
+        "status": "proposed",
+        "scope": "unspecified",
+        "validation": "Screening inference awaits curator review.",
+        "rationale": "Wholesome excitement and movement suggest light energy; the dance setting does not establish Sociable.",
+        "evidence": [
+          {
+            "kind": "canonical description",
+            "quote": "You're at a middle school dance, with all the wholesome excitement and slightly awkward enthusiasm that entails. Familiar, age-appropriate party songs and obligatory group dances. You've only got 43 minutes because bedtime is at 9 pm. What color are your socks?"
+          },
+          {
+            "kind": "representative roster, context only",
+            "names": "Michael Jackson, ceelo green, pharell williams, taylor swift"
+          }
+        ]
+      },
+      "review": {
+        "batch": "008",
+        "review": 44,
+        "decision": "rejected",
+        "reason": "Explicitly rejected. Wholesome excitement and bounce do not independently establish buoyancy."
+      }
+    },
+    "spotify-5QjQKyVbh5SbgP2q6WCoP5": {
+      "title": "80s pop hype",
+      "screen": {
+        "definitionVersion": 1,
+        "status": "proposed",
+        "scope": "unspecified",
+        "validation": "Screening inference awaits curator review.",
+        "rationale": "Enthusiastic refrains and colorful dance-pop support anthem-like lift and buoyancy.",
+        "evidence": [
+          {
+            "kind": "canonical description",
+            "quote": "The colorful, energetic side of 80s pop. Big synths, enthusiastic choruses and songs that make you wanna dance like you're in an 80s music video."
+          },
+          {
+            "kind": "representative roster, context only",
+            "names": "Madonna, ABBA, Duran Duran, The pointer sisters"
+          }
+        ]
+      },
+      "review": {
+        "batch": "008",
+        "review": 45,
+        "decision": "not proposed",
+        "detail": {
+          "term": "Buoyant",
+          "definitionVersion": 2,
+          "previousScreenStatus": "proposed",
+          "status": "deliberately unproposed; not an explicit rejection"
+        }
+      }
+    },
+    "spotify-4M7TUy5tmdu8UIzXfDTxoR": {
+      "title": "Marshmallow Hype",
+      "screen": {
+        "definitionVersion": 1,
+        "status": "proposed",
+        "scope": "recurring",
+        "validation": "Prior evidence reviewed; the new association awaits curator review.",
+        "evidence": [
+          {
+            "kind": "validated contextual relationship",
+            "batch": "004",
+            "id": "spotify-4M7TUy5tmdu8UIzXfDTxoR",
+            "number": 1,
+            "quote": "Gentleness manifests through rounded, soft-edged textures alongside energetic rhythms and physical movement.",
+            "source": "Fletcher validated the collaborative findings as reported in the primary completion handoff.",
+            "originalScope": "collection",
+            "exampleGroups": [
+              {
+                "key": "gentle",
+                "focus": "Gentleness",
+                "tracks": [
+                  "BIRDS OF A FEATHER",
+                  "The Way",
+                  "BESO"
+                ],
+                "provenance": "George 82’s interpretation of Fletcher’s Spotify screenshots and musical knowledge, validated by Fletcher."
+              },
+              {
+                "key": "rhythm",
+                "focus": "Rhythmic lightness",
+                "tracks": [
+                  "Manhattan",
+                  "Ready or Not",
+                  "BESO"
+                ],
+                "provenance": "George 82’s interpretation of Fletcher’s Spotify screenshots and musical knowledge, validated by Fletcher."
+              }
+            ]
+          },
+          {
+            "kind": "validated contextual relationship",
+            "batch": "004",
+            "id": "spotify-4M7TUy5tmdu8UIzXfDTxoR",
+            "number": 2,
+            "quote": "Femininity manifests through buoyancy, melodic sweetness, playfulness and self-assurance.",
+            "source": "Fletcher validated the collaborative findings as reported in the primary completion handoff.",
+            "originalScope": "recurring",
+            "exampleGroups": [
+              {
+                "key": "feminine",
+                "focus": "Femininity",
+                "tracks": [
+                  "Lucky",
+                  "no tears left to cry",
+                  "Hurricane"
+                ],
+                "provenance": "George 82’s interpretation of Fletcher’s Spotify screenshots and musical knowledge, validated by Fletcher."
+              },
+              {
+                "key": "bubbly",
+                "focus": "Bubbly character",
+                "tracks": [
+                  "Somebody Loves You",
+                  "Ready or Not",
+                  "Apple"
+                ],
+                "provenance": "George 82’s interpretation of Fletcher’s Spotify screenshots and musical knowledge, validated by Fletcher."
+              }
+            ]
+          },
+          {
+            "kind": "validated contextual relationship",
+            "batch": "004",
+            "id": "spotify-4M7TUy5tmdu8UIzXfDTxoR",
+            "number": 3,
+            "quote": "Sensuality manifests through smoothness, movement and relatively light, playful physical expression.",
+            "source": "Fletcher validated the collaborative findings as reported in the primary completion handoff.",
+            "originalScope": "examples",
+            "exampleGroups": [
+              {
+                "key": "sensuality",
+                "focus": "Sensuality",
+                "tracks": [
+                  "She's My Collar",
+                  "Me Against the Music",
+                  "7 rings"
+                ],
+                "provenance": "George 82’s interpretation of Fletcher’s Spotify screenshots and musical knowledge, validated by Fletcher."
+              },
+              {
+                "key": "rhythm",
+                "focus": "Rhythmic lightness",
+                "tracks": [
+                  "Manhattan",
+                  "Ready or Not",
+                  "BESO"
+                ],
+                "provenance": "George 82’s interpretation of Fletcher’s Spotify screenshots and musical knowledge, validated by Fletcher."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "spotify-4Ly4U8w1tUlL9T8CqpBFMv": {
+      "title": "Soda Hype",
+      "screen": {
+        "definitionVersion": 1,
+        "status": "proposed",
+        "scope": "unspecified",
+        "validation": "Screening inference awaits curator review.",
+        "rationale": "Familiar alternative pop intended to get people singing and moving suggests rhythmic lift and possible propulsion.",
+        "evidence": [
+          {
+            "kind": "canonical description",
+            "quote": "Energetic Spanish-language pop-rock and alternative music, with some Latin and electronic influences. Familiar, catchy songs with enough hype to get you singing and moving."
+          },
+          {
+            "kind": "representative roster, context only",
+            "names": "Morat, Juanes, Miranda!, Calle 13"
+          },
+          {
+            "kind": "existing associations considered as context",
+            "entries": [
+              {
+                "term": "Bouncy",
+                "layer": "artist pass",
+                "review": "proposed",
+                "source": "assistant musical knowledge",
+                "excerpt": "Energetic Spanish-language pop-rock and alternative music, with some Latin and electronic influences. Familiar, catchy songs with enough hype to get you singing and moving.",
+                "reason": "Morat and Juanes bring melodic guitar-pop, while Miranda! adds a springy synth-pop pulse to the stated Latin alternative mix."
+              }
+            ]
+          }
+        ]
+      },
+      "review": {
+        "batch": "008",
+        "review": 48,
+        "decision": "not proposed",
+        "detail": {
+          "term": "Buoyant",
+          "definitionVersion": 2,
+          "previousScreenStatus": "proposed",
+          "status": "deliberately unproposed; not an explicit rejection"
+        }
+      }
+    },
+    "spotify-39N2lNXi8ueG9XVcJWDAUB": {
+      "title": "Picky Hype",
+      "review": {
+        "batch": "008",
+        "review": 49,
+        "decision": "not proposed",
+        "detail": {
+          "term": "Buoyant",
+          "definitionVersion": 2,
+          "previousScreenStatus": "unresolved",
+          "status": "deliberately unproposed; not an explicit rejection"
+        }
+      }
+    },
+    "spotify-3It32Y2Mts2zAGBWIJRrzo": {
+      "title": "Jompin Jompin",
+      "screen": {
+        "definitionVersion": 1,
+        "status": "unresolved",
+        "scope": "unspecified",
+        "validation": "Screening inference awaits curator review.",
+        "rationale": "The prescribed hopping supplies propulsion; being bouncy does not guarantee light buoyancy.",
+        "evidence": [
+          {
+            "kind": "canonical description",
+            "quote": "Songs with a pronounced, bouncy rhythm that make you wanna physically jump. I originally made this playlist to accompany my hopping and toe raises, both to expend excess energy and to strengthen my calves and ankles."
+          },
+          {
+            "kind": "representative roster, context only",
+            "names": "Bubba sparx, ying yang twins, ludacris, usher, lmfao"
+          },
+          {
+            "kind": "existing associations considered as context",
+            "entries": [
+              {
+                "term": "Bouncy",
+                "layer": "first pass",
+                "review": "proposed",
+                "source": [
+                  "canonical vibe"
+                ],
+                "excerpt": "Songs with a pronounced, bouncy rhythm that make you wanna physically jump.",
+                "reason": "The playlist notes directly describe bouncy."
+              }
+            ]
+          }
+        ]
+      },
+      "review": {
+        "batch": "008",
+        "review": 52,
+        "decision": "not proposed",
+        "detail": {
+          "term": "Buoyant",
+          "definitionVersion": 2,
+          "previousScreenStatus": "unresolved",
+          "status": "deliberately unproposed; not an explicit rejection"
+        }
+      }
+    },
+    "spotify-1pQsFT1xFQb6ENtvNhfvlz": {
+      "title": "Euro-American 90s Party",
+      "screen": {
+        "definitionVersion": 1,
+        "status": "proposed",
+        "scope": "unspecified",
+        "validation": "Screening inference awaits curator review.",
+        "rationale": "Primary-color party framing and prior Eurodance cues support a springy subset.",
+        "evidence": [
+          {
+            "kind": "canonical description",
+            "quote": "The gang's all here, the party's got primary colors and the punch is just punch"
+          },
+          {
+            "kind": "representative roster, context only",
+            "names": "Vengaboys, Darude, Aqua, Eiffel 65, Tom Jones"
+          },
+          {
+            "kind": "existing associations considered as context",
+            "entries": [
+              {
+                "term": "Bouncy",
+                "layer": "artist pass",
+                "review": "proposed",
+                "source": "assistant musical knowledge",
+                "excerpt": "The gang's all here, the party's got primary colors and the punch is just punch",
+                "reason": "Vengaboys, Darude and Aqua point to bright, insistent Eurodance and trance hooks for the primary-color party."
+              }
+            ]
+          }
+        ]
+      },
+      "batch010": {
+        "id": "spotify-1pQsFT1xFQb6ENtvNhfvlz",
+        "title": "Euro-American 90s Party",
+        "review": 64,
+        "status": "v1 proposal not renewed",
+        "definitionVersion": 1,
+        "currentReviewDefinitionVersion": 2,
+        "scope": "unspecified",
+        "priorScreen": {
+          "status": "proposed",
+          "scope": "unspecified",
+          "validation": "Screening inference awaits curator review.",
+          "rationale": "Primary-color party framing and prior Eurodance cues support a springy subset.",
+          "evidence": [
+            {
+              "kind": "canonical description",
+              "quote": "The gang's all here, the party's got primary colors and the punch is just punch"
+            },
+            {
+              "kind": "representative roster, context only",
+              "names": "Vengaboys, Darude, Aqua, Eiffel 65, Tom Jones"
+            },
+            {
+              "kind": "existing associations considered as context",
+              "entries": [
+                {
+                  "term": "Bouncy",
+                  "layer": "artist pass",
+                  "review": "proposed",
+                  "source": "assistant musical knowledge",
+                  "excerpt": "The gang's all here, the party's got primary colors and the punch is just punch",
+                  "reason": "Vengaboys, Darude and Aqua point to bright, insistent Eurodance and trance hooks for the primary-color party."
+                }
+              ]
+            }
+          ]
+        },
+        "notes": [
+          "Earlier v1 proposal not renewed; no rejection."
+        ],
+        "evidence": [],
+        "relationships": []
+      }
+    },
+    "spotify-4RWyKUnYT1HWy5VUKRrusT": {
+      "title": "Fun Poppy Shit",
+      "screen": {
+        "definitionVersion": 1,
+        "status": "proposed",
+        "scope": "unspecified",
+        "validation": "Screening inference awaits curator review.",
+        "rationale": "Catchy caffeinated lightness and pop/dance rhythms suggest lift.",
+        "evidence": [
+          {
+            "kind": "canonical description",
+            "quote": "A generous collection of ridiculously catchy pop, pop-rock and dance-pop, particularly from the 2000s and 2010s. You're visiting PacSun in a timeless mall after having had too much caffeine with your friends. It's exactly what it sounds like: the most fun poppy shit we've got to offer."
+          },
+          {
+            "kind": "representative roster, context only",
+            "names": "ok go, maroon 5, gym class herores, the wanted, neon trees"
+          },
+          {
+            "kind": "existing associations considered as context",
+            "entries": [
+              {
+                "term": "Bouncy",
+                "layer": "artist pass",
+                "review": "proposed",
+                "source": "assistant musical knowledge",
+                "excerpt": "A generous collection of ridiculously catchy pop, pop-rock and dance-pop, particularly from the 2000s and 2010s. You're visiting PacSun in a timeless mall after having had too much caffeine with your friends. It's exactly what it sounds like: the most fun poppy shit we've got to offer.",
+                "reason": "OK Go and Neon Trees bring punchy guitar hooks, while Maroon 5 adds the rhythmic pop crossover suggested by the mall setting."
+              }
+            ]
+          }
+        ]
+      },
+      "batch010": {
+        "id": "spotify-4RWyKUnYT1HWy5VUKRrusT",
+        "title": "Fun Poppy Shit",
+        "review": 68,
+        "status": "v1 proposal not renewed",
+        "definitionVersion": 1,
+        "currentReviewDefinitionVersion": 2,
+        "scope": "unspecified",
+        "priorScreen": {
+          "status": "proposed",
+          "scope": "unspecified",
+          "validation": "Screening inference awaits curator review.",
+          "rationale": "Catchy caffeinated lightness and pop/dance rhythms suggest lift.",
+          "evidence": [
+            {
+              "kind": "canonical description",
+              "quote": "A generous collection of ridiculously catchy pop, pop-rock and dance-pop, particularly from the 2000s and 2010s. You're visiting PacSun in a timeless mall after having had too much caffeine with your friends. It's exactly what it sounds like: the most fun poppy shit we've got to offer."
+            },
+            {
+              "kind": "representative roster, context only",
+              "names": "ok go, maroon 5, gym class herores, the wanted, neon trees"
+            },
+            {
+              "kind": "existing associations considered as context",
+              "entries": [
+                {
+                  "term": "Bouncy",
+                  "layer": "artist pass",
+                  "review": "proposed",
+                  "source": "assistant musical knowledge",
+                  "excerpt": "A generous collection of ridiculously catchy pop, pop-rock and dance-pop, particularly from the 2000s and 2010s. You're visiting PacSun in a timeless mall after having had too much caffeine with your friends. It's exactly what it sounds like: the most fun poppy shit we've got to offer.",
+                  "reason": "OK Go and Neon Trees bring punchy guitar hooks, while Maroon 5 adds the rhythmic pop crossover suggested by the mall setting."
+                }
+              ]
+            }
+          ]
+        },
+        "notes": [
+          "Earlier v1 proposal not renewed; no rejection."
+        ],
+        "evidence": [],
+        "relationships": []
+      }
+    },
+    "spotify-2pLOiIOM8yMdpOn45PMX9n": {
+      "title": "PickySolle/SollePicky",
+      "screen": {
+        "definitionVersion": 1,
+        "status": "unresolved",
+        "scope": "unspecified",
+        "validation": "Screening inference awaits curator review.",
+        "rationale": "Brightness and background suitability alone do not establish lift or unhurried pace.",
+        "evidence": [
+          {
+            "kind": "canonical description",
+            "quote": "A set of songs that are poppy and bright but also mellow and able to be background music to chill moments"
+          },
+          {
+            "kind": "representative roster, context only",
+            "names": "The Postal Service, Halsey, The Killers, The Revivalists"
+          }
+        ]
+      },
+      "batch010": {
+        "id": "spotify-2pLOiIOM8yMdpOn45PMX9n",
+        "title": "PickySolle/SollePicky",
+        "review": 72,
+        "status": "validated v2",
+        "definitionVersion": 2,
+        "currentReviewDefinitionVersion": 2,
+        "scope": "unspecified",
+        "priorScreen": {
+          "status": "unresolved",
+          "scope": "unspecified",
+          "validation": "Screening inference awaits curator review.",
+          "rationale": "Brightness and background suitability alone do not establish lift or unhurried pace.",
+          "evidence": [
+            {
+              "kind": "canonical description",
+              "quote": "A set of songs that are poppy and bright but also mellow and able to be background music to chill moments"
+            },
+            {
+              "kind": "representative roster, context only",
+              "names": "The Postal Service, Halsey, The Killers, The Revivalists"
+            }
+          ]
+        },
+        "notes": [
+          "Validated under v2; earlier v1 unresolved lead preserved."
+        ],
+        "evidence": [
+          {
+            "focus": "Buoyant",
+            "tracks": [
+              "Ojitos Lindos",
+              "Tormenta",
+              "Sweet Emotion"
+            ],
+            "scope": "examples",
+            "source": "interpretation"
+          }
+        ],
+        "relationships": []
+      }
+    },
+    "playlist-cd04b3e467688efc": {
+      "title": "Solle Hype",
+      "screen": {
+        "definitionVersion": 1,
+        "status": "unresolved",
+        "scope": "unspecified",
+        "validation": "Screening inference awaits curator review.",
+        "rationale": "Attention can shift toward motion, but hype and broad usability alone do not specify light lift.",
+        "evidence": [
+          {
+            "kind": "canonical description",
+            "quote": "High-energy songs that are easy to enjoy regardless of what mood I'm in. I can comfortably go about whatever I'm doing while they're playing, but any of them could suddenly draw me in and have me singing or moving along."
+          },
+          {
+            "kind": "representative roster, context only",
+            "names": "Fall Out Boy, Calle 13, Black Eyed Peas, Janet Jackson, Arctic Monkeys, Gloria Estefan"
+          }
+        ]
+      }
+    },
+    "playlist-98df367fe664fcf4": {
+      "title": "Saturday Playlist",
+      "screen": {
+        "definitionVersion": 1,
+        "status": "proposed",
+        "scope": "unspecified",
+        "validation": "Screening inference awaits curator review.",
+        "rationale": "Familiar loud singing and excitement over an unplanned free day suggest anthem-like lift.",
+        "evidence": [
+          {
+            "kind": "canonical description",
+            "quote": "The excitement of having an entire day at your disposal before you've decided what to do with it. Familiar, energetic songs that you can sing loudly and unflatteringly while making coffee in your pajamas."
+          },
+          {
+            "kind": "representative roster, context only",
+            "names": "Fall Out Boy, blink-182, Paramore, KAROL G, Kelly Clarkson, The Killers"
+          }
+        ]
+      }
+    },
+    "playlist-b592f1bb42c9f02e": {
+      "title": "Camilo Hype",
+      "screen": {
+        "definitionVersion": 1,
+        "status": "unresolved",
+        "scope": "unspecified",
+        "validation": "Screening inference awaits curator review.",
+        "rationale": "The higher-energy artist subset may range beyond buoyant material.",
+        "evidence": [
+          {
+            "kind": "canonical description",
+            "quote": "My catch-all playlist for Camilo's more energetic songs that I personally know and enjoy."
+          },
+          {
+            "kind": "representative roster, context only",
+            "names": "Camilo"
+          },
+          {
+            "kind": "existing associations considered as context",
+            "entries": [
+              {
+                "term": "Bouncy",
+                "layer": "artist pass",
+                "review": "proposed",
+                "source": "assistant musical knowledge",
+                "excerpt": "My catch-all playlist for Camilo's more energetic songs that I personally know and enjoy.",
+                "reason": "Camilo’s brighter Latin pop often combines strummed strings with buoyant percussion, a plausible fit for the more energetic selection."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "playlist-03a8c0800b420e8c": {
+      "title": "A little bit party",
+      "screen": {
+        "definitionVersion": 1,
+        "status": "proposed",
+        "scope": "recurring",
+        "validation": "Prior evidence reviewed; the new association awaits curator review.",
+        "evidence": [
+          {
+            "kind": "validated contextual relationship",
+            "batch": "006",
+            "id": "playlist-03a8c0800b420e8c",
+            "number": 2,
+            "quote": "Familiar hooks encourage spontaneous communal recognition, singing and movement.",
+            "source": "Fletcher validated the collaborative findings in the final contextual enrichment handoff.",
+            "originalScope": "recurring",
+            "exampleGroups": [
+              {
+                "key": "familiarity",
+                "focus": "Familiarity",
+                "tracks": [
+                  "Believe",
+                  "Genie In A Bottle",
+                  "Hips Don't Lie"
+                ],
+                "provenance": "George 82 interpreted Fletcher’s Spotify screenshots using musical knowledge, with subsequent Fletcher validation except where a qualified status is recorded."
+              }
+            ]
+          },
+          {
+            "kind": "validated contextual relationship",
+            "batch": "006",
+            "id": "playlist-03a8c0800b420e8c",
+            "number": 4,
+            "quote": "More energetic tracks encourage intermittent movement without creating a continuous sense of urgency.",
+            "source": "Fletcher validated the collaborative findings in the final contextual enrichment handoff.",
+            "originalScope": "examples",
+            "exampleGroups": [
+              {
+                "key": "rhythm",
+                "focus": "Rhythmic accessibility",
+                "tracks": [
+                  "Rock DJ",
+                  "All That She Wants",
+                  "The Way I Are"
+                ],
+                "provenance": "George 82 interpreted Fletcher’s Spotify screenshots using musical knowledge, with subsequent Fletcher validation except where a qualified status is recorded."
+              },
+              {
+                "key": "uplift",
+                "focus": "Emotional uplift",
+                "tracks": [
+                  "Pocketful of Sunshine",
+                  "Accidentally In Love",
+                  "I Wanna Dance with Somebody"
+                ],
+                "provenance": "George 82 interpreted Fletcher’s Spotify screenshots using musical knowledge, with subsequent Fletcher validation except where a qualified status is recorded."
+              }
+            ]
+          },
+          {
+            "kind": "validated contextual relationship",
+            "batch": "006",
+            "id": "playlist-03a8c0800b420e8c",
+            "number": 6,
+            "quote": "Confidence and swagger coexist with carefreeness and lighthearted enjoyment.",
+            "source": "Fletcher validated the collaborative findings in the final contextual enrichment handoff.",
+            "originalScope": "recurring",
+            "exampleGroups": [
+              {
+                "key": "carefree",
+                "focus": "Carefreeness",
+                "tracks": [
+                  "Buzzin'",
+                  "Stars Are Blind",
+                  "Skinny Genes"
+                ],
+                "provenance": "George 82 interpreted Fletcher’s Spotify screenshots using musical knowledge, with subsequent Fletcher validation except where a qualified status is recorded."
+              },
+              {
+                "key": "playfulness",
+                "focus": "Playfulness",
+                "tracks": [
+                  "My Humps",
+                  "Apple",
+                  "Mon Amour"
+                ],
+                "provenance": "George 82 interpreted Fletcher’s Spotify screenshots using musical knowledge, with subsequent Fletcher validation except where a qualified status is recorded."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "playlist-5899d711c231fe08": {
+      "title": "Lime Hype",
+      "screen": {
+        "definitionVersion": 1,
+        "status": "proposed",
+        "scope": "unspecified",
+        "validation": "Screening inference awaits curator review.",
+        "rationale": "Playful citrus sharpness suggests lift; cockiness need not disregard convention.",
+        "evidence": [
+          {
+            "kind": "canonical description",
+            "quote": "Fresh, energetic and a little cocky. Music with a playful, almost citrusy sharpness to it."
+          },
+          {
+            "kind": "representative roster, context only",
+            "names": "KAROL G, Ryan Castro, Bad Bunny, Green Day, ROSALÍA"
+          }
+        ]
+      }
+    },
+    "playlist-6bf1a18d1c2786d3": {
+      "title": "Sexy Hype Solle",
+      "screen": {
+        "definitionVersion": 1,
+        "status": "proposed",
+        "scope": "unspecified",
+        "validation": "Screening inference awaits curator review.",
+        "rationale": "Playful physical expressiveness suggests light motion, with irreverence still unconfirmed.",
+        "evidence": [
+          {
+            "kind": "canonical description",
+            "quote": "High-energy songs with a playful, mischievous and physically expressive kind of sexiness. For when you're feeling attractive and want to be a little outrageous about it. Easy to enjoy casually, but particularly fun when you give in to the urge to perform."
+          },
+          {
+            "kind": "representative roster, context only",
+            "names": "Doechii, Calle 13, Black Eyed Peas, Janet Jackson, KAROL G, Rels B, Kali Uchis"
+          }
+        ]
+      }
+    },
+    "playlist-cff614c66dd5e397": {
+      "title": "Camilo Yearn",
+      "screen": {
+        "definitionVersion": 1,
+        "status": "proposed",
+        "scope": "examples",
+        "validation": "Prior evidence reviewed; the new association awaits curator review.",
+        "evidence": [
+          {
+            "kind": "validated contextual relationship",
+            "batch": "001",
+            "id": "playlist-cff614c66dd5e397",
+            "number": 2,
+            "quote": "Romantic frustration and anguish can coexist with catchy, upbeat instrumentation.",
+            "source": "Fletcher and George 82 collaborative review as reported in the Batch 001 handoff.",
+            "originalScope": "examples",
+            "exampleGroups": [
+              {
+                "key": "frustration",
+                "focus": "Playful frustration",
+                "tracks": [
+                  "La Difícil",
+                  "Autodiagnóstico"
+                ],
+                "provenance": "George 82’s musical interpretation of the supplied track screenshots, validated in the collaborative review."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "playlist-34c061f5302e8f7c": {
+      "title": "Camilo Romanticoso",
+      "screen": {
+        "definitionVersion": 1,
+        "status": "proposed",
+        "scope": "unspecified",
+        "validation": "Screening inference awaits curator review.",
+        "rationale": "Tender delight and affectionate playfulness support sincere expression and light lift without a painful counterpart.",
+        "evidence": [
+          {
+            "kind": "canonical description",
+            "quote": "My personal selection of Camilo songs for when I'm feeling particularly romanticoso. Songs that capture the tenderness, playfulness and sheer delight of being in love with someone."
+          },
+          {
+            "kind": "representative roster, context only",
+            "names": "Camilo"
+          },
+          {
+            "kind": "existing associations considered as context",
+            "entries": [
+              {
+                "term": "Bouncy",
+                "layer": "artist pass",
+                "review": "proposed",
+                "source": "assistant musical knowledge",
+                "excerpt": "My personal selection of Camilo songs for when I'm feeling particularly romanticoso. Songs that capture the tenderness, playfulness and sheer delight of being in love with someone.",
+                "reason": "Camilo’s close vocal tone and light string-and-percussion arrangements fit this affectionate, playful selection."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "playlist-c2ed14cf2606516f": {
+      "title": "Elven Party",
+      "screen": {
+        "definitionVersion": 1,
+        "status": "proposed",
+        "scope": "examples",
+        "validation": "Prior evidence reviewed; the new association awaits curator review.",
+        "evidence": [
+          {
+            "kind": "validated contextual relationship",
+            "batch": "002",
+            "id": "playlist-c2ed14cf2606516f",
+            "number": 2,
+            "quote": "Sensuality manifests through playful, mischievous physical expression and melodic lightness.",
+            "source": "Fletcher reviewed the contextual findings as reported in the Batch 002 handoff.",
+            "originalScope": "examples",
+            "exampleGroups": [
+              {
+                "key": "sensuality",
+                "focus": "Eccentric sensuality",
+                "tracks": [
+                  "Little Bit",
+                  "My Love",
+                  "(I Got That) Boom Boom"
+                ],
+                "provenance": "George 82’s musical interpretation of Fletcher’s supplied Spotify track screenshots, reviewed by Fletcher."
+              },
+              {
+                "key": "outlier",
+                "focus": "Stylistic outlier illustrating physical expressiveness across genre boundaries",
+                "tracks": [
+                  "(I Got That) Boom Boom"
+                ],
+                "provenance": "George 82’s musical interpretation of Fletcher’s supplied Spotify track screenshots, reviewed by Fletcher."
+              }
+            ]
+          },
+          {
+            "kind": "validated contextual relationship",
+            "batch": "002",
+            "id": "playlist-c2ed14cf2606516f",
+            "number": 5,
+            "quote": "Shimmering, luminous textures coexist with sharp, angular rhythmic movement.",
+            "source": "Fletcher reviewed the contextual findings as reported in the Batch 002 handoff.",
+            "originalScope": "recurring",
+            "exampleGroups": [
+              {
+                "key": "rhythm",
+                "focus": "Rhythmic eccentricity",
+                "tracks": [
+                  "Oxford Comma",
+                  "Mansard Roof",
+                  "I Feel It All"
+                ],
+                "provenance": "George 82’s musical interpretation of Fletcher’s supplied Spotify track screenshots, reviewed by Fletcher."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "playlist-5211ef39c84960e6": {
+      "title": "Picky urban",
+      "screen": {
+        "definitionVersion": 1,
+        "status": "proposed",
+        "scope": "unspecified",
+        "validation": "Screening inference awaits curator review.",
+        "rationale": "Cheeky, treble-forward rhythmic lift suggests buoyancy; angular shapes need direct evidence.",
+        "evidence": [
+          {
+            "kind": "canonical description",
+            "quote": "The urban manifestation of Picky. Bouncy, playful R&B and hip-hop with pronounced treble, cheeky rhythms and a generous helping of early 2000s attitude. Music that makes you wanna move your shoulders and make little faces."
+          },
+          {
+            "kind": "representative roster, context only",
+            "names": "Missy Elliott, Ciara, Destiny's Child, The Pussycat Dolls, Chingy, Kelis"
+          },
+          {
+            "kind": "existing associations considered as context",
+            "entries": [
+              {
+                "term": "Bouncy",
+                "layer": "first pass",
+                "review": "proposed",
+                "source": [
+                  "canonical vibe"
+                ],
+                "excerpt": "Bouncy, playful R&B and hip-hop with pronounced treble, cheeky rhythms and a generous helping of early 2000s attitude.",
+                "reason": "The playlist notes directly describe bouncy."
+              },
+              {
+                "term": "Bubbly",
+                "layer": "first pass",
+                "review": "proposed",
+                "source": [
+                  "canonical vibe"
+                ],
+                "excerpt": "Bouncy, playful R&B and hip-hop with pronounced treble, cheeky rhythms and a generous helping of early 2000s attitude.",
+                "reason": "The notes describe a buoyant, springy musical feel."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "playlist-22e86c7836d8822c": {
+      "title": "Surfer Chic",
+      "screen": {
+        "definitionVersion": 1,
+        "status": "proposed",
+        "scope": "unspecified",
+        "validation": "Screening inference awaits curator review.",
+        "rationale": "Reggae-infused ease and sun-drenched pop-rock suggest easy pace and light rhythmic lift.",
+        "evidence": [
+          {
+            "kind": "canonical description",
+            "quote": "The soundtrack to a beachside clothing store in the early 2000s. Sun-drenched pop-rock, reggae-infused grooves and a little bit of fashionable beach bum energy."
+          },
+          {
+            "kind": "representative roster, context only",
+            "names": "Sugar Ray, Paris Hilton, 311, No Doubt, Sublime, Nine Days, Tal Bachman"
+          }
+        ]
+      }
+    },
+    "playlist-a528b4ccc3f5be13": {
+      "title": "Bumpin' Somethin'",
+      "screen": {
+        "definitionVersion": 1,
+        "status": "proposed",
+        "scope": "unspecified",
+        "validation": "Screening inference awaits curator review.",
+        "rationale": "Immediate sustained rhythm and celebratory bounce suggest both propulsion and light lift.",
+        "evidence": [
+          {
+            "kind": "canonical description",
+            "quote": "A cousin of Sway on the Drop, except there's no drop to wait for. These songs come in already bouncing and you just get to groove. Playful, celebratory Latin urban music with a consistently bumpin' rhythm."
+          },
+          {
+            "kind": "representative roster, context only",
+            "names": "Kapo, Ryan Castro, Rels B, Maluma, Bad Bunny"
+          },
+          {
+            "kind": "existing associations considered as context",
+            "entries": [
+              {
+                "term": "Bouncy",
+                "layer": "editorial",
+                "review": "proposed",
+                "source": "editorial",
+                "excerpt": "These songs come in already bouncing and you just get to groove. Playful, celebratory Latin urban music with a consistently bumpin' rhythm.",
+                "reason": null
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "playlist-3893ffe7d5ea5bcb": {
+      "title": "The king of Pawp",
+      "screen": {
+        "definitionVersion": 1,
+        "status": "unresolved",
+        "scope": "unspecified",
+        "validation": "Screening inference awaits curator review.",
+        "rationale": "An artist-spanning catch-all could contain anthems and buoyant tracks without establishing scope.",
+        "evidence": [
+          {
+            "kind": "canonical description",
+            "quote": "My catch-all playlist for Michael Jackson songs that I personally know and enjoy, including music from his Jackson 5 days."
+          },
+          {
+            "kind": "representative roster, context only",
+            "names": "Michael Jackson, The Jackson 5"
+          }
+        ]
+      }
+    },
+    "playlist-38e5006bf8723a09": {
+      "title": "Español romanticon",
+      "screen": {
+        "definitionVersion": 1,
+        "status": "proposed",
+        "scope": "unspecified",
+        "validation": "Screening inference awaits curator review.",
+        "rationale": "Affectionate serenading and warmth support sincere delivery; energetic joy is available in some dance selections.",
+        "evidence": [
+          {
+            "kind": "canonical description",
+            "quote": "Spanish-language music for when you're feeling particularly romantic, with a distinctly Colombian heart. A mixture of Latin pop, vallenato, salsa, bachata, baladas and other genres that capture the warmth, tenderness and enthusiasm of being in love. Sometimes you wanna serenade someone, sometimes you wanna dance with them, and sometimes you just wanna enjoy feeling enamorado."
+          },
+          {
+            "kind": "representative roster, context only",
+            "names": "Juanes, Andrés Cepeda, Fonseca, Carlos Vives, Greeicy, Manuel Medrano, Marc Anthony, Juan Luis Guerra"
+          }
+        ]
+      }
+    },
+    "playlist-f1e5819ac24bd100": {
+      "title": "Picky Joy",
+      "screen": {
+        "definitionVersion": 1,
+        "status": "proposed",
+        "scope": "unspecified",
+        "validation": "Screening inference awaits curator review.",
+        "rationale": "Bubbly bright ease and ordinary enjoyment support light lift; Joyful is mainly affect.",
+        "evidence": [
+          {
+            "kind": "canonical description",
+            "quote": "Bright, bubbly, poppy music with a genuinely joyful disposition. For when you're in a good mood and even the mundane things you're doing feel particularly enjoyable."
+          },
+          {
+            "kind": "representative roster, context only",
+            "names": "Panic! At The Disco, Paolo Nutini, Katy Perry, Zara Larsson, Fall Out Boy"
+          },
+          {
+            "kind": "existing associations considered as context",
+            "entries": [
+              {
+                "term": "Bubbly",
+                "layer": "editorial",
+                "review": "proposed",
+                "source": "editorial",
+                "excerpt": "Bright, bubbly, poppy music with a genuinely joyful disposition.",
+                "reason": null
+              },
+              {
+                "term": "Bouncy",
+                "layer": "artist pass",
+                "review": "proposed",
+                "source": "assistant musical knowledge",
+                "excerpt": "Bright, bubbly, poppy music with a genuinely joyful disposition. For when you're in a good mood and even the mundane things you're doing feel particularly enjoyable.",
+                "reason": "Paolo Nutini’s springy soul-pop and the big melodic hooks of Panic and Katy Perry fit the bubbly, joyful soundtrack for mundane tasks."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "playlist-69a5af5c77473227": {
+      "title": "Young Lovers Road Trip",
+      "screen": {
+        "definitionVersion": 1,
+        "status": "proposed",
+        "scope": "unspecified",
+        "validation": "Screening inference awaits curator review.",
+        "rationale": "Romantic openness and youthful forward optimism suggest lift and sincerity, not distress.",
+        "evidence": [
+          {
+            "kind": "canonical description",
+            "quote": "You're young, you're in love and you're going somewhere together. Songs that capture the romance of being in transit, the excitement of having a life ahead of you and the youthful optimism of figuring it out together."
+          },
+          {
+            "kind": "representative roster, context only",
+            "names": "The Lumineers, Death Cab for Cutie, Fleetwood Mac, The Temper Trap, The Cure"
+          }
+        ]
+      }
+    },
+    "playlist-2fb95ce8f8a6bfcf": {
+      "title": "Picky Hipster",
+      "screen": {
+        "definitionVersion": 1,
+        "status": "proposed",
+        "scope": "unspecified",
+        "validation": "Screening inference awaits curator review.",
+        "rationale": "Bright catchy indie pop suggests lift; cinematic imagery does not establish a layered sonic surface.",
+        "evidence": [
+          {
+            "kind": "canonical description",
+            "quote": "The hipster manifestation of Picky, with bright instrumentation, catchy melodies and a distinctly late-2000s and early-2010s indie pop aesthetic. The soundtrack to feeling like the protagonist of an indie coming-of-age movie."
+          },
+          {
+            "kind": "representative roster, context only",
+            "names": "fun., Paolo Nutini, The Killers, Peter Bjorn and John, The Lumineers, MIKA, Vance Joy, Coldplay, Gotye"
+          },
+          {
+            "kind": "existing associations considered as context",
+            "entries": [
+              {
+                "term": "Bouncy",
+                "layer": "artist pass",
+                "review": "proposed",
+                "source": "assistant musical knowledge",
+                "excerpt": "The hipster manifestation of Picky, with bright instrumentation, catchy melodies and a distinctly late-2000s and early-2010s indie pop aesthetic. The soundtrack to feeling like the protagonist of an indie coming-of-age movie.",
+                "reason": "The Lumineers and Vance Joy’s acoustic indie folk and Peter Bjorn and John’s clipped, playful hooks fit the coming-of-age indie aesthetic."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "playlist-b3d8af4b3bb0a070": {
+      "title": "Picky romantic",
+      "screen": {
+        "definitionVersion": 1,
+        "status": "proposed",
+        "scope": "unspecified",
+        "validation": "Screening inference awaits curator review.",
+        "rationale": "Tender affection and optimistic infatuation suggest emotional openness and lightness.",
+        "evidence": [
+          {
+            "kind": "canonical description",
+            "quote": "The romantic side of Picky. Poppy, treble-heavy music with an inherently optimistic sound, expressing romance in its various manifestations, from tender affection to enthusiastic infatuation."
+          },
+          {
+            "kind": "representative roster, context only",
+            "names": "Betty Who, The Postal Service, Fall Out Boy, Beyoncé, Paramore, Katy Perry, Jack Johnson, Ariana Grande"
+          },
+          {
+            "kind": "existing associations considered as context",
+            "entries": [
+              {
+                "term": "Bouncy",
+                "layer": "artist pass",
+                "review": "proposed",
+                "source": "assistant musical knowledge",
+                "excerpt": "The romantic side of Picky. Poppy, treble-heavy music with an inherently optimistic sound, expressing romance in its various manifestations, from tender affection to enthusiastic infatuation.",
+                "reason": "Betty Who and The Postal Service bring bright synth detail, while Paramore supplies springy guitar-pop hooks to the romantic pop spectrum."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "playlist-491ff63052738d43": {
+      "title": "Perreo late 2020s",
+      "screen": {
+        "definitionVersion": 1,
+        "status": "unresolved",
+        "scope": "unspecified",
+        "validation": "Screening inference awaits curator review.",
+        "rationale": "Tropical influence alone does not establish light lift, especially across varied rhythms.",
+        "evidence": [
+          {
+            "kind": "canonical description",
+            "quote": "The ongoing successor to Perreo early 2020s, capturing the reggaetón and adjacent urban music that's been in my listening rotation since around 2025. There's an increasingly tropical character to this collection, with Afro-Caribbean rhythms, dancehall and merengue influences, reflecting how the music I'm listening to has evolved."
+          },
+          {
+            "kind": "representative roster, context only",
+            "names": "Bad Bunny, Feid, KAROL G, Kapo, Beéle, Ryan Castro, Blessd, Rauw Alejandro, Rels B"
+          }
+        ]
+      }
+    },
+    "playlist-c54e843d1b54f7ae": {
+      "title": "Fun poppy shit for girls",
+      "screen": {
+        "definitionVersion": 1,
+        "status": "proposed",
+        "scope": "unspecified",
+        "validation": "Screening inference awaits curator review.",
+        "rationale": "Carefree catchiness and play support light lift.",
+        "evidence": [
+          {
+            "kind": "canonical description",
+            "quote": "The girly manifestation of Fun Poppy Shit. Catchy, playful pop with a carefree femininity that doesn't necessarily depend on who's singing. If regular Fun Poppy Shit is a visit to PacSun after you've had too much caffeine with your friends, this one is the movie Clueless. Strawberry Hype, on the other hand, is the movie Mean Girls."
+          },
+          {
+            "kind": "representative roster, context only",
+            "names": "Carly Rae Jepsen, Ariana Grande, Taylor Swift, Demi Lovato, Kesha, Dua Lipa, Katy Perry, Gwen Stefani, Justin Bieber, Kelly Clarkson"
+          },
+          {
+            "kind": "existing associations considered as context",
+            "entries": [
+              {
+                "term": "Bubbly",
+                "layer": "artist pass",
+                "review": "proposed",
+                "source": "assistant musical knowledge",
+                "excerpt": "The girly manifestation of Fun Poppy Shit. Catchy, playful pop with a carefree femininity that doesn't necessarily depend on who's singing. If regular Fun Poppy Shit is a visit to PacSun after you've had too much caffeine with your friends, this one is the movie Clueless. Strawberry Hype, on the other hand, is the movie Mean Girls.",
+                "reason": "Jepsen’s sparkling synth-pop and the tight dance hooks of Dua Lipa and Katy Perry fit the documented carefree pop aesthetic."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "playlist-97e1446f45692bfa": {
+      "title": "Fun poppy shit for boys",
+      "screen": {
+        "definitionVersion": 1,
+        "status": "proposed",
+        "scope": "unspecified",
+        "validation": "Screening inference awaits curator review.",
+        "rationale": "Goofy enthusiasm and playful rhythmic swing support lift without generalizing Masculine from artists.",
+        "evidence": [
+          {
+            "kind": "canonical description",
+            "quote": "The boyish manifestation of Fun Poppy Shit, with playful swagger, catchy melodies and a slightly goofy enthusiasm. You're at a bowling alley with an attached arcade, being unnecessarily competitive at air hockey and singing along to Pitbull while waiting for your turn. Somebody suggests doing something mildly stupid and everybody immediately agrees."
+          },
+          {
+            "kind": "representative roster, context only",
+            "names": "Jonas Brothers, Maroon 5, Gym Class Heroes, Avicii, Pitbull, Fall Out Boy, Justin Bieber, The Chainsmokers, Bruno Mars, Neon Trees"
+          }
+        ]
+      }
+    },
+    "playlist-ef233d69a71422fc": {
+      "title": "Picky Español",
+      "screen": {
+        "definitionVersion": 1,
+        "status": "unresolved",
+        "scope": "unspecified",
+        "validation": "Screening inference awaits curator review.",
+        "rationale": "Bright optimism gives a lead, but neither lift nor coexistence with pain can be assumed across languages and genres.",
+        "evidence": [
+          {
+            "kind": "canonical description",
+            "quote": "The Spanish-language manifestation of Picky, bringing together music across genres that shares its characteristic poppiness, treble-heavy brightness and inherent optimism."
+          },
+          {
+            "kind": "representative roster, context only",
+            "names": "Camilo, KAROL G, Bad Bunny, Julieta Venegas, ROSALÍA, Maluma, Feid, Danny Ocean, Morat, C. Tangana"
+          },
+          {
+            "kind": "existing associations considered as context",
+            "entries": [
+              {
+                "term": "Bouncy",
+                "layer": "artist pass",
+                "review": "proposed",
+                "source": "assistant musical knowledge",
+                "excerpt": "The Spanish-language manifestation of Picky, bringing together music across genres that shares its characteristic poppiness, treble-heavy brightness and inherent optimism.",
+                "reason": "Camilo’s light Latin pop, Venegas’s melodic instrumentation and Danny Ocean’s lilting urban pop fit the bright selection across genres."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "playlist-6a26a5daa0fea1c5": {
+      "title": "Fish, chips, and guitar picks",
+      "screen": {
+        "definitionVersion": 1,
+        "status": "unresolved",
+        "scope": "unspecified",
+        "validation": "Screening inference awaits curator review.",
+        "rationale": "British guitar-pop identity alone does not establish lift or attack.",
+        "evidence": [
+          {
+            "kind": "canonical description",
+            "quote": "British guitar pop, including music that fits the aesthetic without necessarily being British."
+          },
+          {
+            "kind": "representative roster, context only",
+            "names": "Arctic Monkeys, The Kooks, Kaiser Chiefs, Muse, Coldplay, Foals"
+          }
+        ]
+      }
+    },
+    "spotify-3EUylN2j7DdETsLj1SMN6I": {
+      "title": "Bossa novita",
+      "screen": {
+        "definitionVersion": 1,
+        "status": "unresolved",
+        "scope": "unspecified",
+        "validation": "Screening inference awaits curator review.",
+        "rationale": "The bossa aesthetic and guitar-based pacing support easy movement in some examples, while buoyancy needs specific tracks.",
+        "evidence": [
+          {
+            "kind": "canonical description",
+            "quote": "Music with a bossa nova aesthetic, including songs and artists that might not conventionally be classified as bossa nova."
+          },
+          {
+            "kind": "representative roster, context only",
+            "names": "El Kanka, Jorge Drexler, Bad Bunny, Rels B, Camilo, Antônio Carlos Jobim"
+          }
+        ]
+      }
+    },
+    "spotify-27l4eRSe8xCf7XHuy3ZSMj": {
+      "title": "Jack jams",
+      "screen": {
+        "definitionVersion": 1,
+        "status": "proposed",
+        "scope": "recurring",
+        "validation": "Prior evidence reviewed; the new association awaits curator review.",
+        "evidence": [
+          {
+            "kind": "validated contextual relationship",
+            "batch": "001",
+            "id": "spotify-27l4eRSe8xCf7XHuy3ZSMj",
+            "number": 1,
+            "quote": "Rhythmic bounce and groove coexist with relaxed energy.",
+            "source": "Fletcher and George 82 collaborative review as reported in the Batch 001 handoff.",
+            "originalScope": "recurring",
+            "exampleGroups": [
+              {
+                "key": "rhythm",
+                "focus": "Rhythmic character",
+                "tracks": [
+                  "Rodeo Clowns",
+                  "Wasting Time",
+                  "Taylor"
+                ],
+                "provenance": "George 82’s musical interpretation of the supplied track screenshots, validated in the collaborative review."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "playlist-cb122c8da5338240": {
+      "title": "Picky Folk",
+      "screen": {
+        "definitionVersion": 1,
+        "status": "proposed",
+        "scope": "unspecified",
+        "validation": "Screening inference awaits curator review.",
+        "rationale": "Bright folk instrumentation can accompany melancholic subject matter; lift and mixed affect need scoped examples.",
+        "evidence": [
+          {
+            "kind": "canonical description",
+            "quote": "The folky manifestation of Picky. Folk, indie folk, folk-rock and adjacent music with bright, melodic instrumentation and a poppy sensibility, regardless of how melancholic the subject matter might be."
+          },
+          {
+            "kind": "representative roster, context only",
+            "names": "The Head and the Heart, Noah Kahan, The Lumineers, Bon Iver, Mumford & Sons, Band of Horses, Of Monsters and Men, Fleetwood Mac, Bob Dylan"
+          }
+        ]
+      }
+    },
+    "spotify-2DsHOTnlIzc0xo5Vn31vtr": {
+      "title": "Picky acoustic",
+      "screen": {
+        "definitionVersion": 1,
+        "status": "unresolved",
+        "scope": "unspecified",
+        "validation": "Screening inference awaits curator review.",
+        "rationale": "Melodic brightness and partially acoustic texture support candidate layers; a bright attack need not lift rhythm.",
+        "evidence": [
+          {
+            "kind": "canonical description",
+            "quote": "The acoustic manifestation of Picky, bringing together music across genres with acoustic instrumental textures, melodic brightness and a poppy sensibility. The arrangements don't necessarily have to be entirely acoustic, as long as that instrumental character is present."
+          },
+          {
+            "kind": "representative roster, context only",
+            "names": "Jack Johnson, Hozier, Mumford & Sons, The Lumineers, Fall Out Boy, All Time Low, Milky Chance, Adele, KT Tunstall, Of Monsters and Men"
+          }
+        ]
+      }
+    },
+    "spotify-0KY9s00D7mZXMAs3FyrtHQ": {
+      "title": "Camilo uh-huh",
+      "batch010": {
+        "id": "spotify-0KY9s00D7mZXMAs3FyrtHQ",
+        "title": "Camilo uh-huh",
+        "review": 69,
+        "status": "validated v2",
+        "definitionVersion": 2,
+        "currentReviewDefinitionVersion": 2,
+        "scope": "unspecified",
+        "priorScreen": {
+          "status": "unresolved",
+          "scope": "unspecified",
+          "reason": "No discriminating evidence established in this screen."
+        },
+        "notes": [
+          "Validated under v2: effortlessness and swaying."
+        ],
+        "evidence": [
+          {
+            "focus": "Buoyant",
+            "tracks": [
+              "Vida de Rico",
+              "Tutu",
+              "Pegao"
+            ],
+            "scope": "examples",
+            "source": "interpretation"
+          }
+        ],
+        "relationships": [
+          {
+            "terms": [
+              "Buoyant",
+              "Danceable"
+            ],
+            "type": "mechanism",
+            "scope": "recurring",
+            "summary": "Musical movement accommodates buoyant swaying and emphatic dance rhythms.",
+            "source": "validation"
+          }
+        ]
+      }
+    },
+    "spotify-0CCCO0IaJ1X8dq3dujYo0i": {
+      "title": "Camilo recent jams",
+      "batch010": {
+        "id": "spotify-0CCCO0IaJ1X8dq3dujYo0i",
+        "title": "Camilo recent jams",
+        "review": 71,
+        "status": "validated v2",
+        "definitionVersion": 2,
+        "currentReviewDefinitionVersion": 2,
+        "scope": "unspecified",
+        "priorScreen": {
+          "status": "unresolved",
+          "scope": "unspecified",
+          "reason": "No discriminating evidence established in this screen."
+        },
+        "notes": [
+          "Validated under v2."
+        ],
+        "evidence": [],
+        "relationships": [
+          {
+            "terms": [
+              "Buoyant"
+            ],
+            "type": "manifestation",
+            "scope": "recurring",
+            "summary": "Buoyant musical movement manifests through gentle swaying and effortless rhythmic flow.",
+            "source": "validation"
+          }
+        ]
+      }
+    }
+  }
+}

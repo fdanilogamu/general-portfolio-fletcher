@@ -101,17 +101,17 @@
         "review": "proposed"
       },
       "Gentle": {
-        "strength": 0.0,
+        "strength": 0,
         "evidence": "Relaxed without necessarily being gentle, cheerful or sleepy.",
         "review": "proposed"
       },
       "Sleepy": {
-        "strength": 0.0,
+        "strength": 0,
         "evidence": "Relaxed without necessarily being gentle, cheerful or sleepy.",
         "review": "proposed"
       },
       "Joyful": {
-        "strength": 0.0,
+        "strength": 0,
         "evidence": "Relaxed without necessarily being gentle, cheerful or sleepy.",
         "review": "proposed"
       }
@@ -1146,23 +1146,6 @@
       "Mellow": {
         "strength": 0,
         "evidence": "Fresh, energetic and a little cocky.",
-        "review": "proposed"
-      }
-    },
-    "spotify-2smY3CT7oKg1asWX4kh6y0": {
-      "Bright": {
-        "strength": 0.91,
-        "evidence": "Bright, playful music for when we're both up and about, doing chores or otherwise moving around the house together.",
-        "review": "proposed"
-      },
-      "Playful": {
-        "strength": 0.9,
-        "evidence": "Bright, playful music for when we're both up and about, doing chores or otherwise moving around the house together.",
-        "review": "proposed"
-      },
-      "Bubbly": {
-        "strength": 0.74,
-        "evidence": "Bright, playful music for when we're both up and about, doing chores or otherwise moving around the house together.",
         "review": "proposed"
       }
     },

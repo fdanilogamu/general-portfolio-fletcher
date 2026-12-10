@@ -79,7 +79,7 @@ async function verify() {
   }
   assert.deepEqual(new Set(Object.keys(data.catalog)), new Set(records.map(record => record.id)));
   assert.deepEqual(new Set(Object.keys(data.model.profiles)), new Set(Object.keys(data.catalog)));
-  assert.equal(Object.keys(data.catalog).length, 167);
+  assert.equal(Object.keys(data.catalog).length, records.length);
   for (const record of records) {
     assert.equal(data.catalog[record.id], record.vibe);
     const profile = data.model.profiles[record.id];

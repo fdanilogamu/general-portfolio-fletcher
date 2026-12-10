@@ -1,0 +1,361 @@
+{
+  "baseline": "6110419b382c369077b74dac3931bd666bb22d5c",
+  "replays": 84,
+  "previousPopulation": 167,
+  "eligiblePopulation": 166,
+  "excluded": "spotify-2smY3CT7oKg1asWX4kh6y0",
+  "retainedResultsIdentical": true,
+  "topTenChanges": [
+    {
+      "query": [
+        "Romantic",
+        "Groovy",
+        "Bubbly"
+      ],
+      "removedRank": 2
+    },
+    {
+      "query": [
+        "Heartbroken",
+        "Bright",
+        "Danceable"
+      ],
+      "removedRank": 5
+    },
+    {
+      "query": [
+        "Bright",
+        "Acoustic",
+        "Folk"
+      ],
+      "removedRank": 5
+    },
+    {
+      "query": [
+        "Bubbly"
+      ],
+      "removedRank": 3
+    },
+    {
+      "query": [
+        "Romantic",
+        "Groovy",
+        "Warm",
+        "Bubbly"
+      ],
+      "removedRank": 5
+    },
+    {
+      "query": [
+        "Romantic",
+        "Groovy",
+        "Warm",
+        "Bubbly",
+        "Danceable"
+      ],
+      "removedRank": 3
+    },
+    {
+      "query": [
+        "Romantic",
+        "Sensual",
+        "Groovy",
+        "Warm",
+        "Bubbly",
+        "Danceable"
+      ],
+      "removedRank": 4
+    },
+    {
+      "query": [
+        "Romantic",
+        "Sensual",
+        "Groovy",
+        "Warm",
+        "Smooth",
+        "Bubbly",
+        "Danceable"
+      ],
+      "removedRank": 9
+    },
+    {
+      "query": [
+        "Romantic",
+        "Flirty",
+        "Sensual",
+        "Groovy",
+        "Warm",
+        "Smooth",
+        "Bubbly",
+        "Danceable"
+      ],
+      "removedRank": 9
+    },
+    {
+      "query": [
+        "Romantic",
+        "Flirty",
+        "Sensual",
+        "Groovy",
+        "Warm",
+        "Smooth",
+        "Bubbly",
+        "Intimate",
+        "Danceable"
+      ],
+      "removedRank": 10
+    },
+    {
+      "query": [
+        "Romantic",
+        "Flirty",
+        "Sensual",
+        "Mellow",
+        "Groovy",
+        "Warm",
+        "Smooth",
+        "Bubbly",
+        "Intimate",
+        "Danceable",
+        "Background"
+      ],
+      "removedRank": 10
+    },
+    {
+      "query": [
+        "Bright",
+        "Acoustic",
+        "Guitar-driven",
+        "Folk"
+      ],
+      "removedRank": 7
+    },
+    {
+      "query": [
+        "Bright",
+        "Melodic",
+        "Acoustic",
+        "Guitar-driven",
+        "Folk"
+      ],
+      "removedRank": 8
+    },
+    {
+      "query": [
+        "Warm",
+        "Bright",
+        "Melodic",
+        "Acoustic",
+        "Guitar-driven",
+        "Folk"
+      ],
+      "removedRank": 7
+    },
+    {
+      "query": [
+        "Relaxed",
+        "Warm",
+        "Bright",
+        "Melodic",
+        "Acoustic",
+        "Guitar-driven",
+        "Folk"
+      ],
+      "removedRank": 9
+    },
+    {
+      "query": [
+        "Relaxed",
+        "Warm",
+        "Bright",
+        "Melodic",
+        "Acoustic",
+        "Guitar-driven",
+        "Driving",
+        "Folk"
+      ],
+      "removedRank": 8
+    },
+    {
+      "query": [
+        "Relaxed",
+        "Warm",
+        "Bright",
+        "Melodic",
+        "Acoustic",
+        "Guitar-driven",
+        "Nostalgic",
+        "Driving",
+        "Folk"
+      ],
+      "removedRank": 8
+    },
+    {
+      "query": [
+        "Wistful",
+        "Relaxed",
+        "Warm",
+        "Bright",
+        "Melodic",
+        "Acoustic",
+        "Guitar-driven",
+        "Nostalgic",
+        "Driving",
+        "Folk"
+      ],
+      "removedRank": 8
+    },
+    {
+      "query": [
+        "Wistful",
+        "Relaxed",
+        "Warm",
+        "Bright",
+        "Melodic",
+        "Acoustic",
+        "Guitar-driven",
+        "Nostalgic",
+        "Retro",
+        "Driving",
+        "Folk"
+      ],
+      "removedRank": 9
+    },
+    {
+      "query": [
+        "Anguished",
+        "Bright",
+        "Catchy"
+      ],
+      "removedRank": 8
+    }
+  ],
+  "topThreeChanges": [
+    {
+      "query": [
+        "Romantic",
+        "Groovy",
+        "Bubbly"
+      ],
+      "removedRank": 2,
+      "before": [
+        {
+          "id": "playlist-45b61e20a31c506d",
+          "title": "Perreo romanticoso",
+          "score": 0.5596902467632087
+        },
+        {
+          "id": "spotify-2smY3CT7oKg1asWX4kh6y0",
+          "title": "Picky Naby",
+          "score": 0.4360261869926057
+        },
+        {
+          "id": "playlist-f1e5819ac24bd100",
+          "title": "Picky Joy",
+          "score": 0.4330516447597561
+        }
+      ],
+      "after": [
+        {
+          "id": "playlist-45b61e20a31c506d",
+          "title": "Perreo romanticoso",
+          "score": 0.5596902467632087
+        },
+        {
+          "id": "playlist-f1e5819ac24bd100",
+          "title": "Picky Joy",
+          "score": 0.4330516447597561
+        },
+        {
+          "id": "playlist-38e5006bf8723a09",
+          "title": "Español romanticon",
+          "score": 0.4269241625951034
+        }
+      ]
+    },
+    {
+      "query": [
+        "Bubbly"
+      ],
+      "removedRank": 3,
+      "before": [
+        {
+          "id": "playlist-f1e5819ac24bd100",
+          "title": "Picky Joy",
+          "score": 0.96
+        },
+        {
+          "id": "spotify-4M7TUy5tmdu8UIzXfDTxoR",
+          "title": "Marshmallow Hype",
+          "score": 0.75
+        },
+        {
+          "id": "spotify-2smY3CT7oKg1asWX4kh6y0",
+          "title": "Picky Naby",
+          "score": 0.74
+        }
+      ],
+      "after": [
+        {
+          "id": "playlist-f1e5819ac24bd100",
+          "title": "Picky Joy",
+          "score": 0.96
+        },
+        {
+          "id": "spotify-4M7TUy5tmdu8UIzXfDTxoR",
+          "title": "Marshmallow Hype",
+          "score": 0.75
+        },
+        {
+          "id": "playlist-5211ef39c84960e6",
+          "title": "Picky urban",
+          "score": 0.57
+        }
+      ]
+    },
+    {
+      "query": [
+        "Romantic",
+        "Groovy",
+        "Warm",
+        "Bubbly",
+        "Danceable"
+      ],
+      "removedRank": 3,
+      "before": [
+        {
+          "id": "playlist-38e5006bf8723a09",
+          "title": "Español romanticon",
+          "score": 0.537706787348317
+        },
+        {
+          "id": "playlist-b50c8816ae594afe",
+          "title": "Sexy Smooth Solle",
+          "score": 0.4764232973535738
+        },
+        {
+          "id": "spotify-2smY3CT7oKg1asWX4kh6y0",
+          "title": "Picky Naby",
+          "score": 0.4308140649906163
+        }
+      ],
+      "after": [
+        {
+          "id": "playlist-38e5006bf8723a09",
+          "title": "Español romanticon",
+          "score": 0.537706787348317
+        },
+        {
+          "id": "playlist-b50c8816ae594afe",
+          "title": "Sexy Smooth Solle",
+          "score": 0.4764232973535738
+        },
+        {
+          "id": "playlist-45b61e20a31c506d",
+          "title": "Perreo romanticoso",
+          "score": 0.43029374709357665
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,956 @@
+{
+  "priority": "Very low; nonblocking. Defer until Spotify API access or another convenient metadata refresh.",
+  "earlierObservations": [
+    {
+      "id": "spotify-27l4eRSe8xCf7XHuy3ZSMj",
+      "title": "Jack jams",
+      "batch": "001",
+      "observation": {
+        "field": "trackCount",
+        "value": 48,
+        "status": "current",
+        "source": "observation"
+      }
+    },
+    {
+      "id": "spotify-4KpkRQ2wh58aH4Zr4uT9jc",
+      "title": "Stifled Hype",
+      "batch": "001",
+      "observation": {
+        "field": "trackCount",
+        "value": 14,
+        "status": "historical",
+        "source": "previous dossier"
+      }
+    },
+    {
+      "id": "spotify-4KpkRQ2wh58aH4Zr4uT9jc",
+      "title": "Stifled Hype",
+      "batch": "001",
+      "observation": {
+        "field": "trackCount",
+        "value": 15,
+        "status": "current",
+        "source": "observation"
+      }
+    },
+    {
+      "id": "spotify-4KpkRQ2wh58aH4Zr4uT9jc",
+      "title": "Stifled Hype",
+      "batch": "001",
+      "observation": {
+        "field": "trackAdded",
+        "value": {
+          "title": "Atlas",
+          "artist": "Battles"
+        },
+        "status": "current",
+        "source": "observation"
+      }
+    },
+    {
+      "id": "spotify-4t3mWYor5pECgIJWsYhfXg",
+      "title": "Soda Monito",
+      "batch": "002",
+      "observation": {
+        "field": "trackCount",
+        "value": 47,
+        "status": "current",
+        "source": "observation"
+      }
+    },
+    {
+      "id": "playlist-1487ad2e60214b70",
+      "title": "Perreo despechoso",
+      "batch": "002",
+      "observation": {
+        "field": "visibleTrackEntries",
+        "value": 45,
+        "status": "current",
+        "source": "observation"
+      }
+    },
+    {
+      "id": "playlist-8a9030a43788696d",
+      "title": "Modern American Cowboy",
+      "batch": "002",
+      "observation": {
+        "field": "minimumVisibleTrackCount",
+        "value": 25,
+        "status": "current",
+        "source": "observation"
+      }
+    },
+    {
+      "id": "playlist-c2ed14cf2606516f",
+      "title": "Elven Party",
+      "batch": "002",
+      "observation": {
+        "field": "visibleTrackEntries",
+        "value": 21,
+        "status": "current",
+        "source": "observation"
+      }
+    },
+    {
+      "id": "playlist-39733c2f24ad9893",
+      "title": "Forest afterparty",
+      "batch": "002",
+      "observation": {
+        "field": "visibleTrackEntries",
+        "value": 14,
+        "status": "current",
+        "source": "observation"
+      }
+    },
+    {
+      "id": "playlist-2dd76a3eadfdc380",
+      "title": "Soda Mono",
+      "batch": "003",
+      "observation": {
+        "field": "minimumVisibleTrackCount",
+        "value": 198,
+        "status": "current",
+        "source": "observation"
+      }
+    },
+    {
+      "id": "playlist-471d027ead4f928d",
+      "title": "One tree hill girls",
+      "batch": "003",
+      "observation": {
+        "field": "visibleTrackEntries",
+        "value": 20,
+        "status": "current",
+        "source": "observation"
+      }
+    },
+    {
+      "id": "spotify-0MxgeACTPofOJmqq44MStI",
+      "title": "Electrovegan",
+      "batch": "003",
+      "observation": {
+        "field": "highestVisibleTrackPosition",
+        "value": 209,
+        "status": "current",
+        "source": "observation"
+      }
+    },
+    {
+      "id": "playlist-44792b7742effc2f",
+      "title": "Suburban Creatures",
+      "batch": "003",
+      "observation": {
+        "field": "visibleTrackEntries",
+        "value": 22,
+        "status": "current",
+        "source": "observation"
+      }
+    },
+    {
+      "id": "spotify-5hOoQOPMIQw9zdnwOyAeSf",
+      "title": "Rush Jams",
+      "batch": "003",
+      "observation": {
+        "field": "visibleTrackEntries",
+        "value": 31,
+        "status": "current",
+        "source": "observation"
+      }
+    },
+    {
+      "id": "spotify-7knL63mJG1p0JPZ2H38qfp",
+      "title": "Creatures",
+      "batch": "004",
+      "observation": {
+        "field": "visibleTrackEntries",
+        "value": 19,
+        "status": "current",
+        "source": "observation"
+      }
+    },
+    {
+      "id": "spotify-4M7TUy5tmdu8UIzXfDTxoR",
+      "title": "Marshmallow Hype",
+      "batch": "004",
+      "observation": {
+        "field": "trackCount",
+        "value": 18,
+        "status": "historical",
+        "source": "previousExhibition"
+      }
+    },
+    {
+      "id": "spotify-4M7TUy5tmdu8UIzXfDTxoR",
+      "title": "Marshmallow Hype",
+      "batch": "004",
+      "observation": {
+        "field": "visibleTrackEntries",
+        "value": 23,
+        "status": "current",
+        "source": "observation"
+      }
+    },
+    {
+      "id": "spotify-0KB5Z2kKanP6I9NZ4pzarY",
+      "title": "acousticky guitarry jams",
+      "batch": "004",
+      "observation": {
+        "field": "highestVisibleTrackPosition",
+        "value": 95,
+        "status": "current",
+        "source": "observation"
+      }
+    },
+    {
+      "id": "spotify-0F2lTyloFkG93nmXoKZSZk",
+      "title": "Hype Sad",
+      "batch": "004",
+      "observation": {
+        "field": "visibleTrackEntries",
+        "value": 22,
+        "status": "current",
+        "source": "observation"
+      }
+    },
+    {
+      "id": "spotify-0F2lTyloFkG93nmXoKZSZk",
+      "title": "Hype Sad",
+      "batch": "004",
+      "observation": {
+        "field": "trackAvailability",
+        "value": {
+          "title": "Family Portrait",
+          "observation": "Appears unavailable in the supplied screenshot. Permanent availability was not established."
+        },
+        "status": "current",
+        "source": "observation"
+      }
+    },
+    {
+      "id": "spotify-0eCnNf1s8BE9miDBntpARK",
+      "title": "Picky",
+      "batch": "005",
+      "observation": {
+        "field": "recordedTrackCount",
+        "value": 1111,
+        "status": "current",
+        "source": "existingMetadata"
+      }
+    },
+    {
+      "id": "playlist-5aaa79358b7ec12e",
+      "title": "Strength potion",
+      "batch": "005",
+      "observation": {
+        "field": "visibleTrackEntries",
+        "value": 10,
+        "status": "current",
+        "source": "observation"
+      }
+    },
+    {
+      "id": "playlist-89e420ec8ea3e5d8",
+      "title": "Multi-cultural Grunge",
+      "batch": "005",
+      "observation": {
+        "field": "highestVisibleTrackPosition",
+        "value": 51,
+        "status": "current",
+        "source": "observation"
+      }
+    },
+    {
+      "id": "playlist-89e420ec8ea3e5d8",
+      "title": "Multi-cultural Grunge",
+      "batch": "005",
+      "observation": {
+        "field": "recordedTrackCount",
+        "value": 62,
+        "status": "current",
+        "source": "existingMetadata"
+      }
+    },
+    {
+      "id": "playlist-ab224cd51fd0d066",
+      "title": "Rush Jams for Girls",
+      "batch": "005",
+      "observation": {
+        "field": "recordedTrackCount",
+        "value": 22,
+        "status": "current",
+        "source": "existingMetadata"
+      }
+    },
+    {
+      "id": "spotify-3S8RY6mo2a9JIUpmSa7GAo",
+      "title": "Critical Thinking at the Club",
+      "batch": "005",
+      "observation": {
+        "field": "visibleTrackEntries",
+        "value": 14,
+        "status": "current",
+        "source": "observation"
+      }
+    },
+    {
+      "id": "spotify-1Dj2DoBfFGhJy6H1Qjbe3b",
+      "title": "Perreo Violento",
+      "batch": "005",
+      "observation": {
+        "field": "highestVisibleTrackPosition",
+        "value": 63,
+        "status": "current",
+        "source": "observation"
+      }
+    },
+    {
+      "id": "spotify-1Dj2DoBfFGhJy6H1Qjbe3b",
+      "title": "Perreo Violento",
+      "batch": "005",
+      "observation": {
+        "field": "recordedTrackCount",
+        "value": 64,
+        "status": "current",
+        "source": "existingMetadata"
+      }
+    },
+    {
+      "id": "spotify-1Dj2DoBfFGhJy6H1Qjbe3b",
+      "title": "Perreo Violento",
+      "batch": "005",
+      "observation": {
+        "field": "partiallyHiddenTrackNumbers",
+        "value": [
+          24,
+          25
+        ],
+        "status": "current",
+        "source": "observation"
+      }
+    },
+    {
+      "id": "spotify-1XSeRcxDKcB5hMg5FMj1c7",
+      "title": "Hoedown party",
+      "batch": "006",
+      "observation": {
+        "field": "visibleTrackEntries",
+        "value": 8,
+        "status": "current",
+        "source": "observation"
+      }
+    },
+    {
+      "id": "spotify-6qyQgukHUt4eNjP4lrKNf9",
+      "title": "Lava Lamp",
+      "batch": "006",
+      "observation": {
+        "field": "visibleTrackEntries",
+        "value": 17,
+        "status": "current",
+        "source": "observation"
+      }
+    },
+    {
+      "id": "playlist-0619c94eaa5d6afe",
+      "title": "One Tree Hill Boys",
+      "batch": "006",
+      "observation": {
+        "field": "visibleTrackEntries",
+        "value": 14,
+        "status": "current",
+        "source": "observation"
+      }
+    },
+    {
+      "id": "spotify-6UFB8abtyhbhoxh0nYB2kC",
+      "title": "Hello Mellow",
+      "batch": "006",
+      "observation": {
+        "field": "highestVisibleTrackPosition",
+        "value": 560,
+        "status": "current",
+        "source": "observation"
+      }
+    },
+    {
+      "id": "spotify-6UFB8abtyhbhoxh0nYB2kC",
+      "title": "Hello Mellow",
+      "batch": "006",
+      "observation": {
+        "field": "recordedTrackCount",
+        "value": 600,
+        "status": "current",
+        "source": "existingEvidence"
+      }
+    },
+    {
+      "id": "playlist-d2be1dbc785e32a8",
+      "title": "Early 2k Hip Hop and R&B",
+      "batch": "006",
+      "observation": {
+        "field": "highestVisibleTrackPosition",
+        "value": 379,
+        "status": "current",
+        "source": "observation"
+      }
+    },
+    {
+      "id": "playlist-d2be1dbc785e32a8",
+      "title": "Early 2k Hip Hop and R&B",
+      "batch": "006",
+      "observation": {
+        "field": "recordedTrackCount",
+        "value": 379,
+        "status": "current",
+        "source": "existingEvidence"
+      }
+    },
+    {
+      "id": "spotify-1bpE9YHEAPWcKbJopNJxK6",
+      "title": "Songs to hate your ex to",
+      "batch": "006",
+      "observation": {
+        "field": "trackCount",
+        "value": 21,
+        "status": "current",
+        "source": "fletcher"
+      }
+    },
+    {
+      "id": "spotify-1TsWSkf7aMWDaonk8T7uXl",
+      "title": "Shrek B-Side",
+      "batch": "007",
+      "observation": {
+        "field": "reviewTrackCount",
+        "value": 13,
+        "status": "current",
+        "source": "validation"
+      }
+    },
+    {
+      "id": "spotify-5ZFS0ctT7tuXYfqnh5wtGn",
+      "title": "Corporate Christmas party vibes",
+      "batch": "007",
+      "observation": {
+        "field": "reviewTrackCount",
+        "value": 19,
+        "status": "current",
+        "source": "validation"
+      }
+    },
+    {
+      "id": "spotify-4582MAgzLaWiWcztYTsdX2",
+      "title": "Tweaky Hype",
+      "batch": "007",
+      "observation": {
+        "field": "reviewTrackCount",
+        "value": 18,
+        "status": "current",
+        "source": "validation"
+      }
+    },
+    {
+      "id": "spotify-4582MAgzLaWiWcztYTsdX2",
+      "title": "Tweaky Hype",
+      "batch": "007",
+      "observation": {
+        "field": "recordedTrackCount",
+        "value": 16,
+        "status": "current",
+        "source": "existingEvidence"
+      }
+    },
+    {
+      "id": "spotify-4582MAgzLaWiWcztYTsdX2",
+      "title": "Tweaky Hype",
+      "batch": "007",
+      "observation": {
+        "field": "trackEvidenceQualification",
+        "value": "Individual earnest performances coexist with irreverence and theatricality. Earnest was rejected at playlist level.",
+        "status": "current",
+        "source": "fletcher"
+      }
+    },
+    {
+      "id": "spotify-14Fw1b2JDVAFatLdRfpL9w",
+      "title": "Corporate Hype",
+      "batch": "007",
+      "observation": {
+        "field": "reviewTrackCount",
+        "value": 20,
+        "status": "current",
+        "source": "validation"
+      }
+    },
+    {
+      "id": "spotify-5CCJWR7bDdAKU3AZDDc1ky",
+      "title": "Middle/High school basketball",
+      "batch": "007",
+      "observation": {
+        "field": "reviewTrackCount",
+        "value": 15,
+        "status": "current",
+        "source": "validation"
+      }
+    },
+    {
+      "id": "spotify-7KwpKIvZSvFhPIhss5WSz5",
+      "title": "Hardcore Pain",
+      "batch": "007",
+      "observation": {
+        "field": "reviewTrackCount",
+        "value": 18,
+        "status": "current",
+        "source": "validation"
+      }
+    },
+    {
+      "id": "spotify-6uoYn6SST5pShAc1KXtpLT",
+      "title": "Teenage TV Music",
+      "batch": "007",
+      "observation": {
+        "field": "reviewTrackCount",
+        "value": 43,
+        "status": "current",
+        "source": "validation"
+      }
+    },
+    {
+      "id": "spotify-6uoYn6SST5pShAc1KXtpLT",
+      "title": "Teenage TV Music",
+      "batch": "007",
+      "observation": {
+        "field": "trackCountClarification",
+        "value": "43 numbered entries include both versions of Gotta Go My Own Way.",
+        "status": "current",
+        "source": "validation"
+      }
+    },
+    {
+      "id": "spotify-41MEpMiZs0XbgamnBjVruh",
+      "title": "Grown-up basketball",
+      "batch": "007",
+      "observation": {
+        "field": "reviewTrackCount",
+        "value": 14,
+        "status": "current",
+        "source": "validation"
+      }
+    },
+    {
+      "id": "spotify-2xSBXykurPoYZQe5yXQWly",
+      "title": "ATL jams",
+      "batch": "007",
+      "observation": {
+        "field": "reviewTrackCount",
+        "value": 38,
+        "status": "current",
+        "source": "validation"
+      }
+    },
+    {
+      "id": "spotify-4HGO1wblaOOWhan9MAYgkH",
+      "title": "Español Hype-ish",
+      "batch": "007",
+      "observation": {
+        "field": "reviewTrackCount",
+        "value": 46,
+        "status": "current",
+        "source": "validation"
+      }
+    },
+    {
+      "id": "spotify-7MoOjphVduFlgyHMjkqbHe",
+      "title": "Sleepy Hype",
+      "batch": "008",
+      "observation": {
+        "field": "trackCountEvidence",
+        "value": {
+          "confirmedCount": 10
+        },
+        "status": "current",
+        "source": "observation"
+      }
+    },
+    {
+      "id": "spotify-3jWSIntlZONot6uyDj54B4",
+      "title": "8th grade sock hop",
+      "batch": "008",
+      "observation": {
+        "field": "trackCountEvidence",
+        "value": {
+          "confirmedCount": 12
+        },
+        "status": "current",
+        "source": "observation"
+      }
+    },
+    {
+      "id": "spotify-5QjQKyVbh5SbgP2q6WCoP5",
+      "title": "80s pop hype",
+      "batch": "008",
+      "observation": {
+        "field": "trackCountEvidence",
+        "value": {
+          "observedCount": 19,
+          "recordedCount": 15
+        },
+        "status": "current",
+        "source": "observation"
+      }
+    },
+    {
+      "id": "spotify-6sowWVfV5jympYcvme040q",
+      "title": "Closet Hype",
+      "batch": "008",
+      "observation": {
+        "field": "trackCountEvidence",
+        "value": {
+          "confirmedCount": 18
+        },
+        "status": "current",
+        "source": "observation"
+      }
+    },
+    {
+      "id": "spotify-4Ekp4K1RQdsXONOxAgMxba",
+      "title": "Ultra queer",
+      "batch": "008",
+      "observation": {
+        "field": "trackCountEvidence",
+        "value": {
+          "recordedCount": 54,
+          "completeVisibleEntries": 48,
+          "partialTrackNumbers": [
+            49
+          ],
+          "sample": "incomplete; no revised total"
+        },
+        "status": "current",
+        "source": "observation"
+      }
+    },
+    {
+      "id": "spotify-4Ly4U8w1tUlL9T8CqpBFMv",
+      "title": "Soda Hype",
+      "batch": "008",
+      "observation": {
+        "field": "trackCountEvidence",
+        "value": {
+          "confirmedCount": 31
+        },
+        "status": "current",
+        "source": "observation"
+      }
+    },
+    {
+      "id": "spotify-39N2lNXi8ueG9XVcJWDAUB",
+      "title": "Picky Hype",
+      "batch": "008",
+      "observation": {
+        "field": "trackCountEvidence",
+        "value": {
+          "recordedCount": 124,
+          "minimumVisiblePosition": 129,
+          "sample": "incomplete; exact total unconfirmed"
+        },
+        "status": "current",
+        "source": "observation"
+      }
+    },
+    {
+      "id": "spotify-6sFJf4NwAVG3ambagUaMte",
+      "title": "The Rave",
+      "batch": "008",
+      "observation": {
+        "field": "trackCountEvidence",
+        "value": {
+          "recordedCount": 15,
+          "observedCount": 16
+        },
+        "status": "current",
+        "source": "observation"
+      }
+    },
+    {
+      "id": "spotify-6sFJf4NwAVG3ambagUaMte",
+      "title": "The Rave",
+      "batch": "008",
+      "observation": {
+        "field": "trackEvidenceQualification",
+        "value": "Track-specific examples are more provisional than the validated playlist-level decisions.",
+        "source": "provisional",
+        "status": "current"
+      }
+    },
+    {
+      "id": "spotify-041rnvduFgLhZ58UZSsPgq",
+      "title": "Unhinged Hype",
+      "batch": "008",
+      "observation": {
+        "field": "trackCountEvidence",
+        "value": {
+          "recordedCount": 25,
+          "observedCount": 29
+        },
+        "status": "current",
+        "source": "observation"
+      }
+    },
+    {
+      "id": "spotify-3It32Y2Mts2zAGBWIJRrzo",
+      "title": "Jompin Jompin",
+      "batch": "008",
+      "observation": {
+        "field": "trackCountEvidence",
+        "value": {
+          "confirmedCount": 11
+        },
+        "status": "current",
+        "source": "observation"
+      }
+    },
+    {
+      "id": "spotify-0bx6YIn9e4vLUixVUvzlpx",
+      "title": "Bad B***h Jams",
+      "batch": "009",
+      "observation": {
+        "field": "trackCountEvidence",
+        "value": {
+          "recordedCount": 89,
+          "lastVisiblePosition": 89,
+          "omittedPositions": [
+            25,
+            41
+          ],
+          "sample": "incomplete; positions 25–41 omitted"
+        },
+        "status": "current",
+        "source": "observation"
+      }
+    },
+    {
+      "id": "spotify-3Jp7Vj5q2JqXWXwSkXXyuI",
+      "title": "Fast hype",
+      "batch": "009",
+      "observation": {
+        "field": "trackCountEvidence",
+        "value": {
+          "observedCount": 20,
+          "recordedCount": 21,
+          "pendingConfirmation": true
+        },
+        "status": "current",
+        "source": "observation"
+      }
+    },
+    {
+      "id": "spotify-5bb2naFtzx9NquEqBV7UZI",
+      "title": "FUCK",
+      "batch": "009",
+      "observation": {
+        "field": "trackCountEvidence",
+        "value": {
+          "confirmedCount": 34
+        },
+        "status": "current",
+        "source": "observation"
+      }
+    },
+    {
+      "id": "spotify-50J5XtDNTcpPi5BQUUwCjV",
+      "title": "Forest Party",
+      "batch": "009",
+      "observation": {
+        "field": "trackCountEvidence",
+        "value": {
+          "confirmedCount": 15
+        },
+        "status": "current",
+        "source": "observation"
+      }
+    },
+    {
+      "id": "spotify-4OMEiE7Ov86Agrc8mLJ0qf",
+      "title": "Don't stop the paaaaarty",
+      "batch": "009",
+      "observation": {
+        "field": "trackCountEvidence",
+        "value": {
+          "numberedEntries": 31,
+          "apparentlyUnavailable": [
+            "Get the Party Started"
+          ]
+        },
+        "status": "current",
+        "source": "observation"
+      }
+    },
+    {
+      "id": "spotify-7stQgXa0mCAD46Cxdf9irc",
+      "title": "Block Party",
+      "batch": "009",
+      "observation": {
+        "field": "trackCountEvidence",
+        "value": {
+          "lastVisiblePosition": 65,
+          "recordedCount": 62,
+          "missingPositions": [
+            50
+          ],
+          "sample": "incomplete"
+        },
+        "status": "current",
+        "source": "observation"
+      }
+    },
+    {
+      "id": "spotify-4yZDZKG6FTZMSViWzgCUXT",
+      "title": "Beep Boops",
+      "batch": "009",
+      "observation": {
+        "field": "trackCountEvidence",
+        "value": {
+          "observedCount": 15,
+          "recordedCount": 13
+        },
+        "status": "current",
+        "source": "observation"
+      }
+    },
+    {
+      "id": "spotify-7vlwstf0u28FQJmrYRXmyP",
+      "title": "Español X",
+      "batch": "009",
+      "observation": {
+        "field": "trackCountEvidence",
+        "value": {
+          "recordedCount": 203,
+          "lastVisiblePosition": 194,
+          "sample": "incomplete"
+        },
+        "status": "current",
+        "source": "observation"
+      }
+    },
+    {
+      "id": "spotify-3X7wuZEuWL1PiCS8g8IRjc",
+      "title": "Strawberry Hype",
+      "batch": "009",
+      "observation": {
+        "field": "trackCountEvidence",
+        "value": {
+          "observedCount": 22,
+          "recordedCount": 19
+        },
+        "status": "current",
+        "source": "observation"
+      }
+    },
+    {
+      "id": "spotify-0ZbFfYyAdfaHYExDVq79Dl",
+      "title": "Bad bunny hype",
+      "batch": "009",
+      "observation": {
+        "field": "trackCountEvidence",
+        "value": {
+          "confirmedCount": 21
+        },
+        "status": "current",
+        "source": "observation"
+      }
+    }
+  ],
+  "batch010": [
+    {
+      "id": "spotify-1TAm4Z0Xm5EIHfPGVEk1MU",
+      "title": "2k4evr Prow test",
+      "review": 63,
+      "source": "Screenshot observations supplied in Batch 004 handoff",
+      "observedCount": 31,
+      "recordedCount": 22
+    },
+    {
+      "id": "spotify-1pQsFT1xFQb6ENtvNhfvlz",
+      "title": "Euro-American 90s Party",
+      "review": 64,
+      "source": "Screenshot observations supplied in Batch 004 handoff",
+      "observedCount": 19,
+      "recordedCount": 17
+    },
+    {
+      "id": "spotify-0JfpyWBKMgRuPLwYzZQZBA",
+      "title": "DIGITAL stuff",
+      "review": 65,
+      "source": "Screenshot observations supplied in Batch 004 handoff",
+      "lastVisiblePosition": 25,
+      "recordedCount": 21,
+      "omittedPositions": [
+        22
+      ]
+    },
+    {
+      "id": "spotify-1zHs46XGF2JsyzsyVIyrjK",
+      "title": "Middle/high school rock",
+      "review": 66,
+      "source": "Screenshot observations supplied in Batch 004 handoff",
+      "lastVisiblePosition": 132,
+      "recordedCount": 132,
+      "partialSample": true
+    },
+    {
+      "id": "spotify-7GI3X5SbL0ST2cVd9Mz2mn",
+      "title": "Hype AND Reggaeton",
+      "review": 67,
+      "source": "Screenshot observations supplied in Batch 004 handoff",
+      "lastVisiblePosition": 151,
+      "apparentlyUnavailablePositions": [
+        135
+      ],
+      "partialSample": true
+    },
+    {
+      "id": "spotify-4RWyKUnYT1HWy5VUKRrusT",
+      "title": "Fun Poppy Shit",
+      "review": 68,
+      "source": "Screenshot observations supplied in Batch 004 handoff",
+      "lastVisiblePosition": 105,
+      "partialSample": true
+    },
+    {
+      "id": "spotify-0KY9s00D7mZXMAs3FyrtHQ",
+      "title": "Camilo uh-huh",
+      "review": 69,
+      "source": "Screenshot observations supplied in Batch 004 handoff",
+      "lastVisiblePosition": 86,
+      "recordedCount": 64,
+      "partialSample": true,
+      "creditObservations": [
+        {
+          "position": 30,
+          "observation": "Camilo does not appear to be credited as a performer. No selection criterion change."
+        }
+      ]
+    },
+    {
+      "id": "spotify-0CCCO0IaJ1X8dq3dujYo0i",
+      "title": "Camilo recent jams",
+      "review": 71,
+      "source": "Screenshot observations supplied in Batch 004 handoff",
+      "firstVisiblePosition": 2,
+      "lastVisiblePosition": 25,
+      "exactCountConfirmed": false,
+      "partialSample": true
+    },
+    {
+      "id": "spotify-2pLOiIOM8yMdpOn45PMX9n",
+      "title": "PickySolle/SollePicky",
+      "review": 72,
+      "source": "Screenshot observations supplied in Batch 004 handoff",
+      "lastVisiblePosition": 68,
+      "recordedCount": 62,
+      "partialSample": true
+    }
+  ]
+}

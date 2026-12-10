@@ -1,0 +1,117 @@
+{
+  "batch": "010",
+  "source": "Fletcher and George 82, catalogue-wide Batch 004 handoff",
+  "buoyant": {
+    "definitionVersion": 2,
+    "definition": "Music that conveys a sense of effortless flotation, gently carried by its rhythmic or melodic movement.",
+    "positiveReviews": [
+      69,
+      71,
+      72
+    ],
+    "historicalProposalsNotRenewed": [
+      64,
+      68
+    ]
+  },
+  "tropical": {
+    "definitionChanged": false,
+    "newlyValidatedReviews": [
+      67,
+      71
+    ],
+    "reaffirmedReviews": [
+      69
+    ],
+    "previousDecisionsPreserved": true
+  },
+  "angular": {
+    "definitionChanged": false,
+    "threshold": "Continue the stricter assignment threshold from prior calibration."
+  },
+  "ridiculous": {
+    "status": "deferred; no assignment",
+    "exploratoryExample": "spotify-1pQsFT1xFQb6ENtvNhfvlz",
+    "source": "George 82, review 064"
+  },
+  "rejections": [
+    {
+      "id": "spotify-1TAm4Z0Xm5EIHfPGVEk1MU",
+      "review": 63,
+      "term": "Mellow",
+      "reason": "Explicit curator rejection in review 63."
+    },
+    {
+      "id": "spotify-1TAm4Z0Xm5EIHfPGVEk1MU",
+      "review": 63,
+      "term": "Background",
+      "reason": "Explicit curator rejection in review 63."
+    },
+    {
+      "id": "spotify-1TAm4Z0Xm5EIHfPGVEk1MU",
+      "review": 63,
+      "term": "Emo",
+      "reason": "Explicit curator rejection in review 63."
+    },
+    {
+      "id": "spotify-1TAm4Z0Xm5EIHfPGVEk1MU",
+      "review": 63,
+      "term": "Tense",
+      "reason": "Explicit curator rejection in review 63."
+    },
+    {
+      "id": "spotify-1TAm4Z0Xm5EIHfPGVEk1MU",
+      "review": 63,
+      "term": "Bass-driven",
+      "reason": "Explicit curator rejection in review 63."
+    },
+    {
+      "id": "spotify-7GI3X5SbL0ST2cVd9Mz2mn",
+      "review": 67,
+      "term": "Reggae",
+      "reason": "Explicit curator rejection. Similar terminology does not establish genre membership."
+    },
+    {
+      "id": "spotify-7GI3X5SbL0ST2cVd9Mz2mn",
+      "review": 67,
+      "term": "Funky",
+      "reason": "Explicit curator rejection in review 67."
+    },
+    {
+      "id": "spotify-7GI3X5SbL0ST2cVd9Mz2mn",
+      "review": 67,
+      "term": "Groovy",
+      "reason": "Explicit curator rejection in review 67."
+    },
+    {
+      "id": "spotify-7GI3X5SbL0ST2cVd9Mz2mn",
+      "review": 67,
+      "term": "Hypnotic",
+      "reason": "Explicit curator rejection in review 67."
+    },
+    {
+      "id": "spotify-4RWyKUnYT1HWy5VUKRrusT",
+      "review": 68,
+      "term": "Bittersweet",
+      "reason": "Explicit curator rejection in review 68."
+    },
+    {
+      "id": "spotify-4RWyKUnYT1HWy5VUKRrusT",
+      "review": 68,
+      "term": "Yearning",
+      "reason": "Explicit curator rejection in review 68."
+    },
+    {
+      "id": "spotify-0CCCO0IaJ1X8dq3dujYo0i",
+      "review": 71,
+      "term": "Groovy",
+      "reason": "Explicit curator rejection in review 71."
+    },
+    {
+      "id": "spotify-2pLOiIOM8yMdpOn45PMX9n",
+      "review": 72,
+      "term": "Ballads",
+      "reason": "Explicit curator rejection in review 72."
+    }
+  ]
+}

@@ -1,0 +1,459 @@
+{
+  "record": {
+    "branch": "medium",
+    "group": "These always slap",
+    "title": "Picky Naby",
+    "vibe": "Bright, playful music for when we're both up and about, doing chores or otherwise moving around the house together. Songs that let us go about our activities but occasionally compel us to stop, smile at each other or do a little dance within view of the other. The soundtrack to an ordinary day of being Naby.",
+    "artists": "Coldplay, One Direction, Sara Bareilles, Jason Mraz",
+    "language": "English",
+    "songs": 25,
+    "hours": 1.44,
+    "link": "https://open.spotify.com/playlist/2smY3CT7oKg1asWX4kh6y0",
+    "route": "/0-things-i-do-for-fun/spotify/medium/these_always_slap.html",
+    "id": "spotify-2smY3CT7oKg1asWX4kh6y0",
+    "spotify_id": "2smY3CT7oKg1asWX4kh6y0"
+  },
+  "decision": 70,
+  "status": "excluded from exhibition",
+  "source": "Fletcher, catalogue-wide Batch 004 handoff",
+  "originalCataloguePosition": 48,
+  "artworkInventory": [
+    {
+      "branch": "medium",
+      "group": "These always slap",
+      "route": "/0-things-i-do-for-fun/spotify/medium/these_always_slap.html",
+      "playlists": [
+        {
+          "title": "Picky Naby",
+          "id": "spotify-2smY3CT7oKg1asWX4kh6y0"
+        }
+      ]
+    }
+  ],
+  "expandedEvidence": {
+    "id": "spotify-2smY3CT7oKg1asWX4kh6y0",
+    "title": "Picky Naby",
+    "branch": "medium",
+    "group": "These always slap",
+    "snapshot": "53091741114dd99c31672ff951f9b1659b2602d4467f95c5bd681096a16baa12",
+    "individuallyReviewed": false,
+    "sourceBatch": null,
+    "screeningNote": "Easy shared chores and intermittent smiles/dancing support low-pressure company and momentary lift.",
+    "assessments": {
+      "Abrasive": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Angular": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Anthemic": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Bittersweet": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Buoyant": {
+        "status": "proposed",
+        "scope": "unspecified",
+        "validation": "Screening inference awaits curator review.",
+        "rationale": "Easy shared chores and intermittent smiles/dancing support low-pressure company and momentary lift.",
+        "evidence": [
+          {
+            "kind": "canonical description",
+            "quote": "Bright, playful music for when we're both up and about, doing chores or otherwise moving around the house together. Songs that let us go about our activities but occasionally compel us to stop, smile at each other or do a little dance within view of the other. The soundtrack to an ordinary day of being Naby."
+          },
+          {
+            "kind": "representative roster, context only",
+            "names": "Coldplay, One Direction, Sara Bareilles, Jason Mraz"
+          },
+          {
+            "kind": "existing associations considered as context",
+            "entries": [
+              {
+                "term": "Bubbly",
+                "layer": "editorial",
+                "review": "proposed",
+                "source": "editorial",
+                "excerpt": "Bright, playful music for when we're both up and about, doing chores or otherwise moving around the house together.",
+                "reason": null
+              }
+            ]
+          }
+        ]
+      },
+      "Ceremonial": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Defiant": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Earnest": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Ethereal": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Hypnotic": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Immersive": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Irreverent": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Propulsive": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Restrained": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Sociable": {
+        "status": "proposed",
+        "scope": "unspecified",
+        "validation": "Screening inference awaits curator review.",
+        "rationale": "Easy shared chores and intermittent smiles/dancing support low-pressure company and momentary lift.",
+        "evidence": [
+          {
+            "kind": "canonical description",
+            "quote": "Bright, playful music for when we're both up and about, doing chores or otherwise moving around the house together. Songs that let us go about our activities but occasionally compel us to stop, smile at each other or do a little dance within view of the other. The soundtrack to an ordinary day of being Naby."
+          },
+          {
+            "kind": "representative roster, context only",
+            "names": "Coldplay, One Direction, Sara Bareilles, Jason Mraz"
+          }
+        ]
+      },
+      "Spiteful": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Texturally rich": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Unhurried": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Visceral": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Viscous": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      }
+    }
+  },
+  "productionEvidence": {
+    "semantic": {
+      "affinity": [
+        198,
+        312,
+        228,
+        203,
+        222,
+        222,
+        158,
+        176,
+        312,
+        332,
+        332,
+        371,
+        293,
+        339,
+        50,
+        203,
+        61,
+        229,
+        284,
+        443,
+        260,
+        231,
+        267,
+        164,
+        205,
+        347,
+        304,
+        456,
+        146,
+        147,
+        265,
+        302,
+        292,
+        311,
+        280,
+        131,
+        182,
+        148,
+        360,
+        393,
+        415,
+        300,
+        357,
+        306,
+        376,
+        400,
+        476,
+        372,
+        286,
+        304,
+        343,
+        146,
+        248,
+        220,
+        244,
+        153,
+        278,
+        96,
+        181,
+        271,
+        309,
+        339,
+        182,
+        188,
+        291,
+        215,
+        337,
+        372,
+        455,
+        451,
+        536,
+        432,
+        421,
+        450,
+        185,
+        209,
+        333,
+        273,
+        340,
+        372,
+        381,
+        311,
+        242,
+        249,
+        325,
+        389,
+        333
+      ],
+      "passage": [
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        2,
+        1,
+        2,
+        1,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        0,
+        0,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "excerpts": [
+        "Bright, playful music for when we're both up and about, doing chores or otherwise moving around the house together.",
+        "Songs that let us go about our activities but occasionally compel us to stop, smile at each other or do a little dance within view of the other.",
+        "The soundtrack to an ordinary day of being Naby."
+      ]
+    },
+    "editorial": {
+      "Bright": {
+        "strength": 0.91,
+        "evidence": "Bright, playful music for when we're both up and about, doing chores or otherwise moving around the house together.",
+        "review": "proposed"
+      },
+      "Playful": {
+        "strength": 0.9,
+        "evidence": "Bright, playful music for when we're both up and about, doing chores or otherwise moving around the house together.",
+        "review": "proposed"
+      },
+      "Bubbly": {
+        "strength": 0.74,
+        "evidence": "Bright, playful music for when we're both up and about, doing chores or otherwise moving around the house together.",
+        "review": "proposed"
+      }
+    },
+    "enrichment": {
+      "snapshot": "[\"Bright, playful music for when we're both up and about, doing chores or otherwise moving around the house together. Songs that let us go about our activities but occasionally compel us to stop, smile at each other or do a little dance within view of the other. The soundtrack to an ordinary day of being Naby.\",\"Picky Naby\",\"Coldplay, One Direction, Sara Bareilles, Jason Mraz\",\"English\",25,1.44,\"https://open.spotify.com/playlist/2smY3CT7oKg1asWX4kh6y0\"]",
+      "existing": [
+        "Bright",
+        "Playful",
+        "Bubbly"
+      ],
+      "associations": {},
+      "assessment": "no new supported association above the existing representation"
+    },
+    "artist_enrichment": {
+      "snapshot": "[\"Bright, playful music for when we're both up and about, doing chores or otherwise moving around the house together. Songs that let us go about our activities but occasionally compel us to stop, smile at each other or do a little dance within view of the other. The soundtrack to an ordinary day of being Naby.\",\"Picky Naby\",\"Coldplay, One Direction, Sara Bareilles, Jason Mraz\",\"English\",25,1.44,\"https://open.spotify.com/playlist/2smY3CT7oKg1asWX4kh6y0\"]",
+      "scope": "specific collection",
+      "shape": "mixed artists",
+      "assessment": "Read the musical context alongside the documented selection.",
+      "associations": {
+        "Warm": {
+          "kind": "artist",
+          "artists": [
+            "Coldplay",
+            "Sara Bareilles",
+            "Jason Mraz"
+          ],
+          "evidence": "Bright, playful music for when we're both up and about, doing chores or otherwise moving around the house together. Songs that let us go about our activities but occasionally compel us to stop, smile at each other or do a little dance within view of the other. The soundtrack to an ordinary day of being Naby.",
+          "reason": "Piano-led Sara Bareilles, strummed Jason Mraz and Coldplay’s melodic pop fit the soundtrack for easy movement around the house.",
+          "confidence": "medium",
+          "strength": 0.46,
+          "provenance": "assistant musical knowledge",
+          "review": "proposed"
+        },
+        "Melodic": {
+          "kind": "artist",
+          "artists": [
+            "Coldplay",
+            "Sara Bareilles",
+            "Jason Mraz"
+          ],
+          "evidence": "Bright, playful music for when we're both up and about, doing chores or otherwise moving around the house together. Songs that let us go about our activities but occasionally compel us to stop, smile at each other or do a little dance within view of the other. The soundtrack to an ordinary day of being Naby.",
+          "reason": "Piano-led Sara Bareilles, strummed Jason Mraz and Coldplay’s melodic pop fit the soundtrack for easy movement around the house.",
+          "confidence": "medium",
+          "strength": 0.46,
+          "provenance": "assistant musical knowledge",
+          "review": "proposed"
+        },
+        "Acoustic": {
+          "kind": "artist",
+          "artists": [
+            "Coldplay",
+            "Sara Bareilles",
+            "Jason Mraz"
+          ],
+          "evidence": "Bright, playful music for when we're both up and about, doing chores or otherwise moving around the house together. Songs that let us go about our activities but occasionally compel us to stop, smile at each other or do a little dance within view of the other. The soundtrack to an ordinary day of being Naby.",
+          "reason": "Piano-led Sara Bareilles, strummed Jason Mraz and Coldplay’s melodic pop fit the soundtrack for easy movement around the house.",
+          "confidence": "medium",
+          "strength": 0.46,
+          "provenance": "assistant musical knowledge",
+          "review": "proposed"
+        },
+        "Groovy": {
+          "kind": "artist",
+          "artists": [
+            "Coldplay",
+            "Sara Bareilles",
+            "Jason Mraz"
+          ],
+          "evidence": "Bright, playful music for when we're both up and about, doing chores or otherwise moving around the house together. Songs that let us go about our activities but occasionally compel us to stop, smile at each other or do a little dance within view of the other. The soundtrack to an ordinary day of being Naby.",
+          "reason": "Piano-led Sara Bareilles, strummed Jason Mraz and Coldplay’s melodic pop fit the soundtrack for easy movement around the house.",
+          "confidence": "medium",
+          "strength": 0.46,
+          "provenance": "assistant musical knowledge",
+          "review": "proposed"
+        }
+      }
+    },
+    "explanations": null
+  }
+}

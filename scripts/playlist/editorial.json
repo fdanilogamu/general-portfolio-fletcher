@@ -2,6 +2,13 @@
   "title_ids": {
     "Español Yearn": "playlist-cfa22f8f1b3e52bb"
   },
+  "exhibition_exclusions": [
+    {
+      "title": "Picky Naby",
+      "spotify_id": "2smY3CT7oKg1asWX4kh6y0",
+      "source": "Fletcher, catalogue-wide Batch 004, decision 070"
+    }
+  ],
   "retired_legacy_spotify_ids": [
     "3BtnxFkFfaKW3vouaJygSX"
   ]
