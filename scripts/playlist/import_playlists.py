@@ -53,7 +53,8 @@ def import_workbook(path, sheet_name):
     title_ids = {key(title): identifier for title, identifier in editorial.get("title_ids", {}).items()}
     retired_legacy = set(editorial.get("retired_legacy_spotify_ids", []))
     exhibition_exclusions = editorial.get("exhibition_exclusions", [])
-    excluded_ids = {entry["spotify_id"] for entry in exhibition_exclusions}
+    excluded_spotify_ids = {entry["spotify_id"] for entry in exhibition_exclusions if entry.get("spotify_id")}
+    excluded_internal_ids = {entry["id"] for entry in exhibition_exclusions if entry.get("id")}
     excluded_titles = {key(entry["title"]) for entry in exhibition_exclusions}
     workbook = load_workbook(path, data_only=True)
     sheet = workbook[sheet_name]
@@ -94,7 +95,13 @@ def import_workbook(path, sheet_name):
             report.append(f"Row {number}: ambiguous legacy match for {row['title']!r}")
             candidates = []
         old = next(iter(candidates), None)
-        if (sid or (old and old["spotify_id"])) in excluded_ids or title_key in excluded_titles:
+        explicit = cells[columns["internal id"]].value if "internal id" in columns else None
+        explicit = explicit or title_ids.get(title_key)
+        if (
+            (sid or (old and old["spotify_id"])) in excluded_spotify_ids
+            or str(explicit or "").strip() in excluded_internal_ids
+            or title_key in excluded_titles
+        ):
             report.append(f"Row {number}: withheld exhibition exclusion {row['title']!r}")
             continue
         if link and not sid:
@@ -145,8 +152,6 @@ def import_workbook(path, sheet_name):
                 p for p in previous
                 if key(p["title"]) == title_key and (not sid or not p.get("spotify_id"))
             ]
-        explicit = cells[columns["internal id"]].value if "internal id" in columns else None
-        explicit = explicit or title_ids.get(title_key)
         if len(matches) > 1 or (not sid and source_titles[title_key] > 1):
             report.append(f"Row {number}: ambiguous prior identity for {row['title']!r}; use Internal ID to resolve")
         seed = title_key if source_titles[title_key] == 1 else f"{title_key}/{row['route']}"
@@ -166,7 +171,7 @@ def import_workbook(path, sheet_name):
     records = [row for row in records if row.get("spotify_id") not in excluded_legacy]
     for item in legacy:
         sid = item["spotify_id"]
-        if sid in excluded_ids or key(item["title"]) in excluded_titles:
+        if sid in excluded_spotify_ids or f"spotify-{sid}" in excluded_internal_ids or key(item["title"]) in excluded_titles:
             continue
         if sid in retired_legacy:
             report.append(f"Withheld retired legacy playlist {item['title']!r} ({sid})")

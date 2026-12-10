@@ -1,0 +1,178 @@
+{
+  "batch": "012",
+  "source": "Fletcher and George 82, catalogue-wide Batch 006 handoff",
+  "contrasts": [
+    {
+      "terms": [
+        "Relaxed",
+        "Mellow"
+      ],
+      "reference": {
+        "id": "playlist-d8e8a9232df2ec06",
+        "title": "Sexy Rock Solle"
+      },
+      "rule": "Listener relationship and musical character are separate. Fletcher replaced Mellow with Relaxed."
+    },
+    {
+      "term": "Groovy",
+      "reference": {
+        "id": "playlist-6bf1a18d1c2786d3",
+        "title": "Sexy Hype Solle"
+      },
+      "rule": "Funky and Danceable do not independently establish Groovy."
+    },
+    {
+      "term": "Emo",
+      "references": [
+        {
+          "id": "playlist-d8e8a9232df2ec06",
+          "title": "Sexy Rock Solle"
+        },
+        {
+          "id": "playlist-b50c8816ae594afe",
+          "title": "Sexy Smooth Solle"
+        }
+      ],
+      "rule": "Rock-oriented sexiness does not establish Emo."
+    },
+    {
+      "terms": [
+        "Propulsive",
+        "Defiant",
+        "Bouncy"
+      ],
+      "reference": {
+        "id": "playlist-d8e8a9232df2ec06",
+        "title": "Sexy Rock Solle"
+      },
+      "rule": "Physical intensity and roughness do not independently establish these qualities."
+    },
+    {
+      "aspect": "Archival specificity",
+      "reference": {
+        "id": "playlist-1cf96799853b0fae",
+        "title": "Road trip"
+      },
+      "rule": "Collection breadth does not establish universal applicability."
+    },
+    {
+      "aspect": "Social embarrassment",
+      "reference": {
+        "id": "playlist-874cbde203db687a",
+        "title": "Guilty Pleasures"
+      },
+      "rule": "Embarrassment is distinct from datedness, nostalgia, irreverence and absurdity."
+    }
+  ],
+  "qualifiedRetrievalRelevance": {
+    "id": "playlist-317a6cc4956a9e2a",
+    "title": "Bad b***h break up",
+    "term": "Sad",
+    "status": "accepted for retrieval usefulness with descriptive uncertainty",
+    "quote": "I don't know if I agree with sad but I think it'll help with searchability so I'll leave it.",
+    "prominence": null,
+    "scoring": false
+  },
+  "buoyant": {
+    "definitionVersion": 2,
+    "positive": [
+      {
+        "id": "playlist-b50c8816ae594afe",
+        "title": "Sexy Smooth Solle"
+      },
+      {
+        "id": "playlist-34c061f5302e8f7c",
+        "title": "Camilo Romanticoso"
+      }
+    ],
+    "historicalProposalNotRenewed": [
+      {
+        "id": "playlist-6bf1a18d1c2786d3",
+        "title": "Sexy Hype Solle"
+      }
+    ]
+  },
+  "tropical": {
+    "additional": [
+      {
+        "id": "playlist-b50c8816ae594afe",
+        "title": "Sexy Smooth Solle"
+      },
+      {
+        "id": "playlist-6bf1a18d1c2786d3",
+        "title": "Sexy Hype Solle"
+      },
+      {
+        "id": "playlist-34c061f5302e8f7c",
+        "title": "Camilo Romanticoso"
+      },
+      {
+        "id": "playlist-874cbde203db687a",
+        "title": "Guilty Pleasures"
+      }
+    ],
+    "reaffirmed": [
+      {
+        "id": "playlist-053a2d922f538f40",
+        "title": "Lerololelole"
+      }
+    ],
+    "definitionChanged": false
+  },
+  "deferred": {
+    "term": "Ridiculous",
+    "curatorConfirmed": [
+      "spotify-1TsWSkf7aMWDaonk8T7uXl",
+      "playlist-874cbde203db687a"
+    ],
+    "status": "Deferred, outside approved vocabulary."
+  },
+  "glossaryEditorialSource": {
+    "independentCompletionTarget": "2026-12-13",
+    "status": "Editorial observations only",
+    "concepts": [
+      {
+        "label": "Sexy Solle family and Rock, Smooth and Hype modifiers",
+        "references": [
+          {
+            "id": "playlist-d8e8a9232df2ec06",
+            "title": "Sexy Rock Solle"
+          },
+          {
+            "id": "playlist-b50c8816ae594afe",
+            "title": "Sexy Smooth Solle"
+          },
+          {
+            "id": "playlist-6bf1a18d1c2786d3",
+            "title": "Sexy Hype Solle"
+          }
+        ],
+        "note": "Shared listening disposition and intended attractiveness with contrasting mechanisms."
+      },
+      {
+        "label": "Romanticoso",
+        "reference": {
+          "id": "playlist-34c061f5302e8f7c",
+          "title": "Camilo Romanticoso"
+        },
+        "note": "Affectionate enjoyment of being in love, distinct from yearning."
+      },
+      {
+        "label": "Road trip",
+        "reference": {
+          "id": "playlist-1cf96799853b0fae",
+          "title": "Road trip"
+        },
+        "note": "Archival curatorial mechanism."
+      },
+      {
+        "label": "Guilty Pleasures",
+        "reference": {
+          "id": "playlist-874cbde203db687a",
+          "title": "Guilty Pleasures"
+        },
+        "note": "Enjoyment despite perceived social embarrassment."
+      }
+    ]
+  }
+}

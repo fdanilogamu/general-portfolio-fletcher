@@ -1,0 +1,13 @@
+{
+  "baseline": "360c3373130b82512b6ea343d06fae4fee852640",
+  "replays": 84,
+  "previousPopulation": 166,
+  "eligiblePopulation": 164,
+  "removed": [
+    "playlist-fc7d52c582fb894c",
+    "playlist-ae8cb56849e0ef47"
+  ],
+  "retainedResultsIdentical": true,
+  "topTenChanges": [],
+  "topThreeChanges": []
+}

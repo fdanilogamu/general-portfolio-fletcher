@@ -1,0 +1,711 @@
+{
+  "records": [
+    {
+      "record": {
+        "branch": "medium",
+        "group": "These always slap",
+        "title": "Karaoke time, bitch",
+        "vibe": "Songs that I personally enjoy or have enjoyed singing. Some of these are no longer comfortably within my vocal range since starting testosterone, so the collection also reflects previous eras of my singing voice.",
+        "artists": "Fall Out Boy, Panic! At The Disco, Rels B, Arctic Monkeys, Alejandro Sanz, Say Anything",
+        "language": "English and Spanish",
+        "songs": 69,
+        "hours": 4.42,
+        "route": "/0-things-i-do-for-fun/spotify/medium/these_always_slap.html",
+        "id": "playlist-fc7d52c582fb894c"
+      },
+      "source": "Fletcher, catalogue-wide Batch 006 handoff",
+      "status": "excluded from exhibition",
+      "originalCataloguePosition": 67,
+      "artworkInventory": [
+        {
+          "branch": "medium",
+          "group": "These always slap",
+          "route": "/0-things-i-do-for-fun/spotify/medium/these_always_slap.html",
+          "playlists": [
+            {
+              "title": "Karaoke time, bitch",
+              "id": "playlist-fc7d52c582fb894c"
+            }
+          ]
+        }
+      ],
+      "expandedEvidence": {
+        "id": "playlist-fc7d52c582fb894c",
+        "title": "Karaoke time, bitch",
+        "branch": "medium",
+        "group": "These always slap",
+        "snapshot": "708a1f88b0f1c6b07c2153960174eac22e51863e64613dd3ce185ac01be00533",
+        "individuallyReviewed": false,
+        "sourceBatch": null,
+        "screeningNote": "Personal singability and changes of vocal range do not imply arrangement scale.",
+        "assessments": {
+          "Abrasive": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "Angular": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "Anthemic": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "validation": "Screening inference awaits curator review.",
+            "rationale": "Personal singability and changes of vocal range do not imply arrangement scale.",
+            "evidence": [
+              {
+                "kind": "canonical description",
+                "quote": "Songs that I personally enjoy or have enjoyed singing. Some of these are no longer comfortably within my vocal range since starting testosterone, so the collection also reflects previous eras of my singing voice."
+              },
+              {
+                "kind": "representative roster, context only",
+                "names": "Fall Out Boy, Panic! At The Disco, Rels B, Arctic Monkeys, Alejandro Sanz, Say Anything"
+              }
+            ]
+          },
+          "Bittersweet": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "Buoyant": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "Ceremonial": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "Defiant": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "Earnest": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "Ethereal": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "Hypnotic": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "Immersive": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "Irreverent": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "Propulsive": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "Restrained": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "Sociable": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "Spiteful": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "Texturally rich": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "Unhurried": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "Visceral": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "Viscous": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          }
+        }
+      },
+      "productionEvidence": {
+        "semantic": {
+          "affinity": [
+            147,
+            210,
+            192,
+            113,
+            176,
+            104,
+            182,
+            136,
+            186,
+            183,
+            146,
+            211,
+            275,
+            210,
+            66,
+            119,
+            36,
+            141,
+            181,
+            332,
+            107,
+            126,
+            69,
+            113,
+            152,
+            98,
+            100,
+            204,
+            158,
+            23,
+            70,
+            373,
+            222,
+            261,
+            107,
+            112,
+            127,
+            100,
+            245,
+            294,
+            353,
+            236,
+            264,
+            79,
+            415,
+            369,
+            238,
+            211,
+            100,
+            154,
+            107,
+            79,
+            66,
+            137,
+            148,
+            63,
+            107,
+            146,
+            83,
+            139,
+            254,
+            271,
+            76,
+            145,
+            181,
+            236,
+            401,
+            347,
+            249,
+            465,
+            323,
+            393,
+            321,
+            334,
+            90,
+            189,
+            345,
+            210,
+            248,
+            276,
+            260,
+            201,
+            191,
+            116,
+            366,
+            362,
+            251
+          ],
+          "passage": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "excerpts": [
+            "Songs that I personally enjoy or have enjoyed singing.",
+            "Some of these are no longer comfortably within my vocal range since starting testosterone, so the collection also reflects previous eras of my singing voice."
+          ]
+        },
+        "editorial": null,
+        "enrichment": {
+          "snapshot": "[\"Songs that I personally enjoy or have enjoyed singing. Some of these are no longer comfortably within my vocal range since starting testosterone, so the collection also reflects previous eras of my singing voice.\",\"Karaoke time, bitch\",\"Fall Out Boy, Panic! At The Disco, Rels B, Arctic Monkeys, Alejandro Sanz, Say Anything\",\"English and Spanish\",69,4.42,null]",
+          "existing": [],
+          "associations": {},
+          "assessment": "no new supported association above the existing representation"
+        },
+        "artist_enrichment": {
+          "snapshot": "[\"Songs that I personally enjoy or have enjoyed singing. Some of these are no longer comfortably within my vocal range since starting testosterone, so the collection also reflects previous eras of my singing voice.\",\"Karaoke time, bitch\",\"Fall Out Boy, Panic! At The Disco, Rels B, Arctic Monkeys, Alejandro Sanz, Say Anything\",\"English and Spanish\",69,4.42,null]",
+          "scope": "specific collection",
+          "shape": "mixed artists",
+          "assessment": "The artist list and selection criterion did not establish a sufficiently specific additional musical quality.",
+          "associations": {}
+        },
+        "explanations": null
+      }
+    },
+    {
+      "record": {
+        "branch": "medium",
+        "group": "These can either slap or slapn't",
+        "title": "Songs I can actually sing",
+        "vibe": "The revised version of my karaoke playlist, with songs that are better suited to my current vocal range. A collection that I can comfortably sing along to.",
+        "artists": "Rels B, The Lumineers, Juanes, Fall Out Boy, Death Cab for Cutie",
+        "language": "English and Spanish",
+        "route": "/0-things-i-do-for-fun/spotify/medium/these_can_either_slap_or_slapnt.html",
+        "id": "playlist-ae8cb56849e0ef47"
+      },
+      "source": "Fletcher, catalogue-wide Batch 006 handoff",
+      "status": "excluded from exhibition",
+      "originalCataloguePosition": 93,
+      "artworkInventory": [
+        {
+          "branch": "medium",
+          "group": "These can either slap or slapn't",
+          "route": "/0-things-i-do-for-fun/spotify/medium/these_can_either_slap_or_slapnt.html",
+          "playlists": [
+            {
+              "title": "Songs I can actually sing",
+              "id": "playlist-ae8cb56849e0ef47"
+            }
+          ]
+        }
+      ],
+      "expandedEvidence": {
+        "id": "playlist-ae8cb56849e0ef47",
+        "title": "Songs I can actually sing",
+        "branch": "medium",
+        "group": "These can either slap or slapn't",
+        "snapshot": "487ac16bd1ad180f3af4862d3998dcaaa4ecdf540e1af91040d5d5a790a5176f",
+        "individuallyReviewed": false,
+        "sourceBatch": null,
+        "screeningNote": "Vocal-range fitness does not support a shared new sonic quality.",
+        "assessments": {
+          "Abrasive": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "Angular": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "Anthemic": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "Bittersweet": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "Buoyant": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "Ceremonial": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "Defiant": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "Earnest": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "Ethereal": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "Hypnotic": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "Immersive": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "Irreverent": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "Propulsive": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "Restrained": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "Sociable": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "Spiteful": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "Texturally rich": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "Unhurried": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "Visceral": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          },
+          "Viscous": {
+            "status": "unresolved",
+            "scope": "unspecified",
+            "reason": "No discriminating evidence established in this screen."
+          }
+        }
+      },
+      "productionEvidence": {
+        "semantic": {
+          "affinity": [
+            105,
+            177,
+            150,
+            107,
+            123,
+            92,
+            91,
+            62,
+            196,
+            175,
+            144,
+            190,
+            232,
+            217,
+            154,
+            68,
+            55,
+            101,
+            289,
+            449,
+            143,
+            112,
+            67,
+            87,
+            197,
+            165,
+            148,
+            322,
+            83,
+            37,
+            100,
+            355,
+            252,
+            376,
+            132,
+            145,
+            88,
+            166,
+            330,
+            390,
+            388,
+            291,
+            340,
+            127,
+            439,
+            358,
+            281,
+            236,
+            106,
+            150,
+            121,
+            71,
+            103,
+            137,
+            165,
+            76,
+            146,
+            145,
+            66,
+            170,
+            283,
+            276,
+            96,
+            128,
+            204,
+            172,
+            373,
+            367,
+            318,
+            542,
+            385,
+            399,
+            380,
+            357,
+            117,
+            164,
+            294,
+            168,
+            303,
+            279,
+            292,
+            252,
+            221,
+            188,
+            388,
+            373,
+            244
+          ],
+          "passage": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          "excerpts": [
+            "The revised version of my karaoke playlist, with songs that are better suited to my current vocal range.",
+            "A collection that I can comfortably sing along to."
+          ]
+        },
+        "editorial": null,
+        "enrichment": {
+          "snapshot": "[\"The revised version of my karaoke playlist, with songs that are better suited to my current vocal range. A collection that I can comfortably sing along to.\",\"Songs I can actually sing\",\"Rels B, The Lumineers, Juanes, Fall Out Boy, Death Cab for Cutie\",\"English and Spanish\",null,null,null]",
+          "existing": [],
+          "associations": {
+            "Sing-along": {
+              "strength": 0.72,
+              "evidence": "A collection that I can comfortably sing along to.",
+              "kind": "canonical",
+              "confidence": "high",
+              "source": [
+                "canonical vibe"
+              ],
+              "reason": "The playlist notes directly describe sing-along.",
+              "review": "proposed"
+            }
+          },
+          "assessment": "evidence-supported additions"
+        },
+        "artist_enrichment": {
+          "snapshot": "[\"The revised version of my karaoke playlist, with songs that are better suited to my current vocal range. A collection that I can comfortably sing along to.\",\"Songs I can actually sing\",\"Rels B, The Lumineers, Juanes, Fall Out Boy, Death Cab for Cutie\",\"English and Spanish\",null,null,null]",
+          "scope": "specific collection",
+          "shape": "mixed artists",
+          "assessment": "The artist list and selection criterion did not establish a sufficiently specific additional musical quality.",
+          "associations": {}
+        },
+        "explanations": null
+      }
+    }
+  ]
+}

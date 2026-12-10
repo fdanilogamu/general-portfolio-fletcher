@@ -1031,5 +1031,80 @@
       "source": "Screenshot observations supplied in Batch 005 handoff",
       "confirmedCount": 14
     }
+  ],
+  "batch012": [
+    {
+      "id": "playlist-d8e8a9232df2ec06",
+      "title": "Sexy Rock Solle",
+      "review": 83,
+      "source": "Screenshot observations supplied in Batch 006 handoff",
+      "confirmedCount": 38
+    },
+    {
+      "id": "playlist-b50c8816ae594afe",
+      "title": "Sexy Smooth Solle",
+      "review": 85,
+      "source": "Screenshot observations supplied in Batch 006 handoff",
+      "lastVisiblePosition": 47,
+      "omittedPositions": [
+        23
+      ]
+    },
+    {
+      "id": "playlist-317a6cc4956a9e2a",
+      "title": "Bad b***h break up",
+      "review": 86,
+      "source": "Screenshot observations supplied in Batch 006 handoff",
+      "confirmedCount": 19
+    },
+    {
+      "id": "playlist-6bf1a18d1c2786d3",
+      "title": "Sexy Hype Solle",
+      "review": 87,
+      "source": "Screenshot observations supplied in Batch 006 handoff",
+      "confirmedCount": 22
+    },
+    {
+      "id": "playlist-34c061f5302e8f7c",
+      "title": "Camilo Romanticoso",
+      "review": 88,
+      "source": "Screenshot observations supplied in Batch 006 handoff",
+      "observedCount": 23,
+      "recordedCount": 24
+    },
+    {
+      "id": "playlist-874cbde203db687a",
+      "title": "Guilty Pleasures",
+      "review": 89,
+      "source": "Screenshot observations supplied in Batch 006 handoff",
+      "numberedEntries": 91,
+      "apparentlyUnavailablePositions": [
+        43
+      ]
+    },
+    {
+      "id": "playlist-cd0dfd3c5a5a6bb5",
+      "title": "Pure Christmas",
+      "review": 90,
+      "source": "Screenshot observations supplied in Batch 006 handoff",
+      "numberedEntries": 47
+    },
+    {
+      "id": "playlist-1cf96799853b0fae",
+      "title": "Road trip",
+      "review": 91,
+      "source": "Screenshot observations supplied in Batch 006 handoff",
+      "lastVisiblePosition": 2026,
+      "recordedCount": 4182,
+      "screenshots": 11,
+      "partialSample": true
+    },
+    {
+      "id": "playlist-053a2d922f538f40",
+      "title": "Lerololelole",
+      "review": 92,
+      "source": "Screenshot observations supplied in Batch 006 handoff",
+      "confirmedCount": 30
+    }
   ]
 }
