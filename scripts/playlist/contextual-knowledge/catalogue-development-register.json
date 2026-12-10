@@ -9,7 +9,8 @@
       "examplesForFutureReview": [
         {"id": "spotify-1TsWSkf7aMWDaonk8T7uXl", "source": "Fletcher explicitly identified an applicable example"},
         {"id": "spotify-1XSeRcxDKcB5hMg5FMj1c7", "source": "George 82 nominated this example for future consideration"},
-        {"id": "spotify-1pQsFT1xFQb6ENtvNhfvlz", "source": "George 82 nominated this exploratory example during catalogue-wide review 064"}
+        {"id": "spotify-1pQsFT1xFQb6ENtvNhfvlz", "source": "George 82 nominated this exploratory example during catalogue-wide review 064"},
+        {"id":"playlist-3cd39087743e9912","source":"George 82 nominated this exploratory example during catalogue-wide review 076"}
       ],
       "status": "deferred nomination; no association generation"
     }

@@ -952,5 +952,84 @@
       "recordedCount": 62,
       "partialSample": true
     }
+  ],
+  "batch011": [
+    {
+      "id": "spotify-0OYwYFAJ1vNFqStMAi0dqY",
+      "title": "El Solle",
+      "review": 73,
+      "source": "Screenshot observations supplied in Batch 005 handoff",
+      "lastVisiblePosition": 354,
+      "recordedCount": 395,
+      "partialSample": true
+    },
+    {
+      "id": "spotify-5x2gvTNrnBkyuA43L2aR6c",
+      "title": "Sway on the drop",
+      "review": 74,
+      "source": "Screenshot observations supplied in Batch 005 handoff",
+      "confirmedCount": 24
+    },
+    {
+      "id": "playlist-cd04b3e467688efc",
+      "title": "Solle Hype",
+      "review": 75,
+      "source": "Screenshot observations supplied in Batch 005 handoff",
+      "lastVisiblePosition": 61,
+      "partialSample": true
+    },
+    {
+      "id": "playlist-3cd39087743e9912",
+      "title": "Digital creatures",
+      "review": 76,
+      "source": "Screenshot observations supplied in Batch 005 handoff",
+      "confirmedCount": 14
+    },
+    {
+      "id": "playlist-b754b49eba31d382",
+      "title": "Hype melting pot",
+      "review": 77,
+      "source": "Screenshot observations supplied in Batch 005 handoff",
+      "lastVisiblePosition": 167,
+      "partialSample": true,
+      "apparentlyUnavailablePositions": [
+        14
+      ]
+    },
+    {
+      "id": "playlist-98df367fe664fcf4",
+      "title": "Saturday Playlist",
+      "review": 78,
+      "source": "Screenshot observations supplied in Batch 005 handoff",
+      "observedCount": 19
+    },
+    {
+      "id": "playlist-b592f1bb42c9f02e",
+      "title": "Camilo Hype",
+      "review": 79,
+      "source": "Screenshot observations supplied in Batch 005 handoff",
+      "confirmedCount": 10
+    },
+    {
+      "id": "playlist-d8af42fb0cab3a6e",
+      "title": "Corporate Pizza Party",
+      "review": 80,
+      "source": "Screenshot observations supplied in Batch 005 handoff",
+      "confirmedCount": 22
+    },
+    {
+      "id": "playlist-fac8b0a672b95c53",
+      "title": "Shakira Hype",
+      "review": 81,
+      "source": "Screenshot observations supplied in Batch 005 handoff",
+      "confirmedCount": 14
+    },
+    {
+      "id": "playlist-5899d711c231fe08",
+      "title": "Lime Hype",
+      "review": 82,
+      "source": "Screenshot observations supplied in Batch 005 handoff",
+      "confirmedCount": 14
+    }
   ]
 }

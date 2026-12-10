@@ -1,0 +1,172 @@
+{
+  "batch": "011",
+  "source": "Fletcher and George 82, catalogue-wide Batch 005 handoff",
+  "buoyant": {
+    "definitionVersion": 2,
+    "positive": [
+      {
+        "id": "spotify-0OYwYFAJ1vNFqStMAi0dqY",
+        "title": "El Solle"
+      }
+    ],
+    "explicitRejections": [
+      {
+        "id": "playlist-b592f1bb42c9f02e",
+        "title": "Camilo Hype"
+      }
+    ],
+    "historicalEvidenceNotRenewed": [
+      {
+        "id": "playlist-cd04b3e467688efc",
+        "title": "Solle Hype"
+      },
+      {
+        "id": "playlist-98df367fe664fcf4",
+        "title": "Saturday Playlist"
+      },
+      {
+        "id": "playlist-5899d711c231fe08",
+        "title": "Lime Hype"
+      }
+    ]
+  },
+  "tropical": {
+    "definitionChanged": false,
+    "additionalValidated": [
+      {
+        "id": "spotify-0OYwYFAJ1vNFqStMAi0dqY",
+        "title": "El Solle"
+      },
+      {
+        "id": "playlist-cd04b3e467688efc",
+        "title": "Solle Hype"
+      },
+      {
+        "id": "playlist-5899d711c231fe08",
+        "title": "Lime Hype"
+      }
+    ],
+    "reaffirmed": [
+      {
+        "id": "playlist-b592f1bb42c9f02e",
+        "title": "Camilo Hype"
+      },
+      {
+        "id": "playlist-fac8b0a672b95c53",
+        "title": "Shakira Hype"
+      }
+    ],
+    "explicitRejections": [
+      {
+        "id": "playlist-98df367fe664fcf4",
+        "title": "Saturday Playlist"
+      }
+    ],
+    "exampleOnlyTracks": [
+      "CAFé CON RON",
+      "capaz",
+      "Verano Rosa"
+    ]
+  },
+  "contrasts": [
+    {
+      "term": "Swaggering",
+      "rule": "Wildness and aggressive digital expression do not independently establish swagger.",
+      "negative": {
+        "id": "playlist-3cd39087743e9912",
+        "title": "Digital creatures"
+      }
+    },
+    {
+      "term": "Earnest",
+      "rule": "Distinguish collection-level expression from incidental track manifestations."
+    },
+    {
+      "term": "Intense",
+      "rule": "Energetic, sharp-edged or gritty music does not independently establish intensity.",
+      "negative": {
+        "id": "playlist-5899d711c231fe08",
+        "title": "Lime Hype"
+      }
+    },
+    {
+      "term": "Angry",
+      "rule": "Cockiness, provocation and dismissiveness do not necessarily establish anger.",
+      "negative": {
+        "id": "playlist-5899d711c231fe08",
+        "title": "Lime Hype"
+      }
+    },
+    {
+      "term": "Queer",
+      "rule": "Individual tracks with queer cultural significance do not necessarily establish a queer collection identity.",
+      "negative": {
+        "id": "playlist-d8af42fb0cab3a6e",
+        "title": "Corporate Pizza Party"
+      }
+    },
+    {
+      "term": "Angular",
+      "rule": "Continue the tighter assignment threshold. Definition unchanged."
+    }
+  ],
+  "aggregateMechanism": {
+    "id": "playlist-b754b49eba31d382",
+    "title": "Hype melting pot",
+    "rule": "Constituent playlists do not automatically contribute all their associations."
+  },
+  "deferred": {
+    "term": "Ridiculous",
+    "exploratoryExample": {
+      "id": "playlist-3cd39087743e9912",
+      "title": "Digital creatures"
+    },
+    "source": "George 82, no validation"
+  },
+  "glossaryEditorialSource": {
+    "independentCompletionTarget": "2026-12-13",
+    "status": "Editorial source observations only; definitions and implementation await separate work.",
+    "concepts": [
+      {
+        "label": "Solle",
+        "reference": {
+          "id": "spotify-0OYwYFAJ1vNFqStMAi0dqY",
+          "title": "El Solle"
+        },
+        "note": "Circumstantial versatility and optional engagement."
+      },
+      {
+        "label": "Solle Hype",
+        "reference": {
+          "id": "playlist-cd04b3e467688efc",
+          "title": "Solle Hype"
+        },
+        "note": "Listening disposition and energy are independent."
+      },
+      {
+        "label": "PickySolle/SollePicky",
+        "reference": {
+          "id": "spotify-2pLOiIOM8yMdpOn45PMX9n",
+          "review": 72
+        },
+        "note": "Intersection of independently applicable concepts."
+      },
+      {
+        "label": "Creatures and variants",
+        "reference": {
+          "id": "playlist-3cd39087743e9912",
+          "title": "Digital creatures"
+        },
+        "note": "Shared fundamental character with different manifestations."
+      },
+      {
+        "label": "Lime",
+        "reference": {
+          "id": "playlist-5899d711c231fe08",
+          "title": "Lime Hype"
+        },
+        "note": "Taste-associated synesthetic musical classification."
+      }
+    ]
+  }
+}
