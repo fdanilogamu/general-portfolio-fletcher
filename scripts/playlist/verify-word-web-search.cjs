@@ -1,11 +1,14 @@
 
 const assert = require('node:assert/strict');
+const {execFileSync} = require('node:child_process');
 const {chromium} = require('playwright');
 const {comparisons} = require('../../playlist-review/word-web-candidate-context/results.json');
 const observation = require('../../playlist-review/word-web-catalogue-batch-001/observation-i.json');
 const prefix = '/0-things-i-do-for-fun/spotify/';
 const example = ['Nostalgic', 'Shimmering', 'Unhurried', 'Wistful'];
-const replayQueries = [...comparisons, observation, {query: example}];
+const baselineQueries = [...comparisons, observation];
+const energyQueries = [['Melancholy', 'Hype'], ['Groovy', 'Medium'], ['Acoustic', 'Chill']];
+const replayQueries = [...baselineQueries, {query: example}, ...energyQueries.map(query => ({query}))];
 
 async function verify() {
   const {recommend} = await import('../../assets/js/word-web-ranking.mjs');
@@ -16,7 +19,18 @@ async function verify() {
     const base = process.argv[2];
     await page.goto(base + prefix + 'word-web.html');
     const data = enrichWordWeb(await (await page.request.get(base + prefix + 'word-web-data.json')).json());
-    assert.equal(data.terms.length, 107);
+    assert.equal(data.terms.length, 110);
+    const baselineSource = execFileSync('git', [
+      'show', '7fd1e02d8cb6ffef1215de035a32b5a877b553df:assets/js/word-web-ranking.mjs',
+    ]);
+    const { recommend: baselineRecommend } = await import('data:text/javascript;base64,' + baselineSource.toString('base64'));
+    const baselineData = { ...data, terms: data.terms.filter(term => !term.energyBranch) };
+    const catalogueSize = Object.keys(data.catalog).length;
+    assert.equal(baselineQueries.length, 84);
+    for (const {query} of baselineQueries) {
+      assert.deepEqual(recommend(data, query, catalogueSize), baselineRecommend(baselineData, query, catalogueSize));
+    }
+    console.log('Exact pre-expansion ranking, score and facet parity across all 84 saved queries.');
     assert(data.terms.some(term => term.label === 'Buoyant' &&
       term.meaning === 'Music that conveys a sense of effortless flotation, gently carried by its rhythmic or melodic movement.'));
     const results = page.locator('[data-word-web-matches] article');
@@ -74,7 +88,12 @@ async function verify() {
         await page.locator('#word-web-results-title:focus').waitFor();
         assert.deepEqual(await results.evaluateAll(cards=>cards.map(card=>card.id)),ids,query.join(' + ')+' '+mode);
       }
-      if (query === example || ids.length === 4) {
+      if (energyQueries.includes(query)) {
+        const labels = expected.filter(row => row.facets.some(facet => facet.source === 'catalogue' && facet.affinity === 1))
+          .map(() => query[1]);
+        assert.deepEqual(await results.getByRole('list', {name:'Catalogue energy classification'}).locator('li').allTextContents(), labels);
+      }
+      if (query === example || energyQueries.includes(query) || ids.length === 4) {
         const titles = ids.map(id => data.recordMetadata[id][0]);
         console.log(`${query.join(' + ')}: ${qualified.length} qualifying playlists. Displayed: ${JSON.stringify(titles)}.`);
       }

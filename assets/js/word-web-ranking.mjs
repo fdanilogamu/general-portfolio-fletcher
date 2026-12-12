@@ -21,7 +21,7 @@ function explain(facets, settings) {
   return `${lead}: ${evidence}${complete ? '' : ' The notes leave part of your selection unconfirmed.'}`;
 }
 
-export function recommend({ terms, model, editorial, settings, catalog, contextual }, selection, limit = 3) {
+export function recommend({ terms, model, editorial, settings, catalog, contextual, energyByPlaylist }, selection, limit = 3) {
   const selected = new Set(selection);
   const active = terms.flatMap((term, index) => selected.has(term.label) ? [{ ...term, index }] : []);
   if (!active.length) return [];
@@ -36,10 +36,14 @@ export function recommend({ terms, model, editorial, settings, catalog, contextu
     const context = contextual?.profiles[id];
     const related = new Set(context?.related.filter(group => group.every(label => selected.has(label))).flat());
     const facets = active.map(term => {
+      const weight = 1 / groupSizes.get(term.family || term.label);
+      if (term.energyBranch) {
+        const affinity = Number(energyByPlaylist?.[id] === term.energyBranch);
+        return { label: term.label, source: 'catalogue', affinity, evidence: '', weight };
+      }
       const edit = editorial.associations[id]?.[term.label];
       const similarity = model.labels[term.index] === term.label ? profile?.affinity[term.index] / 1000 : NaN;
       const usable = Number.isFinite(similarity) && !settings.editorialOnly.includes(term.label);
-      const weight = 1 / groupSizes.get(term.family || term.label);
       const suppression = contextual?.suppressions[id]?.[term.label];
       if (suppression === 'rejected') {
         return { label: term.label, source: 'suppressed', affinity: 0, evidence: '', weight };

@@ -1,0 +1,5 @@
+[
+  { "label": "Hype", "energyBranch": "hype" },
+  { "label": "Medium", "energyBranch": "medium" },
+  { "label": "Chill", "energyBranch": "chill" }
+]

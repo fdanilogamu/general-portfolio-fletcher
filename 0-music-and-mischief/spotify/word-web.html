@@ -21,7 +21,7 @@ permalink: /0-things-i-do-for-fun/spotify/word-web.html
       <ul id="word-web-search-matches" aria-label="Matching words" hidden></ul>
     </div>
     <div class="word-web-field" role="group" aria-label="Words">
-      {% assign terms = site.data.word_web_active_terms | sort_natural: "label" %}
+      {% assign terms = site.data.word_web_active_terms | concat: site.data.word_web_energy_terms | sort_natural: "label" %}
       {% for term in terms %}
       <button type="button" class="word-web-word" aria-pressed="false">{{ term.label | escape }}</button>
       {% endfor %}

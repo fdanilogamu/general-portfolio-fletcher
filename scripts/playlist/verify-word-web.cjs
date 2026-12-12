@@ -24,6 +24,7 @@ const queries = [
   ['Funky'],
   ['Mellow', 'Relaxed', 'Gentle'],
   ['Relaxed', 'Energetic', 'Bright', 'Sad'],
+  ['Melancholy', 'Hype'],
 ];
 
 async function verify() {
@@ -57,6 +58,7 @@ async function verify() {
     validated: [{ label: 'Hypnotic', representative: true }],
     possible: ['Eerie'],
     discovery: ['Sad'],
+    catalogue: [],
     context: ['Hypnotic — Sustained rhythmic repetition'],
   });
   const artistEdit = structuredClone(raw);
@@ -89,9 +91,9 @@ async function verify() {
     strength: -1, review: 'corrected', evidence: raw.catalog[enrichedId],
   };
   assert.equal(enrichWordWeb(stale).editorial.associations[enrichedId][enrichedTerm].strength, -1);
-  assert.equal(data.terms.length, 107);
+  assert.equal(data.terms.length, 110);
   assert.equal(new Set(data.terms.map(term => term.label)).size, data.terms.length);
-  assert.deepEqual(data.model.labels, data.terms.map(term => term.label));
+  assert.deepEqual(data.model.labels, data.terms.filter(term => !term.energyBranch).map(term => term.label));
   for (const [file, hash] of Object.entries(data.model.inputSha256)) {
     const input = fs.readFileSync(path.resolve(__dirname, '../../_data', file), 'utf8').replace(/^\uFEFF/, '').replace(/\r\n/g, '\n');
     assert.equal(crypto.createHash('sha256').update(input).digest('hex'), hash, file);
@@ -99,11 +101,20 @@ async function verify() {
   assert.deepEqual(new Set(Object.keys(data.catalog)), new Set(records.map(record => record.id)));
   assert.deepEqual(new Set(Object.keys(data.model.profiles)), new Set(Object.keys(data.catalog)));
   assert.equal(Object.keys(data.catalog).length, records.length);
+  assert.equal(records.length, 162);
+  assert.deepEqual(data.energyByPlaylist, Object.fromEntries(records.map(record => [record.id, record.branch])));
+  const energyMatches = recommend(data, ['Hype', 'Medium', 'Chill'], records.length);
+  assert.equal(energyMatches.length, records.length);
+  for (const row of energyMatches) {
+    assert.deepEqual(row.facets.map(facet => [facet.label, facet.source, facet.affinity]),
+      ['Hype', 'Medium', 'Chill'].map(label => [label, 'catalogue', Number(label.toLowerCase() === data.energyByPlaylist[row.id])]));
+    assert.equal(row.facets.filter(facet => facet.affinity === 1).length, 1);
+  }
   for (const record of records) {
     assert.equal(data.catalog[record.id], record.vibe);
     const profile = data.model.profiles[record.id];
-    assert.equal(profile.affinity.length, data.terms.length);
-    assert.equal(profile.passage.length, data.terms.length);
+    assert.equal(profile.affinity.length, data.model.labels.length);
+    assert.equal(profile.passage.length, data.model.labels.length);
     assert(profile.excerpts.every(excerpt => record.vibe.includes(excerpt)));
   }
   for (const [id, terms] of Object.entries(raw.editorial.associations)) {
@@ -224,12 +235,13 @@ async function verify() {
               .map(member => prefix + 'glossary/' + member.concept_id + '/')
           );
           const box = card.locator('[data-word-web-explanation]');
-          const { validated, possible, discovery, context } = row.presentation;
+          const { validated, possible, discovery, catalogue, context } = row.presentation;
           const categories = [
             ['Curator-validated matches', validated.map(({ label, representative }) =>
               representative ? `${label} (track examples)` : label)],
             ['Possible matches', possible],
             ['Discovery connections', discovery],
+            ['Catalogue energy classification', catalogue],
           ].filter(([, labels]) => labels.length);
           assert.equal(await box.isVisible(), Boolean(categories.length));
           assert.deepEqual(await box.locator('.word-web-explanation-label').allTextContents(),

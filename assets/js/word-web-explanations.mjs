@@ -3,11 +3,16 @@ export function describeMatch(result, { settings, contextual, explanations = {} 
   const validated = [];
   const possible = [];
   const discovery = [];
+  const catalogue = [];
   const context = new Set();
 
   for (const facet of result.facets) {
     if (facet.source === 'suppressed' || facet.affinity < settings.evidenceFloor) continue;
     const { label } = facet;
+    if (facet.source === 'catalogue') {
+      catalogue.push(label);
+      continue;
+    }
     if (facet.source === 'qualified') {
       discovery.push(label);
       continue;
@@ -29,16 +34,17 @@ export function describeMatch(result, { settings, contextual, explanations = {} 
     }
   }
 
-  return { validated, possible, discovery, context: [...context].slice(0, 2) };
+  return { validated, possible, discovery, catalogue, context: [...context].slice(0, 2) };
 }
 
 export function renderMatchExplanation(container, result, data) {
-  const { validated, possible, discovery, context } = describeMatch(result, data);
+  const { validated, possible, discovery, catalogue, context } = describeMatch(result, data);
   const categories = [
     ['Curator-validated matches', validated.map(({ label, representative }) =>
       representative ? `${label} (track examples)` : label), context],
     ['Possible matches', possible, []],
     ['Discovery connections', discovery, []],
+    ['Catalogue energy classification', catalogue, []],
   ];
 
   container.replaceChildren();
