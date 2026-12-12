@@ -295,6 +295,78 @@ button.playlist-action {
   display: none;
 }
 
+.playlist-title-search {
+  position: relative;
+  margin-block: 0 1rem;
+}
+
+.playlist-title-search input,
+.playlist-title-results {
+  box-sizing: border-box;
+  width: 100%;
+  border: 1px solid var(--playlist-card-control-border);
+  border-radius: .35rem;
+  background: var(--playlist-card-background);
+  color: var(--playlist-card-text);
+}
+
+.playlist-title-search input {
+  min-height: 44px;
+  padding: .55rem .75rem;
+  font: inherit;
+}
+
+.playlist-title-search input::placeholder {
+  color: inherit;
+  opacity: 1;
+}
+
+.playlist-title-results {
+  position: absolute;
+  z-index: 5;
+  inset-inline: 0;
+  margin-top: .25rem;
+  max-height: min(19rem, 45vh);
+  overflow: auto;
+  box-shadow: 0 .4rem 1rem #0004;
+}
+
+.playlist-title-results ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.playlist-exhibition .playlist-title-results a,
+.playlist-title-results p {
+  display: block;
+  padding: .5rem .75rem;
+  margin: 0;
+  color: var(--playlist-card-text);
+}
+
+.playlist-exhibition .playlist-title-results a {
+  text-decoration: none;
+}
+
+.playlist-title-results small {
+  display: block;
+  font-size: .85em;
+}
+
+.playlist-title-results p:empty {
+  display: none;
+}
+
+.playlist-exhibition .playlist-title-results a:is(:hover, :focus-visible) {
+  background: var(--playlist-card-hover);
+}
+
+.playlist-title-search :is(input, a):focus-visible {
+  outline: 2px solid var(--playlist-card-text);
+  outline-offset: -3px;
+}
+
 .playlist-journeys {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

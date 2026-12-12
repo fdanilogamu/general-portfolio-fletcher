@@ -9,6 +9,24 @@ permalink: /0-things-i-do-for-fun/spotify/spotify.html
 
 <main class="playlist-exhibition" aria-labelledby="playlist-page-title">
   <h1 id="playlist-page-title" class="playlist-header">My never-ending quest for the perfect playlist</h1>
+  <div class="playlist-title-search" role="search" aria-label="Playlist title search" hidden>
+    <input type="search" aria-label="Have a specific playlist in mind?" placeholder="Have a specific playlist in mind?" autocomplete="off" aria-controls="playlist-title-results">
+    <div id="playlist-title-results" class="playlist-title-results" hidden>
+      <p role="status"></p>
+      <ul aria-label="Matching playlists"></ul>
+    </div>
+    <template>
+      {% for record in site.data.playlists %}
+        <li>
+          <a href="{{ record.route | relative_url }}#{{ record.id | escape }}">
+            <span>{{ record.title | escape }}</span>
+            <small>{{ record.branch | capitalize | escape }} · {{ record.group | escape }}</small>
+          </a>
+        </li>
+      {% endfor %}
+    </template>
+  </div>
+  <script type="module" src="{{ '/assets/js/playlist-title-search.js' | relative_url }}"></script>
   <div class="playlist-journeys">
     {% for journey in site.data.playlist_journeys %}
       <section class="playlist-journey{% if journey.featured %} playlist-journey-featured{% endif %}{% unless journey.path %} playlist-journey-pending{% endunless %}">
