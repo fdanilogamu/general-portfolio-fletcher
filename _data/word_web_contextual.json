@@ -2407,10 +2407,6 @@
           "kind": "validated",
           "scope": "unspecified"
         },
-        "Groovy": {
-          "kind": "validated",
-          "scope": "unspecified"
-        },
         "Danceable": {
           "kind": "validated",
           "scope": "unspecified"
@@ -4994,10 +4990,6 @@
           "scope": "unspecified"
         },
         "Flirty": {
-          "kind": "validated",
-          "scope": "unspecified"
-        },
-        "Groovy": {
           "kind": "validated",
           "scope": "unspecified"
         },
@@ -20532,6 +20524,9 @@
     "playlist-44792b7742effc2f": {
       "Carefree": "rejected"
     },
+    "spotify-7knL63mJG1p0JPZ2H38qfp": {
+      "Groovy": "rejected"
+    },
     "spotify-4M7TUy5tmdu8UIzXfDTxoR": {
       "Euphoric": "rejected"
     },
@@ -20565,7 +20560,8 @@
     "spotify-6UFB8abtyhbhoxh0nYB2kC": {
       "Euphoric": "rejected",
       "Anguished": "rejected",
-      "Energetic": "rejected"
+      "Energetic": "rejected",
+      "Groovy": "rejected"
     },
     "playlist-d2be1dbc785e32a8": {
       "Shimmering": "rejected"

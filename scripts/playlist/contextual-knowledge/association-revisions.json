@@ -1,0 +1,15 @@
+{
+  "source": "Fletcher, December 12, 2026",
+  "additionalRejections": [
+    {
+      "id": "spotify-6UFB8abtyhbhoxh0nYB2kC",
+      "term": "Groovy",
+      "supersedes": "batch-006.json"
+    },
+    {
+      "id": "spotify-7knL63mJG1p0JPZ2H38qfp",
+      "term": "Groovy",
+      "supersedes": "batch-004.json"
+    }
+  ]
+}

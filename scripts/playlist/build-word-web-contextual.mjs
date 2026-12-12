@@ -63,7 +63,11 @@ for (const file of batches) {
   }
 }
 
-for (const { id, term } of read(source + 'catalogue-calibration-batch-003.json').additionalRejections) {
+const additionalRejections = [
+  ...read(source + 'catalogue-calibration-batch-003.json').additionalRejections,
+  ...read(source + 'association-revisions.json').additionalRejections,
+];
+for (const { id, term } of additionalRejections) {
   assert(catalogue.has(id) && vocabulary.has(term));
   (suppressions[id] ??= {})[term] = 'rejected';
   if (profiles[id]) delete profiles[id].terms[term];
