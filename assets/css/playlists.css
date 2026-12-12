@@ -297,8 +297,18 @@ button.playlist-action {
 
 .playlist-journeys {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1rem;
+}
+
+.playlist-journey-featured {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 42rem) {
+  .playlist-journeys {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 
 .playlist-journey {

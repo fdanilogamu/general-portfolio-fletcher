@@ -32,7 +32,7 @@ async function verify() {
         await page.screenshot({path:path.join(output,viewport+'-'+name+'.png')});
       };
       await open(root+'spotify.html');
-      await page.getByRole('link',{name:'I want to understand your musical vocabulary.'}).click();
+      await page.getByRole('link',{name:'I want to understand this musical vocabulary.'}).click();
       assert.equal(new URL(page.url()).pathname,glossary);
       assert.deepEqual(await page.locator('[data-glossary-entry] h2').allTextContents(),titles);
       await shot('index');

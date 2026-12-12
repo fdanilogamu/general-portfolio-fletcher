@@ -45,10 +45,36 @@ async function verify() {
       };
       await open(archive + 'spotify.html');
       assert.equal(await page.locator('.playlist-journey').count(), 5);
+      assert.deepEqual(await page.locator('.playlist-journey h2').allTextContents(), [
+        'I want to understand this musical vocabulary.',
+        'I know how much energy I want.',
+        "I've got a particular vibe in mind.",
+        "I've got a few songs in mind.",
+        "I don't even know, man."
+      ]);
+      const [featured, energy, vibe, songs, surprise] = await page.locator('.playlist-journey')
+        .evaluateAll(cards => cards.map(card => card.getBoundingClientRect().toJSON()));
+      assert.equal(await page.locator('.playlist-journey').first().evaluate(card => card.classList.contains('playlist-journey-featured')), true);
+      assert.equal(energy.left, featured.left);
+      assert(energy.top > featured.bottom);
+      if (label === 'desktop') {
+        assert(Math.abs(vibe.right - featured.right) < 1);
+        assert.equal(energy.top, vibe.top);
+        assert.equal(songs.left, energy.left);
+        assert.equal(surprise.left, vibe.left);
+        assert.equal(songs.top, surprise.top);
+        assert(songs.top > energy.bottom);
+      } else {
+        for (const [previous, current] of [[featured, energy], [energy, vibe], [vibe, songs], [songs, surprise]]) {
+          assert.equal(current.left, featured.left);
+          assert.equal(current.width, featured.width);
+          assert(current.top > previous.bottom);
+        }
+      }
       assert.equal(await page.locator('.playlist-navigation').count(), 0);
       assert.equal(await page.locator('.playlist-journey-pending a').count(), 0);
       assert.equal(await page.getByText('Coming Soon', { exact: true }).count(), 2);
-      assert.equal(await page.getByRole('link', { name: 'I want to understand your musical vocabulary.' }).getAttribute('href'), archive + 'glossary/');
+      assert.equal(await page.getByRole('link', { name: 'I want to understand this musical vocabulary.' }).getAttribute('href'), archive + 'glossary/');
       await shot('0-journeys');
       await page.getByRole('link', { name: 'I know how much energy I want.' }).click();
       assert.equal(new URL(page.url()).pathname, archive + 'energy.html');

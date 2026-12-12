@@ -11,7 +11,7 @@ permalink: /0-things-i-do-for-fun/spotify/spotify.html
   <h1 id="playlist-page-title" class="playlist-header">My never-ending quest for the perfect playlist</h1>
   <div class="playlist-journeys">
     {% for journey in site.data.playlist_journeys %}
-      <section class="playlist-journey{% unless journey.path %} playlist-journey-pending{% endunless %}">
+      <section class="playlist-journey{% if journey.featured %} playlist-journey-featured{% endif %}{% unless journey.path %} playlist-journey-pending{% endunless %}">
         <h2>{% if journey.path %}<a href="{{ journey.path | relative_url }}">{{ journey.title | escape }}</a>{% else %}{{ journey.title | escape }}{% endif %}</h2>
         <p>{{ journey.copy | escape }}</p>
         {% unless journey.path %}<p class="playlist-coming-soon">Coming Soon</p>{% endunless %}

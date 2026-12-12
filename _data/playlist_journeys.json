@@ -1,5 +1,11 @@
 [
   {
+    "title": "I want to understand this musical vocabulary.",
+    "copy": "Explore the concepts behind the collection and discover the playlists that bring them to life.",
+    "path": "/0-things-i-do-for-fun/spotify/glossary/",
+    "featured": true
+  },
+  {
     "title": "I know how much energy I want.",
     "copy": "Start with Chill, Medium or Hype and see where it takes you.",
     "path": "/0-things-i-do-for-fun/spotify/energy.html"
@@ -16,10 +22,5 @@
   {
     "title": "I don't even know, man.",
     "copy": "Give me a little bit of everything. I'm not particularly interested in narrowing it down."
-  },
-  {
-    "title": "I want to understand your musical vocabulary.",
-    "copy": "Explore the concepts behind the collection and discover the playlists that bring them to life.",
-    "path": "/0-things-i-do-for-fun/spotify/glossary/"
   }
 ]
