@@ -73,3 +73,10 @@ Medium-confidence contextual artist observations use a floor of 0.46. A narrower
 Run `node scripts/playlist/compare-word-web-artist-enrichment.mjs` to compare all three data states through the same production scorer. The first two states are checked against the existing comparison results. The review JSON contains coverage by branch, description length, artist roster and scope, along with candidate-specific score changes and explanations. Length bins use up to 90 and over 220 characters. Scope uses documented catch-all, time capsule and similar broad selection cues. It describes the sample and never affects ranking.
 
 After data or scoring changes, run the Jekyll build and serve it locally. Run `node scripts/playlist/verify.cjs http://127.0.0.1:4000` for the landing and energy paths and `node scripts/playlist/verify-word-web.cjs http://127.0.0.1:4000` for Word Web. The latter checks data freshness, evidence, overrides, viewport layouts, and actual browser results. It writes screenshots and a diagnostic JSON report under `playlist-review/word-web-v1/` by default, with an optional output directory as its second argument. Jekyll excludes that review directory tree.
+## The Glossary
+
+Add each concept as a document in `_glossary/`. The filename determines its shareable route and the `concept_id` joins it to `_data/glossary_memberships.json`. The relationship list supplies approved copy and family order. The site uses the playlist ID to look up the current title, artwork and exhibition anchor. Related concepts and reciprocal links come from the same relationship list.
+
+Run `node scripts/playlist/verify-glossary-data.mjs` to verify the approved graph and rename regression. On the root-path preview, run `node scripts/playlist/verify-glossary.cjs http://127.0.0.1:8780 <screenshot-directory>` for the browser checks.
+
+The corrected Glossary workbook export changes only Sheet1 C102. Carry that title change into the editable master on its next refresh. The importer maps both the historical and current titles to the existing ID, and the internal reconciliation artifact preserves the prior title and evidence.

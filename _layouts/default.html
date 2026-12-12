@@ -10,10 +10,11 @@
     {% assign history_metadata = site.data.resident_inventor | where: 'id', page.history_id | first %}
   {% endif %}
   {% assign document_title = page.title %}{% assign document_description = page.description %}
+  {% if page.collection == 'glossary' %}{% assign document_description = page.definition | first %}{% endif %}
   {% if history_metadata %}{% assign document_title = history_metadata.title | append: ' — Invention History · Resident Inventor' %}{% assign document_description = history_metadata.summary %}{% endif %}
   <title>{{ document_title | escape }}</title>
   {% if page.keywords %}<meta name="keywords" content="{{ page.keywords | escape }}">{% endif %}
-  {% if page.description or history_metadata %}
+  {% if document_description %}
   <meta name="description" content="{{ document_description | escape }}">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   {% endif %}
@@ -41,6 +42,7 @@
   <div class="main-content">
     {% include sidebar.html %}
     <div class="left-aligned-content{% if page.playlist_exhibition or page.playlist_branch %} playlist-container{% endif %}">
+      {% if page.playlist_exhibition or page.playlist_branch %}{% include playlist/navigation.html %}{% endif %}
       {{ content }}
     </div>
   </div>

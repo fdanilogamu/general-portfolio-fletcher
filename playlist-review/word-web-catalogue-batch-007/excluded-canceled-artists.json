@@ -1,0 +1,343 @@
+{
+  "record": {
+    "branch": "medium",
+    "group": "Feeling a little strange",
+    "title": "R I P Canceled Artists",
+    "vibe": "Songs I genuinely enjoy by artists I've become disenchanted with for one reason or another. A little musical graveyard for the jams that unfortunately still slap.",
+    "artists": "Kanye West, Drake, JAY-Z, Sia, Taylor Swift, Chris Brown, Nicki Minaj",
+    "language": "English",
+    "route": "/0-things-i-do-for-fun/spotify/medium/feeling_a_little_strange.html",
+    "id": "playlist-b252ada827a2fb82"
+  },
+  "source": "Fletcher, catalogue-wide Batch 007 handoff",
+  "status": "excluded from exhibition",
+  "decision": 95,
+  "preliminaryProposalsStatus": "Never validated; no curator-supported record integrated.",
+  "originalCataloguePosition": 81,
+  "artworkInventory": [
+    {
+      "branch": "medium",
+      "group": "Feeling a little strange",
+      "route": "/0-things-i-do-for-fun/spotify/medium/feeling_a_little_strange.html",
+      "playlists": [
+        {
+          "title": "R I P Canceled Artists",
+          "id": "playlist-b252ada827a2fb82"
+        }
+      ]
+    }
+  ],
+  "expandedEvidence": {
+    "id": "playlist-b252ada827a2fb82",
+    "title": "R I P Canceled Artists",
+    "branch": "medium",
+    "group": "Feeling a little strange",
+    "snapshot": "4a2af578dbfa08d6be7bc7acd8df987d5f23d6606006df0faf7b6300ef10a2ee",
+    "individuallyReviewed": false,
+    "sourceBatch": null,
+    "screeningNote": "Disenchantment with the roster is a curatorial condition, not evidence of musical defiance or spite.",
+    "assessments": {
+      "Abrasive": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Angular": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Anthemic": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Bittersweet": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Buoyant": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Ceremonial": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Defiant": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Earnest": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Ethereal": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Hypnotic": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Immersive": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Irreverent": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Propulsive": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Restrained": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Sociable": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Spiteful": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Texturally rich": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Unhurried": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Visceral": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Viscous": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      }
+    }
+  },
+  "productionEvidence": {
+    "semantic": {
+      "affinity": [
+        230,
+        328,
+        238,
+        163,
+        204,
+        167,
+        246,
+        193,
+        161,
+        112,
+        122,
+        223,
+        182,
+        249,
+        53,
+        183,
+        107,
+        248,
+        258,
+        509,
+        227,
+        139,
+        99,
+        167,
+        152,
+        229,
+        192,
+        329,
+        237,
+        102,
+        212,
+        170,
+        313,
+        261,
+        173,
+        160,
+        241,
+        293,
+        305,
+        348,
+        450,
+        251,
+        400,
+        141,
+        386,
+        487,
+        351,
+        239,
+        186,
+        231,
+        255,
+        128,
+        176,
+        216,
+        214,
+        51,
+        108,
+        69,
+        134,
+        165,
+        307,
+        361,
+        226,
+        164,
+        311,
+        267,
+        462,
+        444,
+        340,
+        416,
+        415,
+        433,
+        325,
+        388,
+        81,
+        195,
+        412,
+        322,
+        318,
+        405,
+        405,
+        298,
+        274,
+        179,
+        292,
+        460,
+        362
+      ],
+      "passage": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "excerpts": [
+        "Songs I genuinely enjoy by artists I've become disenchanted with for one reason or another.",
+        "A little musical graveyard for the jams that unfortunately still slap."
+      ]
+    },
+    "editorial": null,
+    "enrichment": {
+      "snapshot": "[\"Songs I genuinely enjoy by artists I've become disenchanted with for one reason or another. A little musical graveyard for the jams that unfortunately still slap.\",\"R I P Canceled Artists\",\"Kanye West, Drake, JAY-Z, Sia, Taylor Swift, Chris Brown, Nicki Minaj\",\"English\",null,null,null]",
+      "existing": [],
+      "associations": {},
+      "assessment": "no new supported association above the existing representation"
+    },
+    "artist_enrichment": {
+      "snapshot": "[\"Songs I genuinely enjoy by artists I've become disenchanted with for one reason or another. A little musical graveyard for the jams that unfortunately still slap.\",\"R I P Canceled Artists\",\"Kanye West, Drake, JAY-Z, Sia, Taylor Swift, Chris Brown, Nicki Minaj\",\"English\",null,null,null]",
+      "scope": "specific collection",
+      "shape": "mixed artists",
+      "assessment": "The artist list and selection criterion did not establish a sufficiently specific additional musical quality.",
+      "associations": {}
+    },
+    "explanations": null
+  }
+}

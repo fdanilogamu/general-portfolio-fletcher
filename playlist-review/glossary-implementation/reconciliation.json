@@ -1,0 +1,184 @@
+{
+  "id": "playlist-38e5006bf8723a09",
+  "previousTitle": "Español romanticon",
+  "canonicalTitle": "Español romanticoso",
+  "route": "/0-things-i-do-for-fun/spotify/medium/these_can_either_slap_or_slapnt.html",
+  "source": "Fletcher, approved Glossary implementation handoff, §§3–6.",
+  "previousRecord": {
+    "branch": "medium",
+    "group": "These can either slap or slapn't",
+    "title": "Español romanticon",
+    "vibe": "Spanish-language music for when you're feeling particularly romantic, with a distinctly Colombian heart. A mixture of Latin pop, vallenato, salsa, bachata, baladas and other genres that capture the warmth, tenderness and enthusiasm of being in love. Sometimes you wanna serenade someone, sometimes you wanna dance with them, and sometimes you just wanna enjoy feeling enamorado.",
+    "artists": "Juanes, Andrés Cepeda, Fonseca, Carlos Vives, Greeicy, Manuel Medrano, Marc Anthony, Juan Luis Guerra",
+    "language": "Spanish",
+    "songs": 44,
+    "hours": 2.767,
+    "route": "/0-things-i-do-for-fun/spotify/medium/these_can_either_slap_or_slapnt.html",
+    "id": "playlist-38e5006bf8723a09"
+  },
+  "priorEnrichment": {
+    "snapshot": "[\"Spanish-language music for when you're feeling particularly romantic, with a distinctly Colombian heart. A mixture of Latin pop, vallenato, salsa, bachata, baladas and other genres that capture the warmth, tenderness and enthusiasm of being in love. Sometimes you wanna serenade someone, sometimes you wanna dance with them, and sometimes you just wanna enjoy feeling enamorado.\",\"Español romanticon\",\"Juanes, Andrés Cepeda, Fonseca, Carlos Vives, Greeicy, Manuel Medrano, Marc Anthony, Juan Luis Guerra\",\"Spanish\",44,2.767,null]",
+    "existing": [],
+    "associations": {
+      "Tender": {
+        "strength": 0.72,
+        "evidence": "A mixture of Latin pop, vallenato, salsa, bachata, baladas and other genres that capture the warmth, tenderness and enthusiasm of being in love.",
+        "kind": "canonical",
+        "confidence": "high",
+        "source": [
+          "canonical vibe"
+        ],
+        "reason": "The playlist notes directly describe tender.",
+        "review": "proposed"
+      },
+      "Romantic": {
+        "strength": 0.72,
+        "evidence": "A mixture of Latin pop, vallenato, salsa, bachata, baladas and other genres that capture the warmth, tenderness and enthusiasm of being in love.",
+        "kind": "canonical",
+        "confidence": "high",
+        "source": [
+          "canonical vibe"
+        ],
+        "reason": "The playlist notes directly describe romantic.",
+        "review": "proposed"
+      },
+      "Warm": {
+        "strength": 0.72,
+        "evidence": "A mixture of Latin pop, vallenato, salsa, bachata, baladas and other genres that capture the warmth, tenderness and enthusiasm of being in love.",
+        "kind": "canonical",
+        "confidence": "high",
+        "source": [
+          "canonical vibe"
+        ],
+        "reason": "The playlist notes directly describe warm.",
+        "review": "proposed"
+      },
+      "Danceable": {
+        "strength": 0.72,
+        "evidence": "Sometimes you wanna serenade someone, sometimes you wanna dance with them, and sometimes you just wanna enjoy feeling enamorado.",
+        "kind": "canonical",
+        "confidence": "high",
+        "source": [
+          "canonical vibe"
+        ],
+        "reason": "The playlist notes directly describe danceable.",
+        "review": "proposed"
+      },
+      "Pop": {
+        "strength": 0.72,
+        "evidence": "A mixture of Latin pop, vallenato, salsa, bachata, baladas and other genres that capture the warmth, tenderness and enthusiasm of being in love.",
+        "kind": "canonical",
+        "confidence": "high",
+        "source": [
+          "canonical vibe"
+        ],
+        "reason": "The playlist notes directly describe pop.",
+        "review": "proposed"
+      },
+      "Ballads": {
+        "strength": 0.72,
+        "evidence": "A mixture of Latin pop, vallenato, salsa, bachata, baladas and other genres that capture the warmth, tenderness and enthusiasm of being in love.",
+        "kind": "canonical",
+        "confidence": "high",
+        "source": [
+          "canonical vibe"
+        ],
+        "reason": "The playlist notes directly describe ballads.",
+        "review": "proposed"
+      }
+    },
+    "assessment": "evidence-supported additions"
+  },
+  "priorArtist": {
+    "snapshot": "[\"Spanish-language music for when you're feeling particularly romantic, with a distinctly Colombian heart. A mixture of Latin pop, vallenato, salsa, bachata, baladas and other genres that capture the warmth, tenderness and enthusiasm of being in love. Sometimes you wanna serenade someone, sometimes you wanna dance with them, and sometimes you just wanna enjoy feeling enamorado.\",\"Español romanticon\",\"Juanes, Andrés Cepeda, Fonseca, Carlos Vives, Greeicy, Manuel Medrano, Marc Anthony, Juan Luis Guerra\",\"Spanish\",44,2.767,null]",
+    "scope": "specific collection",
+    "shape": "mixed artists",
+    "assessment": "Read the musical context alongside the documented selection.",
+    "associations": {
+      "Tropical": {
+        "kind": "artist",
+        "artists": [
+          "Fonseca",
+          "Carlos Vives",
+          "Marc Anthony",
+          "Juan Luis Guerra"
+        ],
+        "evidence": "Spanish-language music for when you're feeling particularly romantic, with a distinctly Colombian heart. A mixture of Latin pop, vallenato, salsa, bachata, baladas and other genres that capture the warmth, tenderness and enthusiasm of being in love. Sometimes you wanna serenade someone, sometimes you wanna dance with them, and sometimes you just wanna enjoy feeling enamorado.",
+        "reason": "Vives and Fonseca’s vallenato-pop textures and Anthony and Guerra’s dance rhythms support the warmth of the serenade-and-dance brief.",
+        "confidence": "medium",
+        "strength": 0.46,
+        "provenance": "assistant musical knowledge",
+        "review": "proposed"
+      },
+      "Groovy": {
+        "kind": "artist",
+        "artists": [
+          "Fonseca",
+          "Carlos Vives",
+          "Marc Anthony",
+          "Juan Luis Guerra"
+        ],
+        "evidence": "Spanish-language music for when you're feeling particularly romantic, with a distinctly Colombian heart. A mixture of Latin pop, vallenato, salsa, bachata, baladas and other genres that capture the warmth, tenderness and enthusiasm of being in love. Sometimes you wanna serenade someone, sometimes you wanna dance with them, and sometimes you just wanna enjoy feeling enamorado.",
+        "reason": "Vives and Fonseca’s vallenato-pop textures and Anthony and Guerra’s dance rhythms support the warmth of the serenade-and-dance brief.",
+        "confidence": "medium",
+        "strength": 0.46,
+        "provenance": "assistant musical knowledge",
+        "review": "proposed"
+      },
+      "Acoustic": {
+        "kind": "artist",
+        "artists": [
+          "Fonseca",
+          "Carlos Vives",
+          "Marc Anthony",
+          "Juan Luis Guerra"
+        ],
+        "evidence": "Spanish-language music for when you're feeling particularly romantic, with a distinctly Colombian heart. A mixture of Latin pop, vallenato, salsa, bachata, baladas and other genres that capture the warmth, tenderness and enthusiasm of being in love. Sometimes you wanna serenade someone, sometimes you wanna dance with them, and sometimes you just wanna enjoy feeling enamorado.",
+        "reason": "Vives and Fonseca’s vallenato-pop textures and Anthony and Guerra’s dance rhythms support the warmth of the serenade-and-dance brief.",
+        "confidence": "medium",
+        "strength": 0.46,
+        "provenance": "assistant musical knowledge",
+        "review": "proposed"
+      },
+      "Soulful": {
+        "kind": "artist",
+        "artists": [
+          "Fonseca",
+          "Carlos Vives",
+          "Marc Anthony",
+          "Juan Luis Guerra"
+        ],
+        "evidence": "Spanish-language music for when you're feeling particularly romantic, with a distinctly Colombian heart. A mixture of Latin pop, vallenato, salsa, bachata, baladas and other genres that capture the warmth, tenderness and enthusiasm of being in love. Sometimes you wanna serenade someone, sometimes you wanna dance with them, and sometimes you just wanna enjoy feeling enamorado.",
+        "reason": "Vives and Fonseca’s vallenato-pop textures and Anthony and Guerra’s dance rhythms support the warmth of the serenade-and-dance brief.",
+        "confidence": "medium",
+        "strength": 0.46,
+        "provenance": "assistant musical knowledge",
+        "review": "proposed"
+      }
+    }
+  },
+  "priorSemanticInputHash": "992053247dc0155ecd8f00a9f66bb78cb055804e6f1cbd2a93532c7851253b23",
+  "decisions": [
+    {
+      "playlistId": "playlist-b9c589be661a3170",
+      "conceptId": "solle",
+      "status": "accepted",
+      "title": "Rocksito Popsudo"
+    },
+    {
+      "playlistId": "playlist-b3d8af4b3bb0a070",
+      "conceptId": "romanticoso",
+      "status": "accepted"
+    },
+    {
+      "playlistId": "playlist-800c885603c6d29d",
+      "conceptId": "pain",
+      "status": "rejected"
+    },
+    {
+      "playlistId": "spotify-196WyOnZXhI0anlP6gRSjQ",
+      "conceptId": "solle",
+      "status": "rejected"
+    }
+  ]
+}

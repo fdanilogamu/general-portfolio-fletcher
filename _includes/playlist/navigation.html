@@ -1,0 +1,6 @@
+<nav class="playlist-navigation" aria-label="Playlist Journey">
+  {% assign glossary_path = '/0-things-i-do-for-fun/spotify/glossary/' %}
+  <a href="{{ '/0-things-i-do-for-fun/spotify/energy.html' | relative_url }}"{% if page.url contains '/spotify/energy.html' %} aria-current="page"{% endif %}>Browse by energy</a>
+  <a href="{{ '/0-things-i-do-for-fun/spotify/word-web.html' | relative_url }}"{% if page.url contains '/spotify/word-web.html' %} aria-current="page"{% endif %}>Word Web</a>
+  <a href="{{ glossary_path | relative_url }}"{% if page.url == glossary_path %} aria-current="page"{% elsif page.collection == 'glossary' %} aria-current="location"{% endif %}>The Glossary</a>
+</nav>

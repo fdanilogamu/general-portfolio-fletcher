@@ -11,6 +11,7 @@
   <div class="playlist-details">
     {% if include.explanation %}<div class="word-web-explanation" data-word-web-explanation></div>{% endif %}
     {% if entry.vibe %}<p class="playlist-vibe">{{ entry.vibe | escape }}</p>{% endif %}
+    {% include playlist/glossary-links.html playlist_id=entry.id %}
     {% if entry.artists or entry.language or entry.songs or entry.hours %}
       <dl class="playlist-metadata">
         {% if entry.artists %}<div><dt>Representative artists</dt><dd>{{ entry.artists | escape }}</dd></div>{% endif %}

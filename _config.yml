@@ -2,6 +2,17 @@ markdown: kramdown
 url: "https://thestuffihave.online"
 plugins:
   - jekyll-sitemap
+collections:
+  glossary:
+    output: true
+    permalink: /0-things-i-do-for-fun/spotify/glossary/:name/
+defaults:
+  - scope:
+      path: ""
+      type: glossary
+    values:
+      layout: glossary-concept
+      playlist_exhibition: true
 exclude:
   - scripts/playlist
   - playlist-review

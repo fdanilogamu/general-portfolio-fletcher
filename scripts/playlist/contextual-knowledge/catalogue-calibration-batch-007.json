@@ -1,0 +1,159 @@
+{
+  "batch": "013",
+  "source": "Fletcher, catalogue-wide Batch 007 handoff",
+  "buoyant": {
+    "definitionVersion": 2,
+    "positive": [
+      {
+        "id": "playlist-22e86c7836d8822c",
+        "title": "Surfer Chic",
+        "endorsement": "YES finally a correct buoyant classification lmao",
+        "prominence": null
+      }
+    ],
+    "historicalProposalNotRenewed": [
+      {
+        "id": "playlist-5211ef39c84960e6",
+        "title": "Picky urban"
+      }
+    ]
+  },
+  "tropical": {
+    "additional": [
+      {
+        "id": "playlist-f0903e9c72674ed0",
+        "title": "A good time overall"
+      },
+      {
+        "id": "playlist-22e86c7836d8822c",
+        "title": "Surfer Chic"
+      }
+    ],
+    "reaffirmed": [
+      {
+        "id": "playlist-b5f63daf3894700b",
+        "title": "Español despechoso"
+      }
+    ],
+    "definitionChanged": false,
+    "excludedId": "playlist-b252ada827a2fb82"
+  },
+  "angular": {
+    "positive": [
+      {
+        "id": "playlist-5211ef39c84960e6",
+        "title": "Picky urban"
+      }
+    ],
+    "definitionChanged": false,
+    "threshold": "Retain the established stricter assignment threshold."
+  },
+  "contrasts": [
+    {
+      "terms": [
+        "Poppy",
+        "Optimistic"
+      ],
+      "reference": {
+        "id": "playlist-5c8182c0f3267dd9",
+        "title": "Picky pain"
+      },
+      "rule": "Poppy is supported. Optimistic was explicitly rejected."
+    },
+    {
+      "term": "Smooth",
+      "reference": {
+        "id": "playlist-5211ef39c84960e6",
+        "title": "Picky urban"
+      },
+      "rule": "Treble-forward rhythmic cheekiness and sensuality do not independently establish smoothness."
+    },
+    {
+      "term": "Anthemic",
+      "reference": {
+        "id": "playlist-2895889f8e596f03",
+        "title": "White people wedding"
+      },
+      "rule": "Familiarity and collective singing do not independently establish anthemic character."
+    },
+    {
+      "terms": [
+        "Mystical",
+        "Ceremonial"
+      ],
+      "reference": {
+        "id": "playlist-a410e507e8199f45",
+        "title": "Early 2k forest party"
+      },
+      "rule": "An imagined forest setting does not establish either quality."
+    },
+    {
+      "terms": [
+        "Irreverent",
+        "Visceral"
+      ],
+      "reference": {
+        "id": "playlist-f5b9d1a26f299987",
+        "title": "Slut Core"
+      },
+      "rule": "Sexual explicitness does not independently establish disregard for conventions or gut-level impact."
+    },
+    {
+      "terms": [
+        "Romantic",
+        "Heartbroken"
+      ],
+      "reference": {
+        "id": "playlist-f0903e9c72674ed0",
+        "title": "A good time overall"
+      },
+      "rule": "Individual songs do not independently establish a collection-level quality."
+    }
+  ],
+  "glossaryEditorialSource": {
+    "independentCompletionTarget": "2026-12-13",
+    "status": "Editorial source observations only",
+    "concepts": [
+      {
+        "id": "playlist-5211ef39c84960e6",
+        "title": "Picky urban",
+        "note": "Picky through percussion and vocal articulation."
+      },
+      {
+        "id": "playlist-5c8182c0f3267dd9",
+        "title": "Picky pain",
+        "note": "Picky and Pain can combine. Poppy remains supported and Optimistic was rejected."
+      },
+      {
+        "id": "playlist-a8b62b5733392a38",
+        "title": "Pain songs",
+        "note": "Pain as an overarching and composable concept."
+      },
+      {
+        "id": "playlist-b5f63daf3894700b",
+        "title": "Español despechoso",
+        "note": "Romantic suffering can be enjoyed recreationally."
+      },
+      {
+        "id": "playlist-22e86c7836d8822c",
+        "title": "Surfer Chic",
+        "note": "Strong reference for gently carried buoyant movement."
+      },
+      {
+        "id": "playlist-f0903e9c72674ed0",
+        "title": "A good time overall",
+        "note": "Atmosphere maintenance is distinct from atmosphere generation."
+      },
+      {
+        "id": "playlist-a410e507e8199f45",
+        "title": "Early 2k forest party",
+        "note": "Different musical identities can share an imagined social environment."
+      },
+      {
+        "id": "playlist-f5b9d1a26f299987",
+        "title": "Slut Core",
+        "note": "Indulging sexual desire is distinct from feeling attractive."
+      }
+    ]
+  }
+}

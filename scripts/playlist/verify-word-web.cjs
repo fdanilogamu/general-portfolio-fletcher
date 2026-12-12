@@ -4,6 +4,7 @@ const path = require('node:path');
 const { chromium } = require('playwright');
 const records = require('../../_data/playlists.json');
 const artwork = require('../../_data/playlist_artwork.json');
+const glossaryMemberships = require('../../_data/glossary_memberships.json');
 const crypto = require('node:crypto');
 
 const prefix = '/0-things-i-do-for-fun/spotify/';
@@ -199,6 +200,11 @@ async function verify() {
         assert.equal(await field.locator('[aria-pressed="true"]').count(), entry.query.length);
         for (const row of entry.results) {
           const card = cards.locator(`xpath=self::article[@id="${row.id}"]`);
+          assert.deepEqual(
+            await card.locator('[data-glossary-links] a').evaluateAll(links => links.map(link => link.pathname)),
+            glossaryMemberships.filter(member => member.playlist_id === row.id)
+              .map(member => prefix + 'glossary/' + member.concept_id + '/')
+          );
           const box = card.locator('[data-word-web-explanation]');
           assert.deepEqual(await box.locator('li').allTextContents(), row.presentation.labels);
           assert(!/part of your selection unconfirmed|partial match in the playlist notes/i.test(await box.textContent()));

@@ -1,0 +1,58 @@
+---
+layout: default
+---
+<main class="playlist-exhibition glossary" aria-labelledby="concept-title">
+  <p class="playlist-trail"><a href="{{ '/0-things-i-do-for-fun/spotify/glossary/' | relative_url }}">← Back to The Glossary</a></p>
+  <h1 class="playlist-header" id="concept-title">{{ page.title | escape }}</h1>
+  <div class="glossary-definition">
+    {% for paragraph in page.definition %}<p>{{ paragraph | escape }}</p>{% endfor %}
+  </div>
+  {% assign members = site.data.glossary_memberships | where: 'concept_id', page.concept_id %}
+  {% assign member_ids = members | map: 'playlist_id' %}
+  {% assign related = '' | split: ',' %}
+  {% for relation in site.data.glossary_memberships %}
+    {% if relation.concept_id != page.concept_id and member_ids contains relation.playlist_id %}
+      {% assign related = related | push: relation.concept_id %}
+    {% endif %}
+  {% endfor %}
+  {% assign related = related | uniq | sort %}
+  {% if related.size > 0 %}
+    <nav class="glossary-links" aria-label="Related concepts">
+      <p>Related concepts</p>
+      <ul>
+        {% for related_id in related %}
+          {% assign concept = site.glossary | where: 'concept_id', related_id | first %}
+          <li><a href="{{ concept.url | relative_url }}">{{ concept.title | escape }}</a></li>
+        {% endfor %}
+      </ul>
+    </nav>
+  {% endif %}
+  <section aria-labelledby="glossary-family">
+    <h2 id="glossary-family">Explore the family</h2>
+    <ul class="glossary-members">
+      {% for member in members %}
+        {% assign playlist = site.data.playlists | where: 'id', member.playlist_id | first %}
+        {% assign art = site.data.playlist_artwork[playlist.id] %}
+        {% assign group_art = site.data.playlist_headers | where: 'placement', playlist.route | first %}
+        <li class="playlist-{{ playlist.branch }}" data-glossary-playlist="{{ playlist.id }}">
+          <article class="playlist-module">
+            <h3 class="playlist-hero">
+              {% if art %}
+                <img src="{{ art | relative_url }}" alt="" width="1500" height="600" loading="lazy">
+              {% elsif group_art.filename %}
+                {% assign group_image = group_art.filename | prepend: '/' %}
+                <img src="{{ group_image | relative_url }}" alt="" width="1600" height="400" loading="lazy">
+              {% endif %}
+              <span>{{ playlist.title | escape }}</span>
+            </h3>
+            <div class="playlist-details">
+              <p data-glossary-manifestation>{{ member.manifestation | escape }}</p>
+              <a class="playlist-action" href="{{ playlist.route | relative_url }}#{{ playlist.id }}" aria-label="View {{ playlist.title | escape }} in the exhibition">View playlist</a>
+              {% include playlist/glossary-links.html playlist_id=playlist.id except=page.concept_id label='Also in The Glossary' %}
+            </div>
+          </article>
+        </li>
+      {% endfor %}
+    </ul>
+  </section>
+</main>

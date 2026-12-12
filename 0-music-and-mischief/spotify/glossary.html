@@ -1,0 +1,32 @@
+---
+layout: default
+title: The Glossary
+description: An introduction to the musical vocabulary behind the collection.
+playlist_exhibition: true
+permalink: /0-things-i-do-for-fun/spotify/glossary/
+---
+<main class="playlist-exhibition glossary" aria-labelledby="glossary-title">
+  <h1 class="playlist-header" id="glossary-title">The Glossary</h1>
+  <p>{{ page.description | escape }}</p>
+  <div class="glossary-search" role="search" aria-label="Glossary" hidden>
+    <label for="glossary-query">Search concepts and definitions</label>
+    <div class="glossary-search-controls">
+      <input id="glossary-query" type="search" aria-controls="glossary-index">
+      <button class="playlist-action" type="button" data-glossary-clear>Clear search</button>
+    </div>
+    <p role="status" data-glossary-status></p>
+  </div>
+  <ul class="glossary-index" id="glossary-index">
+    {% assign concepts = site.glossary | sort_natural: 'title' %}
+    {% for concept in concepts %}
+      <li data-glossary-entry data-definition="{{ concept.definition | join: ' ' | escape }}">
+        <a href="{{ concept.url | relative_url }}">
+          <h2>{{ concept.title | escape }}</h2>
+          <p>{{ concept.definition.first | escape }}</p>
+          <span class="glossary-open">Open concept <span aria-hidden="true">→</span></span>
+        </a>
+      </li>
+    {% endfor %}
+  </ul>
+</main>
+<script src="{{ '/assets/js/glossary.js' | relative_url }}" defer></script>

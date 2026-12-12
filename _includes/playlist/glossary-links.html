@@ -1,0 +1,19 @@
+{% assign glossary_memberships = site.data.glossary_memberships | where: 'playlist_id', include.playlist_id %}
+{% assign glossary_ids = glossary_memberships | map: 'concept_id' %}
+{% assign glossary_has_links = false %}
+{% for glossary_id in glossary_ids %}
+  {% unless glossary_id == include.except %}{% assign glossary_has_links = true %}{% endunless %}
+{% endfor %}
+{% if glossary_has_links %}
+  <div class="glossary-links" data-glossary-links>
+    <p>{{ include.label | default: 'From The Glossary' }}</p>
+    <ul>
+      {% for glossary_id in glossary_ids %}
+        {% unless glossary_id == include.except %}
+          {% assign glossary_concept = site.glossary | where: 'concept_id', glossary_id | first %}
+          <li><a href="{{ glossary_concept.url | relative_url }}">{{ glossary_concept.title | escape }}</a></li>
+        {% endunless %}
+      {% endfor %}
+    </ul>
+  </div>
+{% endif %}

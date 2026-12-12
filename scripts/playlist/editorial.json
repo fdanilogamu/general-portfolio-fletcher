@@ -1,6 +1,8 @@
 {
   "title_ids": {
-    "Español Yearn": "playlist-cfa22f8f1b3e52bb"
+    "Español Yearn": "playlist-cfa22f8f1b3e52bb",
+    "Español romanticon": "playlist-38e5006bf8723a09",
+    "Español romanticoso": "playlist-38e5006bf8723a09"
   },
   "exhibition_exclusions": [
     {
@@ -17,6 +19,11 @@
       "title": "Songs I can actually sing",
       "id": "playlist-ae8cb56849e0ef47",
       "source": "Fletcher, catalogue-wide Batch 006 handoff"
+    },
+    {
+      "title": "R I P Canceled Artists",
+      "id": "playlist-b252ada827a2fb82",
+      "source": "Fletcher, catalogue-wide Batch 007 handoff"
     }
   ],
   "retired_legacy_spotify_ids": [

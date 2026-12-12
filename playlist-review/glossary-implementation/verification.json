@@ -1,0 +1,21 @@
+{
+  "concepts": 12,
+  "relationships": 45,
+  "playlists": 42,
+  "counts": {
+    "creatures": 3,
+    "despecho": 3,
+    "lime": 1,
+    "marshmallow": 1,
+    "pain": 3,
+    "picky": 13,
+    "romanticoso": 4,
+    "rush": 3,
+    "soda": 4,
+    "solle": 8,
+    "stifled": 1,
+    "tweaky": 1
+  },
+  "replays": 84,
+  "matchingCompleteRankings": true
+}
