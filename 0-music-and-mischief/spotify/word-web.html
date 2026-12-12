@@ -6,7 +6,6 @@ permalink: /0-things-i-do-for-fun/spotify/word-web.html
 ---
 
 <main class="playlist-exhibition word-web" aria-labelledby="playlist-page-title">
-  <p class="playlist-trail"><a href="{{ '/0-things-i-do-for-fun/spotify/spotify.html' | relative_url }}">Playlist Journey</a></p>
   <h1 id="playlist-page-title" class="playlist-header">Word Web</h1>
   <p id="word-web-instructions">Pick words for how you want the music to feel.</p>
   <form data-word-web data-source="{{ '/0-things-i-do-for-fun/spotify/word-web-data.json' | relative_url }}" aria-describedby="word-web-instructions" hidden>
@@ -22,7 +21,7 @@ permalink: /0-things-i-do-for-fun/spotify/word-web.html
       <ul id="word-web-search-matches" aria-label="Matching words" hidden></ul>
     </div>
     <div class="word-web-field" role="group" aria-label="Words">
-      {% assign terms = site.data.word_web_terms | sort_natural: "label" %}
+      {% assign terms = site.data.word_web_active_terms | sort_natural: "label" %}
       {% for term in terms %}
       <button type="button" class="word-web-word" aria-pressed="false">{{ term.label | escape }}</button>
       {% endfor %}

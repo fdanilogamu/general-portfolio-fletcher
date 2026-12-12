@@ -6,7 +6,6 @@ permalink: /0-things-i-do-for-fun/spotify/energy.html
 ---
 
 <main class="playlist-exhibition playlist-entrance" aria-labelledby="playlist-page-title">
-  <p class="playlist-trail"><a href="{{ '/0-things-i-do-for-fun/spotify/spotify.html' | relative_url }}">Playlist Journey</a></p>
   <h1 id="playlist-page-title">My never-ending quest for the perfect playlist</h1>
   {% capture playlist_source %}{% include_relative spotify.md %}{% endcapture %}
   {% assign playlist_body = playlist_source | split: '---' | last %}

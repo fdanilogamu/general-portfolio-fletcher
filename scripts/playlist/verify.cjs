@@ -33,7 +33,7 @@ async function verify() {
         await page.locator('.playlist-exhibition').waitFor();
         assert(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), route);
         assert.deepEqual(await page.locator('.playlist-navigation a').allTextContents(),
-          route === archive + 'spotify.html' ? [] : ['Browse by energy', 'Word Web', 'The Glossary']);
+          route === archive + 'spotify.html' ? [] : ['Playlist Journey', 'Browse by energy', 'Word Web', 'The Glossary']);
       };
       const shot = async stage => {
         if (label === 'mobile' && stage === '3-group') {

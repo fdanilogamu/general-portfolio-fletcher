@@ -37,8 +37,9 @@ async function verify() {
   assert.deepEqual(Object.keys(raw.artistEnrichment.profiles).sort(), Object.keys(raw.catalog).sort());
   const jack = records.find(record => record.title === 'Jack jams').id;
   assert(data.artistEvidence[jack].Groovy.artists.includes('Jack Johnson'));
-  const jackResult = recommend(data, ['Groovy'], records.length).find(row => row.id === jack);
-  const jackExplanation = describeMatch(jackResult, data);
+  const legacy = { ...data, contextual: undefined };
+  const jackResult = recommend(legacy, ['Groovy'], records.length).find(row => row.id === jack);
+  const jackExplanation = describeMatch(jackResult, legacy);
   assert(!jackExplanation.labels.includes('Groovy'));
   assert.match(jackExplanation.possible, /Possible groovy connection.*Johnson/);
   const artistEdit = structuredClone(raw);
@@ -71,8 +72,8 @@ async function verify() {
     strength: -1, review: 'corrected', evidence: raw.catalog[enrichedId],
   };
   assert.equal(enrichWordWeb(stale).editorial.associations[enrichedId][enrichedTerm].strength, -1);
-  assert.equal(data.terms.length, 87);
-  assert.equal(new Set(data.terms.map(term => term.label)).size, 87);
+  assert.equal(data.terms.length, 107);
+  assert.equal(new Set(data.terms.map(term => term.label)).size, data.terms.length);
   assert.deepEqual(data.model.labels, data.terms.map(term => term.label));
   for (const [file, hash] of Object.entries(data.model.inputSha256)) {
     const input = fs.readFileSync(path.resolve(__dirname, '../../_data', file), 'utf8').replace(/^\uFEFF/, '').replace(/\r\n/g, '\n');
@@ -84,8 +85,8 @@ async function verify() {
   for (const record of records) {
     assert.equal(data.catalog[record.id], record.vibe);
     const profile = data.model.profiles[record.id];
-    assert.equal(profile.affinity.length, 87);
-    assert.equal(profile.passage.length, 87);
+    assert.equal(profile.affinity.length, data.terms.length);
+    assert.equal(profile.passage.length, data.terms.length);
     assert(profile.excerpts.every(excerpt => record.vibe.includes(excerpt)));
   }
   for (const [id, terms] of Object.entries(raw.editorial.associations)) {
@@ -108,7 +109,7 @@ async function verify() {
   assert.equal(new Set(fullRank.map(row => row.id)).size, portfolio);
   assert.deepEqual(recommend(data, []), []);
   const overrideId = fullRank.at(-1).id;
-  const revised = structuredClone(data);
+  const revised = structuredClone(legacy);
   revised.editorial.associations[overrideId] = Object.fromEntries(queries[0].map(label => [
     label, { strength: 1, review: 'corrected', evidence: data.catalog[overrideId] },
   ]));
@@ -214,8 +215,8 @@ async function verify() {
           }
           for (const label of row.presentation.labels) {
             const facet = row.facets.find(item => item.label === label);
-            assert.equal(facet.source, 'editorial');
-            assert(data.catalog[row.id].includes(facet.evidence));
+            assert(['editorial', 'contextual'].includes(facet.source));
+            if (facet.source === 'editorial') assert(data.catalog[row.id].includes(facet.evidence));
           }
           const record = records.find(record => record.id === row.id);
           const hero = card.getByRole('heading', { name: row.title, exact: true });
@@ -275,7 +276,7 @@ async function verify() {
       assert.equal(dataRequests, 1);
       assert.deepEqual(errors, []);
       await context.close();
-      console.log(`${name}: 87 words, layout, keyboard, explicit submission, ranking and playlist cards verified`);
+      console.log(`${name}: ${allTerms.length} words, layout, keyboard, explicit submission, ranking and playlist cards verified`);
     }
   } finally {
     await browser.close();

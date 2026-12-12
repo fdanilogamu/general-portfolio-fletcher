@@ -12,10 +12,13 @@ export function describeMatch(result, { settings, explanations = {}, activeEnric
     .sort((left, right) => right.affinity - left.affinity);
   const labels = documented.map(facet => facet.label);
   const inferred = result.facets
-    .filter(facet => additions[facet.label] && additions[facet.label].kind !== 'canonical' &&
+    .filter(facet => !['suppressed', 'contextual', 'qualified'].includes(facet.source) &&
+      additions[facet.label] && additions[facet.label].kind !== 'canonical' &&
       facet.affinity >= settings.evidenceFloor)
     .sort((a, b) => b.affinity - a.affinity);
-  const uncovered = result.facets.filter(facet => !labels.includes(facet.label) &&
+  const contextual = result.facets.filter(facet => facet.source === 'contextual');
+  const qualified = result.facets.filter(facet => facet.source === 'qualified');
+  const uncovered = result.facets.filter(facet => !['contextual', 'qualified'].includes(facet.source) && !labels.includes(facet.label) &&
     facet.label !== inferred[0]?.label).map(facet => facet.label);
   const notes = [...new Set(documented.map(facet => facet.evidence))].slice(0, 2);
   const reasons = notes.map(evidence => {
@@ -24,13 +27,30 @@ export function describeMatch(result, { settings, explanations = {}, activeEnric
     const terms = documented.filter(facet => facet.evidence === evidence).map(facet => facet.label);
     return `For ${terms.join(' and ')}, the notes say “${concise(evidence)}”`;
   });
+  if (contextual.length) {
+    const first = contextual.find(facet => facet.descriptor) ?? contextual[0];
+    const broadlySupported = contextual.filter(facet => facet.scope !== 'examples');
+    const representative = contextual.filter(facet => facet.scope === 'examples');
+    if (broadlySupported.length) {
+      const extra = broadlySupported.length > 3 ? ' and other selected qualities' : '';
+      const terms = broadlySupported.slice(0, 3).map(facet => facet.label).join(', ');
+      reasons.push(`The playlist review supports ${terms}${extra}.`);
+    }
+    if (representative.length) {
+      reasons.push(`Representative tracks illustrate ${representative.slice(0, 2).map(facet => facet.label).join(' and ')}.`);
+    }
+    if (first.descriptor) reasons.push(`The review described its ${first.label.toLowerCase()} character as ${first.descriptor.toLowerCase()}.`);
+  }
+  if (qualified.length) {
+    reasons.push(`The curator approved ${qualified.map(facet => facet.label).join(', ')} as a discovery connection with a qualified fit.`);
+  }
 
   const modelSuggestion = !notes.length && !inferred.length && result.facets
     .filter(facet => facet.source === 'model' && facet.affinity >= settings.evidenceFloor && facet.evidence)
     .sort((left, right) => right.affinity - left.affinity)[0];
 
   return {
-    labels,
+    labels: [...labels, ...contextual.filter(facet => facet.scope !== 'examples').map(facet => facet.label)],
     reason: reasons.join(' '),
     possible: inferred.length ? `Possible ${inferred[0].label.toLowerCase()} connection. ${additions[inferred[0].label].reason}` : modelSuggestion ?
       `For ${modelSuggestion.label}, the model surfaced this related passage from the notes. “${concise(modelSuggestion.evidence)}”` : '',

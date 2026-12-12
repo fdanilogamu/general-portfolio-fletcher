@@ -15,7 +15,9 @@ async function verify() {
     const base = process.argv[2];
     await page.goto(base + prefix + 'word-web.html');
     const data = enrichWordWeb(await (await page.request.get(base + prefix + 'word-web-data.json')).json());
-    assert.equal(data.terms.length, 87);
+    assert.equal(data.terms.length, 107);
+    assert(data.terms.some(term => term.label === 'Buoyant' &&
+      term.meaning === 'Music that conveys a sense of effortless flotation, gently carried by its rhythmic or melodic movement.'));
     const results = page.locator('[data-word-web-matches] article');
     for (const {query} of replayQueries) {
       const ids = recommend(data, query).map(row=>row.id);
@@ -73,6 +75,11 @@ async function verify() {
     assert(await mobile.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
     await search.press('Escape');
     assert.equal(await search.inputValue(),'');
+    await search.fill('float');
+    assert.equal(await mobile.locator('[data-word-search-status]').textContent(),'No matching words.');
+    await search.fill('bUoY');
+    await resultList.getByRole('button',{name:'Buoyant',exact:true}).tap();
+    assert.equal(await mobile.locator('.word-web-field').getByRole('button',{name:'Buoyant',exact:true}).getAttribute('aria-pressed'),'true');
     await search.fill('groov');
     await mobile.getByRole('button',{name:'Clear selection'}).click();
     assert.equal(await resultList.getByRole('button',{name:'Groovy',exact:true}).getAttribute('aria-disabled'),'false');

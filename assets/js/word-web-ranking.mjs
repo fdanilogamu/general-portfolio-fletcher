@@ -21,7 +21,7 @@ function explain(facets, settings) {
   return `${lead}: ${evidence}${complete ? '' : ' The notes leave part of your selection unconfirmed.'}`;
 }
 
-export function recommend({ terms, model, editorial, settings, catalog }, selection, limit = 3) {
+export function recommend({ terms, model, editorial, settings, catalog, contextual }, selection, limit = 3) {
   const selected = new Set(selection);
   const active = terms.flatMap((term, index) => selected.has(term.label) ? [{ ...term, index }] : []);
   if (!active.length) return [];
@@ -33,21 +33,45 @@ export function recommend({ terms, model, editorial, settings, catalog }, select
 
   return Object.entries(catalog).map(([id, vibe]) => {
     const profile = model.profiles[id];
+    const context = contextual?.profiles[id];
+    const related = new Set(context?.related.filter(group => group.every(label => selected.has(label))).flat());
     const facets = active.map(term => {
       const edit = editorial.associations[id]?.[term.label];
       const similarity = model.labels[term.index] === term.label ? profile?.affinity[term.index] / 1000 : NaN;
       const usable = Number.isFinite(similarity) && !settings.editorialOnly.includes(term.label);
       const weight = 1 / groupSizes.get(term.family || term.label);
-      if (edit && vibe.includes(edit.evidence)) {
-        return { label: term.label, source: 'editorial', review: edit.review, affinity: edit.strength, evidence: edit.evidence, weight };
+      const suppression = contextual?.suppressions[id]?.[term.label];
+      if (suppression === 'rejected') {
+        return { label: term.label, source: 'suppressed', affinity: 0, evidence: '', weight };
       }
-      if (usable) {
-        const affinity = settings.modelWeight * clamp((similarity - settings.modelFloor) /
-          (settings.modelCeiling - settings.modelFloor), 0, 1);
-        const evidence = profile.excerpts[profile.passage[term.index]];
-        return { label: term.label, source: 'model', affinity, evidence: vibe.includes(evidence) ? evidence : '', weight };
+      const reviewed = context?.terms[term.label];
+      if (reviewed?.kind === 'qualified') {
+        return { label: term.label, source: 'qualified', affinity: contextual.affinities.qualified, evidence: '', weight };
       }
-      return { label: term.label, source: 'unknown', affinity: 0, evidence: '', weight };
+      const legacy = () => {
+        if (edit && vibe.includes(edit.evidence)) {
+          return { label: term.label, source: 'editorial', review: edit.review, affinity: edit.strength, evidence: edit.evidence, weight };
+        }
+        if (usable) {
+          const affinity = settings.modelWeight * clamp((similarity - settings.modelFloor) /
+            (settings.modelCeiling - settings.modelFloor), 0, 1);
+          const evidence = profile.excerpts[profile.passage[term.index]];
+          return { label: term.label, source: 'model', affinity, evidence: vibe.includes(evidence) ? evidence : '', weight };
+        }
+        return { label: term.label, source: 'unknown', affinity: 0, evidence: '', weight };
+      };
+      const prior = legacy();
+      if (!reviewed ||
+          (prior.affinity <= 0 && prior.source === 'editorial' && ['reviewed', 'corrected'].includes(prior.review))) return prior;
+      const isRelated = related.has(term.label);
+      const descriptor = context.descriptors[term.label];
+      const lift = isRelated ? contextual.affinities.relatedLift : descriptor ? contextual.affinities.descriptorLift : 0;
+      const floor = reviewed.kind === 'reaffirmed' && prior.affinity >= settings.evidenceFloor
+        ? prior.affinity : contextual.affinities[reviewed.scope];
+      const affinity = Math.max(prior.affinity, Math.min(1, floor + lift));
+      if (affinity === prior.affinity) return prior;
+      return { label: term.label, source: 'contextual', affinity, evidence: '', weight, scope: reviewed.scope,
+        ...(descriptor ? { descriptor } : {}), ...(isRelated ? { related: true } : {}) };
     });
     const average = facets.reduce((sum, facet) => sum + facet.affinity * facet.weight, 0) / groupSizes.size;
     // A continuous shortfall penalty rewards breadth without counting matched labels.

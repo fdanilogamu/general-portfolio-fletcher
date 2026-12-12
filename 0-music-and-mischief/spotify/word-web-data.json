@@ -3,8 +3,9 @@ layout: null
 permalink: /0-things-i-do-for-fun/spotify/word-web-data.json
 ---
 {
-  "terms": {{ site.data.word_web_terms | jsonify }},
-  "model": {{ site.data.word_web_semantic | jsonify }},
+  "terms": {{ site.data.word_web_active_terms | jsonify }},
+  "model": {{ site.data.word_web_active_semantic | jsonify }},
+  "contextual": {{ site.data.word_web_contextual | jsonify }},
   "editorial": {{ site.data.word_web_editorial | jsonify }},
   "enrichment": {{ site.data.word_web_enrichment | jsonify }},
   "artistEnrichment": {{ site.data.word_web_artist_enrichment | jsonify }},

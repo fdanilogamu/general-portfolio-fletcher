@@ -43,7 +43,11 @@ def encode(texts, tokenizer, session):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("model_directory", type=Path)
-    directory = parser.parse_args().model_directory
+    parser.add_argument("--terms", default="word_web_terms.json")
+    parser.add_argument("--output", default="word_web_semantic.json")
+    parser.add_argument("--preserve-prefix", type=Path)
+    args = parser.parse_args()
+    directory = args.model_directory
     tokenizer_file = directory / "tokenizer.json"
     model_file = directory / "model_quantized.onnx"
     tokenizer = Tokenizer.from_file(str(tokenizer_file))
@@ -52,7 +56,7 @@ def main():
     options = onnxruntime.SessionOptions()
     options.intra_op_num_threads = 1
     session = onnxruntime.InferenceSession(str(model_file), sess_options=options, providers=["CPUExecutionProvider"])
-    terms = read("word_web_terms.json")
+    terms = read(args.terms)
     records = read("playlists.json")
     term_vectors = encode([f"{term['label']}: {term['meaning']}" for term in terms], tokenizer, session)
     whole_vectors = encode([record["vibe"] for record in records], tokenizer, session)
@@ -67,7 +71,7 @@ def main():
         "tokenizerSha256": digest(tokenizer_file),
         "inputSha256": {
             file: hashlib.sha256((DATA / file).read_text(encoding="utf-8-sig").encode("utf-8")).hexdigest()
-            for file in ("playlists.json", "word_web_terms.json")
+            for file in ("playlists.json", args.terms)
         },
         "labels": [term["label"] for term in terms],
         "profiles": {},
@@ -83,7 +87,19 @@ def main():
             "excerpts": excerpts,
         }
         offset += len(excerpts)
-    path = DATA / "word_web_semantic.json"
+    if args.preserve_prefix:
+        prior = json.loads(args.preserve_prefix.read_text(encoding="utf-8-sig"))
+        width = len(prior["labels"])
+        assert output["labels"][:width] == prior["labels"]
+        assert output["inputSha256"]["playlists.json"] == prior["inputSha256"]["playlists.json"]
+        assert output["modelSha256"] == prior["modelSha256"]
+        assert output["tokenizerSha256"] == prior["tokenizerSha256"]
+        for identity, profile in output["profiles"].items():
+            previous = prior["profiles"][identity]
+            assert profile["excerpts"] == previous["excerpts"]
+            for field in ("affinity", "passage"):
+                profile[field][:width] = previous[field]
+    path = DATA / args.output
     path.write_text(json.dumps(output, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     print(f"Wrote {len(records)} profiles × {len(terms)} terms")
 

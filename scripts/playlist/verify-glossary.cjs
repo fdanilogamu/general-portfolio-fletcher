@@ -25,7 +25,7 @@ async function verify() {
         await page.locator('main').waitFor();
         assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),route+' overflow');
         const tabs=page.locator('.playlist-navigation a');
-        assert.deepEqual(await tabs.allTextContents(),route===root+'spotify.html'?[]:['Browse by energy','Word Web','The Glossary']);
+        assert.deepEqual(await tabs.allTextContents(),route===root+'spotify.html'?[]:['Playlist Journey','Browse by energy','Word Web','The Glossary']);
       };
       const shot=async name=>{
         await page.locator('main').evaluate(element=>element.scrollIntoView({block:'start'}));

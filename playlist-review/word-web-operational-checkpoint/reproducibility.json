@@ -1,0 +1,18 @@
+{
+  "previousCommit": "cd0bd84d877bfb7252c4e1d17183570839945f06",
+  "previousVocabulary": "_data/word_web_terms.json",
+  "previousProfiles": "_data/word_web_semantic.json",
+  "activeSha256": {
+    "_data/word_web_active_terms.json": "99c02e1b2f518e98298d4866ea4d12abf28f97cb5d2d18a65696ef95b65cd050",
+    "_data/word_web_active_semantic.json": "c2a214d99cb9b1ae6adfe9607a827169f7bb3bb45fb0090a4da3f3c0043df44e",
+    "_data/word_web_contextual.json": "9bfd8f66d98737f926a0253146ab533c5a3ae917127a3d62e7c10a335fc24880",
+    "assets/js/word-web-ranking.mjs": "22754c908e3c18c6f85a1840ceba0dbf11421386aca0bac0e108e8bfccd10636",
+    "assets/js/word-web-enrichment.mjs": "693d72ac40134a60e9f320c0377e76a18522521330b36dcd4e9e6ac316d6a43a",
+    "assets/js/word-web-explanations.mjs": "8dd03758ee6330b3073fb5d93187f866646fc60f0bed4f9713bfa8165b65690f",
+    "_data/playlists.json": "69fbdab925f20f56be276523fcfe4f72e9e5ce927e015caf6d82c0cf5579020a",
+    "_data/word_web_editorial.json": "0f1c7b956a1ae336625c27b0420513731939366c2f9b1c822e82c89fd9396ac9",
+    "_data/word_web_enrichment.json": "207b93500f9611d8c8bc60b42d9c05dce7fecb3b3527cddcf90b54159213c1d7",
+    "_data/word_web_artist_enrichment.json": "7b5550f1fd2565fcf8a1b967da38f816a78152a3c153c89e7c2b3e6c9d364267",
+    "_data/word_web_settings.json": "ff4a458f3da914fa83fd327929b7468ab32bd2a230b2463e4ae9411b17b50603"
+  }
+}
