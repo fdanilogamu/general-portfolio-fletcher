@@ -15,6 +15,12 @@ permalink: /0-things-i-do-for-fun/spotify/word-web.html
       <button class="word-web-clear" type="button">Clear selection</button>
       <p role="status" data-word-web-status></p>
     </div>
+    <div class="word-web-search" role="search" aria-label="Word Web vocabulary">
+      <label for="word-web-search">Search the vocabulary</label>
+      <input id="word-web-search" type="search" placeholder="Find a word…" autocomplete="off" aria-controls="word-web-search-matches">
+      <p class="word-web-search-status" data-word-search-status role="status"></p>
+      <ul id="word-web-search-matches" aria-label="Matching words" hidden></ul>
+    </div>
     <div class="word-web-field" role="group" aria-label="Words">
       {% assign terms = site.data.word_web_terms | sort_natural: "label" %}
       {% for term in terms %}

@@ -1,0 +1,125 @@
+{
+  "batch": "014",
+  "source": "Fletcher and George 82, catalogue-wide Batch 008 handoff",
+  "buoyant": {
+    "definitionVersion": 2,
+    "explicitRejection": {
+      "id": "playlist-a528b4ccc3f5be13",
+      "title": "Bumpin' Somethin'"
+    },
+    "unrenewedEarlierEvidence": [
+      {
+        "id": "playlist-3893ffe7d5ea5bcb",
+        "title": "The king of Pawp"
+      },
+      {
+        "id": "playlist-38e5006bf8723a09",
+        "title": "Español romanticoso"
+      }
+    ],
+    "strongPositive": {
+      "id": "playlist-22e86c7836d8822c",
+      "title": "Surfer Chic"
+    },
+    "rule": "Bounce, rhythmic lift and energetic enjoyment alone do not establish effortless flotation."
+  },
+  "retrospectiveReassessments": [
+    {
+      "term": "Theatrical",
+      "status": "deferred retrospective reassessment",
+      "negativeReferences": [
+        {
+          "id": "playlist-c4157a49ba6cffe6",
+          "title": "Salsita Sabrosa"
+        },
+        {
+          "id": "playlist-38e5006bf8723a09",
+          "title": "Español romanticoso"
+        }
+      ]
+    },
+    {
+      "term": "Anthemic",
+      "status": "deferred retrospective reassessment",
+      "negativeReferences": [
+        {
+          "id": "playlist-4b850d75e763abea",
+          "title": "Jerry 2"
+        },
+        {
+          "id": "playlist-38e5006bf8723a09",
+          "title": "Español romanticoso"
+        }
+      ]
+    }
+  ],
+  "curatorFeedback": {
+    "quote": "If everything is theatrical and anthemic, nothing is. You're going ‘buoyant’ on that word.",
+    "source": "Fletcher, review 111",
+    "reference": {
+      "id": "playlist-38e5006bf8723a09",
+      "title": "Español romanticoso"
+    }
+  },
+  "screeningRule": "Expressive singing, emotional intensity and expansive arrangements alone are insufficient for Theatrical or Anthemic. Existing definitions and validated positives are preserved.",
+  "tropical": {
+    "reaffirmed": [
+      {
+        "id": "playlist-a528b4ccc3f5be13",
+        "title": "Bumpin' Somethin'"
+      },
+      {
+        "id": "playlist-38e5006bf8723a09",
+        "title": "Español romanticoso"
+      }
+    ],
+    "additional": [
+      {
+        "id": "playlist-19f29927d8c49b71",
+        "title": "Duets"
+      },
+      {
+        "id": "playlist-c4157a49ba6cffe6",
+        "title": "Salsita Sabrosa"
+      },
+      {
+        "id": "playlist-b0c224bf7b9b3630",
+        "title": "Weyo weyo"
+      }
+    ],
+    "rule": "Distinguish musical character from genre or geography."
+  },
+  "angular": {
+    "positive": {
+      "id": "playlist-fbe5692901a2adb2",
+      "title": "Evil Boy Playlist"
+    },
+    "rule": "Continue applying the established stricter threshold."
+  },
+  "catchAll": {
+    "reference": {
+      "id": "playlist-c4157a49ba6cffe6",
+      "title": "Salsita Sabrosa"
+    },
+    "collectionRejections": [
+      "Sad",
+      "Heartbroken"
+    ],
+    "representativeTracks": [
+      "Mi Desengaño",
+      "Tú Me Haces Falta"
+    ]
+  },
+  "naturalUse": {
+    "case": "D",
+    "reference": {
+      "id": "playlist-fbe5692901a2adb2",
+      "title": "Evil Boy Playlist"
+    },
+    "validated": [
+      "Chaotic",
+      "Heavy",
+      "Mischievous"
+    ]
+  }
+}

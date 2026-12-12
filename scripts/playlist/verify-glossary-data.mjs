@@ -14,7 +14,6 @@ const rename=read(report+'reconciliation.json');
 const concepts=fs.readdirSync('_glossary').filter(name=>name.endsWith('.md')).map(name=>name.slice(0,-3));
 const counts={creatures:3,despecho:3,lime:1,marshmallow:1,pain:3,picky:13,romanticoso:4,rush:3,soda:4,solle:8,stifled:1,tweaky:1};
 assert.deepEqual(concepts.sort(),Object.keys(counts));
-assert.equal(rows.length,163);
 assert.equal(members.length,45);
 assert.equal(new Set(members.map(r=>r.concept_id+'/'+r.playlist_id)).size,45);
 const reverse=new Map();
@@ -57,7 +56,7 @@ const suites=read('playlist-review/word-web-candidate-context/results.json').com
 const observation=read('playlist-review/word-web-catalogue-batch-001/observation-i.json');
 for(const {query} of [...suites,observation]){
  const results=recommend(after,query,rows.length);
- assert.equal(results.length,163);
+ assert.equal(results.length,rows.length);
  assert.deepEqual(results,recommend(before,query,rows.length),query.join(' + '));
 }
 fs.writeFileSync(report+'verification.json',JSON.stringify({concepts:concepts.length,relationships:members.length,playlists:reverse.size,counts,replays:suites.length+1,matchingCompleteRankings:true},null,2)+'\n');

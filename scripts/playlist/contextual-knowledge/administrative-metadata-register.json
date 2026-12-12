@@ -1184,5 +1184,95 @@
       "source": "Screenshot observations supplied in Batch 007 handoff",
       "confirmedCount": 17
     }
+  ],
+  "batch014": [
+    {
+      "id": "playlist-4b850d75e763abea",
+      "title": "Jerry 2",
+      "review": 103,
+      "source": "Screenshot observations supplied in Batch 008 handoff",
+      "observedCount": 16
+    },
+    {
+      "id": "playlist-19f29927d8c49b71",
+      "title": "Duets",
+      "review": 105,
+      "source": "Screenshot observations supplied in Batch 008 handoff",
+      "observedCount": 35
+    },
+    {
+      "id": "playlist-a528b4ccc3f5be13",
+      "title": "Bumpin' Somethin'",
+      "review": 106,
+      "source": "Screenshot observations supplied in Batch 008 handoff",
+      "observedCount": 17
+    },
+    {
+      "id": "playlist-c4157a49ba6cffe6",
+      "title": "Salsita Sabrosa",
+      "review": 107,
+      "source": "Screenshot observations supplied in Batch 008 handoff",
+      "partialSample": true,
+      "positions": [
+        [
+          1,
+          24
+        ],
+        [
+          42,
+          66
+        ],
+        [
+          100,
+          124
+        ],
+        [
+          208,
+          231
+        ]
+      ],
+      "dossierReportedCount": 282,
+      "greyedOutEntries": true,
+      "repeatedTitles": true
+    },
+    {
+      "id": "playlist-1d294642f750c39b",
+      "title": "Funky jams",
+      "review": 108,
+      "source": "Screenshot observations supplied in Batch 008 handoff",
+      "observedCount": 22
+    },
+    {
+      "id": "playlist-3893ffe7d5ea5bcb",
+      "title": "The king of Pawp",
+      "review": 109,
+      "source": "Screenshot observations supplied in Batch 008 handoff",
+      "observedCount": 19
+    },
+    {
+      "id": "playlist-fbe5692901a2adb2",
+      "title": "Evil Boy Playlist",
+      "review": 110,
+      "source": "Screenshot observations supplied in Batch 008 handoff",
+      "observedCount": 17
+    },
+    {
+      "id": "playlist-38e5006bf8723a09",
+      "title": "Español romanticoso",
+      "review": 111,
+      "source": "Screenshot observations supplied in Batch 008 handoff",
+      "numberedEntries": 44,
+      "repeatedTitles": true
+    },
+    {
+      "id": "playlist-b0c224bf7b9b3630",
+      "title": "Weyo weyo",
+      "review": 112,
+      "source": "Screenshot observations supplied in Batch 008 handoff",
+      "numberedEntries": 29,
+      "apparentlyUnavailableTracks": [
+        "Keep You"
+      ]
+    }
   ]
 }

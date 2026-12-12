@@ -1,0 +1,339 @@
+{
+  "record": {
+    "branch": "medium",
+    "group": "Feeling a little strange",
+    "title": "Music we don't know",
+    "vibe": "Songs Gale and I discovered while playing Music we don't know and ended up liking enough to keep.",
+    "route": "/0-things-i-do-for-fun/spotify/medium/feeling_a_little_strange.html",
+    "id": "playlist-c3e48551b1741698"
+  },
+  "source": "Fletcher, catalogue-wide Batch 008 handoff, decision 104",
+  "status": "excluded from exhibition",
+  "decision": 104,
+  "originalCataloguePosition": 89,
+  "artworkInventory": [
+    {
+      "branch": "medium",
+      "group": "Feeling a little strange",
+      "route": "/0-things-i-do-for-fun/spotify/medium/feeling_a_little_strange.html",
+      "playlists": [
+        {
+          "title": "Music we don't know",
+          "id": "playlist-c3e48551b1741698"
+        }
+      ]
+    }
+  ],
+  "expandedEvidence": {
+    "id": "playlist-c3e48551b1741698",
+    "title": "Music we don't know",
+    "branch": "medium",
+    "group": "Feeling a little strange",
+    "snapshot": "e0d29fa44d822b7e4d3f6152c66a6477cf9d200f45cf5739f783149f21883ee5",
+    "individuallyReviewed": false,
+    "sourceBatch": null,
+    "screeningNote": "Shared discovery is the selection method; no common sound is established.",
+    "assessments": {
+      "Abrasive": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Angular": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Anthemic": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Bittersweet": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Buoyant": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Ceremonial": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Defiant": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Earnest": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Ethereal": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Hypnotic": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Immersive": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Irreverent": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Propulsive": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Restrained": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Sociable": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Spiteful": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Texturally rich": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Unhurried": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Visceral": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      },
+      "Viscous": {
+        "status": "unresolved",
+        "scope": "unspecified",
+        "reason": "No discriminating evidence established in this screen."
+      }
+    }
+  },
+  "productionEvidence": {
+    "semantic": {
+      "affinity": [
+        143,
+        282,
+        233,
+        321,
+        232,
+        168,
+        187,
+        90,
+        153,
+        235,
+        183,
+        163,
+        166,
+        235,
+        68,
+        142,
+        47,
+        195,
+        226,
+        444,
+        74,
+        67,
+        78,
+        85,
+        102,
+        155,
+        139,
+        301,
+        188,
+        69,
+        173,
+        153,
+        232,
+        287,
+        145,
+        114,
+        155,
+        154,
+        280,
+        327,
+        416,
+        227,
+        298,
+        150,
+        312,
+        350,
+        288,
+        266,
+        116,
+        172,
+        170,
+        76,
+        134,
+        172,
+        87,
+        40,
+        117,
+        73,
+        120,
+        179,
+        198,
+        246,
+        102,
+        104,
+        212,
+        233,
+        465,
+        359,
+        289,
+        437,
+        475,
+        394,
+        393,
+        396,
+        78,
+        152,
+        322,
+        344,
+        287,
+        316,
+        298,
+        265,
+        203,
+        194,
+        420,
+        369,
+        222
+      ],
+      "passage": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "excerpts": [
+        "Songs Gale and I discovered while playing Music we don't know and ended up liking enough to keep."
+      ]
+    },
+    "editorial": null,
+    "enrichment": {
+      "snapshot": "[\"Songs Gale and I discovered while playing Music we don't know and ended up liking enough to keep.\",\"Music we don't know\",null,null,null,null,null]",
+      "existing": [],
+      "associations": {},
+      "assessment": "no new supported association above the existing representation"
+    },
+    "artist_enrichment": {
+      "snapshot": "[\"Songs Gale and I discovered while playing Music we don't know and ended up liking enough to keep.\",\"Music we don't know\",null,null,null,null,null]",
+      "scope": "specific collection",
+      "shape": "no artists",
+      "assessment": "Representative artists are unavailable.",
+      "associations": {}
+    },
+    "explanations": null
+  }
+}

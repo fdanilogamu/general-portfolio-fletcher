@@ -5,7 +5,11 @@ import { renderMatchExplanation } from './word-web-explanations.mjs';
 const form = document.querySelector('[data-word-web]');
 const field = form.querySelector('.word-web-field');
 const words = [...field.querySelectorAll('button')];
+const wordButtons = new Map(words.map(button => [button.textContent.trim(), button]));
 const selected = new Set();
+const search = form.querySelector('#word-web-search');
+const searchMatches = form.querySelector('#word-web-search-matches');
+const searchStatus = form.querySelector('[data-word-search-status]');
 const submit = form.querySelector('[type="submit"]');
 const status = form.querySelector('[data-word-web-status]');
 const results = document.querySelector('.word-web-results');
@@ -60,13 +64,73 @@ function selectionStatus() {
   status.textContent = selected.size ? `${selected.size} selected` : '';
 }
 
-for (const button of words) {
+function setSelection(label, on) {
+  if (on) selected.add(label);
+  else selected.delete(label);
+  wordButtons.get(label).setAttribute('aria-pressed', String(on));
+  selectionStatus();
+}
+
+function renderSearch() {
+  const query = search.value.trim().toLocaleLowerCase();
+  const matching = query ? [...wordButtons.keys()].filter(label => label.toLocaleLowerCase().includes(query)) : [];
+  searchMatches.replaceChildren(...matching.map(label => {
+    const item = document.createElement('li');
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.dataset.word = label;
+    const alreadySelected = selected.has(label);
+    button.textContent = alreadySelected ? `${label} (selected)` : label;
+    button.setAttribute('aria-disabled', String(alreadySelected));
+    item.append(button);
+    return item;
+  }));
+  searchMatches.hidden = !matching.length;
+  searchStatus.textContent = query
+    ? (matching.length ? `${matching.length} matching ${matching.length === 1 ? 'word' : 'words'}` : 'No matching words.')
+    : '';
+}
+
+function selectFromSearch(button) {
+  const label = button.dataset.word;
+  if (selected.has(label)) return;
+  setSelection(label, true);
+  search.value = '';
+  renderSearch();
+  search.focus();
+}
+
+search.addEventListener('input', renderSearch);
+searchMatches.addEventListener('click', event => {
+  const button = event.target.closest('[data-word]');
+  if (button) selectFromSearch(button);
+});
+
+search.addEventListener('keydown', event => {
+  if (event.key === 'Enter') {
+    event.preventDefault();
+    const first = searchMatches.querySelector('[aria-disabled="false"]');
+    if (first) selectFromSearch(first);
+  }
+  if (event.key === 'ArrowDown' && !searchMatches.hidden) {
+    event.preventDefault();
+    searchMatches.querySelector('button').focus();
+  }
+});
+
+form.querySelector('.word-web-search').addEventListener('keydown', event => {
+  if (event.key === 'Escape' && search.value) {
+    event.preventDefault();
+    search.value = '';
+    renderSearch();
+    search.focus();
+  }
+});
+
+for (const [label, button] of wordButtons) {
   button.addEventListener('click', () => {
-    const label = button.textContent.trim();
-    if (selected.has(label)) selected.delete(label);
-    else selected.add(label);
-    button.setAttribute('aria-pressed', String(selected.has(label)));
-    selectionStatus();
+    setSelection(label, !selected.has(label));
+    renderSearch();
   });
 }
 
@@ -74,6 +138,7 @@ form.querySelector('.word-web-clear').addEventListener('click', () => {
   selected.clear();
   for (const button of words) button.setAttribute('aria-pressed', 'false');
   status.textContent = 'Selection cleared.';
+  renderSearch();
 });
 
 form.addEventListener('submit', async event => {

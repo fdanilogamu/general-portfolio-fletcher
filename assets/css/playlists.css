@@ -350,6 +350,70 @@ button.playlist-action {
   background-size: 11px 11px;
 }
 
+.word-web-search {
+  max-width: 30rem;
+  margin-block: 0.65rem;
+}
+
+.word-web-search label {
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.word-web-search input,
+#word-web-search-matches button {
+  color: var(--playlist-card-text);
+  background: var(--playlist-card-background);
+  border: 1px solid var(--playlist-card-control-border);
+  border-radius: 0.3rem;
+  min-height: 44px;
+  box-sizing: border-box;
+  padding: 0.4rem 0.7rem;
+  font: inherit;
+}
+
+.word-web-search input {
+  max-width: 100%;
+  width: 17rem;
+}
+
+.word-web-search input::placeholder {
+  color: var(--playlist-card-text);
+  opacity: 1;
+}
+
+.word-web-search-status {
+  margin: 0.25rem 0;
+}
+
+.word-web-search-status:empty {
+  margin: 0;
+}
+
+#word-web-search-matches:not([hidden]) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  list-style: none;
+  padding: 0.4rem 0.3rem;
+  margin: 0;
+  max-height: 12rem;
+  overflow: auto;
+}
+
+#word-web-search-matches button[aria-disabled="false"] {
+  cursor: pointer;
+}
+
+#word-web-search-matches button:hover:not([aria-disabled="true"]) {
+  background: var(--playlist-card-hover);
+}
+
+.word-web-search :is(input, button):focus-visible {
+  outline: 2px solid var(--playlist-card-text);
+  outline-offset: -4px;
+}
+
 .word-web-word {
   position: absolute;
   inset: 0 auto auto 0;

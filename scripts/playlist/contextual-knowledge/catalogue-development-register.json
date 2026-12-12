@@ -7,28 +7,156 @@
       "provisionalMeaning": "Music whose absurdity, exaggeration or unexpected musical character contributes to its enjoyment.",
       "nominatedBy": "Fletcher",
       "examplesForFutureReview": [
-        {"id": "spotify-1TsWSkf7aMWDaonk8T7uXl", "source": "Fletcher explicitly identified an applicable example"},
-        {"id": "spotify-1XSeRcxDKcB5hMg5FMj1c7", "source": "George 82 nominated this example for future consideration"},
-        {"id": "spotify-1pQsFT1xFQb6ENtvNhfvlz", "source": "George 82 nominated this exploratory example during catalogue-wide review 064"},
-        {"id":"playlist-3cd39087743e9912","source":"George 82 nominated this exploratory example during catalogue-wide review 076"},
-        {"id": "playlist-874cbde203db687a", "source": "Fletcher confirmed Guilty Pleasures as an applicable deferred reference in review 089"}
+        {
+          "id": "spotify-1TsWSkf7aMWDaonk8T7uXl",
+          "source": "Fletcher explicitly identified an applicable example"
+        },
+        {
+          "id": "spotify-1XSeRcxDKcB5hMg5FMj1c7",
+          "source": "George 82 nominated this example for future consideration"
+        },
+        {
+          "id": "spotify-1pQsFT1xFQb6ENtvNhfvlz",
+          "source": "George 82 nominated this exploratory example during catalogue-wide review 064"
+        },
+        {
+          "id": "playlist-3cd39087743e9912",
+          "source": "George 82 nominated this exploratory example during catalogue-wide review 076"
+        },
+        {
+          "id": "playlist-874cbde203db687a",
+          "source": "Fletcher confirmed Guilty Pleasures as an applicable deferred reference in review 089"
+        }
       ],
       "status": "deferred nomination; no association generation"
     }
   ],
   "relativeProminenceExamples": [
-    {"id": "playlist-471d027ead4f928d", "term": "Bouncy", "value": 0.5, "source": "Fletcher, primary Batch 003"},
-    {"id": "spotify-0MxgeACTPofOJmqq44MStI", "term": "Familiar", "value": 1, "source": "Fletcher, primary Batch 003"},
-    {"id": "spotify-0MxgeACTPofOJmqq44MStI", "term": "Tropical", "value": 0.5, "source": "Fletcher, primary Batch 003"},
-    {"id": "spotify-7KwpKIvZSvFhPIhss5WSz5", "term": "Spiteful", "value": 0.5, "source": "Fletcher, catalogue-wide review 038"},
-    {"id": "spotify-4OMEiE7Ov86Agrc8mLJ0qf", "term": "Tropical", "value": 0.5, "source": "Fletcher, catalogue-wide review 057"},
-    {"id": "spotify-0ZbFfYyAdfaHYExDVq79Dl", "term": "Tropical", "value": 1.5, "source": "Fletcher, catalogue-wide review 062"}
+    {
+      "id": "playlist-471d027ead4f928d",
+      "term": "Bouncy",
+      "value": 0.5,
+      "source": "Fletcher, primary Batch 003"
+    },
+    {
+      "id": "spotify-0MxgeACTPofOJmqq44MStI",
+      "term": "Familiar",
+      "value": 1,
+      "source": "Fletcher, primary Batch 003"
+    },
+    {
+      "id": "spotify-0MxgeACTPofOJmqq44MStI",
+      "term": "Tropical",
+      "value": 0.5,
+      "source": "Fletcher, primary Batch 003"
+    },
+    {
+      "id": "spotify-7KwpKIvZSvFhPIhss5WSz5",
+      "term": "Spiteful",
+      "value": 0.5,
+      "source": "Fletcher, catalogue-wide review 038"
+    },
+    {
+      "id": "spotify-4OMEiE7Ov86Agrc8mLJ0qf",
+      "term": "Tropical",
+      "value": 0.5,
+      "source": "Fletcher, catalogue-wide review 057"
+    },
+    {
+      "id": "spotify-0ZbFfYyAdfaHYExDVq79Dl",
+      "term": "Tropical",
+      "value": 1.5,
+      "source": "Fletcher, catalogue-wide review 062"
+    }
   ],
   "calibration": [
-    {"term": "Buoyant", "rule": "Bounce, brightness, springiness, energy and melodic optimism do not establish buoyancy by themselves. Retain the approved definition while calibration continues.", "positiveReviews": [33, 34, 39], "rejectedReviews": [35, 36, 37, 40, 42]},
-    {"term": "Abrasive", "rule": "Grit, distortion and angularity do not independently establish frictional attack.", "positiveReviews": [35, 38], "rejectedReviews": [40, 41]},
-    {"term": "Hypnotic", "rule": "Rhythmic repetition can sustain athletic excitement without inducing hypnotic absorption.", "rejectedReviews": [37]},
-    {"term": "Defiant", "rule": "Determination, confidence, triumph and irreverence do not establish resistance on their own.", "rejectedReviews": [36, 42]},
-    {"term": "Earnest", "rule": "Earnest individual songs can coexist with an overall theatrical or irreverent selection without establishing Earnest at playlist level.", "rejectedReviews": [35]}
+    {
+      "term": "Buoyant",
+      "rule": "Bounce, brightness, springiness, energy and melodic optimism do not establish buoyancy by themselves. Retain the approved definition while calibration continues.",
+      "positiveReviews": [
+        33,
+        34,
+        39
+      ],
+      "rejectedReviews": [
+        35,
+        36,
+        37,
+        40,
+        42
+      ]
+    },
+    {
+      "term": "Abrasive",
+      "rule": "Grit, distortion and angularity do not independently establish frictional attack.",
+      "positiveReviews": [
+        35,
+        38
+      ],
+      "rejectedReviews": [
+        40,
+        41
+      ]
+    },
+    {
+      "term": "Hypnotic",
+      "rule": "Rhythmic repetition can sustain athletic excitement without inducing hypnotic absorption.",
+      "rejectedReviews": [
+        37
+      ]
+    },
+    {
+      "term": "Defiant",
+      "rule": "Determination, confidence, triumph and irreverence do not establish resistance on their own.",
+      "rejectedReviews": [
+        36,
+        42
+      ]
+    },
+    {
+      "term": "Earnest",
+      "rule": "Earnest individual songs can coexist with an overall theatrical or irreverent selection without establishing Earnest at playlist level.",
+      "rejectedReviews": [
+        35
+      ]
+    }
+  ],
+  "deferredRetrospectiveReassessments": [
+    {
+      "term": "Theatrical",
+      "status": "deferred retrospective reassessment",
+      "negativeReferences": [
+        {
+          "id": "playlist-c4157a49ba6cffe6",
+          "title": "Salsita Sabrosa"
+        },
+        {
+          "id": "playlist-38e5006bf8723a09",
+          "title": "Español romanticoso"
+        }
+      ],
+      "source": "Fletcher, review 111",
+      "quote": "If everything is theatrical and anthemic, nothing is. You're going ‘buoyant’ on that word.",
+      "replaceDefinition": false,
+      "reverseEarlierDecisions": false
+    },
+    {
+      "term": "Anthemic",
+      "status": "deferred retrospective reassessment",
+      "negativeReferences": [
+        {
+          "id": "playlist-4b850d75e763abea",
+          "title": "Jerry 2"
+        },
+        {
+          "id": "playlist-38e5006bf8723a09",
+          "title": "Español romanticoso"
+        }
+      ],
+      "source": "Fletcher, review 111",
+      "quote": "If everything is theatrical and anthemic, nothing is. You're going ‘buoyant’ on that word.",
+      "replaceDefinition": false,
+      "reverseEarlierDecisions": false
+    }
   ]
 }
