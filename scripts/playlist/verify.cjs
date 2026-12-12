@@ -32,6 +32,8 @@ async function verify() {
         assert.equal(response.status(), 200, route);
         await page.locator('.playlist-exhibition').waitFor();
         assert(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), route);
+        assert.deepEqual(await page.locator('.playlist-navigation a').allTextContents(),
+          route === archive + 'spotify.html' ? [] : ['Browse by energy', 'Word Web', 'The Glossary']);
       };
       const shot = async stage => {
         if (label === 'mobile' && stage === '3-group') {
