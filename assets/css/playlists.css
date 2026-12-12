@@ -185,12 +185,33 @@ button.playlist-action {
 }
 .glossary-open { margin-top: auto; text-decoration: underline; }
 .glossary-members {
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
 }
-.glossary-members .playlist-module { height: 100%; margin: 0; }
-.glossary-members .playlist-hero { display: block; aspect-ratio: auto; margin: 0; }
-.glossary-members .playlist-hero img { width: 100%; height: auto; }
-.glossary-members .playlist-hero span { display: block; padding: 0.75rem; font-size: clamp(1.15rem, 3vw, 1.65rem); }
+
+@media (max-width: 42rem) {
+  .glossary-members { grid-template-columns: minmax(0, 1fr); }
+}
+
+.glossary-members .playlist-module {
+  --playlist-paper: var(--playlist-card-background);
+  --playlist-ink: var(--playlist-card-text);
+  --playlist-accent: var(--playlist-card-border);
+  margin: 0;
+}
+
+.glossary-members .playlist-hero {
+  margin: 0;
+  background-image: none;
+}
+
+.glossary-members .playlist-details {
+  display: grid;
+  justify-items: start;
+  gap: .75rem;
+}
+
+.glossary-members .playlist-details > :is(p, .glossary-links) { margin: 0; }
 
 .playlist-trail {
   margin-bottom: 0.75rem;

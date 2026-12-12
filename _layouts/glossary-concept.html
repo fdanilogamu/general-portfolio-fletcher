@@ -33,17 +33,14 @@ layout: default
       {% for member in members %}
         {% assign playlist = site.data.playlists | where: 'id', member.playlist_id | first %}
         {% assign art = site.data.playlist_artwork[playlist.id] %}
-        {% assign group_art = site.data.playlist_headers | where: 'placement', playlist.route | first %}
         <li class="playlist-{{ playlist.branch }}" data-glossary-playlist="{{ playlist.id }}">
           <article class="playlist-module">
             <h3 class="playlist-hero">
               {% if art %}
-                <img src="{{ art | relative_url }}" alt="" width="1500" height="600" loading="lazy">
-              {% elsif group_art.filename %}
-                {% assign group_image = group_art.filename | prepend: '/' %}
-                <img src="{{ group_image | relative_url }}" alt="" width="1600" height="400" loading="lazy">
+                <img src="{{ art | relative_url }}" alt="{{ playlist.title | escape }}" width="1500" height="600" loading="lazy">
+              {% else %}
+                <span>{{ playlist.title | escape }}</span>
               {% endif %}
-              <span>{{ playlist.title | escape }}</span>
             </h3>
             <div class="playlist-details">
               <p data-glossary-manifestation>{{ member.manifestation | escape }}</p>
