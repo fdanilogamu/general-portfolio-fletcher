@@ -4,7 +4,8 @@ const {chromium} = require('playwright');
 const {comparisons} = require('../../playlist-review/word-web-candidate-context/results.json');
 const observation = require('../../playlist-review/word-web-catalogue-batch-001/observation-i.json');
 const prefix = '/0-things-i-do-for-fun/spotify/';
-const replayQueries = [...comparisons, observation];
+const example = ['Nostalgic', 'Shimmering', 'Unhurried', 'Wistful'];
+const replayQueries = [...comparisons, observation, {query: example}];
 
 async function verify() {
   const {recommend} = await import('../../assets/js/word-web-ranking.mjs');
@@ -19,8 +20,35 @@ async function verify() {
     assert(data.terms.some(term => term.label === 'Buoyant' &&
       term.meaning === 'Music that conveys a sense of effortless flotation, gently carried by its rhythmic or melodic movement.'));
     const results = page.locator('[data-word-web-matches] article');
+    const evaluate = query => {
+      const ranked = recommend(data, query, Object.keys(data.catalog).length);
+      const qualified = ranked.filter(row =>
+        row.facets.reduce((count, facet) => count + Number(facet.affinity >= data.settings.evidenceFloor), 0) >= 2
+      );
+      const expected = query.length > 1 && qualified.length > 3 ? qualified.slice(0, 5) : ranked.slice(0, 3);
+      return { qualified, expected };
+    };
+    const fourCase = replayQueries.find(({query}) => evaluate(query).qualified.length === 4);
+    if (!fourCase) {
+      const labels = data.terms.map(term => term.label);
+      let query;
+      outer: for (let i = 0; i < labels.length; i++) {
+        for (const right of labels.slice(i + 1)) {
+          const pair = [labels[i], right];
+          if (evaluate(pair).qualified.length === 4) {
+            query = pair;
+            break outer;
+          }
+        }
+      }
+      assert(query, 'Expected a four-qualifier test case in the live catalogue');
+      replayQueries.push({query});
+    }
+    const distribution = {};
     for (const {query} of replayQueries) {
-      const ids = recommend(data, query).map(row=>row.id);
+      const {qualified, expected} = evaluate(query);
+      const ids = expected.map(row=>row.id);
+      distribution[ids.length] = (distribution[ids.length] ?? 0) + 1;
       for (const mode of ['visual','search']) {
         await page.evaluate(({query,mode})=>{
           document.querySelector('.word-web-clear').click();
@@ -46,8 +74,13 @@ async function verify() {
         await page.locator('#word-web-results-title:focus').waitFor();
         assert.deepEqual(await results.evaluateAll(cards=>cards.map(card=>card.id)),ids,query.join(' + ')+' '+mode);
       }
+      if (query === example || ids.length === 4) {
+        const titles = ids.map(id => data.recordMetadata[id][0]);
+        console.log(`${query.join(' + ')}: ${qualified.length} qualifying playlists. Displayed: ${JSON.stringify(titles)}.`);
+      }
     }
-    console.log(replayQueries.length+' saved queries produced identical ordered results from both selection controls.');
+    assert(distribution[3] && distribution[4] && distribution[5]);
+    console.log(`${replayQueries.length} queries (84 saved plus targeted checks) matched via both selection controls. Display counts: ${JSON.stringify(distribution)}.`);
 
     const mobile = await browser.newPage({viewport:{width:390,height:844},hasTouch:true});
     await mobile.goto(base + prefix + 'word-web.html');

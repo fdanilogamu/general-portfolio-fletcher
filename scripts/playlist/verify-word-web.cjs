@@ -28,6 +28,7 @@ const queries = [
 
 async function verify() {
   const { recommend } = await import('../../assets/js/word-web-ranking.mjs');
+  const { recommendForDisplay } = await import('../../assets/js/word-web-display.mjs');
   const { describeMatch } = await import('../../assets/js/word-web-explanations.mjs');
   const response = await fetch(base + prefix + 'word-web-data.json');
   assert.equal(response.status, 200);
@@ -124,7 +125,7 @@ async function verify() {
   const report = queries.map(query => ({
     query,
     evaluated: portfolio,
-    results: recommend(data, query).map(({ explanation, ...row }) => ({
+    results: recommendForDisplay(data, query).map(({ explanation, ...row }) => ({
       title: records.find(record => record.id === row.id).title, ...row, presentation: describeMatch(row, data),
     })),
   }));
@@ -271,8 +272,8 @@ async function verify() {
       await submit.click();
       await page.locator('#word-web-results-title:focus').waitFor();
       assert.deepEqual(await tripCards.evaluateAll(items => items.map(item => item.id)),
-        recommend(data, allTerms.slice(1)).map(row => row.id));
-      assert.equal(await tripCards.count(), 3);
+        recommendForDisplay(data, allTerms.slice(1)).map(row => row.id));
+      assert.notDeepEqual(await tripCards.evaluateAll(items => items.map(item => item.id)), ['playlist-1cf96799853b0fae']);
       assert.equal(dataRequests, 1);
       assert.deepEqual(errors, []);
       await context.close();

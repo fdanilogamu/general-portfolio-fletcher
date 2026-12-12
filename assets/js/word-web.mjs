@@ -1,4 +1,4 @@
-import { recommend } from './word-web-ranking.mjs';
+import { recommendForDisplay } from './word-web-display.mjs';
 import { enrichWordWeb } from './word-web-enrichment.mjs';
 import { renderMatchExplanation } from './word-web-explanations.mjs';
 
@@ -159,7 +159,7 @@ form.addEventListener('submit', async event => {
     const completeSelection = data.terms.length > 0 &&
       data.terms.length === selection.length &&
       data.terms.every(term => selection.includes(term.label));
-    const ranked = completeSelection ? [{ id: 'playlist-1cf96799853b0fae' }] : recommend(data, selection);
+    const ranked = completeSelection ? [{ id: 'playlist-1cf96799853b0fae' }] : recommendForDisplay(data, selection);
     const cards = document.createDocumentFragment();
     for (const result of ranked) {
       const card = document.getElementById(`word-web-${result.id}`).content.cloneNode(true);
