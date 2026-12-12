@@ -520,8 +520,14 @@ button.playlist-action {
   margin-top: .35rem;
 }
 
-.word-web-missing {
-  font-size: .88rem;
+.word-web-explanation-category + .word-web-explanation-category {
+  margin-top: .65rem;
+}
+
+.word-web-explanation p.word-web-explanation-label {
+  margin-bottom: .3rem;
+  font-size: .9rem;
+  font-weight: 700;
 }
 
 /* Shared palette for unillustrated surfaces. Illustrated modules retain branch colors. */

@@ -1,87 +1,70 @@
-function concise(text) {
-  if (text.length <= 180) return text;
-  const boundary = text.lastIndexOf(' ', 177);
-  return text.slice(0, boundary > 0 ? boundary : 177) + '…';
-}
+export function describeMatch(result, { settings, contextual, explanations = {} }) {
+  const profile = contextual?.profiles[result.id];
+  const validated = [];
+  const possible = [];
+  const discovery = [];
+  const context = new Set();
 
-export function describeMatch(result, { settings, explanations = {}, activeEnrichment = {}, artistEvidence = {} }) {
-  const additions = { ...artistEvidence[result.id], ...activeEnrichment[result.id] };
-  const documented = result.facets
-    .filter(facet => facet.source === 'editorial' && facet.affinity >= settings.evidenceFloor && facet.evidence &&
-      (!additions[facet.label] || additions[facet.label].kind === 'canonical'))
-    .sort((left, right) => right.affinity - left.affinity);
-  const labels = documented.map(facet => facet.label);
-  const inferred = result.facets
-    .filter(facet => !['suppressed', 'contextual', 'qualified'].includes(facet.source) &&
-      additions[facet.label] && additions[facet.label].kind !== 'canonical' &&
-      facet.affinity >= settings.evidenceFloor)
-    .sort((a, b) => b.affinity - a.affinity);
-  const contextual = result.facets.filter(facet => facet.source === 'contextual');
-  const qualified = result.facets.filter(facet => facet.source === 'qualified');
-  const uncovered = result.facets.filter(facet => !['contextual', 'qualified'].includes(facet.source) && !labels.includes(facet.label) &&
-    facet.label !== inferred[0]?.label).map(facet => facet.label);
-  const notes = [...new Set(documented.map(facet => facet.evidence))].slice(0, 2);
-  const reasons = notes.map(evidence => {
-    const summary = explanations[result.id]?.[evidence];
-    if (summary) return summary;
-    const terms = documented.filter(facet => facet.evidence === evidence).map(facet => facet.label);
-    return `For ${terms.join(' and ')}, the notes say “${concise(evidence)}”`;
-  });
-  if (contextual.length) {
-    const first = contextual.find(facet => facet.descriptor) ?? contextual[0];
-    const broadlySupported = contextual.filter(facet => facet.scope !== 'examples');
-    const representative = contextual.filter(facet => facet.scope === 'examples');
-    if (broadlySupported.length) {
-      const extra = broadlySupported.length > 3 ? ' and other selected qualities' : '';
-      const terms = broadlySupported.slice(0, 3).map(facet => facet.label).join(', ');
-      reasons.push(`The playlist review supports ${terms}${extra}.`);
+  for (const facet of result.facets) {
+    if (facet.source === 'suppressed' || facet.affinity < settings.evidenceFloor) continue;
+    const { label } = facet;
+    if (facet.source === 'qualified') {
+      discovery.push(label);
+      continue;
     }
-    if (representative.length) {
-      reasons.push(`Representative tracks illustrate ${representative.slice(0, 2).map(facet => facet.label).join(' and ')}.`);
+
+    const reviewedEditorial = facet.source === 'editorial' &&
+      ['reviewed', 'corrected'].includes(facet.review);
+    const reviewed = profile?.terms[label];
+    if (reviewed || reviewedEditorial) {
+      validated.push({ label, representative: reviewed?.scope === 'examples' });
+      const descriptor = profile?.descriptors[label];
+      if (descriptor && descriptor.toLowerCase() !== label.toLowerCase()) {
+        context.add(`${label} — ${descriptor}`);
+      } else if (reviewedEditorial && explanations[result.id]?.[facet.evidence]) {
+        context.add(explanations[result.id][facet.evidence]);
+      }
+    } else if (facet.source === 'model') {
+      possible.push(label);
     }
-    if (first.descriptor) reasons.push(`The review described its ${first.label.toLowerCase()} character as ${first.descriptor.toLowerCase()}.`);
-  }
-  if (qualified.length) {
-    reasons.push(`The curator approved ${qualified.map(facet => facet.label).join(', ')} as a discovery connection with a qualified fit.`);
   }
 
-  const modelSuggestion = !notes.length && !inferred.length && result.facets
-    .filter(facet => facet.source === 'model' && facet.affinity >= settings.evidenceFloor && facet.evidence)
-    .sort((left, right) => right.affinity - left.affinity)[0];
-
-  return {
-    labels: [...labels, ...contextual.filter(facet => facet.scope !== 'examples').map(facet => facet.label)],
-    reason: reasons.join(' '),
-    possible: inferred.length ? `Possible ${inferred[0].label.toLowerCase()} connection. ${additions[inferred[0].label].reason}` : modelSuggestion ?
-      `For ${modelSuggestion.label}, the model surfaced this related passage from the notes. “${concise(modelSuggestion.evidence)}”` : '',
-    missing: uncovered.length && uncovered.length <= 3 && result.facets.length <= 5 ?
-      `The notes don’t establish ${uncovered.join(', ')}.` : '',
-  };
+  return { validated, possible, discovery, context: [...context].slice(0, 2) };
 }
 
 export function renderMatchExplanation(container, result, data) {
-  const explanation = describeMatch(result, data);
-  if (explanation.labels.length) {
+  const { validated, possible, discovery, context } = describeMatch(result, data);
+  const categories = [
+    ['Curator-validated matches', validated.map(({ label, representative }) =>
+      representative ? `${label} (track examples)` : label), context],
+    ['Possible matches', possible, []],
+    ['Discovery connections', discovery, []],
+  ];
+
+  container.replaceChildren();
+  for (const [title, labels, notes] of categories) {
+    if (!labels.length) continue;
+    const group = document.createElement('div');
+    group.className = 'word-web-explanation-category';
+    const heading = document.createElement('p');
+    heading.className = 'word-web-explanation-label';
+    heading.textContent = title;
+
     const list = document.createElement('ul');
     list.className = 'word-web-support';
-    list.setAttribute('aria-label', 'Supported qualities');
-    for (const label of explanation.labels) {
+    list.setAttribute('aria-label', title);
+    for (const label of labels) {
       const entry = document.createElement('li');
       entry.textContent = label;
       list.append(entry);
     }
-    container.append(list);
+    group.append(heading, list);
+    for (const note of notes) {
+      const paragraph = document.createElement('p');
+      paragraph.textContent = note;
+      group.append(paragraph);
+    }
+    container.append(group);
   }
-  for (const [name, text] of Object.entries(explanation)) {
-    if (name === 'labels' || !text) continue;
-    const paragraph = document.createElement('p');
-    paragraph.className = `word-web-${name}`;
-    paragraph.textContent = text;
-    container.append(paragraph);
-  }
-  if (!container.childNodes.length) {
-    const paragraph = document.createElement('p');
-    paragraph.textContent = 'Closest available result. Read the playlist description below.';
-    container.append(paragraph);
-  }
+  container.hidden = !container.childElementCount;
 }

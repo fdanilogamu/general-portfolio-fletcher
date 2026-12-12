@@ -41,8 +41,24 @@ async function verify() {
   const legacy = { ...data, contextual: undefined };
   const jackResult = recommend(legacy, ['Groovy'], records.length).find(row => row.id === jack);
   const jackExplanation = describeMatch(jackResult, legacy);
-  assert(!jackExplanation.labels.includes('Groovy'));
-  assert.match(jackExplanation.possible, /Possible groovy connection.*Johnson/);
+  assert.deepEqual(jackExplanation.validated, []);
+  assert.deepEqual(jackExplanation.context, []);
+  const evidenceProbe = describeMatch({ id: 'probe', facets: [
+    { label: 'Eerie', source: 'model', affinity: 0.9, evidence: 'Internal excerpt' },
+    { label: 'Hypnotic', source: 'model', affinity: 0.9, evidence: 'Another internal excerpt' },
+    { label: 'Sad', source: 'qualified', affinity: 0.48 },
+    { label: 'Bright', source: 'editorial', review: 'proposed', affinity: 0.9 },
+    { label: 'Fast', source: 'suppressed', affinity: 0 },
+  ] }, { ...data, contextual: { profiles: { probe: {
+    terms: { Hypnotic: { kind: 'additional', scope: 'examples' } },
+    descriptors: { Hypnotic: 'Sustained rhythmic repetition' },
+  } } } });
+  assert.deepEqual(evidenceProbe, {
+    validated: [{ label: 'Hypnotic', representative: true }],
+    possible: ['Eerie'],
+    discovery: ['Sad'],
+    context: ['Hypnotic — Sustained rhythmic repetition'],
+  });
   const artistEdit = structuredClone(raw);
   artistEdit.editorial.associations[jack] ||= {};
   artistEdit.editorial.associations[jack].Groovy = {
@@ -208,17 +224,20 @@ async function verify() {
               .map(member => prefix + 'glossary/' + member.concept_id + '/')
           );
           const box = card.locator('[data-word-web-explanation]');
-          assert.deepEqual(await box.locator('li').allTextContents(), row.presentation.labels);
-          assert(!/part of your selection unconfirmed|partial match in the playlist notes/i.test(await box.textContent()));
-          for (const fieldName of ['reason', 'possible', 'missing']) {
-            assert.deepEqual(await box.locator(`.word-web-${fieldName}`).allTextContents(),
-              row.presentation[fieldName] ? [row.presentation[fieldName]] : []);
+          const { validated, possible, discovery, context } = row.presentation;
+          const categories = [
+            ['Curator-validated matches', validated.map(({ label, representative }) =>
+              representative ? `${label} (track examples)` : label)],
+            ['Possible matches', possible],
+            ['Discovery connections', discovery],
+          ].filter(([, labels]) => labels.length);
+          assert.equal(await box.isVisible(), Boolean(categories.length));
+          assert.deepEqual(await box.locator('.word-web-explanation-label').allTextContents(),
+            categories.map(([title]) => title));
+          for (const [title, labels] of categories) {
+            assert.deepEqual(await box.getByRole('list', { name: title }).locator('li').allTextContents(), labels);
           }
-          for (const label of row.presentation.labels) {
-            const facet = row.facets.find(item => item.label === label);
-            assert(['editorial', 'contextual'].includes(facet.source));
-            if (facet.source === 'editorial') assert(data.catalog[row.id].includes(facet.evidence));
-          }
+          assert.deepEqual(await box.locator('p:not(.word-web-explanation-label)').allTextContents(), context);
           const record = records.find(record => record.id === row.id);
           const hero = card.getByRole('heading', { name: row.title, exact: true });
           assert.equal(await hero.count(), 1);
