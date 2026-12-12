@@ -14,6 +14,14 @@
   overflow-wrap: anywhere;
 }
 
+.playlist-container {
+  --playlist-card-background: #354854;
+  --playlist-card-border: #506673;
+  --playlist-card-hover: #405764;
+  --playlist-card-text: #fff;
+  --playlist-card-control-border: #a3b5bf;
+}
+
 .playlist-chill {
   --playlist-paper: #deeddf;
   --playlist-ink: #153a3a;
@@ -440,4 +448,43 @@ button.playlist-action {
 
 .word-web-missing {
   font-size: .88rem;
+}
+
+/* Shared palette for unillustrated surfaces. Illustrated modules retain branch colors. */
+.playlist-exhibition :is(.playlist-journey, .glossary-index a, .playlist-module:not(:has(.playlist-hero img))),
+.playlist-exhibition :is(.playlist-entrance li a, .playlist-group-links a, .glossary-search input, .playlist-action, .glossary-links a):not(.playlist-module *),
+.playlist-navigation a[aria-current] {
+  background-color: var(--playlist-card-background);
+  border-color: var(--playlist-card-border);
+  color: var(--playlist-card-text);
+}
+
+.playlist-exhibition :is(.playlist-journey, .glossary-index a, .playlist-module:not(:has(.playlist-hero img))) :is(h2, h3, p, a, dt, dd),
+.glossary-search input {
+  color: var(--playlist-card-text);
+}
+
+.playlist-module:not(:has(.playlist-hero img)) {
+  --playlist-paper: var(--playlist-card-background);
+  --playlist-ink: var(--playlist-card-text);
+  --playlist-accent: var(--playlist-card-border);
+  --playlist-dot: #ffffff18;
+}
+
+.playlist-exhibition :is(.playlist-entrance li a, .playlist-group-links a, .glossary-index a, .playlist-action, .glossary-links a):not(.playlist-module:has(.playlist-hero img) *):hover,
+.playlist-navigation a[aria-current]:hover,
+.playlist-journey:has(h2 a:hover) {
+  background-color: var(--playlist-card-hover);
+  border-color: var(--playlist-card-control-border);
+}
+
+.playlist-exhibition :is(.glossary-search input, .playlist-action, .glossary-links a):not(.playlist-module:has(.playlist-hero img) *) {
+  border-color: var(--playlist-card-control-border);
+}
+
+.playlist-exhibition :is(.playlist-journey, .glossary-index a, .playlist-module:not(:has(.playlist-hero img))) :focus-visible,
+.playlist-exhibition :is(.playlist-entrance li a, .playlist-group-links a, .glossary-index a, .glossary-search input, .playlist-action, .glossary-links a):not(.playlist-module:has(.playlist-hero img) *):focus-visible,
+.playlist-navigation a[aria-current]:focus-visible {
+  outline-color: var(--playlist-card-text);
+  box-shadow: 0 0 0 7px var(--playlist-card-background);
 }
