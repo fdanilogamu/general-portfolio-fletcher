@@ -42,10 +42,11 @@ async function verify() {
         await page.screenshot({ path: path.join(review, `${label}-${stage}.png`), fullPage: stage === '0-journeys' && label === 'mobile' });
       };
       await open(archive + 'spotify.html');
-      assert.equal(await page.locator('.playlist-journey').count(), 4);
+      assert.equal(await page.locator('.playlist-journey').count(), 5);
+      assert.equal(await page.locator('.playlist-navigation').count(), 0);
       assert.equal(await page.locator('.playlist-journey-pending a').count(), 0);
       assert.equal(await page.getByText('Coming Soon', { exact: true }).count(), 2);
-      assert.equal(await page.getByRole('link', { name: 'The Glossary', exact: true }).getAttribute('href'), archive + 'glossary/');
+      assert.equal(await page.getByRole('link', { name: 'I want to understand your musical vocabulary.' }).getAttribute('href'), archive + 'glossary/');
       await shot('0-journeys');
       await page.getByRole('link', { name: 'I know how much energy I want.' }).click();
       assert.equal(new URL(page.url()).pathname, archive + 'energy.html');

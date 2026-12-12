@@ -24,13 +24,15 @@ async function verify() {
         assert.equal((await page.goto(origin+route)).status(),200,route);
         await page.locator('main').waitFor();
         assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),route+' overflow');
+        const tabs=page.locator('.playlist-navigation a');
+        assert.deepEqual(await tabs.allTextContents(),route===root+'spotify.html'?[]:['Browse by energy','Word Web','The Glossary']);
       };
       const shot=async name=>{
         await page.locator('main').evaluate(element=>element.scrollIntoView({block:'start'}));
         await page.screenshot({path:path.join(output,viewport+'-'+name+'.png')});
       };
       await open(root+'spotify.html');
-      await page.getByRole('navigation',{name:'Playlist Journey'}).getByRole('link',{name:'The Glossary'}).click();
+      await page.getByRole('link',{name:'I want to understand your musical vocabulary.'}).click();
       assert.equal(new URL(page.url()).pathname,glossary);
       assert.deepEqual(await page.locator('[data-glossary-entry] h2').allTextContents(),titles);
       await shot('index');

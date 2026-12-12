@@ -42,7 +42,9 @@
   <div class="main-content">
     {% include sidebar.html %}
     <div class="left-aligned-content{% if page.playlist_exhibition or page.playlist_branch %} playlist-container{% endif %}">
-      {% if page.playlist_exhibition or page.playlist_branch %}{% include playlist/navigation.html %}{% endif %}
+      {% unless page.playlist_landing %}
+        {% if page.playlist_exhibition or page.playlist_branch %}{% include playlist/navigation.html %}{% endif %}
+      {% endunless %}
       {{ content }}
     </div>
   </div>
