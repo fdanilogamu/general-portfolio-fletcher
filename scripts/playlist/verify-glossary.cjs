@@ -6,7 +6,6 @@ const {chromium} = require('playwright');
 const playlists = require('../../_data/playlists.json');
 const memberships = require('../../_data/glossary_memberships.json');
 const artwork = require('../../_data/playlist_artwork.json');
-const headers = require('../../_data/playlist_headers.json');
 const origin = process.argv[2];
 const output = process.argv[3];
 const root = '/0-things-i-do-for-fun/spotify/';
@@ -15,6 +14,7 @@ const titles = ['Creatures','Despecho','Lime','Marshmallow','Pain','Picky','Roma
 const compound = 'spotify-2pLOiIOM8yMdpOn45PMX9n';
 
 async function verify() {
+  assert.equal(memberships.length, 45);
   fs.mkdirSync(output,{recursive:true});
   const chrome=await chromium.launch({executablePath:process.env.PLAYLIST_CHROME});
   try {
@@ -62,6 +62,8 @@ async function verify() {
         assert.equal(await page.locator('#concept-title').textContent(),title);
         assert.equal(await page.locator('.glossary-definition p').count(),2);
         const expected=memberships.filter(r=>r.concept_id===concept);
+        assert.equal(await page.locator('.glossary-members').evaluate(grid =>
+          getComputedStyle(grid).gridTemplateColumns.split(' ').length), viewport==='desktop'?2:1);
         assert.deepEqual(await page.locator('[data-glossary-playlist]').evaluateAll(elements=>elements.map(e=>e.dataset.glossaryPlaylist)),expected.map(r=>r.playlist_id));
         assert.deepEqual(await page.locator('[data-glossary-manifestation]').allTextContents(),expected.map(r=>r.manifestation));
         const related=[...new Set(memberships.filter(r=>r.concept_id!==concept&&expected.some(x=>x.playlist_id===r.playlist_id)).map(r=>r.concept_id))].sort();
@@ -69,10 +71,25 @@ async function verify() {
         for(const member of expected){
           const record=playlists.find(r=>r.id===member.playlist_id);
           const card=page.locator('[data-glossary-playlist="'+record.id+'"]');
-          assert.equal((await card.locator('h3').textContent()).trim(),record.title);
-          const art=artwork[record.id]??'/'+headers.find(h=>h.placement===record.route).filename;
-          assert.equal(await card.locator('img').getAttribute('src'),art);
-          assert.equal(await card.locator('img').getAttribute('alt'),'');
+          const hero=card.getByRole('heading',{name:record.title,exact:true,level:3});
+          assert.equal(await hero.count(),1);
+          const size=await hero.boundingBox();
+          assert(Math.abs(size.height-size.width*0.4)<2,record.title+' header ratio');
+          const image=hero.locator('img');
+          if(artwork[record.id]){
+            assert.equal(await image.getAttribute('src'),artwork[record.id]);
+            assert.equal(await hero.locator('span').count(),0);
+            assert.deepEqual(await image.evaluate(async img=>{
+              img.loading='eager';
+              await img.decode();
+              return [img.naturalWidth,img.naturalHeight];
+            }),[1500,600]);
+          }else{
+            assert.equal(await image.count(),0);
+            assert.equal(await hero.locator('span').textContent(),record.title);
+            assert.deepEqual(await hero.evaluate(el=>[getComputedStyle(el).backgroundColor,getComputedStyle(el).color]),
+              ['rgb(53, 72, 84)','rgb(255, 255, 255)']);
+          }
           const link=card.getByRole('link',{name:'View '+record.title+' in the exhibition'});
           assert.equal(await link.getAttribute('href'),record.route+'#'+record.id);
         }
