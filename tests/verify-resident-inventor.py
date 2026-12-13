@@ -131,6 +131,29 @@ def metadata(root, title, description=None, canonical=None, keywords=None):
         item.attrs.get('property', '').startswith('og:') or item.attrs.get('name', '').startswith('twitter:'))), title
 
 
+def attribution(root, kind):
+    scripts = root.all(lambda node: node.tag == 'script' and node.attrs.get('type') == 'application/ld+json')
+    assert len(scripts) == 1, kind
+    graph = json.loads(scripts[0].text())
+    assert graph['@context'] == 'https://schema.org'
+    entities = {entity['@type']: entity for entity in graph['@graph']}
+    profile = 'https://thestuffihave.online' + base + '/0-about/intro.html'
+    person = entities['Person']
+    assert person['name'] == 'Fletcher Galeano' and person['url'] == profile
+    assert person['@id'] == profile + '#fletcher'
+    credit = {'@id': person['@id']}
+    website = entities['WebSite']
+    assert website['creator'] == credit and website['@id'] == 'https://thestuffihave.online' + base + '/#website'
+    entity = entities[kind]
+    if kind != 'WebSite':
+        assert entity['isPartOf'] == {'@id': website['@id']}
+        relation = {'AboutPage': 'mainEntity', 'Article': 'author', 'CreativeWork': 'creator'}[kind]
+        assert entity[relation] == credit
+    if 'about' in entity:
+        assert entity['about']['creator'] == credit
+    return entity
+
+
 def controls(root, entry_count=0, document_ids=False):
     assert len(root.all(lambda node: 'data-rabbit-hole' in node.attrs)) == entry_count + 1
     assert len(nodes(root, 'rabbit-hole-nav')) == 1
@@ -177,6 +200,7 @@ for history in histories:
     equivalent(one(article, 'ri-insight').text(), 'What this path showed: ' + history['insight'])
     metadata(root, history['title'] + ' — Invention History · Resident Inventor',
              history['summary'], 'https://thestuffihave.online' + url)
+    assert attribution(root, 'Article')['headline'] == history['title']
     loops = nodes(article, 'ri-loop')
     assert len(loops) == len(history['loops'])
     for i, (actual_loop, loop) in enumerate(zip(loops, history['loops'])):
@@ -260,10 +284,29 @@ assert not (site / '0-about/js/resident-inventor-data.js').exists()
 navigation_html, navigation = read(base + '/site-navigation.html')
 metadata(navigation, 'Site Navigation')
 _, homepage = read(base + '/')
-metadata(homepage, 'Home',
+metadata(homepage, 'Fletcher Galeano — Resident Inventor | The Stuff I Have Online',
          'Fletcher Galeano is a Resident Inventor who retains, connects, shapes, and tests ideas across operations, knowledge systems, teaching, software, writing, and other forms.',
          'https://thestuffihave.online' + base + '/',
          'COO consultant, Director of Operations, Operations Leader, Systems Design, Fletcher Galeano, Documentation, Workflow Optimization, Colombia, Operational Entropy Index, OEI, Founder transition')
+
+attribution(homepage, 'WebSite')
+assert one(homepage, 'hero').all(lambda node: node.tag == 'h1')[0].text() == 'Fletcher Galeano'
+assert one(homepage, 'tagline').text() == 'Resident Inventor'
+profile_path = base + '/0-about/intro.html'
+assert homepage.all(lambda node: node.tag == 'footer')[0].all(
+    lambda node: node.attrs.get('href') == profile_path and node.text() == 'Fletcher Galeano')
+_, about = read(profile_path)
+metadata(about, 'About Fletcher Galeano | The Stuff I Have Online',
+         'Fletcher Galeano shares how work in operations, teaching and software led to the projects collected here.',
+         'https://thestuffihave.online' + profile_path)
+attribution(about, 'AboutPage')
+assert about.all(lambda node: node.attrs.get('id') == 'fletcher' and "Hi! I'm Fletcher Galeano," in node.text())
+_, porpoise = read(base + '/porpoise/')
+_, case_study = read(base + '/0-about/porpoise-ai-case-study.html')
+assert attribution(case_study, 'Article')['about']['@id'] == attribution(porpoise, 'CreativeWork')['@id']
+_, lemonless = read(base + '/0-about/lemonless-tms-case-study.html')
+assert attribution(lemonless, 'Article')['about']['name'] == 'LemonlessTMS'
+assert 'Built by Fletcher Galeano' in one(lemonless, 'software-case-study').text()
 
 # Scan every generated HTML document, not only the pages that exposed the regression.
 # Includes can mention histories in body content; only head metadata must be isolated.

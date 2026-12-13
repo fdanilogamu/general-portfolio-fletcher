@@ -1,0 +1,51 @@
+{% assign profile_url = '/0-about/intro.html' | absolute_url %}
+{% assign person_id = profile_url | append: '#fletcher' %}
+{% assign home_url = '/' | absolute_url %}
+{% assign website_id = home_url | append: '#website' %}
+{% assign page_url = page.url | absolute_url %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": {{ person_id | jsonify }},
+      "name": "Fletcher Galeano",
+      "jobTitle": "Resident Inventor",
+      "url": {{ profile_url | jsonify }}
+    },
+    {
+      "@type": "WebSite",
+      "@id": {{ website_id | jsonify }},
+      "name": "The Stuff I Have Online",
+      "url": {{ home_url | jsonify }},
+      "creator": { "@id": {{ person_id | jsonify }} }
+    }{% unless include.type == 'WebSite' %},
+    {
+      "@type": {{ include.type | jsonify }},
+      "@id": {{ page_url | jsonify }},
+      "url": {{ page_url | jsonify }},
+      "isPartOf": { "@id": {{ website_id | jsonify }} },
+      {% case include.type %}
+      {% when 'AboutPage' %}
+      "name": {{ include.title | jsonify }},
+      "mainEntity": { "@id": {{ person_id | jsonify }} }
+      {% when 'Article' %}
+      "headline": {{ include.title | jsonify }},
+      {% if page.project_name %}
+      "about": {
+        "@type": "CreativeWork",
+        "@id": {% if page.project_url %}{{ page.project_url | absolute_url | jsonify }}{% else %}{{ page_url | append: '#project' | jsonify }}{% endif %},
+        "name": {{ page.project_name | jsonify }},
+        "creator": { "@id": {{ person_id | jsonify }} }
+      },
+      {% endif %}
+      "author": { "@id": {{ person_id | jsonify }} }
+      {% when 'CreativeWork' %}
+      "name": {{ include.title | jsonify }},
+      "creator": { "@id": {{ person_id | jsonify }} }
+      {% endcase %}
+    }{% endunless %}
+  ]
+}
+</script>

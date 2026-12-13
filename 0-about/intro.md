@@ -1,14 +1,16 @@
 ---
 layout: default
-title: "About"
+title: "About Fletcher Galeano | The Stuff I Have Online"
+description: "Fletcher Galeano shares how work in operations, teaching and software led to the projects collected here."
+schema_type: AboutPage
 permalink: /0-about/intro.html
 ---
 
-<article class="left-aligned-content">
+<article id="fletcher" class="left-aligned-content">
 
   <h1 class="intro-page-title">What's this all about?</h1>
 
-  <p>Hi! I'm Fletcher, and I make things...apparently, quite a lot of things.</p>
+  <p>Hi! I'm Fletcher Galeano, and I make things...apparently, quite a lot of things.</p>
 
   <p>I've written books, built software, developed operational methodologies, created educational resources, and come up with inventions that probably shouldn't be left unsupervised.</p>
 
