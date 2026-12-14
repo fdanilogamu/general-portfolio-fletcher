@@ -102,7 +102,7 @@ window.NOOK_UPDATES = [
     project: "Porpoise",
     title: "Showed how to use a stance in an ordinary chat",
     body: "The landing page gained a short workflow for downloading a stance, attaching it to a new conversation, and then starting the work. Readers could see where a stance fits into a conversation they already know how to have.",
-    url: "https://thestuffihave.online/porpoise/",
+    url: "https://thestuffihave.online/porpoise/stance-library/#how-to",
     linkLabel: "Explore Porpoise stances"
   },
   {

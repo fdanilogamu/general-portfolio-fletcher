@@ -8,7 +8,7 @@ const config = await readFile(new URL('../../porpoise/api-config.js', import.met
 function setup(fetch) {
   const saved = [], requests = [], revoked = [];
   const links = STANCES.map(stance => ({
-    getAttribute: key => key === 'href' ? `stances/${stance}.yaml` : `${stance}.yaml`,
+    getAttribute: key => key === 'href' ? `../stances/${stance}.yaml` : `${stance}.yaml`,
     closest: () => ({ dataset: { stance } }),
     addEventListener(name, callback) { this.click = callback; }
   }));
@@ -18,7 +18,7 @@ function setup(fetch) {
   }
   const context = {
     window: {}, URL: BrowserURL, AbortSignal, setTimeout: callback => callback(),
-    document: { baseURI: 'https://thestuffihave.online/porpoise/', querySelectorAll: () => links,
+    document: { baseURI: 'https://thestuffihave.online/porpoise/stance-library/', querySelectorAll: () => links,
       body: { appendChild() {} }, createElement: () => ({ click() { saved.push({ href: this.href, download: this.download }); }, remove() {} }) },
     fetch: async (...args) => { requests.push(args); return fetch(...args); }
   };

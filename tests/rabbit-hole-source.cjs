@@ -22,8 +22,9 @@ function expand(html, variables = {}) {
 }
 function compose(file) {
   const {body, metadata} = page(file);
-  return expand(/layout: default/.test(metadata)
-    ? fs.readFileSync('_layouts/default.html', 'utf8').replace('{{ content }}', body)
+  const layout = metadata.match(/^layout: (default|porpoise)\s*$/m)?.[1];
+  return expand(layout
+    ? fs.readFileSync(`_layouts/${layout}.html`, 'utf8').replace('{{ content }}', body)
     : body);
 }
 // Public routes are independent of repository paths. Read explicit permalinks

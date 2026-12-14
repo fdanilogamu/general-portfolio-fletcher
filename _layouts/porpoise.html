@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ page.title | escape }}{% if page.porpoise_order %} · Porpoise{% else %} · Using AI with a purpose{% endif %}</title>
+  <meta name="description" content="{{ page.description | escape }}">
+  {% if page.forthcoming %}<meta name="robots" content="noindex, follow">{% endif %}
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  {% include attribution.html type="CreativeWork" title=page.title %}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/porpoise/porpoise.css' | relative_url }}">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  {% assign offerings = site.pages | where_exp: "item", "item.porpoise_order" | sort: "porpoise_order" %}
+  <header class="site-header">
+    <div class="wrap">
+      <nav class="offering-nav" aria-label="Porpoise">
+        <a class="brand" href="{{ '/porpoise/' | relative_url }}"{% if page.url == '/porpoise/' %} aria-current="page"{% endif %}>
+          <svg aria-hidden="true" class="mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 20c3-8 9-13 16-13 3 0 6 1 8 3-2 1-4 1-6 1 2 3 3 6 3 9-3-1-6-3-8-6-2 4-6 7-11 8-1-1-2-2-2-2z" fill="#0E3A52"/>
+          </svg>Porpoise
+        </a>
+        {% for offering in offerings %}
+          {% unless offering.forthcoming %}
+            <a class="offering-link" href="{{ offering.url | relative_url }}"{% if offering.url == page.url %} aria-current="page"{% endif %}>{{ offering.title | escape }}</a>
+          {% endunless %}
+        {% endfor %}
+      </nav>
+      {% include rabbit-hole-standalone.html %}
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    {{ content }}
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="credit">
+        <a href="{{ '/porpoise/' | relative_url }}">Porpoise</a>
+        <p>Created by Fletcher Galeano, Resident Inventor.</p>
+      </div>
+      <nav aria-label="Related Porpoise exhibits">
+        <a href="{{ '/resident-inventor/histories/porpoise/' | relative_url }}">Porpoise invention history</a>
+        <a href="{{ '/0-about/porpoise-ai-case-study.html' | relative_url }}">Porpoise case study</a>
+        <a href="{{ '/site-navigation.html' | relative_url }}">Portfolio</a>
+        <a href="#top">Back to top ↑</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

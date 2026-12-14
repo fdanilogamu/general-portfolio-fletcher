@@ -56,13 +56,19 @@ GitHub Pages
 ```
 Intentionally lightweight.
 
-Porpoise's standalone page source lives in `0-porpoise/index.html`. Jekyll processes its shared includes and publishes it at `/porpoise/`. Its case study source is `0-porpoise/case-study.html`, published at `/0-about/porpoise-ai-case-study.html` with the shared default layout. The six YAML downloads, PDF, and browser scripts remain in `porpoise/` at their established public paths. The `Porpoise AI/` folder retains authoring notes and editing scripts and is excluded from deployment.
+Porpoise starts at `/porpoise/` (`0-porpoise/index.html`). The original collection lives at `/porpoise/stance-library/`. Older section links such as `/porpoise/#demo` open the matching library tab. The case study keeps the default portfolio layout and its existing `/0-about/porpoise-ai-case-study.html` URL. The six YAML downloads, PDF, and browser scripts remain in `porpoise/`. The `Porpoise AI/` authoring folder is excluded from deployment.
+
+To add a Porpoise offering, create a page in `0-porpoise/` with `layout: porpoise`, an explicit permalink, a numeric `porpoise_order`, `title`, `description`, `supporting`, and `cta`. Its body defines the exhibition. The home page and shared navigation discover the page automatically. The optional `icon` can be `books` or `pen` and defaults to concentric rings.
+
+Supply the approved Frankenessay material in `0-porpoise/frankenessay.html`. Until publication, `forthcoming: true` displays a non-linked card, omits the offering from navigation and marks its route noindex. When ready, replace the placeholder, add the CTA, and remove `forthcoming` and `sitemap: false`.
 
 Build with `bundle exec jekyll build`. Check the product site's anchors, stance versions, and HTTP downloads with `python verify-site.py` from `porpoise/`. GitHub Pages builds and deploys automatically on a push to `main` through `.github/workflows/pages.yml`. The product page uses external Google Fonts; it has system-font fallbacks.
 
 Resident Inventor histories are rendered from one structured dataset into nine ordinary Jekyll pages; see [RESIDENT-INVENTOR.md](RESIDENT-INVENTOR.md). Rabbit Hole membership is explicitly curated in `_data/rabbit_hole.json`; see [RABBIT-HOLE.md](RABBIT-HOLE.md). Run `node --test tests/rabbit-hole.test.cjs` and, after building, `python tests/verify-resident-inventor.py --site _site`. Both regression and generated-output validation are required before CI deploys.
 
 Run `python porpoise/verify-integration.py` to check source routes, or add `--site _site` to verify built output. Source checks resolve explicit permalinks; generated-output checks use the actual published files. The deployment workflow runs this check after Jekyll builds and before uploading the site. It verifies product links, anchors, HTTP downloads, and asset bytes; templated source HTML is not compared directly to generated HTML.
+
+Run `node tests/porpoise-browser.cjs` against the built site for responsive layout, keyboard, history, disclosure, deep link and download checks. As with the Rabbit Hole browser test, `SITE_DIR`, `PLAYWRIGHT_MODULE` and `BROWSER_EXECUTABLE` can point to existing local tools and output. The test intercepts API requests to avoid recording test downloads.
 
 The independent download-counting API lives in `porpoise-api/`, excluded from Jekyll. Deploy it as a separate Vercel project with **Root Directory `porpoise-api`**; see [API setup instructions](porpoise-api/README.md). The frontend configuration in `porpoise/api-config.js` enables the verified production API. Original static YAML URLs remain available, with fallback on normal download clicks if the API fails. Aggregate statistics are available at `/porpoise/statistics.html` without a navigation link.
 
@@ -77,7 +83,7 @@ The `0-` prefix intentionally groups visitor-facing page directories at the top 
 | `0-inventions-and-frameworks/` | Local framework pages, including the older OEI page |
 | `0-resident-inventor/` | Introduction, brand guidelines, nine history route pages |
 | `0-software-and-ai/` | Custom Software Builder, AI collaboration, LemonlessTMS case study |
-| `0-porpoise/` | Product, case study, statistics page |
+| `0-porpoise/` | Porpoise home, offerings, case study, statistics page |
 | `0-teaching-and-learning/` | Inglés Rebelde and its calculator |
 | `0-writing-and-publications/` | Technical-writing sample page |
 | `0-music-and-mischief/` | Playlist pages and Prison Planet |

@@ -13,7 +13,7 @@ layout: default
   </header>
   {% include resident-inventor/history.html history=history %}
   {% if page.history_id == 'porpoise' %}
-  <nav class="ri-related" aria-label="Related Porpoise exhibits"><a href="{{ '/porpoise/' | relative_url }}">Use the Porpoise stance library →</a><a href="{{ '/0-about/porpoise-ai-case-study.html' | relative_url }}">Read the Porpoise case study →</a></nav>
+  <nav class="ri-related" aria-label="Related Porpoise exhibits"><a href="{{ '/porpoise/stance-library/' | relative_url }}">Use the Porpoise stance library →</a><a href="{{ '/0-about/porpoise-ai-case-study.html' | relative_url }}">Read the Porpoise case study →</a></nav>
   {% elsif page.history_id == 'lemonade-economy' %}
   <nav class="ri-related" aria-label="Related software"><a href="{{ '/0-about/lemonless-tms-case-study.html' | relative_url }}">LemonlessTMS: a related software case study →</a></nav>
   {% endif %}

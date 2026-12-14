@@ -51,29 +51,47 @@ def read_page(url):
     return html
 
 
-html = read_page('/porpoise/')
+home = '/porpoise/'
+library = home + 'stance-library/'
+frankenessay = home + 'frankenessay/'
+pages = {url: read_page(url) for url in (home, library, frankenessay)}
+frankenessay_source = source_for(frankenessay).read_text(encoding='utf-8')
+forthcoming = re.search(r'^forthcoming: true$', frankenessay_source, re.M)
+slugs = ('archivist', 'challenger', 'confidante', 'drafter', 'explorer', 'panic-room')
+html = pages[library]
 page = Links(html)
-assert len(page.downloads) == 6
-assert set(page.downloads) == {
-    f'stances/{slug}.yaml' for slug in
-    ('archivist', 'challenger', 'confidante', 'drafter', 'explorer', 'panic-room')
-}
-assert 'name="viewport"' in html and '@media (max-width:' in html
+assert [urljoin(library, link) for link in page.downloads] == [f'{home}stances/{slug}.yaml' for slug in slugs]
+assert set(slugs) <= page.ids
+tabs = ['#stances', '#demo', '#how-to', '#philosophy', '#faq']
+assert [link for link in page.links if link in tabs] == tabs
+assert {'conversation-scope', 'drafter-demo-title', 'claude-initial-article', 'claude-revised-article'} <= page.ids
+assert html.count('<details') == 7
+assert 'Using AI with a purpose.' in pages[home]
+assert not Links(pages[home]).downloads
+if forthcoming:
+    assert 'Coming soon' in pages[frankenessay] and not Links(pages[frankenessay]).downloads
+assert '@media (max-width:' in (root / 'porpoise/porpoise.css').read_text(encoding='utf-8')
 if options.site:
-    # Jekyll now expands shared navigation. Validate the unchanged product content,
-    # assets and downloads below rather than comparing templated source to output.
-    assert '{%' not in html and '{{' not in html
-    assert len(re.findall(r'id="rabbit-hole-destinations"', html)) == 1
-    assert len(re.findall(r'src="[^"]*/static/js/rabbit-hole.js"', html)) == 1
+    assert 'Explore the library' in pages[home] and 'The Frankenessay' in pages[home]
+    if forthcoming:
+        assert 'Coming soon' in pages[home] and 'noindex' in pages[frankenessay]
+    for document in pages.values():
+        assert '{%' not in document and '{{' not in document
+        assert 'name="viewport"' in document and "I'm lost" in document
+        assert document.count('id="rabbit-hole-destinations"') == 1
+        assert document.count('src="/static/js/rabbit-hole.js"') == 1
+        assert (f'href="{frankenessay}"' in document) == (not forthcoming)
+        assert {home, library, '/resident-inventor/histories/porpoise/',
+                '/0-about/porpoise-ai-case-study.html', '/porpoise/porpoise.css'} <= set(Links(document).links)
     assert not (root / 'Porpoise AI').exists()
     assert not (root / 'porpoise-api').exists()
 
-assert 'statistics.html' not in page.links
+assert not any('statistics.html' in link for link in page.links)
 assert html.index('class="download-disclosure"') < html.index('class="stance-grid"')
 assert "we don't use visitor identifiers for this tally" in html
 stats = Links(read_page('/porpoise/statistics.html'))
 assert 'stats-status' in stats.ids and 'stats-total' in stats.ids
-for slug in ('archivist', 'challenger', 'confidante', 'drafter', 'explorer', 'panic-room'):
+for slug in slugs:
     assert f'count-{slug}' in stats.ids and f'bar-{slug}' in stats.ids
 
 class SourceHandler(SimpleHTTPRequestHandler):
@@ -86,22 +104,25 @@ server = ThreadingHTTPServer(('127.0.0.1', 0), partial(SourceHandler, directory=
 Thread(target=server.serve_forever, daemon=True).start()
 base = f'http://127.0.0.1:{server.server_port}'
 try:
-    assert urlopen(base + '/porpoise/').read() == file_for('/porpoise/').read_bytes()
-    assert urlopen(base + '/porpoise/porpoise.pdf').read() == (source / 'porpoise/porpoise.pdf').read_bytes()
-    assert urlopen(base + '/porpoise/statistics.html').read() == file_for('/porpoise/statistics.html').read_bytes()
-    for asset in ('api-config.js', 'downloads.js', 'statistics.js'):
-        assert urlopen(base + '/porpoise/' + asset).read() == (root / 'porpoise' / asset).read_bytes()
-    for link in page.links:
-        target = urlsplit(urljoin('/porpoise/', link))
-        if target.scheme or target.netloc:
-            continue  # Google Fonts is an external dependency.
-        if target.fragment and target.path == '/porpoise/':
-            assert unquote(target.fragment) in page.ids, link
-        if target.path != '/porpoise/':
-            file = file_for(target.path)
-            if file.is_dir():
-                file = file / 'index.html'
-            assert urlopen(base + target.path).read() == file.read_bytes()
+    for asset in ('porpoise.pdf', 'porpoise.css', 'api-config.js', 'downloads.js', 'statistics.js', 'tabs.js'):
+        assert urlopen(base + home + asset).read() == (source / 'porpoise' / asset).read_bytes()
+    for slug in slugs:
+        asset = f'stances/{slug}.yaml'
+        assert urlopen(base + home + asset).read() == (source / 'porpoise' / asset).read_bytes()
+    pages[home + 'statistics.html'] = read_page(home + 'statistics.html')
+    for url, document in pages.items():
+        assert urlopen(base + url).read() == file_for(url).read_bytes()
+        for link in Links(document).links:
+            if not options.site and '{{' in link:
+                continue  # Offering URLs are populated by Jekyll.
+            target = urlsplit(urljoin(url, link))
+            if target.scheme or target.netloc:
+                continue
+            if target.fragment:
+                linked_page = pages.get(target.path) or read_page(target.path)
+                assert unquote(target.fragment) in Links(linked_page).ids, link
+            if target.path not in pages:
+                assert urlopen(base + target.path).read() == file_for(target.path).read_bytes()
     for route in ('/0-about/porpoise-ai-case-study.html', '/0-about/resident-inventor.html',
                   '/0-about/how-i-collaborate-with-ai.html', '/0-about/lemonless-tms-case-study.html', '/index.html'):
         assert urlopen(base + route).status == 200, route
@@ -112,7 +133,7 @@ try:
         target = urlsplit(link)
         if not target.scheme and not target.netloc:
             assert urlopen(base + target.path).status == 200, link
-    print('PASS: product route, six downloads, local assets, anchors, case study links, and existing routes.')
+    print('PASS: Porpoise, both offerings, tab anchors, six downloads, assets, case study and existing routes.')
 finally:
     server.shutdown()
     server.server_close()

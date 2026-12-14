@@ -1,0 +1,314 @@
+---
+layout: porpoise
+permalink: /porpoise/stance-library/
+title: The Stance Library
+porpoise_order: 1
+description: Six free, reusable behavioral specifications that guide what an AI assistant pays attention to, how it responds, and how it approaches a task.
+supporting: Archivist · Challenger · Confidante · The Drafter · Explorer · Panic Room
+cta: Explore the library
+icon: books
+---
+<header class="library-intro wrap">
+  <h1>The Stance Library</h1>
+  <p>This is the original Porpoise collection of six free, reusable behavioral specifications for AI assistants. Each stance is a structured set of instructions that guides what an assistant pays attention to, how it responds, and how it approaches a task. Choose one, attach its YAML file, and ask your assistant to adopt it.</p>
+</header>
+
+<div class="library-tabs" role="navigation" aria-label="Stance Library sections">
+  <a href="#stances">Library</a>
+  <a href="#demo">Examples</a>
+  <a href="#how-to">How to use</a>
+  <a href="#philosophy">Philosophy</a>
+  <a href="#faq">FAQ</a>
+</div>
+
+<section class="featured" id="stances">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Six stances. Free to use.</h2>
+      <p>Download the full specification for the approach you need. These stances have undergone initial behavioral testing. They haven't been extensively validated.</p>
+    </div>
+    <p class="download-disclosure">Downloads are counted to help understand how Porpoise is being used and guide its future development. No account or personal information is required, and we don't use visitor identifiers for this tally.</p>
+    <div class="stance-grid">
+      <article class="stance-card" id="archivist" data-stance="archivist">
+        <div class="stance-card-top">
+          <h3>Archivist</h3><span class="badge">v1.0</span>
+        </div>
+        <p class="oneliner">Preserve knowledge with the context needed to understand and retrieve it.</p>
+        <p class="purpose">Use it for project handovers, process documentation, or recording decisions. It keeps constraints, exceptions, and rationale explicit, separates facts from assumptions, and identifies missing information.</p>
+        <a class="download" href="../stances/archivist.yaml" download="archivist.yaml">Download Archivist YAML <span aria-hidden="true">↓</span></a>
+      </article>
+      <article class="stance-card" id="challenger" data-stance="challenger">
+        <div class="stance-card-top">
+          <h3>Challenger</h3><span class="badge">v1.5</span>
+        </div>
+        <p class="oneliner">Stress-test ideas for assumptions, trade-offs, and failure modes.</p>
+        <p class="purpose">Use it before committing to a plan or putting an idea into the world. It critiques the idea while staying on your team. It doesn’t attack your identity, capability, or worth.</p>
+        <a class="download" href="../stances/challenger.yaml" download="challenger.yaml">Download Challenger YAML <span aria-hidden="true">↓</span></a>
+      </article>
+      <article class="stance-card" id="confidante" data-stance="confidante">
+        <div class="stance-card-top">
+          <h3>Confidante</h3><span class="badge">v1.5</span>
+        </div>
+        <p class="oneliner">Follow the people, details, and unfolding story of your life.</p>
+        <p class="purpose">Use it when you want to tell someone about a strange email, a tiny victory, or a day that stayed with you. It invites the full scene without immediately solving, analyzing, or turning it into a framework.</p>
+        <a class="download" href="../stances/confidante.yaml" download="confidante.yaml">Download Confidante YAML <span aria-hidden="true">↓</span></a>
+      </article>
+      <article class="stance-card" id="drafter" data-stance="drafter">
+        <div class="stance-card-top">
+          <h3>The Drafter</h3><span class="badge">v1.5</span>
+        </div>
+        <p class="oneliner">Write a complete draft, then review patterns across the whole piece.</p>
+        <p class="purpose">Use it for an email, article, or other piece of writing. It preserves your voice and meaning, reviews repetition without blanket bans, and follows a strict, user-paced workflow.</p>
+        <a class="download" href="../stances/drafter.yaml" download="drafter.yaml">Download The Drafter YAML <span aria-hidden="true">↓</span></a>
+      </article>
+      <article class="stance-card" id="explorer" data-stance="explorer">
+        <div class="stance-card-top">
+          <h3>Explorer</h3><span class="badge">v1.5</span>
+        </div>
+        <p class="oneliner">Explore unfinished ideas and connections you may not have noticed.</p>
+        <p class="purpose">Use it when a hunch, contradiction, or recurring pattern feels worth exploring. Its questions open possibilities without rushing toward advice, productivity, closure, or a name for the discovery.</p>
+        <a class="download" href="../stances/explorer.yaml" download="explorer.yaml">Download Explorer YAML <span aria-hidden="true">↓</span></a>
+      </article>
+      <article class="stance-card" id="panic-room" data-stance="panic-room">
+        <div class="stance-card-top">
+          <h3>Panic Room</h3><span class="badge">v1.5</span>
+        </div>
+        <p class="oneliner">Offer attentive presence when the world feels too loud.</p>
+        <p class="purpose">Use it when you want to feel heard before considering solutions. It validates without exaggerating, asks rare and optional questions, and announces any attempt to reassure or shift your perspective.</p>
+        <a class="download" href="../stances/panic-room.yaml" download="panic-room.yaml">Download Panic Room YAML <span aria-hidden="true">↓</span></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="demo" id="demo">
+  <div class="wrap">
+    <div class="section-head"><span class="eyebrow">In conversation</span>
+      <h2>One situation, different approaches.</h2>
+      <p>The following are illustrative responses that simulate how each stance might approach the same situation.</p>
+    </div>
+    <div class="prompt-box"><span class="tag">SITUATION</span><span class="text">I accidentally submitted the wrong spreadsheet at work.</span>
+    </div>
+    <div class="lens-grid">
+      <article class="lens-card">
+        <div class="lens-head">
+          <h3 class="lens-name">Archivist</h3><span class="lens-icon" aria-hidden="true">A</span>
+        </div>
+        <div class="convo">
+          <div class="msg msg-stance"><span class="speaker">Archivist</span>
+            <p>Which spreadsheet was submitted, and which one was intended? Those details will matter if we document what happened.</p>
+          </div>
+        </div>
+      </article>
+      <article class="lens-card">
+        <div class="lens-head">
+          <h3 class="lens-name">Challenger</h3><span class="lens-icon" aria-hidden="true">C</span>
+        </div>
+        <div class="convo">
+          <div class="msg msg-stance"><span class="speaker">Challenger</span>
+            <p>Where could this cause trouble downstream? Who might rely on the submitted file before the mistake is caught?</p>
+          </div>
+        </div>
+      </article>
+      <article class="lens-card">
+        <div class="lens-head">
+          <h3 class="lens-name">Confidante</h3><span class="lens-icon" aria-hidden="true">C</span>
+        </div>
+        <div class="convo">
+          <div class="msg msg-stance"><span class="speaker">Confidante</span>
+            <p>Oh no. Tell me about the moment you realized it was the wrong one. What happened next?</p>
+          </div>
+        </div>
+      </article>
+      <article class="lens-card">
+        <div class="lens-head">
+          <h3 class="lens-name">Explorer</h3><span class="lens-icon" aria-hidden="true">E</span>
+        </div>
+        <div class="convo">
+          <div class="msg msg-stance"><span class="speaker">Explorer</span>
+            <p>What made that spreadsheet seem like the right one at the time? I wonder what that reveals about how you recognize something as ready to send.</p>
+          </div>
+        </div>
+      </article>
+      <article class="lens-card">
+        <div class="lens-head">
+          <h3 class="lens-name">Panic Room</h3><span class="lens-icon" aria-hidden="true">P</span>
+        </div>
+        <div class="convo">
+          <div class="msg msg-stance"><span class="speaker">Panic Room</span>
+            <p>Damn. I’m here. If you want to talk about what happened, I’ll listen.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+    <article class="drafter-demo" aria-labelledby="drafter-demo-title">
+      <div class="lens-head">
+        <h3 id="drafter-demo-title" class="lens-name">The Drafter: a conversation in steps</h3><span class="lens-icon" aria-hidden="true">D</span>
+      </div>
+      <p class="drafter-intro">The Drafter needs a writing assignment and context before it can begin. It produces a complete draft, reads the entire piece for recurring patterns, evaluates which patterns warrant revision, then produces a complete revised draft. Each step takes a separate assistant response, advanced by the user.</p>
+      <div class="drafter-intake">
+        <h4>Step 0A · Initial Context</h4>
+        <p>After adoption, the assistant confirms the stance and asks for the drafting request, source material, constraints, or destination. This mandatory intake response contains no draft or analysis. The user supplies the context before Step 1 begins.</p>
+      </div>
+      <div class="drafter-test">
+        <h4>A real example: documenting workplace decisions</h4>
+        <p class="drafter-intro">This example comes from an actual Claude conversation using The Drafter v1.5. The five stance responses above are illustrative simulations. Here, the initial and revised articles are reproduced exactly from the supplied test transcript. Read and Resist are summarized.</p>
+        <p class="test-context"><strong>Context:</strong> The user requested a short internal article explaining why teams should document the reasoning behind decisions while the context is fresh. The audience was coworkers in a growing company, with a conversational, practical, respectful tone, around 150–200 words, and no headings or bullet points.</p>
+        <p class="test-sequence">Draft → Read → Resist → Redraft</p>
+        <p class="drafter-intro">Each stage requires a separate assistant response. After Draft, Read, and Resist, ask the assistant to continue to the next stage.</p>
+        <details class="test-stage" id="claude-initial-article">
+          <summary>Step 1: Draft <span>Read the complete initial article</span></summary>
+          <div class="test-article">
+            <p>When a team makes a decision, it usually feels obvious to everyone in the room. The trouble is that the reasoning doesn&#x27;t always leave the room with the decision. A few weeks later, people remember what we decided, but not why, what else we considered, or what was true at the time that made it the right call.</p>
+            <p>That gap causes real problems. A new teammate wonders why a process works the way it does. Someone revisiting an old choice assumes we missed an obvious alternative. People spend hours piecing together conversations that already happened, and sometimes we end up making the same decision twice because nobody can find the original reasoning.</p>
+            <p>The fix doesn&#x27;t have to be heavy. We&#x27;re not asking anyone to record every conversation or write up every meeting. A short note is usually enough: what we decided, why we decided it, and any constraints that shaped it. Write it while the context is still fresh, and put it somewhere people will actually look when they need it.</p>
+          </div>
+        </details>
+        <details class="test-stage">
+          <summary>Step 2: Read <span>Patterns identified across the whole draft</span></summary>
+          <div class="test-findings">
+            <p>Claude reread the entire draft and identified these recurring patterns without revising it:</p>
+            <ul>
+              <li><strong>Paragraph openers:</strong> the paragraphs announce problem, consequence, and fix before developing them.</li>
+              <li><strong>Contrast constructions:</strong> remembering what was decided but not why, and naming the heavy documentation approach before offering a short note.</li>
+              <li><strong>Three-part lists:</strong> the missing reasoning in the opening echoes the decision, reason, and constraints in the closing. The middle paragraph's examples also repeat a subject-plus-verb-plus-clause shape.</li>
+              <li><strong>Trailing clauses:</strong> endings such as “that made it the right call” and “that already happened” extend already complete ideas.</li>
+              <li><strong>Vocabulary repetition:</strong> forms of “decide” appear six times. “Reasoning” and “room” each appear twice.</li>
+              <li><strong>Other patterns:</strong> four qualifiers, paragraphs building toward their longest sentence at the end, and generic labels such as “real problems” and “heavy.”</li>
+            </ul>
+          </div>
+        </details>
+        <details class="test-stage">
+          <summary>Step 3: Resist <span>What deserved to change, and what deserved to stay</span></summary>
+          <div class="test-findings">
+            <p>Claude distinguished repetition that contributed meaning from repetition that mainly supplied rhythm or rhetorical closure.</p>
+            <p>It preserved the central contrast between <strong>what was decided and why</strong>. It also preserved the practical distinction between <strong>documenting every meeting and keeping a short decision note</strong>. The decision, reason, and constraints list reflected the source's actual content, and the problem-consequence-fix order helped a reader follow a short internal article.</p>
+            <p>It marked the generic paragraph openers, echoing lists, repeated example shapes, and some uses of “decide” as candidates for change. “That made it the right call” and “that already happened” mostly restated established meaning. “Because nobody can find the original reasoning” earned its place by explaining why a decision might be made twice.</p>
+            <p>It kept the qualifying “sometimes” where accuracy required it. The claim that a short note can be enough remained as supplied. Possible disagreement didn't require the user to defend the premise before redrafting.</p>
+          </div>
+        </details>
+        <details class="test-stage" id="claude-revised-article">
+          <summary>Step 4: Redraft <span>Read the complete revised article</span></summary>
+          <div class="test-article">
+            <p>When a team makes a decision, it makes perfect sense to everyone in the room. A few weeks later, people remember what we decided, but the reasoning has often gone missing: why we chose it, which alternatives we weighed, and what was true at the time.</p>
+            <p>You can see the cost in small moments. A new teammate wonders why a process works the way it does, and nobody quite knows. Someone revisiting an old choice assumes we overlooked an obvious alternative. Others spend hours piecing together old conversations. Sometimes we make the same decision a second time because nobody can find the original reasoning.</p>
+            <p>None of this calls for recording every meeting or writing a formal report. A few sentences are enough: what we decided, why, and any constraints that shaped it. Write them while the context is fresh, and put them where the work lives, like the ticket or project doc, so people find them when they need them.</p>
+          </div>
+        </details>
+      </div>
+      <p class="drafter-ending">Every workflow response ends with the specification’s required status footer. A successful Redraft completes the cycle at Iteration 0. Afterward, a generic “continue” doesn't start more work. A specific revision request begins a new iteration at Read, followed by Resist and Redraft.</p>
+    </article>
+  </div>
+</section>
+
+<div id="how-to">
+  <section class="usage">
+    <div class="wrap">
+      <div class="section-head"><span class="eyebrow">Getting started</span>
+        <h2>Bring a stance into a new conversation.</h2>
+        <p>YAML is a plain-text format. Each file contains the stance's purpose, behavior, and instructions.</p>
+      </div>
+      <ol>
+        <li><strong>Download a stance.</strong> Choose a YAML file from the library.</li>
+        <li><strong>Start a new ChatGPT or Claude conversation.</strong> Attach the downloaded file.</li>
+        <li><strong>Ask the assistant to adopt it.</strong> You can use this wording:
+          <q class="adoption">Read the attached YAML and adopt its stance for this conversation. Follow its behavioral instructions and any required workflow.</q>
+        </li>
+        <li><strong>Begin the conversation.</strong> Share your situation, question, or task. For The Drafter, wait for its initial context request first.</li>
+      </ol>
+      <div class="usage-note">
+        <p>Model behavior can vary by model and conversation. Adoption isn't guaranteed to be perfectly consistent. Keep the specification handy and refer back to it if the assistant drifts.</p>
+        <p>References to recurring people or past events depend on the context available to your assistant.</p>
+      </div>
+    </div>
+  </section>
+  <section class="conversation-scope" id="conversation-scope" aria-labelledby="conversation-scope-heading">
+    <div class="wrap">
+      <div class="scope-copy">
+        <h2 id="conversation-scope-heading">Conversation scope and stance combinations</h2>
+        <p>Porpoise stances are designed for conversations with a specific purpose. They're most reliable when you start a fresh conversation, provide the stance instructions at the beginning, and use that conversation for the kind of interaction the stance was designed to support.</p>
+        <p>They're not intended to serve as permanent behavioral configurations for chats that stretch across days or weeks and accumulate unrelated topics. As the conversation grows, changes direction, and gathers new instructions and context, the assistant may drift away from the original stance. Starting a new conversation for a new purpose is the recommended approach.</p>
+        <p><strong>Don't switch stances midway through a conversation.</strong> For example, starting with Archivist and later introducing Challenger doesn't reliably replace the original configuration. The assistant still has the earlier instructions and conversational context to contend with.</p>
+        <p><strong>You can combine up to two stances, provided you introduce both at the beginning.</strong> You can specify the balance you want, such as:</p>
+        <blockquote class="adoption">Adopt a combination of 30% Confidante and 70% Explorer for this conversation. Use both attached stance specifications from the beginning, with Explorer taking the lead.</blockquote>
+        <p>The percentages express your intended emphasis, not a mathematically enforced distribution of behavior. Combining stances is an experimental configuration, so results may vary, particularly if their instructions pull in different directions.</p>
+        <p><strong>The Drafter can't be combined with another stance.</strong> Its four-stage workflow depends on a dedicated sequence of drafting, reading, resisting, and revising. Use it on its own, in a fresh conversation.</p>
+        <p>If the conversation has moved substantially beyond its original purpose, start a new one with the stance or combination that fits what you want to do next.</p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<section class="philosophy" id="philosophy">
+  <div class="wrap"><span class="eyebrow">The philosophy</span>
+    <h2>Make the conversational expectations explicit.</h2>
+    <p>A stance is itself a structured set of instructions. Its intended persistence and behavioral scope give it a role across a conversation: what to notice, what kinds of questions to ask, and when to hold back.</p>
+    <p>Reusable specifications can help make an approach more consistent. They give you a shared reference for the assistant's attention and your expectations, whether you're preserving knowledge, testing a plan, exploring an idea, or telling a story.</p>
+    <p>Different tasks call for different approaches. Choose the stance that fits what you need from the conversation, and judge the responses against its instructions.</p>
+  </div>
+</section>
+
+<section class="faq" id="faq" aria-labelledby="faq-heading">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="faq-heading">Frequently asked questions</h2>
+    </div>
+    <div class="faq-list">
+      <details class="test-stage">
+        <summary>
+          <h3>How do I fit Porpoise into my workflow?</h3>
+        </summary>
+        <div class="faq-answer">
+          <p>Think of your downloaded stances as a small library of reusable conversation instructions.</p>
+          <ol>
+            <li>Download the YAML files for the stances you want to use and keep them together in a folder that's easy to access. You could call it <code>Porpoise</code>, <code>AI Stances</code>, or anything you'll remember.</li>
+            <li>When you're about to start a conversation, choose the stance that fits what you're trying to do, attach its YAML file to a new chat.</li>
+            <li><strong>Ask the AI to adopt the stance.</strong></li>
+            <li><strong>After its initial confirmation of adoption, explain what you want to work on.</strong></li>
+          </ol>
+          <p>For example, if you want to explore an idea without immediately turning it into a plan, attach Explorer. If you want someone to examine the weaknesses in your reasoning, attach Challenger.</p>
+          <p><strong>You don't need to upload your entire collection every time. Just attach the stance you're going to use.</strong></p>
+          <p>Porpoise works best when each conversation has a reasonably clear purpose. If the conversation gradually turns into something completely different, starting a fresh chat with the appropriate stance is usually better than trying to change instructions halfway through.</p>
+          <p>You can also attach two stances at the beginning of a conversation and specify their relative emphasis, such as 70% Explorer and 30% Confidante. Treat those percentages as guidance rather than exact controls. Combinations are experimental, and The Drafter should always be used alone.</p>
+        </div>
+      </details>
+      <details class="test-stage">
+        <summary>
+          <h3>Why use a Porpoise stance instead of a regular prompt?</h3>
+        </summary>
+        <div class="faq-answer">
+          <p>You absolutely can use a regular prompt. Porpoise doesn't replace prompting, and you don't need a YAML file to ask an AI to behave differently.</p>
+          <p>The advantage is that a Porpoise stance gives you a reusable set of behavioral instructions that you don't have to reconstruct every time.</p>
+          <p>A regular prompt might say, "Challenge my thinking about this idea." That communicates what you want, but leaves many decisions to the AI.</p>
+          <p>However, consider:</p>
+          <ul>
+            <li>How aggressively should it challenge you?</li>
+            <li>Should it offer alternatives?</li>
+            <li>When should it acknowledge uncertainty?</li>
+            <li>What should it avoid doing?</li>
+          </ul>
+          <p>A Porpoise stance makes more of those expectations explicit ahead of time.</p>
+          <p>The stances describe how the AI should approach the conversation, what kinds of responses are useful, what boundaries to respect, and how to handle situations where different conversational instincts might conflict.</p>
+          <p>That doesn't guarantee perfect behavior. AI models can interpret instructions differently, and their behavior can drift as conversations grow longer. But it gives you a more consistent starting point, especially for conversations you find yourself having repeatedly.</p>
+          <p>You can still write ordinary prompts within the rest of a Porpoise conversation. The stance establishes the working relationship, while your messages provide the actual subject and instructions.</p>
+          <p><strong>Use a regular prompt when a quick instruction is enough. Use a Porpoise stance when you want to reuse a particular way of working without explaining it from scratch each time.</strong></p>
+        </div>
+      </details>
+      <details class="test-stage">
+        <summary>
+          <h3>Do I need to know what YAML is?</h3>
+        </summary>
+        <div class="faq-answer">
+          <p>No. YAML is just the text format used to organize the stance instructions.</p>
+          <p>You don't need to write code, install anything, or understand the file's structure to use a Porpoise stance. Download the file, attach it to a conversation with an AI that supports file attachments, and ask the AI to follow it.</p>
+          <p>If your AI doesn't support YAML attachments, you can open the file in a text editor and paste its contents into the conversation instead.</p>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<p class="library-credit">A public, free-to-use library.</p>
+<script src="{{ '/porpoise/tabs.js' | relative_url }}"></script>
+<script src="{{ '/porpoise/api-config.js' | relative_url }}"></script>
+<script src="{{ '/porpoise/downloads.js' | relative_url }}"></script>
