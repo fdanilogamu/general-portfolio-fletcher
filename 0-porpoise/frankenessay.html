@@ -4,15 +4,40 @@ permalink: /porpoise/frankenessay/
 title: The Frankenessay
 porpoise_order: 2
 description: A collaborative writing methodology for people who enjoy writing, want to preserve their own voice, and would rather develop an essay through conversation than sit down and write one from scratch.
-supporting: Methodology · Development history · Practical how-to
+supporting: Introduction · The methodology
+cta: Explore The Frankenessay
 icon: pen
-forthcoming: true
-sitemap: false
 ---
-<section class="hero">
-  <div class="wrap">
-    <h1>{{ page.title }}</h1>
-    <p class="tagline">Coming soon</p>
-    <a class="btn btn-primary" href="{{ '/porpoise/' | relative_url }}">Back to Porpoise</a>
+<header class="frankenessay-intro wrap">
+  <h1>{{ page.title }}</h1>
+  <p><em>A methodology for developing and writing essays in collaboration with AI while preserving the parts of writing you enjoy.</em></p>
+</header>
+
+<div class="library-tabs frankenessay-tabs" role="navigation" aria-label="The Frankenessay sections">
+  <a href="#introduction">Introduction</a>
+  <a href="#methodology">The methodology</a>
+</div>
+
+{% comment %}Protect the author's straight apostrophes from Kramdown smart punctuation.{% endcomment %}
+<section id="introduction" class="frankenessay-section">
+  <div class="wrap essay-copy">
+    {% capture introduction %}{% include porpoise/frankenessay/introduction.md %}{% endcapture %}
+    {{ introduction | replace: "'", "&#39;" | markdownify }}
   </div>
 </section>
+
+<section id="methodology" class="frankenessay-section">
+  <div class="wrap methodology-grid">
+    <div class="essay-copy">
+      {% capture beginning %}{% include porpoise/frankenessay/begin.md %}{% endcapture %}
+      {{ beginning | replace: "'", "&#39;" | markdownify }}
+    </div>
+    {% include porpoise/frankenessay/flow.html %}
+    <div class="essay-copy essay-stages">
+      {% capture stages %}{% include porpoise/frankenessay/stages.md %}{% endcapture %}
+      {{ stages | replace: "'", "&#39;" | markdownify }}
+    </div>
+  </div>
+</section>
+
+<script src="{{ '/porpoise/tabs.js' | relative_url }}"></script>

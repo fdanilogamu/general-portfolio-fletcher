@@ -18,12 +18,12 @@
   {% assign offerings = site.pages | where_exp: "item", "item.porpoise_order" | sort: "porpoise_order" %}
   <header class="site-header">
     <div class="wrap">
-      <nav class="offering-nav" aria-label="Porpoise">
-        <a class="brand" href="{{ '/porpoise/' | relative_url }}"{% if page.url == '/porpoise/' %} aria-current="page"{% endif %}>
-          <svg aria-hidden="true" class="mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M4 20c3-8 9-13 16-13 3 0 6 1 8 3-2 1-4 1-6 1 2 3 3 6 3 9-3-1-6-3-8-6-2 4-6 7-11 8-1-1-2-2-2-2z" fill="#0E3A52"/>
-          </svg>Porpoise
-        </a>
+      <a class="brand" href="{{ '/porpoise/' | relative_url }}"{% if page.url == '/porpoise/' %} aria-current="page"{% endif %}>
+        <svg aria-hidden="true" class="mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M4 20c3-8 9-13 16-13 3 0 6 1 8 3-2 1-4 1-6 1 2 3 3 6 3 9-3-1-6-3-8-6-2 4-6 7-11 8-1-1-2-2-2-2z" fill="#0E3A52"/>
+        </svg>Porpoise
+      </a>
+      <nav class="offering-nav" aria-label="Porpoise offerings">
         {% for offering in offerings %}
           {% unless offering.forthcoming %}
             <a class="offering-link" href="{{ offering.url | relative_url }}"{% if offering.url == page.url %} aria-current="page"{% endif %}>{{ offering.title | escape }}</a>

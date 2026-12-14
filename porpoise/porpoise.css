@@ -104,6 +104,18 @@ h1,h2,h3{ font-family: var(--font-display); letter-spacing: -0.02em; }
 .credit p { margin-top: 4px; }
 .site-footer nav { font-size: 14px; }
 
+@media (max-width: 780px) {
+  .site-header .offering-nav {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    gap: 0 24px;
+    border-top: 1px solid var(--line);
+    margin-top: 4px;
+  }
+  .site-header .offering-link { font-size: 14px; padding: 12px 0 4px; }
+}
+
 /* ---------- Hero ---------- */
 .hero{
   padding: clamp(32px, 5vh, 60px) 0 38px;
@@ -280,6 +292,150 @@ h1,h2,h3{ font-family: var(--font-display); letter-spacing: -0.02em; }
 }
 .stance-card:target { outline: 2px solid var(--mid-water); outline-offset: 2px; }
 .library-credit { text-align: center; padding: 18px; color: var(--ink-soft); font-size: 14px; }
+
+/* The Frankenessay */
+.frankenessay-intro {
+  padding-block: 40px 22px;
+  text-align: center;
+  text-wrap: balance;
+}
+.frankenessay-intro h1 {
+  font-size: clamp(32px, 5vw, 48px);
+  line-height: 1.12;
+}
+.frankenessay-intro p {
+  max-width: 680px;
+  margin: 14px auto 0;
+  color: var(--mid-water);
+  font-size: 18px;
+}
+.frankenessay-tabs { flex-wrap: wrap; }
+.frankenessay-section { padding: 40px 0 64px; }
+.essay-copy {
+  color: var(--ink-soft);
+  font-size: 17px;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+.wrap.essay-copy { max-width: 744px; }
+.essay-copy :is(h2, h3, strong) { color: var(--ink); }
+.essay-copy h2 { font-size: clamp(28px, 3vw, 36px); line-height: 1.15; }
+.essay-copy h3 { font-size: clamp(22px, 2.2vw, 26px); line-height: 1.25; text-wrap: balance; }
+.essay-copy > * + * { margin-top: 1em; }
+.essay-copy ul { padding-left: 1.35em; margin-top: .4em; }
+.essay-copy li::marker { color: var(--mid-water); }
+.methodology-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 400px;
+  gap: 32px clamp(36px, 5vw, 64px);
+  align-items: start;
+}
+.essay-stages h3 {
+  border-top: 1px solid var(--line);
+  padding-top: 30px;
+  margin-top: 36px;
+}
+.essay-stages h3:first-child { margin-top: 0; }
+.essay-stages h3 + p { margin-top: .5em; }
+.essay-stages strong { color: var(--deep-water); }
+
+/* The checkpoint is part of the first round, outside the four stage markers. */
+.essay-flow {
+  grid-column: 2;
+  grid-row: 1 / 3;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--card);
+  box-shadow: 0 14px 38px -26px rgba(14,58,82,.26);
+  overflow: hidden;
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--ink-soft);
+  overflow-wrap: anywhere;
+}
+.essay-flow strong {
+  display: block;
+  font: 600 16px/1.3 var(--font-display);
+  color: var(--ink);
+}
+.flow-start, .flow-end { padding: 14px 20px; text-align: center; }
+.flow-start { background: var(--accent-soft); text-wrap: balance; }
+.flow-start strong { color: var(--deep-water); font-size: 18px; }
+.essay-flow ol {
+  list-style: none;
+  margin: 0 20px 0 26px;
+  padding: 18px 0 24px 20px;
+  border-left: 2px solid var(--ping);
+  position: relative;
+}
+.essay-flow li { position: relative; }
+.essay-flow li + li { margin-top: 18px; }
+.essay-flow li::before {
+  content: "";
+  position: absolute;
+  left: -28px;
+  top: 3px;
+  width: 8px;
+  height: 8px;
+  background: var(--mid-water);
+  border: 3px solid var(--card);
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px var(--surface-water);
+}
+.essay-flow ol::after {
+  content: "";
+  position: absolute;
+  left: -6px;
+  bottom: 4px;
+  width: 8px;
+  height: 8px;
+  border: solid var(--mid-water);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+.flow-question { color: var(--mid-water); margin-block: 4px 2px; }
+.flow-checkpoint {
+  margin-top: 14px;
+  padding: 12px 14px;
+  background: var(--bg-deep);
+  border-left: 3px solid var(--mid-water);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+}
+.flow-checkpoint div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 8px;
+  margin-bottom: 4px;
+}
+.flow-checkpoint strong { font-size: 15px; color: var(--deep-water); }
+.flow-checkpoint span {
+  font: 500 11px/1.5 var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  color: white;
+  background: var(--mid-water);
+  border-radius: 5px;
+  padding: 2px 6px;
+}
+.flow-end { background: var(--deep-water); }
+.flow-end strong { color: white; font-size: 18px; }
+@media (min-width: 961px) and (min-height: 800px) {
+  .essay-flow { position: sticky; top: 84px; }
+}
+@media (max-width: 960px) {
+  .methodology-grid { grid-template-columns: minmax(0, 1fr); max-width: 744px; }
+  .essay-flow { grid-area: auto; width: min(100%, 460px); margin: 0 auto; }
+}
+@media (max-width: 720px) {
+  .frankenessay-intro { padding-block: 28px 16px; }
+  .frankenessay-intro p, .essay-copy { font-size: 16px; }
+  .frankenessay-section { padding-block: 28px 44px; }
+  .library-tabs.frankenessay-tabs a { font-size: 14px; padding-inline: 16px; }
+  .essay-flow ol { margin-inline: 18px 14px; padding-left: 16px; }
+  .essay-flow li::before { left: -24px; }
+  .flow-checkpoint { padding: 10px; }
+}
 
 /* ---------- Demo section ---------- */
 .demo{

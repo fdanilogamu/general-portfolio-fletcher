@@ -55,8 +55,7 @@ home = '/porpoise/'
 library = home + 'stance-library/'
 frankenessay = home + 'frankenessay/'
 pages = {url: read_page(url) for url in (home, library, frankenessay)}
-frankenessay_source = source_for(frankenessay).read_text(encoding='utf-8')
-forthcoming = re.search(r'^forthcoming: true$', frankenessay_source, re.M)
+essay = Links(pages[frankenessay])
 slugs = ('archivist', 'challenger', 'confidante', 'drafter', 'explorer', 'panic-room')
 html = pages[library]
 page = Links(html)
@@ -67,21 +66,21 @@ assert [link for link in page.links if link in tabs] == tabs
 assert {'conversation-scope', 'drafter-demo-title', 'claude-initial-article', 'claude-revised-article'} <= page.ids
 assert html.count('<details') == 7
 assert 'Using AI with a purpose.' in pages[home]
-assert not Links(pages[home]).downloads
-if forthcoming:
-    assert 'Coming soon' in pages[frankenessay] and not Links(pages[frankenessay]).downloads
+assert not Links(pages[home]).downloads and not essay.downloads
+assert {'introduction', 'methodology'} <= essay.ids
+assert [link for link in essay.links if link in ('#introduction', '#methodology')] == ['#introduction', '#methodology']
+assert home + 'tabs.js' in essay.links and home + 'downloads.js' not in essay.links
 assert '@media (max-width:' in (root / 'porpoise/porpoise.css').read_text(encoding='utf-8')
 if options.site:
     assert 'Explore the library' in pages[home] and 'The Frankenessay' in pages[home]
-    if forthcoming:
-        assert 'Coming soon' in pages[home] and 'noindex' in pages[frankenessay]
+    assert 'Explore The Frankenessay' in pages[home] and 'noindex' not in pages[frankenessay]
+    assert 'class="essay-flow"' in pages[frankenessay] and 'class="flow-checkpoint"' in pages[frankenessay]
     for document in pages.values():
         assert '{%' not in document and '{{' not in document
         assert 'name="viewport"' in document and "I'm lost" in document
         assert document.count('id="rabbit-hole-destinations"') == 1
         assert document.count('src="/static/js/rabbit-hole.js"') == 1
-        assert (f'href="{frankenessay}"' in document) == (not forthcoming)
-        assert {home, library, '/resident-inventor/histories/porpoise/',
+        assert {home, library, frankenessay, '/resident-inventor/histories/porpoise/',
                 '/0-about/porpoise-ai-case-study.html', '/porpoise/porpoise.css'} <= set(Links(document).links)
     assert not (root / 'Porpoise AI').exists()
     assert not (root / 'porpoise-api').exists()

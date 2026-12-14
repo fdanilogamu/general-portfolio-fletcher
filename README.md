@@ -60,7 +60,9 @@ Porpoise starts at `/porpoise/` (`0-porpoise/index.html`). The original collecti
 
 To add a Porpoise offering, create a page in `0-porpoise/` with `layout: porpoise`, an explicit permalink, a numeric `porpoise_order`, `title`, `description`, `supporting`, and `cta`. Its body defines the exhibition. The home page and shared navigation discover the page automatically. The optional `icon` can be `books` or `pen` and defaults to concentric rings.
 
-Supply the approved Frankenessay material in `0-porpoise/frankenessay.html`. Until publication, `forthcoming: true` displays a non-linked card, omits the offering from navigation and marks its route noindex. When ready, replace the placeholder, add the CTA, and remove `forthcoming` and `sitemap: false`.
+The Frankenessay uses `0-porpoise/frankenessay.html` with its approved text and process diagram in `_includes/porpoise/frankenessay/`. Introduction and The methodology use the shared Porpoise tabs. Add each approved section as a link and matching panel, then update the card’s `supporting` line. The remaining editorial order is How it came to be, How to write a Frankenessay, The Frankenessay in practice, and Showing your work.
+
+For a future offering, `forthcoming: true` displays a non-linked card, omits the offering from navigation and marks its route noindex. Use `sitemap: false` to omit that page from the sitemap until publication.
 
 Build with `bundle exec jekyll build`. Check the product site's anchors, stance versions, and HTTP downloads with `python verify-site.py` from `porpoise/`. GitHub Pages builds and deploys automatically on a push to `main` through `.github/workflows/pages.yml`. The product page uses external Google Fonts; it has system-font fallbacks.
 

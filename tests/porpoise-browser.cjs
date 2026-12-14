@@ -11,6 +11,7 @@ const ids = ['stances', 'demo', 'how-to', 'philosophy', 'faq'];
 async function run(browser, origin) {
   const home = origin + '/porpoise/';
   const library = home + 'stance-library/';
+  const essay = home + 'frankenessay/';
   const context = await browser.newContext();
   const requests = [];
   let offline = false;
@@ -51,6 +52,34 @@ async function run(browser, origin) {
     const positions = await cards.evaluateAll(items => items.map(item => item.getBoundingClientRect().top));
     assert.equal(positions[0] === positions[1], width > 720);
     assert.equal(await cards.filter({ hasText: 'Coming soon' }).locator('a,button').count(), 0);
+    await page.getByRole('link', { name: 'Explore The Frankenessay' }).click();
+    assert.equal(page.url(), essay);
+    await selected('introduction');
+    await fits();
+    assert.deepEqual(await page.getByRole('tab').allTextContents(), ['Introduction', 'The methodology']);
+    assert.equal(await page.locator('.offering-nav [aria-current="page"]').innerText(), 'The Frankenessay');
+    assert.equal(await page.locator('a[download]').count(), 0);
+    await page.getByRole('tab', { name: 'Introduction' }).press('ArrowRight');
+    await selected('methodology');
+    await fits();
+    assert.equal(page.url(), essay + '#methodology');
+    const flow = page.getByRole('figure', { name: 'The Frankenessay process' });
+    const steps = flow.getByRole('listitem');
+    assert.equal(await steps.count(), 4);
+    const saved = await steps.first().locator('.flow-checkpoint').boundingBox();
+    assert.ok(saved.y + saved.height < (await steps.nth(1).boundingBox()).y);
+    const begin = await page.getByRole('heading', { name: 'Where to begin' }).boundingBox();
+    const diagram = await flow.boundingBox();
+    if (width > 960) assert.ok(begin.x + begin.width <= diagram.x);
+    else assert.ok(begin.y < diagram.y && diagram.y + diagram.height <= (await page.locator('.essay-stages').boundingBox()).y);
+    await page.goBack();
+    await selected('introduction');
+    await page.goForward();
+    await selected('methodology');
+    await page.reload();
+    await selected('methodology');
+    await page.locator('.brand').click();
+    assert.equal(page.url(), home);
     await page.getByRole('link', { name: 'Explore the library' }).click();
     await selected('stances');
     assert.deepEqual(await page.getByRole('tab').allTextContents(), tabs);
@@ -76,7 +105,7 @@ async function run(browser, origin) {
       assert.equal(await page.locator(':focus').getAttribute('id'), 'tab-' + id);
     }
   }
-  console.log('PASS: responsive cards, tab selection, disclosures, keyboard and history at four widths.');
+  console.log('PASS: both offerings, four-stage flow and checkpoint, responsive cards, tabs, disclosures, keyboard and history at four widths.');
 
   const targets = { 'conversation-scope': 'how-to', 'conversation-scope-heading': 'how-to',
     'drafter-demo-title': 'demo', 'claude-initial-article': 'demo', 'claude-revised-article': 'demo',
