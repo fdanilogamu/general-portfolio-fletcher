@@ -310,6 +310,7 @@ h1,h2,h3{ font-family: var(--font-display); letter-spacing: -0.02em; }
   font-size: 18px;
 }
 .frankenessay-tabs { flex-wrap: wrap; }
+.frankenessay-tabs a { padding-inline: clamp(12px, 2vw, 30px); }
 .frankenessay-section { padding: 40px 0 64px; }
 .essay-copy {
   color: var(--ink-soft);
@@ -324,6 +325,14 @@ h1,h2,h3{ font-family: var(--font-display); letter-spacing: -0.02em; }
 .essay-copy > * + * { margin-top: 1em; }
 .essay-copy ul { padding-left: 1.35em; margin-top: .4em; }
 .essay-copy li::marker { color: var(--mid-water); }
+.essay-practice a {
+  color: var(--mid-water);
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.essay-practice strong a { color: var(--deep-water); }
+.essay-practice a:hover { text-decoration-thickness: 2px; }
+.essay-practice a:focus-visible { outline: 2px solid var(--mid-water); outline-offset: 4px; }
 .methodology-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 400px;
@@ -338,6 +347,129 @@ h1,h2,h3{ font-family: var(--font-display); letter-spacing: -0.02em; }
 .essay-stages h3:first-child { margin-top: 0; }
 .essay-stages h3 + p { margin-top: .5em; }
 .essay-stages strong { color: var(--deep-water); }
+
+/* The experiments share a timeline. The subsequent refinement stands on its own. */
+.essay-experiments {
+  --timeline-gap: clamp(18px, 3vw, 32px);
+  border-left: 2px solid var(--ping);
+  padding-left: var(--timeline-gap);
+  margin: 36px 0 40px 5px;
+}
+.essay-experiments > * + * { margin-top: 1em; }
+.essay-experiments h3 { position: relative; }
+.essay-experiments h3:not(:first-child) { margin-top: 40px; }
+.essay-experiments h3::before {
+  content: "";
+  position: absolute;
+  left: calc(-8px - var(--timeline-gap));
+  top: .35em;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 3px solid var(--bg);
+  background: var(--mid-water);
+  box-shadow: 0 0 0 1px var(--surface-water);
+}
+.essay-experiments time {
+  display: inline-block;
+  font: 500 15px/1.5 var(--font-mono);
+  color: var(--mid-water);
+  letter-spacing: normal;
+}
+.essay-experiments h3 + p:has(> em:only-child) { margin-top: .4em; color: var(--deep-water); }
+.essay-history blockquote {
+  padding: 14px 20px;
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  border-left: 3px solid var(--mid-water);
+  background: var(--accent-soft);
+  color: var(--deep-water);
+}
+.essay-history > h3, .essay-guide h3 {
+  border-top: 1px solid var(--line);
+  margin-top: 36px;
+  padding-top: 28px;
+}
+
+/* Writing guide */
+.guide-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 680px) minmax(246px, 1fr);
+  gap: clamp(36px, 5vw, 64px);
+  align-items: start;
+}
+.guide-nav {
+  grid-column: 2;
+  grid-row: 1;
+  position: sticky;
+  top: 84px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: 4px 18px;
+}
+.guide-nav a {
+  display: block;
+  padding-block: 14px;
+  font: 500 14px/1.4 var(--font-mono);
+  color: var(--mid-water);
+}
+.guide-nav a + a { border-top: 1px solid var(--line); }
+.guide-nav span {
+  display: block;
+  margin-top: 3px;
+  font: 600 17px/1.3 var(--font-display);
+  color: var(--ink);
+}
+.guide-nav a:hover, .guide-nav a:hover span { color: var(--deep-water); text-decoration: underline; }
+.guide-nav a:focus-visible, .essay-guide :focus-visible { outline: 2px solid var(--mid-water); outline-offset: 3px; }
+.essay-guide h3:target { color: var(--mid-water); }
+.essay-guide h4 { font: 600 20px/1.3 var(--font-display); color: var(--deep-water); }
+.essay-guide > h4 { margin-top: 30px; }
+.essay-guide > h4 + p { margin-top: .5em; }
+.essay-guide strong { color: var(--deep-water); }
+.guide-instructions {
+  margin-block: 26px;
+  padding: clamp(16px, 3vw, 26px);
+  background: var(--accent-soft);
+  border: 1px solid var(--ping);
+  border-radius: var(--radius-md);
+  color: var(--deep-water);
+}
+.instructions-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--ping);
+}
+.instructions-header button:not([hidden]) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 44px;
+  min-width: 108px;
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--deep-water);
+  color: white;
+  font: 600 15px/1.4 var(--font-body);
+  cursor: pointer;
+}
+.instructions-header button:hover { background: var(--mid-water); }
+.instructions-header [role="status"] { font-size: 15px; }
+.instructions-header [role="status"]:empty, .instructions-header .copy-success {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.guide-instructions p + p { margin-top: .85em; }
 
 /* The checkpoint is part of the first round, outside the four stage markers. */
 .essay-flow {
@@ -423,15 +555,54 @@ h1,h2,h3{ font-family: var(--font-display); letter-spacing: -0.02em; }
 @media (min-width: 961px) and (min-height: 800px) {
   .essay-flow { position: sticky; top: 84px; }
 }
+@media (min-width: 961px) and (max-width: 1100px) {
+  .frankenessay-tabs a { font-size: 15px; padding-inline: 12px; }
+}
 @media (max-width: 960px) {
   .methodology-grid { grid-template-columns: minmax(0, 1fr); max-width: 744px; }
   .essay-flow { grid-area: auto; width: min(100%, 460px); margin: 0 auto; }
+  .guide-grid { display: block; max-width: 744px; }
+  .guide-nav {
+    display: flex;
+    z-index: 1;
+    margin-bottom: 24px;
+    padding: 0;
+    border-radius: var(--radius-sm);
+  }
+  .guide-nav a { flex: 1; font-size: clamp(12px, 3.5vw, 14px); text-align: center; }
+  .guide-nav a + a { border: 0; border-left: 1px solid var(--line); }
+  .guide-nav span { display: none; }
+}
+@media (max-width: 960px), (max-height: 460px) {
+  .frankenessay-tabs { position: static; }
+  .guide-nav { top: 0; }
+}
+@media (max-width: 960px) {
+  .frankenessay-tabs { display: grid; }
+  .library-tabs.frankenessay-tabs a {
+    display: grid;
+    align-items: center;
+    font-size: 14px;
+    padding: 10px 6px;
+    text-wrap: balance;
+  }
+  /* Leave all rows of tabs visible on direct links and history traversal. */
+  .frankenessay-section { scroll-margin-top: 28px; }
+}
+@media (min-width: 601px) and (max-width: 960px) {
+  .frankenessay-tabs { grid-template-columns: repeat(6, 1fr); }
+  .frankenessay-tabs a { grid-column: span 2; }
+  .frankenessay-tabs a:nth-last-child(-n+2) { grid-column: span 3; }
+}
+@media (max-width: 600px) {
+  .frankenessay-tabs { grid-template-columns: 43% 57%; }
+  .frankenessay-tabs a:last-child { grid-column: 1 / -1; }
+  .frankenessay-section { scroll-margin-top: 92px; }
 }
 @media (max-width: 720px) {
   .frankenessay-intro { padding-block: 28px 16px; }
   .frankenessay-intro p, .essay-copy { font-size: 16px; }
   .frankenessay-section { padding-block: 28px 44px; }
-  .library-tabs.frankenessay-tabs a { font-size: 14px; padding-inline: 16px; }
   .essay-flow ol { margin-inline: 18px 14px; padding-left: 16px; }
   .essay-flow li::before { left: -24px; }
   .flow-checkpoint { padding: 10px; }

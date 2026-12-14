@@ -7,6 +7,13 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
 const site = path.resolve(process.env.SITE_DIR || '_site');
 const tabs = ['Library', 'Examples', 'How to use', 'Philosophy', 'FAQ'];
 const ids = ['stances', 'demo', 'how-to', 'philosophy', 'faq'];
+const essayTabs = ['Introduction', 'The methodology', 'How it came to be', 'How to write a Frankenessay',
+  'The Frankenessay in practice'];
+const guideId = 'how-to-write-a-frankenessay';
+// Compare clipboard writes with the source blockquotes, independently of the rendered markup.
+const guideSource = fs.readFileSync('_includes/porpoise/frankenessay/guide.md', 'utf8').replace(/\r\n/g, '\n');
+const instructions = guideSource.match(/^>.*(?:\n>.*)*/gm).map(text => text.replace(/^> ?/gm, ''));
+assert.deepEqual(instructions.map(text => text.split('\n\n').length), [7, 9, 7]);
 
 async function run(browser, origin) {
   const home = origin + '/porpoise/';
@@ -56,7 +63,7 @@ async function run(browser, origin) {
     assert.equal(page.url(), essay);
     await selected('introduction');
     await fits();
-    assert.deepEqual(await page.getByRole('tab').allTextContents(), ['Introduction', 'The methodology']);
+    assert.deepEqual(await page.getByRole('tab').allTextContents(), essayTabs);
     assert.equal(await page.locator('.offering-nav [aria-current="page"]').innerText(), 'The Frankenessay');
     assert.equal(await page.locator('a[download]').count(), 0);
     await page.getByRole('tab', { name: 'Introduction' }).press('ArrowRight');
@@ -78,6 +85,76 @@ async function run(browser, origin) {
     await selected('methodology');
     await page.reload();
     await selected('methodology');
+    await page.locator('#tab-methodology').press('ArrowRight');
+    await selected('how-it-came-to-be');
+    await fits();
+    assert.deepEqual(await page.locator('.essay-experiments time').allTextContents(),
+      ['December 7, 2026', 'December 11, 2026', 'December 13, 2026']);
+    assert.equal(await page.locator('.essay-experiments + h3').innerText(), 'One more refinement');
+    assert.equal(await page.locator('.essay-history blockquote').count(), 3);
+    await page.locator('#tab-how-it-came-to-be').press('ArrowRight');
+    await selected(guideId);
+    await fits();
+    const nav = page.getByRole('navigation', { name: essayTabs[3] });
+    const links = nav.getByRole('link');
+    const copy = page.getByRole('button', { name: /^Copy instructions for/ });
+    assert.equal(await links.count(), 4);
+    assert.equal(await copy.count(), 3);
+    // Capture the browser API call without overwriting the system clipboard.
+    await page.evaluate(() => {
+      navigator.clipboard.writeText = async text => { window.copied = text; };
+    });
+    for (const [i, id] of ['round-1', 'round-2', 'stage-3', 'stage-4'].entries()) {
+      await links.nth(i).press('Enter');
+      assert.equal(page.url(), essay + '#' + id);
+      await selected(guideId);
+      const heading = page.locator('#' + id);
+      assert.ok(await heading.evaluate(el => el === document.activeElement), id);
+      const box = await heading.boundingBox();
+      const bar = await nav.boundingBox();
+      if (width <= 960) assert.ok(box.y >= bar.y + bar.height - 1, id);
+      assert.ok(box.y + box.height <= page.viewportSize().height, id);
+      if (i === instructions.length) continue;
+      const button = copy.nth(i);
+      assert.equal(await button.getAttribute('aria-label'), 'Copy instructions for ' + ['Round 1', 'Round 2', 'Stage 3'][i]);
+      if (i === 0) await button.press('Space');
+      else await button.click();
+      assert.equal(await page.evaluate(() => window.copied), instructions[i]);
+      assert.equal(await button.innerText(), 'Copied');
+      assert.equal(await page.getByRole('status').nth(i).textContent(), 'Instructions copied.');
+      await fits();
+      if (i === 0) {
+        await page.goBack();
+        await page.waitForURL(essay + '#' + guideId);
+        await selected(guideId);
+        assert.ok((await page.getByRole('tablist').boundingBox()).y >= -1, 'All rows of tabs should be visible');
+        await page.goForward();
+        await page.waitForURL(essay + '#' + id);
+      }
+    }
+    await page.goBack();
+    await page.waitForURL(essay + '#stage-3');
+    await page.reload();
+    await selected(guideId);
+    assert.ok((await page.locator('#stage-3').boundingBox()).y < page.viewportSize().height);
+    await page.evaluate(() => {
+      navigator.clipboard.writeText = async () => { throw new Error('Denied'); };
+    });
+    await copy.last().click();
+    assert.equal(await page.evaluate(() => getSelection().toString().trim()), instructions[2]);
+    assert.match(await page.getByRole('status').last().innerText(), /manually/);
+    await page.locator('#tab-' + guideId).press('End');
+    await selected('in-practice');
+    assert.equal(page.url(), essay + '#in-practice');
+    await page.reload();
+    await selected('in-practice');
+    const practice = page.getByRole('tabpanel');
+    assert.equal(await practice.getByRole('heading').innerText(), essayTabs[4]);
+    for (const name of ['The Era of Showing Our Work', 'Read the essay on Substack']) {
+      assert.equal(await practice.getByRole('link', { name, exact: true }).getAttribute('href'),
+        'https://fletchergaleano.substack.com/p/the-era-of-showing-our-work');
+    }
+    await fits();
     await page.locator('.brand').click();
     assert.equal(page.url(), home);
     await page.getByRole('link', { name: 'Explore the library' }).click();
@@ -105,7 +182,16 @@ async function run(browser, origin) {
       assert.equal(await page.locator(':focus').getAttribute('id'), 'tab-' + id);
     }
   }
-  console.log('PASS: both offerings, four-stage flow and checkpoint, responsive cards, tabs, disclosures, keyboard and history at four widths.');
+  console.log('PASS: both offerings, flow, history, stage links, exact copies and fallback, responsive cards, tabs, disclosures and keyboard at four widths.');
+
+  const plain = await browser.newPage({ javaScriptEnabled: false, viewport: { width: 320, height: 700 } });
+  await plain.route('**/*', route => route.request().url().startsWith(origin + '/') ? route.continue() : route.abort());
+  await plain.goto(essay + '#round-2');
+  assert.equal(await plain.locator('.frankenessay-section:visible').count(), essayTabs.length);
+  assert.equal(await plain.locator('.guide-instructions button:visible').count(), 0);
+  assert.deepEqual(await plain.locator('.guide-instructions blockquote').allInnerTexts(), instructions);
+  await plain.close();
+  console.log('PASS: all five sections and three instruction sets remain readable without JavaScript.');
 
   const targets = { 'conversation-scope': 'how-to', 'conversation-scope-heading': 'how-to',
     'drafter-demo-title': 'demo', 'claude-initial-article': 'demo', 'claude-revised-article': 'demo',

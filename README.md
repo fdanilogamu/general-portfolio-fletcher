@@ -60,7 +60,7 @@ Porpoise starts at `/porpoise/` (`0-porpoise/index.html`). The original collecti
 
 To add a Porpoise offering, create a page in `0-porpoise/` with `layout: porpoise`, an explicit permalink, a numeric `porpoise_order`, `title`, `description`, `supporting`, and `cta`. Its body defines the exhibition. The home page and shared navigation discover the page automatically. The optional `icon` can be `books` or `pen` and defaults to concentric rings.
 
-The Frankenessay uses `0-porpoise/frankenessay.html` with its approved text and process diagram in `_includes/porpoise/frankenessay/`. Introduction and The methodology use the shared Porpoise tabs. Add each approved section as a link and matching panel, then update the card’s `supporting` line. The remaining editorial order is How it came to be, How to write a Frankenessay, The Frankenessay in practice, and Showing your work.
+The Frankenessay uses `0-porpoise/frankenessay.html` with its approved text and process diagram in `_includes/porpoise/frankenessay/`. Its five sections use the shared Porpoise tabs. In `guide.md`, keep only the instructions inside each captured blockquote. The shared `instructions.html` component and `porpoise/frankenessay.js` copy those paragraphs with blank lines between them. The final section, `practice.md`, links to the published essay.
 
 For a future offering, `forthcoming: true` displays a non-linked card, omits the offering from navigation and marks its route noindex. Use `sitemap: false` to omit that page from the sitemap until publication.
 

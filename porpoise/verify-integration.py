@@ -67,14 +67,19 @@ assert {'conversation-scope', 'drafter-demo-title', 'claude-initial-article', 'c
 assert html.count('<details') == 7
 assert 'Using AI with a purpose.' in pages[home]
 assert not Links(pages[home]).downloads and not essay.downloads
-assert {'introduction', 'methodology'} <= essay.ids
-assert [link for link in essay.links if link in ('#introduction', '#methodology')] == ['#introduction', '#methodology']
-assert home + 'tabs.js' in essay.links and home + 'downloads.js' not in essay.links
+essay_tabs = ['#introduction', '#methodology', '#how-it-came-to-be', '#how-to-write-a-frankenessay', '#in-practice']
+assert all(tab[1:] in essay.ids for tab in essay_tabs)
+assert [link for link in essay.links if link in essay_tabs] == essay_tabs
+assert {home + 'tabs.js', home + 'frankenessay.js'} <= set(essay.links)
+assert home + 'downloads.js' not in essay.links
 assert '@media (max-width:' in (root / 'porpoise/porpoise.css').read_text(encoding='utf-8')
 if options.site:
     assert 'Explore the library' in pages[home] and 'The Frankenessay' in pages[home]
     assert 'Explore The Frankenessay' in pages[home] and 'noindex' not in pages[frankenessay]
     assert 'class="essay-flow"' in pages[frankenessay] and 'class="flow-checkpoint"' in pages[frankenessay]
+    assert pages[frankenessay].count('class="guide-instructions"') == 3
+    assert {'round-1', 'round-2', 'stage-3', 'stage-4'} <= essay.ids
+    assert essay.links.count('https://fletchergaleano.substack.com/p/the-era-of-showing-our-work') == 2
     for document in pages.values():
         assert '{%' not in document and '{{' not in document
         assert 'name="viewport"' in document and "I'm lost" in document
@@ -103,7 +108,7 @@ server = ThreadingHTTPServer(('127.0.0.1', 0), partial(SourceHandler, directory=
 Thread(target=server.serve_forever, daemon=True).start()
 base = f'http://127.0.0.1:{server.server_port}'
 try:
-    for asset in ('porpoise.pdf', 'porpoise.css', 'api-config.js', 'downloads.js', 'statistics.js', 'tabs.js'):
+    for asset in ('porpoise.pdf', 'porpoise.css', 'api-config.js', 'downloads.js', 'statistics.js', 'tabs.js', 'frankenessay.js'):
         assert urlopen(base + home + asset).read() == (source / 'porpoise' / asset).read_bytes()
     for slug in slugs:
         asset = f'stances/{slug}.yaml'

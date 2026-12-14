@@ -4,7 +4,7 @@ permalink: /porpoise/frankenessay/
 title: The Frankenessay
 porpoise_order: 2
 description: A collaborative writing methodology for people who enjoy writing, want to preserve their own voice, and would rather develop an essay through conversation than sit down and write one from scratch.
-supporting: Introduction · The methodology
+supporting: Introduction · The methodology · How it came to be · How to write a Frankenessay · The Frankenessay in practice
 cta: Explore The Frankenessay
 icon: pen
 ---
@@ -16,6 +16,9 @@ icon: pen
 <div class="library-tabs frankenessay-tabs" role="navigation" aria-label="The Frankenessay sections">
   <a href="#introduction">Introduction</a>
   <a href="#methodology">The methodology</a>
+  <a href="#how-it-came-to-be">How it came to be</a>
+  <a href="#how-to-write-a-frankenessay">How to write a Frankenessay</a>
+  <a href="#in-practice">The Frankenessay in practice</a>
 </div>
 
 {% comment %}Protect the author's straight apostrophes from Kramdown smart punctuation.{% endcomment %}
@@ -40,4 +43,29 @@ icon: pen
   </div>
 </section>
 
+<section id="how-it-came-to-be" class="frankenessay-section">
+  <div class="wrap essay-copy essay-history">
+    {% capture history %}{% include porpoise/frankenessay/history.md %}{% endcapture %}
+    {{ history | replace: "'", "&#39;" | markdownify }}
+  </div>
+</section>
+
+<section id="how-to-write-a-frankenessay" class="frankenessay-section">
+  <div class="wrap guide-grid">
+    {% include porpoise/frankenessay/guide-nav.html %}
+    <div class="essay-copy essay-guide">
+      {% capture guide %}{% include porpoise/frankenessay/guide.md %}{% endcapture %}
+      {{ guide | replace: "'", "&#39;" | markdownify }}
+    </div>
+  </div>
+</section>
+
+<section id="in-practice" class="frankenessay-section">
+  <div class="wrap essay-copy essay-practice">
+    {% capture practice %}{% include porpoise/frankenessay/practice.md %}{% endcapture %}
+    {{ practice | markdownify }}
+  </div>
+</section>
+
 <script src="{{ '/porpoise/tabs.js' | relative_url }}"></script>
+<script src="{{ '/porpoise/frankenessay.js' | relative_url }}"></script>
