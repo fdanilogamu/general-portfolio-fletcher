@@ -444,13 +444,15 @@ body > header {
   text-align: left;
 }
 
-body > header > h1 {
+body > header > :is(h1, .site-title) {
   margin: 0;
   font-family: Georgia, "Times New Roman", serif;
   font-size: 1.45rem;
   font-weight: 500;
   letter-spacing: -.02em;
 }
+
+body > header > .site-title { color: var(--fg); line-height: .98; }
 
 .header-actions {
   flex-wrap: wrap;
@@ -747,6 +749,17 @@ p { margin-bottom: 1.1rem; }
   margin-top: 2.75rem;
   font-size: clamp(2rem, 4vw, 2.6rem);
 }
+
+.question-list { padding-left: 2.25rem; }
+.question-list li { margin-bottom: 2.25rem; }
+.question-list h2, .question-list li::marker {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.35rem, 2.3vw, 1.65rem);
+  line-height: 1.25;
+}
+.question-list h2 { margin-bottom: .5rem; text-wrap: balance; }
+.question-list p { margin-bottom: .5rem; }
+.question-list .related-work { font-size: .9rem; color: var(--text-muted); }
 
 .tldr-page {
   max-width: 760px;
@@ -1161,7 +1174,7 @@ footer a { color: var(--accent); }
 
 @media (max-width: 430px) {
   body > header { gap: .75rem; }
-  body > header > h1 { max-width: 8rem; font-size: 1.2rem; line-height: 1.15; }
+  body > header > :is(h1, .site-title) { max-width: 8rem; font-size: 1.2rem; line-height: 1.15; }
   .header-actions { gap: .5rem; }
   .knowledge-architect-prompt { font-size: .58rem; }
   .photo-container { float: none; margin: 0 0 2rem; }
