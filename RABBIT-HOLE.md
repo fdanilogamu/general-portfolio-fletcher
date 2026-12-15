@@ -13,7 +13,7 @@ entry; update the explicit membership expectations in the regression tests as
 part of an approved membership change. IDs must remain stable when URLs change.
 Do not reuse retired IDs for unrelated exhibits.
 
-The Resident Inventor index, Porpoise case study, older OEI page, pricing
+The Resident Inventor index, Porpoise case study, pricing
 calculator, playlists, orientation pages, statistics and supporting downloads
 remain accessible but are excluded from the tour. History and product/library
 pages are distinct exhibits where explicitly approved.

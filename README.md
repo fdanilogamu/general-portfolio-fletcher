@@ -82,7 +82,6 @@ The `0-` prefix intentionally groups visitor-facing page directories at the top 
 | --- | --- |
 | `0-about/` | TL;DR, introduction, working style, testimonials, hiring page |
 | `0-experience/` | Professional experience, earlier jobs, job-search pages, release notes |
-| `0-inventions-and-frameworks/` | Local framework pages, including the older OEI page |
 | `0-resident-inventor/` | Introduction, brand guidelines, nine history route pages |
 | `0-software-and-ai/` | Custom Software Builder, AI collaboration, LemonlessTMS case study |
 | `0-porpoise/` | Porpoise home, offerings, case study, statistics page |
