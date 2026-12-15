@@ -4,7 +4,7 @@ schema_type: Article
 project_name: Porpoise
 project_url: /porpoise/
 title: Porpoise
-description: A collection of portable behavioral specifications that help people establish different ways of working with existing AI assistants.
+description: How I built The Stance Library and The Frankenessay, and what I’m learning about keeping a group of AI collaborators useful over time.
 permalink: /0-about/porpoise-ai-case-study.html
 ---
 
@@ -12,49 +12,38 @@ permalink: /0-about/porpoise-ai-case-study.html
   <header>
     <p class="writing-samples-kicker">Resident Inventor · Project case study</p>
     <h1>Porpoise</h1>
-    <p>A collection of portable behavioral specifications that help people establish different ways of working with existing AI assistants.</p>
+    <p>Using AI with a purpose.</p>
+    <p>Porpoise is where I turn the ways I work with AI into things other people can try. It started with six instructions for how an assistant should behave in a conversation. It now includes a way to develop an essay through conversation, and I’m writing about what it takes to keep a group of specialized AI collaborators useful over time.</p>
     <p>Created by Fletcher Galeano, Resident Inventor</p>
     <p><strong><a href="{{ '/porpoise/' | relative_url }}">Explore Porpoise <span aria-hidden="true">→</span></a></strong></p>
   </header>
 
   <section>
-    <h2>From George Modes to portable specifications</h2>
-    <p>I use AI assistants extensively. One recurring frustration was how easily the interaction style I wanted could drift over a conversation. An assistant might begin by exploring an idea with me, then start offering solutions before I was ready to stop exploring.</p>
-    <p>In August 2026, I began exploring what I called “George Modes”: distinct, reusable ways of interacting with an assistant. Early concepts included Curious George, Devil’s George, Gossip George, and Panic Room George. They began as conversational dispositions I could invoke when I wanted a different kind of attention.</p>
-    <p>Eventually, I recognized that these could become portable behavioral specifications. I could make their purposes, expectations, and boundaries explicit enough for someone else to bring them into their own conversation.</p>
-    <p>Around the same period, I was doing extensive manual editorial work on AI-generated writing. I kept encountering patterns that required me to read and revise the whole piece. That friction contributed to The Drafter: a more structured stance that asks the assistant to inspect and evaluate its own writing patterns.</p>
-    <p>The broader idea became Porpoise: reusable instructions people can bring to the AI models they already use.</p>
+    <h2>It started with conversations that drifted</h2>
+    <p>An assistant would begin by exploring an idea with me and, a few messages later, start giving me advice when I was still figuring out what was interesting about the idea. In August 2026 I started calling the different approaches I wanted “George Modes.” I wanted to be able to ask for a different kind of attention without having to explain it from scratch every time.</p>
+    <p>Meanwhile, I was editing enough AI-assisted writing to notice things I could only see once I read the whole draft. A repeated phrase could be an accidental habit, or it could be doing something useful that I wanted to keep. That helped shape The Drafter. I wanted the assistant to finish a draft, read it as a whole, and explain which patterns it would change before it started changing them.</p>
   </section>
 
   <section>
-    <h2>What I built</h2>
-    <p>Porpoise currently includes six downloadable YAML stances. Archivist preserves and structures knowledge. Challenger tests assumptions and ideas. Confidante engages with personal stories through curiosity and presence. The Drafter guides drafting and revision through an explicit multi-step workflow. Explorer follows unexpected connections and possibilities. Panic Room offers conversational presence without prematurely turning to solutions.</p>
-    <p>Each file defines an interaction purpose, behavioral expectations, and boundaries. These are instructions for existing AI assistants, not separate models or standalone chatbots. The product website contains the downloads, usage instructions, and detailed demonstrations.</p>
-  </section>
-
-  <section>
-    <h2>Making an interaction preference explicit</h2>
-    <p>The design work involved translating informal preferences into instructions that an assistant could act on repeatedly. “Be curious” leaves a lot open to interpretation. A useful specification has to say what deserves attention, what kinds of questions help, and when the assistant should hold back.</p>
-    <p>Different stances require different kinds of behavioral control. Explorer needs enough freedom to follow surprising connections without prematurely closing down exploration. Its boundaries protect that openness from a rush toward advice, productivity, or a tidy conclusion.</p>
-    <p>The Drafter needs a much more constrained workflow. Drafting, reading the whole draft, evaluating observed patterns, and redrafting happen in distinct stages. Separating those stages gives the assistant a whole piece to inspect before it decides what should change, and gives the person using it control over advancing the process.</p>
-    <p>I revised the specifications as testing exposed ambiguous instructions, drifting behaviors, and requirements the models interpreted differently than I intended. A revision might clarify a boundary, make a decision rule explicit, or tighten the conditions for moving to the next stage.</p>
-  </section>
-
-  <section>
-    <h2>Testing the behavior in conversation</h2>
-    <p>The stances have undergone informal iterative testing, including trials with ChatGPT and Claude. I looked at whether the assistants followed the intended behaviors, respected the boundaries, and maintained the relevant workflow across responses.</p>
+    <h2>What Porpoise includes</h2>
     <div class="case-rule-block">
-      <h3>The Drafter: a concrete example</h3>
-      <p class="case-hierarchy">Draft → Read → Resist → Redraft</p>
-      <p>A complete Claude test demonstrated this sequence. The assistant drafted a piece, read it as a whole, evaluated the patterns it observed, and then revised it. During evaluation, it distinguished meaningful repetition from unnecessary rhetorical habits instead of treating all repetition as something to remove.</p>
+      <h3><a href="{{ '/porpoise/stance-library/' | relative_url }}">The Stance Library</a></h3>
+      <p>Six free, downloadable YAML files you can give to an assistant you already use: Archivist, Challenger, Confidante, The Drafter, Explorer, and Panic Room. Each one specifies what the assistant should pay attention to, what it should do, and where it should hold back. Explorer leaves room for an unfinished thought. The Drafter gives a piece of writing a sequence to move through, with the person using it deciding when to advance.</p>
     </div>
-    <p>That test gave me a concrete example to inspect and share on the product website. These trials are informal development evidence. They are not formal validation, benchmarks, or proof of cross-model reliability. Behavior can still vary by model and conversation, so the specification remains a reference people can return to when an assistant drifts.</p>
+    <div class="case-rule-block">
+      <h3><a href="{{ '/porpoise/frankenessay/' | relative_url }}">The Frankenessay</a></h3>
+      <p>I want to write an essay; I don’t want to feel like I’m writing an essay while I’m writing the essay. The Frankenessay gives me a way to talk through an idea first, choose the thoughts I want the essay to carry, and develop them before I work on the prose. I work with AI one beat at a time, then edit the assembled piece myself. Choosing the beats before growing them came out of a draft I abandoned: the individual observations were good, but I’d developed them before deciding what argument they belonged to.</p>
+    </div>
+    <div class="case-rule-block">
+      <h3>The George Ecosystem</h3>
+      <p>I keep separate conversations for different kinds of work. Over time, those conversations accumulate examples of how I make decisions: why I ruled something out, what I was willing to compromise on, and what I meant by “good” in that particular project. That’s what I want a useful handoff to carry forward when a conversation reaches its limit. I’m developing this part of Porpoise to explain how that arrangement grew and what it takes to maintain it.</p>
+    </div>
   </section>
 
   <section>
-    <h2>What this invention demonstrates</h2>
-    <p>Porpoise makes my work in behavioral specification design tangible: the files turn recurring conversational friction into reusable purposes, constraints, decision rules, and boundaries. Explorer’s room for discovery and The Drafter’s staged process show two different approaches to interaction and workflow architecture.</p>
-    <p>The testing and revisions are part of that architecture. Observing how an assistant actually responds helps me find where the written instructions need to become clearer. The resulting system is usable through a plain-text attachment and an adoption request, without requiring someone to build their own software.</p>
+    <h2>What testing taught me</h2>
+    <p>I’ve tried the stances in conversations with ChatGPT and Claude and revised them when the assistant took an instruction differently than I meant it. In one Claude trial of The Drafter, the assistant read a whole draft and distinguished deliberate repetition from a rhetorical habit before redrafting. That was useful evidence that the sequence could work in that conversation. It wasn’t a benchmark or a guarantee that another model would follow it the same way.</p>
+    <p>The design question I keep coming back to is where my judgment belongs. When I’m exploring, I want to decide when I’m done exploring. When I’m writing, I want to decide what the piece says. And when I hand work to another collaborator, I want it to understand why I left it where I did. Porpoise gives me ways to make those choices explicit.</p>
     <p><strong><a href="{{ '/porpoise/' | relative_url }}">Explore Porpoise <span aria-hidden="true">→</span></a></strong></p>
     <p><a href="{{ '/resident-inventor/histories/porpoise/' | relative_url }}">Explore the Porpoise invention history →</a></p>
     <p class="case-return"><a href="{{ '/0-about/resident-inventor.html' | relative_url }}">← Back to Resident Inventor</a></p>
