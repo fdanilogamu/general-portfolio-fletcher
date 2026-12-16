@@ -256,6 +256,21 @@ h1,h2,h3{ font-family: var(--font-display); letter-spacing: -0.02em; }
   font-size: 15px;
   color: var(--deep-water);
 }
+@media (min-width: 1000px) {
+  .offerings { max-width: 1264px; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .offering { padding: clamp(20px, 2vw, 26px); }
+  .offering h2 { gap: 12px; font-size: clamp(22px, 2vw, 25px); }
+  /* Align the status with the buttons even when a card has no supporting text. */
+  .offering .forthcoming { grid-row: 4; }
+}
+@media (max-width: 999px) {
+  .offering:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    grid-row: auto;
+    grid-template-rows: none;
+    row-gap: 16px;
+  }
+}
 
 /* The Stance Library */
 .library-intro { text-align: center; padding-block: 40px 24px; }
