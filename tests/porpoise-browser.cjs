@@ -56,9 +56,21 @@ async function run(browser, origin) {
     await page.goto(home);
     await fits();
     const cards = page.locator('.offering');
-    const positions = await cards.evaluateAll(items => items.map(item => item.getBoundingClientRect().top));
-    assert.equal(positions[0] === positions[1], width > 720);
-    assert.equal(await cards.filter({ hasText: 'Coming soon' }).locator('a,button').count(), 0);
+    const published = ['The Stance Library', 'The Frankenessay'];
+    assert.deepEqual(await cards.locator('h2').allInnerTexts(), [...published, 'The George Ecosystem']);
+    assert.deepEqual(await page.locator('.offering-nav a').allInnerTexts(), published);
+    const george = cards.nth(2);
+    assert.equal(await george.locator('.forthcoming').innerText(), 'Coming soon');
+    assert.equal(await george.locator('a,button,[tabindex],[role="link"],[role="button"]').count(), 0);
+    const [libraryCard, essayCard, georgeCard] = await cards.evaluateAll(items =>
+      items.map(item => item.getBoundingClientRect().toJSON()));
+    assert.equal(libraryCard.top === essayCard.top, width > 720);
+    assert.equal(georgeCard.top === libraryCard.top, width >= 1000);
+    if (width < 1000) {
+      assert.ok(georgeCard.top > essayCard.bottom);
+      assert.equal(georgeCard.left, libraryCard.left);
+      assert.equal(georgeCard.right, essayCard.right);
+    }
     await page.getByRole('link', { name: 'Explore The Frankenessay' }).click();
     assert.equal(page.url(), essay);
     await selected('introduction');

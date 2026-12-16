@@ -75,6 +75,8 @@ assert home + 'downloads.js' not in essay.links
 assert '@media (max-width:' in (root / 'porpoise/porpoise.css').read_text(encoding='utf-8')
 if options.site:
     assert 'Explore the library' in pages[home] and 'The Frankenessay' in pages[home]
+    assert pages[home].count('class="offering"') == 3
+    assert 'The George Ecosystem' in pages[home] and 'Coming soon' in pages[home]
     assert 'Explore The Frankenessay' in pages[home] and 'noindex' not in pages[frankenessay]
     assert 'class="essay-flow"' in pages[frankenessay] and 'class="flow-checkpoint"' in pages[frankenessay]
     assert pages[frankenessay].count('class="guide-instructions"') == 3
@@ -137,7 +139,7 @@ try:
         target = urlsplit(link)
         if not target.scheme and not target.netloc:
             assert urlopen(base + target.path).status == 200, link
-    print('PASS: Porpoise, both offerings, tab anchors, six downloads, assets, case study and existing routes.')
+    print('PASS: Porpoise, both published offerings, tab anchors, six downloads, assets, case study and existing routes.')
 finally:
     server.shutdown()
     server.server_close()

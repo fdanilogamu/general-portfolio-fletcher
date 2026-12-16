@@ -58,11 +58,11 @@ Intentionally lightweight.
 
 Porpoise starts at `/porpoise/` (`0-porpoise/index.html`). The original collection lives at `/porpoise/stance-library/`. Older section links such as `/porpoise/#demo` open the matching library tab. The case study keeps the default portfolio layout and its existing `/0-about/porpoise-ai-case-study.html` URL. The six YAML downloads, PDF, and browser scripts remain in `porpoise/`. The `Porpoise AI/` authoring folder is excluded from deployment.
 
-To add a Porpoise offering, create a page in `0-porpoise/` with `layout: porpoise`, an explicit permalink, a numeric `porpoise_order`, `title`, `description`, `supporting`, and `cta`. Its body defines the exhibition. The home page and shared navigation discover the page automatically. The optional `icon` can be `books` or `pen` and defaults to concentric rings.
+To add a Porpoise offering, create a page in `0-porpoise/` with `layout: porpoise`, an explicit permalink, a numeric `porpoise_order`, `title`, `description`, `supporting`, and `cta`. Its body defines the exhibition. The home page and shared navigation discover the page automatically. The optional `icon` can be `books`, `pen` or `network` and defaults to concentric rings.
 
 The Frankenessay uses `0-porpoise/frankenessay.html` with its approved text and process diagram in `_includes/porpoise/frankenessay/`. Its five sections use the shared Porpoise tabs. In `guide.md`, keep only the instructions inside each captured blockquote. The shared `instructions.html` component and `porpoise/frankenessay.js` copy those paragraphs with blank lines between them. The final section, `practice.md`, links to the published essay.
 
-For a future offering, `forthcoming: true` displays a non-linked card, omits the offering from navigation and marks its route noindex. Use `sitemap: false` to omit that page from the sitemap until publication.
+For an announcement without a destination, add an entry with `forthcoming: true` under `upcoming_offerings` in `0-porpoise/index.html`. Remove that entry when adding the offering page. If a page already exists, `forthcoming: true` displays a non-linked card, omits it from navigation and marks its route noindex. Use `sitemap: false` to omit that page from the sitemap until publication.
 
 Build with `bundle exec jekyll build`. Check the product site's anchors, stance versions, and HTTP downloads with `python verify-site.py` from `porpoise/`. GitHub Pages builds and deploys automatically on a push to `main` through `.github/workflows/pages.yml`. The product page uses external Google Fonts; it has system-font fallbacks.
 
