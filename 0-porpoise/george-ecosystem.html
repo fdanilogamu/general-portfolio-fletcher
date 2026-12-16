@@ -12,6 +12,9 @@ topics:
   - Gossip George
   - George Prime
   - How knowledge travels
+  - A project moving through the ecosystem
+  - The George Constitution
+  - Preserving continuity
 ---
 <header class="library-intro wrap">
   <h1>{{ page.title }}</h1>
@@ -49,6 +52,9 @@ topics:
         {% assign slug = topic | slugify %}
         <h3 id="{{ slug }}" tabindex="-1">{{ topic | escape }}</h3>
         {% include porpoise/george-ecosystem/text.html name=slug %}
+        {% if slug == 'a-project-moving-through-the-ecosystem' %}
+          {% include porpoise/george-ecosystem/project-flow.html %}
+        {% endif %}
       {% endfor %}
     </div>
   </div>

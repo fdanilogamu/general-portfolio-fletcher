@@ -83,8 +83,10 @@ if options.site:
     assert 'Explore the library' in pages[home] and 'The Frankenessay' in pages[home]
     assert pages[home].count('class="offering"') == 3
     assert 'Explore the ecosystem' in pages[home] and 'noindex' not in pages[ecosystem]
-    topics = ['#the-georges', '#gossip-george', '#george-prime', '#how-knowledge-travels']
+    topics = ['#the-georges', '#gossip-george', '#george-prime', '#how-knowledge-travels',
+              '#a-project-moving-through-the-ecosystem', '#the-george-constitution', '#preserving-continuity']
     assert [link for link in george.links if link in topics] == topics
+    assert pages[ecosystem].count('class="project-flow"') == 1
     assert pages[ecosystem].count('<h1>') == 1
     assert 'Explore The Frankenessay' in pages[home] and 'noindex' not in pages[frankenessay]
     assert 'class="essay-flow"' in pages[frankenessay] and 'class="flow-checkpoint"' in pages[frankenessay]

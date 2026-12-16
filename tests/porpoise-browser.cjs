@@ -11,7 +11,8 @@ const essayTabs = ['Introduction', 'The methodology', 'How it came to be', 'How 
   'The Frankenessay in practice'];
 const guideId = 'how-to-write-a-frankenessay';
 const ecosystemTabs = ['Introduction', 'How it came to be', 'How it works'];
-const topics = ['The Georges', 'Gossip George', 'George Prime', 'How knowledge travels'];
+const topics = ['The Georges', 'Gossip George', 'George Prime', 'How knowledge travels',
+  'A project moving through the ecosystem', 'The George Constitution', 'Preserving continuity'];
 const published = ['The Stance Library', 'The Frankenessay', 'The George Ecosystem'];
 // Compare clipboard writes with the source blockquotes, independently of the rendered markup.
 const guideSource = fs.readFileSync('_includes/porpoise/frankenessay/guide.md', 'utf8').replace(/\r\n/g, '\n');
@@ -92,7 +93,20 @@ async function run(browser, origin) {
     const topicLinks = page.getByRole('navigation', { name: 'How it works' }).getByRole('link');
     assert.deepEqual(await topicLinks.allInnerTexts(), topics);
     assert.deepEqual(await page.locator('#how-it-works h3').allInnerTexts(), topics);
-    assert.equal(await page.locator('#how-it-works blockquote').count(), 1);
+    assert.equal(await page.locator('#how-it-works blockquote').count(), 3);
+    const project = page.getByRole('figure', { name: 'A project moving through the ecosystem' });
+    assert.deepEqual(await project.locator('ol > li > strong').allInnerTexts(), [
+      'An ordinary morning', 'Gossip George — G74.1', 'Handoff facilitated by Fletcher',
+      'The Lemonade Economy — G58', 'Five candidate concepts', 'Lemonade BS3 Record'
+    ]);
+    assert.deepEqual(await project.locator('.project-concepts li').allInnerTexts(), [
+      'Constructed significance', 'Temporal discretion', 'Positive disengagement',
+      'Initiated rewards', 'Intervention economy'
+    ]);
+    assert.equal(await project.locator('ol > li:last-child p').innerText(),
+      'Preserved in Obsidian. Further investigation pending.');
+    assert.ok(await project.evaluate(el => el.scrollWidth <= el.clientWidth));
+    assert.equal(await page.locator('#the-george-constitution ~ blockquote').count(), 2);
     for (const [index, topic] of topics.entries()) {
       await topicLinks.nth(index).press('Enter');
       const heading = page.getByRole('heading', { name: topic, exact: true });
@@ -103,12 +117,12 @@ async function run(browser, origin) {
       assert.ok(box.y >= bar.y + bar.height - 1 && box.y + box.height < page.viewportSize().height, topic);
     }
     await page.goBack();
-    await page.waitForURL(ecosystem + '#george-prime');
+    await page.waitForURL(ecosystem + '#the-george-constitution');
     await page.reload();
     await selected('how-it-works');
-    assert.ok((await page.locator('#george-prime').boundingBox()).y < page.viewportSize().height);
+    assert.ok((await page.locator('#the-george-constitution').boundingBox()).y < page.viewportSize().height);
     await page.goForward();
-    await page.waitForURL(ecosystem + '#how-knowledge-travels');
+    await page.waitForURL(ecosystem + '#preserving-continuity');
     await selected('how-it-works');
     await page.locator('.brand').click();
     assert.equal(page.url(), home);
@@ -246,6 +260,7 @@ async function run(browser, origin) {
   await plain.goto(ecosystem + '#gossip-george');
   assert.equal(await plain.locator('.ecosystem-section:visible').count(), ecosystemTabs.length);
   assert.deepEqual(await plain.locator('#how-it-works h3:visible').allInnerTexts(), topics);
+  assert.equal(await plain.locator('.project-flow ol > li:visible').count(), 6);
   await plain.close();
   console.log('PASS: both editorial offerings remain readable without JavaScript.');
 
