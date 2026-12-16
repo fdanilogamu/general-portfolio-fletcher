@@ -54,8 +54,10 @@ def read_page(url):
 home = '/porpoise/'
 library = home + 'stance-library/'
 frankenessay = home + 'frankenessay/'
-pages = {url: read_page(url) for url in (home, library, frankenessay)}
+ecosystem = home + 'george-ecosystem/'
+pages = {url: read_page(url) for url in (home, library, frankenessay, ecosystem)}
 essay = Links(pages[frankenessay])
+george = Links(pages[ecosystem])
 slugs = ('archivist', 'challenger', 'confidante', 'drafter', 'explorer', 'panic-room')
 html = pages[library]
 page = Links(html)
@@ -72,11 +74,18 @@ assert all(tab[1:] in essay.ids for tab in essay_tabs)
 assert [link for link in essay.links if link in essay_tabs] == essay_tabs
 assert {home + 'tabs.js', home + 'frankenessay.js'} <= set(essay.links)
 assert home + 'downloads.js' not in essay.links
+george_tabs = ['#introduction', '#how-it-came-to-be', '#how-it-works']
+assert all(tab[1:] in george.ids for tab in george_tabs)
+assert [link for link in george.links if link in george_tabs] == george_tabs
+assert home + 'tabs.js' in george.links and not george.downloads
 assert '@media (max-width:' in (root / 'porpoise/porpoise.css').read_text(encoding='utf-8')
 if options.site:
     assert 'Explore the library' in pages[home] and 'The Frankenessay' in pages[home]
     assert pages[home].count('class="offering"') == 3
-    assert 'The George Ecosystem' in pages[home] and 'Coming soon' in pages[home]
+    assert 'Explore the ecosystem' in pages[home] and 'noindex' not in pages[ecosystem]
+    topics = ['#the-georges', '#gossip-george', '#george-prime', '#how-knowledge-travels']
+    assert [link for link in george.links if link in topics] == topics
+    assert pages[ecosystem].count('<h1>') == 1
     assert 'Explore The Frankenessay' in pages[home] and 'noindex' not in pages[frankenessay]
     assert 'class="essay-flow"' in pages[frankenessay] and 'class="flow-checkpoint"' in pages[frankenessay]
     assert pages[frankenessay].count('class="guide-instructions"') == 3
@@ -87,7 +96,7 @@ if options.site:
         assert 'name="viewport"' in document and "I'm lost" in document
         assert document.count('id="rabbit-hole-destinations"') == 1
         assert document.count('src="/static/js/rabbit-hole.js"') == 1
-        assert {home, library, frankenessay, '/resident-inventor/histories/porpoise/',
+        assert {home, library, frankenessay, ecosystem, '/resident-inventor/histories/porpoise/',
                 '/0-about/porpoise-ai-case-study.html', '/porpoise/porpoise.css'} <= set(Links(document).links)
     assert not (root / 'Porpoise AI').exists()
     assert not (root / 'porpoise-api').exists()
@@ -139,7 +148,7 @@ try:
         target = urlsplit(link)
         if not target.scheme and not target.netloc:
             assert urlopen(base + target.path).status == 200, link
-    print('PASS: Porpoise, both published offerings, tab anchors, six downloads, assets, case study and existing routes.')
+    print('PASS: Porpoise, all three offerings, tab anchors, six downloads, assets, case study and existing routes.')
 finally:
     server.shutdown()
     server.server_close()

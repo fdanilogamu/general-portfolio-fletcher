@@ -10,6 +10,9 @@ const ids = ['stances', 'demo', 'how-to', 'philosophy', 'faq'];
 const essayTabs = ['Introduction', 'The methodology', 'How it came to be', 'How to write a Frankenessay',
   'The Frankenessay in practice'];
 const guideId = 'how-to-write-a-frankenessay';
+const ecosystemTabs = ['Introduction', 'How it came to be', 'How it works'];
+const topics = ['The Georges', 'Gossip George', 'George Prime', 'How knowledge travels'];
+const published = ['The Stance Library', 'The Frankenessay', 'The George Ecosystem'];
 // Compare clipboard writes with the source blockquotes, independently of the rendered markup.
 const guideSource = fs.readFileSync('_includes/porpoise/frankenessay/guide.md', 'utf8').replace(/\r\n/g, '\n');
 const instructions = guideSource.match(/^>.*(?:\n>.*)*/gm).map(text => text.replace(/^> ?/gm, ''));
@@ -19,6 +22,7 @@ async function run(browser, origin) {
   const home = origin + '/porpoise/';
   const library = home + 'stance-library/';
   const essay = home + 'frankenessay/';
+  const ecosystem = home + 'george-ecosystem/';
   const context = await browser.newContext();
   const requests = [];
   let offline = false;
@@ -51,26 +55,63 @@ async function run(browser, origin) {
     'Horizontal overflow at ' + page.viewportSize().width + ' on ' + page.url()
   );
 
-  for (const width of [1440, 768, 390, 320]) {
+  for (const width of [1440, 1000, 768, 390, 320]) {
     await page.setViewportSize({ width, height: 820 });
     await page.goto(home);
     await fits();
     const cards = page.locator('.offering');
-    const published = ['The Stance Library', 'The Frankenessay'];
-    assert.deepEqual(await cards.locator('h2').allInnerTexts(), [...published, 'The George Ecosystem']);
+    assert.deepEqual(await cards.locator('h2').allInnerTexts(), published);
     assert.deepEqual(await page.locator('.offering-nav a').allInnerTexts(), published);
-    const george = cards.nth(2);
-    assert.equal(await george.locator('.forthcoming').innerText(), 'Coming soon');
-    assert.equal(await george.locator('a,button,[tabindex],[role="link"],[role="button"]').count(), 0);
+    assert.equal(await cards.locator('.forthcoming').count(), 0);
     const [libraryCard, essayCard, georgeCard] = await cards.evaluateAll(items =>
       items.map(item => item.getBoundingClientRect().toJSON()));
     assert.equal(libraryCard.top === essayCard.top, width > 720);
     assert.equal(georgeCard.top === libraryCard.top, width >= 1000);
+    const buttons = await cards.locator('.btn').evaluateAll(items => items.map(item => item.clientHeight));
+    assert.equal(buttons.length, 3);
+    assert.equal(new Set(buttons).size, 1, 'Offering buttons should have matching heights');
     if (width < 1000) {
       assert.ok(georgeCard.top > essayCard.bottom);
       assert.equal(georgeCard.left, libraryCard.left);
       assert.equal(georgeCard.right, essayCard.right);
     }
+    await page.getByRole('link', { name: 'Explore the ecosystem' }).click();
+    assert.equal(page.url(), ecosystem);
+    await selected('introduction');
+    await fits();
+    assert.deepEqual(await page.getByRole('tab').allTextContents(), ecosystemTabs);
+    assert.deepEqual(await page.locator('.offering-nav a').allInnerTexts(), published);
+    assert.equal(await page.locator('.offering-nav [aria-current="page"]').innerText(), published[2]);
+    await page.locator('#tab-introduction').press('ArrowRight');
+    await selected('how-it-came-to-be');
+    await fits();
+    assert.equal(await page.locator('#how-it-came-to-be em').count(), 2);
+    await page.locator('#tab-how-it-works').click();
+    await selected('how-it-works');
+    await fits();
+    const topicLinks = page.getByRole('navigation', { name: 'How it works' }).getByRole('link');
+    assert.deepEqual(await topicLinks.allInnerTexts(), topics);
+    assert.deepEqual(await page.locator('#how-it-works h3').allInnerTexts(), topics);
+    assert.equal(await page.locator('#how-it-works blockquote').count(), 1);
+    for (const [index, topic] of topics.entries()) {
+      await topicLinks.nth(index).press('Enter');
+      const heading = page.getByRole('heading', { name: topic, exact: true });
+      assert.equal(page.url(), ecosystem + '#' + await heading.getAttribute('id'));
+      assert.ok(await heading.evaluate(el => el === document.activeElement));
+      const box = await heading.boundingBox();
+      const bar = await page.getByRole('tablist').boundingBox();
+      assert.ok(box.y >= bar.y + bar.height - 1 && box.y + box.height < page.viewportSize().height, topic);
+    }
+    await page.goBack();
+    await page.waitForURL(ecosystem + '#george-prime');
+    await page.reload();
+    await selected('how-it-works');
+    assert.ok((await page.locator('#george-prime').boundingBox()).y < page.viewportSize().height);
+    await page.goForward();
+    await page.waitForURL(ecosystem + '#how-knowledge-travels');
+    await selected('how-it-works');
+    await page.locator('.brand').click();
+    assert.equal(page.url(), home);
     await page.getByRole('link', { name: 'Explore The Frankenessay' }).click();
     assert.equal(page.url(), essay);
     await selected('introduction');
@@ -194,7 +235,7 @@ async function run(browser, origin) {
       assert.equal(await page.locator(':focus').getAttribute('id'), 'tab-' + id);
     }
   }
-  console.log('PASS: both offerings, flow, history, stage links, exact copies and fallback, responsive cards, tabs, disclosures and keyboard at four widths.');
+  console.log('PASS: three offerings, ecosystem topics, flow, history, stage links, exact copies and fallback, tabs, disclosures and keyboard at five widths.');
 
   const plain = await browser.newPage({ javaScriptEnabled: false, viewport: { width: 320, height: 700 } });
   await plain.route('**/*', route => route.request().url().startsWith(origin + '/') ? route.continue() : route.abort());
@@ -202,8 +243,11 @@ async function run(browser, origin) {
   assert.equal(await plain.locator('.frankenessay-section:visible').count(), essayTabs.length);
   assert.equal(await plain.locator('.guide-instructions button:visible').count(), 0);
   assert.deepEqual(await plain.locator('.guide-instructions blockquote').allInnerTexts(), instructions);
+  await plain.goto(ecosystem + '#gossip-george');
+  assert.equal(await plain.locator('.ecosystem-section:visible').count(), ecosystemTabs.length);
+  assert.deepEqual(await plain.locator('#how-it-works h3:visible').allInnerTexts(), topics);
   await plain.close();
-  console.log('PASS: all five sections and three instruction sets remain readable without JavaScript.');
+  console.log('PASS: both editorial offerings remain readable without JavaScript.');
 
   const targets = { 'conversation-scope': 'how-to', 'conversation-scope-heading': 'how-to',
     'drafter-demo-title': 'demo', 'claude-initial-article': 'demo', 'claude-revised-article': 'demo',

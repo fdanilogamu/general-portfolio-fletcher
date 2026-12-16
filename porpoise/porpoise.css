@@ -263,6 +263,9 @@ h1,h2,h3{ font-family: var(--font-display); letter-spacing: -0.02em; }
   /* Align the status with the buttons even when a card has no supporting text. */
   .offering .forthcoming { grid-row: 4; }
 }
+@media (min-width: 721px) and (max-width: 1080px) {
+  .offering .btn { padding-inline: 15px; }
+}
 @media (max-width: 999px) {
   .offering:last-child:nth-child(odd) {
     grid-column: 1 / -1;
@@ -308,7 +311,7 @@ h1,h2,h3{ font-family: var(--font-display); letter-spacing: -0.02em; }
 .stance-card:target { outline: 2px solid var(--mid-water); outline-offset: 2px; }
 .library-credit { text-align: center; padding: 18px; color: var(--ink-soft); font-size: 14px; }
 
-/* The Frankenessay */
+/* Long-form Porpoise offerings */
 .frankenessay-intro {
   padding-block: 40px 22px;
   text-align: center;
@@ -326,7 +329,7 @@ h1,h2,h3{ font-family: var(--font-display); letter-spacing: -0.02em; }
 }
 .frankenessay-tabs { flex-wrap: wrap; }
 .frankenessay-tabs a { padding-inline: clamp(12px, 2vw, 30px); }
-.frankenessay-section { padding: 40px 0 64px; }
+.frankenessay-section, .ecosystem-section { padding: 40px 0 64px; }
 .essay-copy {
   color: var(--ink-soft);
   font-size: 17px;
@@ -392,7 +395,7 @@ h1,h2,h3{ font-family: var(--font-display); letter-spacing: -0.02em; }
   letter-spacing: normal;
 }
 .essay-experiments h3 + p:has(> em:only-child) { margin-top: .4em; color: var(--deep-water); }
-.essay-history blockquote {
+.essay-history blockquote, .ecosystem-section blockquote {
   padding: 14px 20px;
   border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
   border-left: 3px solid var(--mid-water);
@@ -617,10 +620,35 @@ h1,h2,h3{ font-family: var(--font-display); letter-spacing: -0.02em; }
 @media (max-width: 720px) {
   .frankenessay-intro { padding-block: 28px 16px; }
   .frankenessay-intro p, .essay-copy { font-size: 16px; }
-  .frankenessay-section { padding-block: 28px 44px; }
+  .frankenessay-section, .ecosystem-section { padding-block: 28px 44px; }
   .essay-flow ol { margin-inline: 18px 14px; padding-left: 16px; }
   .essay-flow li::before { left: -24px; }
   .flow-checkpoint { padding: 10px; }
+}
+
+/* The George Ecosystem */
+.ecosystem-section .essay-copy > h2:not(:first-child) {
+  margin-top: 36px;
+  font-size: clamp(22px, 2.2vw, 26px);
+  line-height: 1.25;
+  text-wrap: balance;
+}
+.ecosystem-section h2 + h3 { border: 0; margin-top: 24px; padding-top: 0; }
+.ecosystem-nav a { font: 600 17px/1.4 var(--font-display); }
+@media (max-width: 960px) {
+  .ecosystem-nav { position: static; }
+  .ecosystem-nav a {
+    display: grid;
+    align-items: center;
+    padding: 12px 8px;
+    font-size: 15px;
+    text-wrap: balance;
+  }
+}
+@media (max-width: 600px) {
+  .ecosystem-nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ecosystem-nav a:nth-child(odd) { border-left: 0; }
+  .ecosystem-nav a:nth-child(n+3) { border-top: 1px solid var(--line); }
 }
 
 /* ---------- Demo section ---------- */
@@ -863,6 +891,19 @@ a:focus-visible, button:focus-visible, .lens-card:focus-visible{
   .prompt-box { flex-direction: column; align-items: flex-start; }
   .lens-card { padding: 24px 20px; }
 }
+@media (max-width: 560px) {
+  .site-header .offering-nav {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+    text-align: center;
+  }
+  .site-header .offering-link {
+    font-size: clamp(12px, 3.3vw, 14px);
+    text-wrap: balance;
+    padding: 10px 0;
+  }
+}
 @media (max-width: 480px) {
   .site-header .wrap { padding-inline: 12px; gap: 6px; }
   .brand { font-size: 15px; gap: 4px; }
@@ -875,6 +916,7 @@ a:focus-visible, button:focus-visible, .lens-card:focus-visible{
 }
 @media (max-width: 360px) {
   .offering h2 { font-size: 20px; }
+  .offering .btn { padding-inline: 10px; font-size: 14px; }
   .library-tabs a { padding-inline: 1.25vw; }
 }
 @media (prefers-reduced-motion: reduce) {

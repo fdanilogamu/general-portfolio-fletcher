@@ -1,0 +1,4 @@
+{% assign article_path = 'porpoise/george-ecosystem/' | append: include.name | append: '.md' %}
+{% capture article_text %}{% include {{ article_path }} %}{% endcapture %}
+{% comment %}Keep the author's straight quotes and three-dot ellipses through Kramdown.{% endcomment %}
+{{ article_text | replace: "'", "&#39;" | replace: '"', "&quot;" | replace: "...", "&#46;&#46;&#46;" | markdownify }}

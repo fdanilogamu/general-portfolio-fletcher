@@ -1,0 +1,57 @@
+---
+layout: porpoise
+permalink: /porpoise/george-ecosystem/
+title: The George Ecosystem
+porpoise_order: 3
+description: Explore how I developed an ecosystem of specialized AI collaborators, how they work together, and how you can cultivate your own environment for sustained intellectual collaboration with AI.
+supporting: Introduction · How it came to be · How it works
+cta: Explore the ecosystem
+icon: network
+topics:
+  - The Georges
+  - Gossip George
+  - George Prime
+  - How knowledge travels
+---
+<header class="library-intro wrap">
+  <h1>{{ page.title }}</h1>
+</header>
+
+<div class="library-tabs" role="navigation" aria-label="The George Ecosystem sections">
+  <a href="#introduction">Introduction</a>
+  <a href="#how-it-came-to-be">How it came to be</a>
+  <a href="#how-it-works">How it works</a>
+</div>
+
+<section id="introduction" class="ecosystem-section">
+  <div class="wrap essay-copy">
+    {% include porpoise/george-ecosystem/text.html name="introduction" %}
+  </div>
+</section>
+
+<section id="how-it-came-to-be" class="ecosystem-section">
+  <div class="wrap essay-copy essay-guide">
+    <h2>How it came to be</h2>
+    {% include porpoise/george-ecosystem/text.html name="how-it-came-to-be" %}
+  </div>
+</section>
+
+<section id="how-it-works" class="ecosystem-section">
+  <div class="wrap guide-grid">
+    <nav class="guide-nav ecosystem-nav" aria-labelledby="works-title">
+      {% for topic in page.topics %}
+        <a href="#{{ topic | slugify }}">{{ topic | escape }}</a>
+      {% endfor %}
+    </nav>
+    <div class="essay-copy essay-guide">
+      <h2 id="works-title">How it works</h2>
+      {% for topic in page.topics %}
+        {% assign slug = topic | slugify %}
+        <h3 id="{{ slug }}" tabindex="-1">{{ topic | escape }}</h3>
+        {% include porpoise/george-ecosystem/text.html name=slug %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<script src="{{ '/porpoise/tabs.js' | relative_url }}"></script>
