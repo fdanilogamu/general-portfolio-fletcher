@@ -346,6 +346,12 @@
 .ri-directory-nav a:hover { background: transparent; transform: none; }
 .ri-directory-section { padding: 0 0 2.5rem; border-bottom: 1px solid var(--border-color); }
 .ri-directory-section h2, .ri-history-footer h2 { font-size: clamp(1.7rem, 4vw, 2.4rem); }
+.ri-questions { padding: 2.5rem 0; border-bottom: 1px solid var(--border-color); scroll-margin-top: 1.5rem; }
+.ri-questions article { max-width: 68ch; padding-left: 1.25rem; border-left: 2px solid var(--accent); }
+.ri-questions article + article { margin-top: 2.25rem; }
+.ri-questions h3 { margin: 0 0 .6rem; font-size: 1.15rem; }
+.ri-questions ul { padding-left: 1.15rem; font-size: .95rem; }
+.ri-questions li + li { margin-top: .6rem; }
 .ri-history-directory { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; list-style: none; padding: 0; background: transparent; }
 .ri-history-directory li { min-width: 0; margin: 0; padding: clamp(1.15rem, 3vw, 1.5rem); border: 1px solid var(--border-color); background: var(--blockquote-bg); }
 .ri-directory-nav .ri-history-directory a { color: var(--fg); font-family: Georgia, "Times New Roman", serif; font-size: clamp(1.3rem, 3vw, 1.55rem); font-weight: 500; line-height: 1.25; text-decoration-thickness: 1px; text-underline-offset: .2em; }

@@ -9,6 +9,7 @@
   `markImage` can later point to a project logo, and `markColor` can override
   its project's color when needed.
   Use an ISO date (YYYY-MM-DD) and 24-hour time (HH:MM) when a time is included.
+  Wrap words in *asterisks* for italics in the body.
 */
 /*
   The register display defaults to PROCESSING. To announce something specific,
@@ -33,6 +34,31 @@ window.NOOK_PROJECTS = {
 };
 
 window.NOOK_UPDATES = [
+  {
+    id: "tsho-favorite-musings",
+    date: "2026-12-17",
+    project: "The Stuff I Have Online",
+    title: "Gave Favorite Musings a home outside the LinkedIn feed",
+    body: "The first collection brings together 13 older posts I still want people to be able to find. Each entry puts the selected text directly on the site and keeps the original LinkedIn post alongside it, so you can read the thought without having to go looking for the post."
+  },
+  {
+    id: "porpoise-george-ecosystem",
+    date: "2026-12-16",
+    project: "Porpoise",
+    title: "Showed how a project moves through the George ecosystem",
+    body: "The new guide follows an idea from a conversation with Gossip George into The Lemonade Economy, where it became a more precise question about why finishing early can feel rewarding. It also explains how specialized collaborators pass along useful context and how I keep work going when a conversation reaches its limit.",
+    url: "https://thestuffihave.online/porpoise/george-ecosystem/",
+    linkLabel: "Explore The George Ecosystem"
+  },
+  {
+    id: "porpoise-frankenessay",
+    date: "2026-12-14",
+    project: "Porpoise",
+    title: "Turned The Frankenessay into a method other writers can try",
+    body: "The guide shows how to develop an essay through conversation: decide what the piece needs to say before drafting it, then keep the final edit in your own hands. *The Era of Showing Our Work* gives readers a finished essay to read alongside the method.",
+    url: "https://thestuffihave.online/porpoise/frankenessay/",
+    linkLabel: "Explore The Frankenessay"
+  },
   {
     id: "ech-release-1-0-0",
     date: "2026-12-05",

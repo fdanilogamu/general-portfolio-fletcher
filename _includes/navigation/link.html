@@ -1,0 +1,5 @@
+{%- if include.url contains '://' -%}
+  <a href="{{ include.url | escape }}" aria-describedby="external-link-description">{{ include.title | escape }}<span class="navigation-external-icon" aria-hidden="true"></span></a>
+{%- else -%}
+  <a href="{{ include.url | relative_url | escape }}">{{ include.title | escape }}</a>
+{%- endif -%}

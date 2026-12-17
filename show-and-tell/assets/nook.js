@@ -100,7 +100,15 @@
     if (update.body) {
       const body = document.createElement("p");
       body.className = "dispatch__body";
-      body.textContent = safeText(update.body);
+      safeText(update.body).split(/\*([^*]+)\*/).forEach(function (part, index) {
+        if (index % 2 === 0) {
+          body.append(part);
+        } else {
+          const emphasis = document.createElement("em");
+          emphasis.textContent = part;
+          body.appendChild(emphasis);
+        }
+      });
       entry.appendChild(body);
     }
 
