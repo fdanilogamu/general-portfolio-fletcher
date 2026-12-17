@@ -45,7 +45,16 @@
           id: connections
           url: /0-about/resident-inventor.html#connections
           description: Explore what different inventions have in common.
-      histories: true
+      histories:
+        lemonade-economy: Why a long guide became a reference with two ways in.
+        oei: How everyday workarounds led me to investigate hidden strain in organizations.
+        ech: How a set of interview questions grew into software for interviewers.
+        dream-machine: What I’d want from a tool that turns a dream into video.
+        anchorpoint: How a chair designed for sitting backwards became an attachment concept.
+        way-they-see-it: An experiment I imagined to compare what different people notice in one scene.
+        porpoise: How my early conversations with AI led me to name different stances.
+        cyoa: Could I turn a video game into a playable book and keep the puzzles?
+        inventors-lab: The urban legend I came up with using three random prompts.
     - title: Resident Inventor Brand Guidelines
       url: /resident-inventor/brand-guidelines/
       emphasis: true
@@ -113,7 +122,7 @@
           description: How specialized AI collaborators pass along context and the reasoning behind decisions.
     - title: Entropy Compatible Hiring
       url: https://operationalentropy.com/entropy-compatible-hiring/
-      description: The 1.0.0 Windows release includes ten interview tools that distinguish observed behavior from what went untested. A separate workflow lets employees and managers compare contributions side by side without an overall score.
+      description: Version 1.0.0 for Windows includes ten interview tools that distinguish observed behavior from what went untested. Employees and managers can also compare observations side by side without an overall score.
       related:
         - title: Existing Employee Contribution Mapping
           url: https://operationalentropy.com/entropy-compatible-hiring/#contribution-mapping-title

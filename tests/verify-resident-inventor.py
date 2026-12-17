@@ -147,7 +147,8 @@ def attribution(root, kind):
     entity = entities[kind]
     if kind != 'WebSite':
         assert entity['isPartOf'] == {'@id': website['@id']}
-        relation = {'AboutPage': 'mainEntity', 'Article': 'author', 'CreativeWork': 'creator'}[kind]
+        relation = {'AboutPage': 'mainEntity', 'Article': 'author', 'CreativeWork': 'creator',
+                    'CollectionPage': 'creator'}[kind]
         assert entity[relation] == credit
     if 'about' in entity:
         assert entity['about']['creator'] == credit
@@ -182,6 +183,11 @@ def links(root, current_url):
         target = file_for(target_url)
         assert target.is_file(), (current_url, raw, target)
         if url.fragment and target.suffix == '.html':
+            if target_url == base + '/show-and-tell/':
+                # The Nook creates each dispatch anchor from its feed when the page loads.
+                feed = target.with_name('updates.js').read_text(encoding='utf-8')
+                assert unquote(url.fragment) in re.findall(r'^\s*id: "([^"]+)"', feed, re.M), raw
+                continue
             target_root = root if target_url == current_url else Document(target.read_text(encoding='utf-8')).root
             assert target_root.all(lambda item: item.attrs.get('id') == unquote(url.fragment)), (current_url, raw)
 
@@ -281,8 +287,28 @@ for entry in approved:
 _, entry_root = read(base + '/0-about/ideas.html')
 controls(entry_root, 1)
 assert not (site / '0-about/js/resident-inventor-data.js').exists()
-navigation_html, navigation = read(base + '/site-navigation.html')
-metadata(navigation, 'Site Navigation')
+navigation_url = base + '/site-navigation.html'
+navigation_html, navigation = read(navigation_url)
+metadata(navigation, 'Site Navigation',
+         'Find a starting point that fits your interests or browse Fletcher Galeano’s directory of inventions, software, teaching, writing, music and professional experience.',
+         'https://thestuffihave.online' + navigation_url)
+assert attribution(navigation, 'CollectionPage')['name'] == 'Site Navigation'
+controls(navigation, document_ids=True)
+links(navigation, navigation_url)
+assert [node.text() for node in navigation.all(lambda item: item.tag == 'h1')] == ['Site Navigation']
+assert len(nodes(navigation, 'navigation-path')) == 6
+assert navigation_html.index('id="guided-exploration"') < navigation_html.index('id="directory"')
+categories = nodes(navigation, 'navigation-category')
+jumps = one(navigation, 'navigation-jumps').all(lambda item: item.tag == 'a')
+assert len(categories) == 8
+assert [jump.attrs['href'] for jump in jumps] == ['#' + category.attrs['id'] for category in categories]
+sidebar_links = {a.attrs['href'] for a in one(navigation, 'sidebar').all(lambda item: item.tag == 'a')}
+directory_links = {a.attrs['href'] for category in categories for a in category.all(lambda item: item.tag == 'a')}
+assert sidebar_links - directory_links == {navigation_url}, sidebar_links - directory_links
+assert index_url + '#connections' in directory_links
+questions = one(index, 'ri-questions').all(lambda item: item.tag == 'article')
+assert len(questions) == 3 and all(len(question.all(lambda item: item.tag == 'a')) == 3 for question in questions)
+print('PASS: six orientation cards, eight directory jumps, sidebar coverage, internal links and relocated questions.')
 _, homepage = read(base + '/')
 metadata(homepage, 'Fletcher Galeano — Resident Inventor | The Stuff I Have Online',
          'Fletcher Galeano is a Resident Inventor who retains, connects, shapes, and tests ideas across operations, knowledge systems, teaching, software, writing, and other forms.',

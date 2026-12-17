@@ -94,6 +94,12 @@ The `0-` prefix intentionally groups visitor-facing page directories at the top 
 
 The home and navigation-directory sources remain at root as `index.html` and `site-navigation.html`. External navigation destinations do not need empty local sections. Rabbit Hole is shared infrastructure spanning these pages, not a separate page directory.
 
+### Maintaining navigation
+
+Edit [`_data/navigation.yml`](_data/navigation.yml) to change the sidebar, category jumps and directory together. Keep category IDs stable for bookmarks. Each item uses its public URL, title and directory description. Use `related` for subordinate links, `sidebar: false` for directory-only items and `sidebar_title` for a different label in the menu. The Site Navigation link itself uses `directory: false`. Contact details still come from `_data/contact.yml`.
+
+The six cards in [`site-navigation.html`](site-navigation.html) are curated separately. The directory reuses the published invention histories and playlist groups. A history can have a shorter directory summary under `histories`, keyed by its existing history ID. The old `/site-navigation.html#connections` bookmark lands on a link to “Follow a question” at `/0-about/resident-inventor.html#connections`.
+
 ### Intentional asset-location exceptions
 
 Existing static files stay at established source paths so ordinary Jekyll builds publish their original URLs. There is no custom asset-copying step.

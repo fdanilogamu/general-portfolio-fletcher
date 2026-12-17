@@ -17,7 +17,9 @@
             {% endfor %}
           </ul>
         {% endif %}
-        {% if item.histories %}{% include resident-inventor/history-directory.html %}{% endif %}
+        {% if item.histories %}
+          {% include resident-inventor/history-directory.html summaries=item.histories %}
+        {% endif %}
         {% if item.playlists %}
           {% for branch in site.data.playlist_headers %}
             {% unless branch.group or branch.provisional %}

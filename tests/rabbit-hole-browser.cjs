@@ -117,6 +117,13 @@ function overlap(a,b){return a.x<b.x+b.width-1&&b.x<a.x+a.width-1&&a.y<b.y+b.hei
         await tab.evaluate(theme=>document.documentElement.setAttribute('data-theme',theme),theme);
         assert.equal(await tab.locator('#invention-paths .ri-history-directory a').count(),9);
         await tab.screenshot({path:path.join(artifacts,width+'-'+theme+'-index.png'),animations:'disabled'});
+        await tab.goto(origin+'/site-navigation.html');
+        const cards=tab.locator('.navigation-path');
+        assert.equal(await cards.count(),6);
+        const columns=await cards.evaluateAll(items=>new Set(items.map(item=>item.getBoundingClientRect().left)).size);
+        assert.equal(columns,width===1440?2:1);
+        assert.ok(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'navigation overflow');
+        await tab.screenshot({path:path.join(artifacts,width+'-'+theme+'-navigation.png'),animations:'disabled'});
       }
     }
     console.log('PASS browser: '+historyChecks+' direct-history/theme/viewport checks and '+controlChecks+' exhibit-control/viewport checks');
@@ -150,8 +157,13 @@ function overlap(a,b){return a.x<b.x+b.width-1&&b.x<a.x+a.width-1&&a.y<b.y+b.hei
       assert.equal(await reader.locator('.ri-history-page h1').innerText(),history.title);
     }
     await reader.goto(origin+'/0-about/resident-inventor.html?history=oei');
-    assert.equal(await reader.locator('#invention-paths a').count(),9);
+    assert.equal(await reader.locator('#invention-paths .ri-history-directory a').count(),9);
     assert.equal(await reader.locator('.ri-field-environment').count(),1);
+    await reader.goto(origin+'/site-navigation.html#connections');
+    assert.equal(await reader.locator('.navigation-path:visible').count(),6);
+    assert.equal(await reader.locator('.navigation-category:visible').count(),8);
+    await reader.locator('#connections a').click();
+    assert.equal(await reader.locator('#connections article:visible').count(),3);
     await noJS.close();
     console.log('PASS browser: JS-disabled histories and index fallback, branch/back/forward, breadcrumbs/directory, legacy redirects and fragments, reduced motion, no runtime errors');
   }finally{if(browser)await browser.close();server.close();}
