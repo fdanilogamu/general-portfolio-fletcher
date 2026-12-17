@@ -923,7 +923,8 @@ p { margin-bottom: 1.1rem; }
   letter-spacing: .12em;
 }
 
-.writing-sample-body h2 {
+.writing-sample-body h2,
+.favorite-musings h2 {
   max-width: 610px;
   margin: 0 0 1rem;
   font-size: clamp(1.75rem, 4vw, 2.35rem);
@@ -948,6 +949,20 @@ p { margin-bottom: 1.1rem; }
 .writing-sample-link span {
   display: inline-block;
   margin-left: .25rem;
+}
+
+.favorite-musings { max-width: 650px; }
+.favorite-musings h2 { text-wrap: balance; }
+.favorite-musings article {
+  border-top: 1px solid var(--border-color);
+  padding: clamp(1.5rem, 4vw, 2.5rem) 0;
+}
+
+.favorite-musings iframe {
+  display: block;
+  max-width: 100%;
+  margin-top: 1rem;
+  border: 0;
 }
 
 /* Prison Planet */
@@ -1209,6 +1224,8 @@ footer a { color: var(--accent); }
   .hero h1 { font-size: 3.145rem; }
   .nav-links ul { display: block; }
   .writing-sample { grid-template-columns: 1fr; gap: .65rem; }
+  /* LinkedIn wraps the post header on narrow phones. */
+  .favorite-musings iframe { min-height: 300px; }
   .prison-planet-meta { grid-template-columns: 1fr; }
 }
 

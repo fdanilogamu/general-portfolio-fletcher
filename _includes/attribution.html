@@ -41,7 +41,7 @@
       },
       {% endif %}
       "author": { "@id": {{ person_id | jsonify }} }
-      {% when 'CreativeWork' %}
+      {% when 'CreativeWork', 'CollectionPage' %}
       "name": {{ include.title | jsonify }},
       "creator": { "@id": {{ person_id | jsonify }} }
       {% endcase %}

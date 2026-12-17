@@ -88,7 +88,7 @@ The `0-` prefix intentionally groups visitor-facing page directories at the top 
 | `0-software-and-ai/` | Custom Software Builder, AI collaboration, LemonlessTMS case study |
 | `0-porpoise/` | Porpoise home, offerings, case study, statistics page |
 | `0-teaching-and-learning/` | Inglés Rebelde and its calculator |
-| `0-writing-and-publications/` | Technical-writing sample page |
+| `0-writing-and-publications/` | Technical Writing Samples and Favorite Musings. Append posts to `_data/favorite_musings.yml` in order, oldest first. |
 | `0-music-and-mischief/` | Playlist pages and Prison Planet |
 | `0-show-and-tell/` | Show & Tell page |
 

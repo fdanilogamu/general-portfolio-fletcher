@@ -1,0 +1,31 @@
+---
+layout: default
+content_h1: true
+title: Favorite Musings | Fletcher Galeano
+description: A collection of some of my favorite things that I've thought out loud on LinkedIn.
+schema_type: CollectionPage
+permalink: /favorite-musings/
+---
+
+<main class="favorite-musings">
+  <header class="writing-samples-intro">
+    <h1>Favorite Musings</h1>
+    <p>{{ page.description | escape }}</p>
+  </header>
+
+  {% for musing in site.data.favorite_musings %}
+    {% assign heading_id = musing.title | slugify %}
+    <article aria-labelledby="{{ heading_id }}">
+      <h2 id="{{ heading_id }}">{{ musing.title | escape }}</h2>
+      {% for paragraph in musing.paragraphs %}
+        <p>{{ paragraph | escape }}</p>
+      {% endfor %}
+
+      <a class="writing-sample-link" href="{{ musing.url | escape }}"
+         target="_blank" rel="noopener noreferrer" aria-label="Read on LinkedIn — {{ musing.title | escape }}">Read on LinkedIn <span aria-hidden="true">↗</span></a>
+      <iframe src="{{ musing.embed_url | escape }}"
+              width="504" height="{{ musing.height }}" loading="lazy" allowfullscreen
+              title="LinkedIn post — {{ musing.title | escape }}"></iframe>
+    </article>
+  {% endfor %}
+</main>

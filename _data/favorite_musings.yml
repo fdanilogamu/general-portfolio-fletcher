@@ -1,0 +1,70 @@
+# Append posts oldest first. Copy the post link separately from the iframe's src and height.
+- title: Why documentation portals need intentional user journeys
+  url: https://www.linkedin.com/feed/update/urn:li:activity:7299857566690390017
+  embed_url: https://www.linkedin.com/embed/feed/update/urn:li:share:7299857564303847424?collapsed=1
+  height: 262
+  paragraphs:
+    - Having a documentation portal is about more than having some articles organized in one place. The natural user journey encouraged by the docs and how they're set up is incredibly important and often ignored.
+    - If users are free to roam the documentation without much in the way of a path to follow, it's very likely that they will not get the full experience and therefore the complete information that they seek.
+    - This is how many users end up talking to Support about things that are "well-documented" but perhaps not easy to find nor put together.
+
+- title: Using AI as a learning companion beyond the Rewrite button
+  url: https://www.linkedin.com/feed/update/urn:li:activity:7312841539116822529
+  embed_url: https://www.linkedin.com/embed/feed/update/urn:li:share:7312841538307321857
+  height: 724
+  paragraphs:
+    - Where does the magic of AI lie? Certainly not in the "Rewrite with AI" button.
+    - ChatGPT can help you explore a considerable range of subjects that you wish you knew more about, if you just ask.
+    - Personally, I've used it to teach me about things to do with coding (Python in the most recent case). I even used it over the span of weeks to learn, and actually execute, how to build a website from scratch and host it on my own domain.
+    - 'Now, there are some that may say "but the hallucinations!" and to that I say:'
+    - You can learn how to work with them if you first learn how to recognize them.
+
+- title: "Reverse job hunting: the time I posted a vacancy for my own boss"
+  url: https://www.linkedin.com/feed/update/urn:li:activity:7390024579135737856
+  embed_url: https://www.linkedin.com/embed/feed/update/urn:li:share:7390024578057732096
+  height: 745
+  paragraphs:
+    - So I thought I was being clever, and it almost cost me my LinkedIn account.
+    - Basically, I came to the logical conclusion that "a boss is a job" and figured that under that logic, I would successfully be able to make a job posting looking for a boss.
+    - 'I filled in each part: I crafted a nice headline (something along the lines of "Be My Boss: Looking for CEO / COO who..."), filled in the body with things about me (I included my Kolbe A score of 6672), then the requirements (things like empathy, someone who values autonomy and collaboration, etc.).'
+    - I submitted it without issue, not even a little flag, and then it was in review.
+    - About 35 minutes later, I had been logged out, and I couldn't log back in.
+    - I was thoroughly embarrassed and honestly, I should have known from not having seen that type of post before.
+    - Either way, I'm grateful to be back, I was pretty bummed at the idea of leaving just like that.
+
+- title: An experiment in getting ChatGPT to do mathematics in words
+  url: https://www.linkedin.com/feed/update/urn:li:activity:7391463429783461889
+  embed_url: https://www.linkedin.com/embed/feed/update/urn:li:share:7391463428613173248?collapsed=1
+  height: 668
+  paragraphs:
+    - So I'm still testing the limits, but I've been experimenting with asking ChatGPT to do math with words instead of numbers.
+    - It still relies on actual numbers sometimes in its responses, but I'm finding that it behaves much more predictably this way.
+    - It even did well with the 9.8 vs. 9.11 question when it was all spelled out.
+    - In the accompanying example, ChatGPT works through an algebraic equation by expressing each step in natural language, alongside its numerical representation.
+
+- title: Prioritizing documentation and operational audit findings by user impact
+  url: https://www.linkedin.com/feed/update/urn:li:activity:7394868938976686081
+  embed_url: https://www.linkedin.com/embed/feed/update/urn:li:share:7394868938091757569
+  height: 795
+  paragraphs:
+    - When I audit something, be it documentation or operations, I like to tag each observation in terms of impact on the user.
+    - Lowest impact being 1, highest 5.
+    - Level one, we're talking harmless typos and things that don't affect the goal. Maybe an image was cropped wrong. Sure.
+    - For level two, we find things that start to affect ease of use or efficiency. For instance, we could find an excess of subarticles for a topic that's much too simple to necessitate it. Mayhap we find a manual marking of content where conditional formatting or automation could be used. (or mayhapn't)
+    - A level three is when it starts to get tricky for the user.
+    - Perhaps there's something that went entirely unexplained or skipped but some users have gotten away without having in the instructions. Maybe there's a status in your workflow that's gone unused for months but "we just ignore that column".
+    - Anything beyond a three it's best not to talk about in front of guests.
+
+- title: When job interviews test the wrong things
+  url: https://www.linkedin.com/feed/update/urn:li:activity:7398458468866760705
+  embed_url: https://www.linkedin.com/embed/feed/update/urn:li:share:7398458468229206016
+  height: 724
+  paragraphs:
+    - I had a frightening interview a while back.
+    - The interviewer, who was a CEO, seemed to be under the impression that it was more of a pop quiz than anything else.
+    - I wasn't very eloquent, they were those types of questions that ask you to think on your feet about hypotheticals with too many moving parts to even start to think about on cue.
+    - He said it himself, "These are bad answers". What I didn't get to say was, well, those were bad questions.
+    - You won't know if I'll be good at running your operations based on...based on mostly nothing.
+    - What you did test was my ability to deal with people who show themselves to not be desirable bosses.
+    - So sadly, no, you're not hired as my boss.
+    - The value of a good question goes beyond that of a good answer.
