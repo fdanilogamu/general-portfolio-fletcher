@@ -1,5 +1,6 @@
 ---
 layout: default
+content_h1: true
 title: Release Notes - The Stuff I Have Online
 permalink: /release-notes/
 ---
@@ -10,12 +11,79 @@ permalink: /release-notes/
     <h1 id="release-notes-title">Release notes</h1>
     <p>A record of what's been added, changed, and repaired around here.</p>
     <nav class="release-index" aria-label="Release versions">
+      <a href="#v2-1-0">v2.1.0</a>
       <a href="#v2-0-0">v2.0.0</a>
       <a href="#v1-0-0">v1.0.0</a>
     </nav>
   </header>
 
   <!-- Add future releases above this entry, keeping existing version anchors stable. -->
+  <article class="release-entry" id="v2-1-0" aria-labelledby="v2-1-0-title">
+    <header class="release-header">
+      <h2 id="v2-1-0-title">The Stuff I Have Online - v2.1.0</h2>
+      <p class="release-date">Released <time datetime="2026-12-17">December 17, 2026</time></p>
+      <p>I've spent a considerable amount of time making things, and lately I've been giving more thought to how other people might find them.</p>
+      <p>This release introduces new ways into the portfolio, depending on what you're curious about, what you're struggling with, or what you might want to do with something I've made. It also gives some of my existing work the attention and presentation it deserved in the first place.</p>
+    </header>
+
+    <section aria-labelledby="v2-1-0-highlights">
+      <h3 id="v2-1-0-highlights">Release highlights</h3>
+      <ul>
+        <li><strong>Why does nobody use our knowledge base?</strong> You can start with that question and go straight to the story of how my team and I <a href="{{ '/0-experience/superna.html' | relative_url }}#documentation-rebuild-project">rebuilt one at Superna</a>.</li>
+        <li><strong>What if I just want to think out loud?</strong> That's a perfectly good reason to open <a href="{{ '/porpoise/why-care/' | relative_url }}">Porpoise</a>. There's even a stance for exploring a thought before anyone starts making an action plan.</li>
+        <li><strong>What does a marshmallow sound like?</strong> Apparently, I've used that word to describe enough music to warrant <a href="{{ '/0-things-i-do-for-fun/spotify/glossary/marshmallow/' | relative_url }}">a definition and some listening examples</a>.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="v2-1-0-added">
+      <h3 id="v2-1-0-added">Added</h3>
+      <ul>
+        <li><strong><a href="{{ '/0-about/questions.html' | relative_url }}">The questions you may be asking if you need me</a>.</strong> Seventeen problems, from preserving a retiring employee's knowledge to figuring out why a familiar task is hard to start. Each one leads to relevant projects, professional experience or both.</li>
+        <li><strong><a href="{{ '/0-about/what-i-sell.html' | relative_url }}">What I Sell</a>.</strong> A place to find my products, tools and books by asking what you'd like to do with them. That includes getting things done without relying on urgency or shame and deciding whether to quit your job.</li>
+        <li><strong><a href="{{ '/favorite-musings/' | relative_url }}">Favorite Musings</a>.</strong> I picked 13 LinkedIn posts for the launch. Each entry includes the text right here, a link to the original and the embedded post. You can read the whole thing even if the embed doesn't load.</li>
+        <li><strong><a href="{{ '/porpoise/why-care/' | relative_url }}">Why should I care about Porpoise?</a></strong> Pick something you wish AI would do differently, like challenge your assumptions or stop giving unsolicited advice, and follow it to a stance or a guide you can try.</li>
+        <li><strong>Two new Porpoise guides.</strong> <a href="{{ '/porpoise/frankenessay/' | relative_url }}">The Frankenessay</a> walks you through developing an essay in conversation, with instructions you can copy and <a href="{{ '/porpoise/frankenessay/' | relative_url }}#in-practice">a finished essay</a>. <a href="{{ '/porpoise/george-ecosystem/' | relative_url }}">The George Ecosystem</a> follows an idea between specialized AI collaborators and shows how I carry the reasoning behind decisions into a new conversation.</li>
+        <li><strong>A mini-lesson in <a href="{{ '/0-things-i-do-for-fun/inglesrebelde.html' | relative_url }}#enfasis">Inglés Rebelde</a>.</strong> Pick a word to emphasize in “I didn't steal her purse.” Five illustrated courtroom scenes show how much you can change the meaning of a sentence without changing a single word.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="v2-1-0-improved">
+      <h3 id="v2-1-0-improved">Improved</h3>
+      <ul>
+        <li><strong><a href="{{ '/site-navigation.html' | relative_url }}">Site Navigation</a>.</strong> Six cards now ask what brings you here. If you already know what you're looking for, the <a href="{{ '/site-navigation.html' | relative_url }}#directory">directory</a> shares its eight categories and main links with the sidebar, with short descriptions and related resources for each project.</li>
+        <li><strong><a href="{{ '/0-about/resident-inventor.html' | relative_url }}">Resident Inventor</a>.</strong> The nine invention histories are now readable as individual pages even with JavaScript turned off. I moved <a href="{{ '/0-about/resident-inventor.html' | relative_url }}#connections">Follow a question</a> here so you can also explore connections across inventions. What could a chair, a video game and a guide possibly have in common?</li>
+        <li><strong><a href="{{ '/porpoise/' | relative_url }}">Porpoise</a>.</strong> The Stance Library, the Frankenessay and the George Ecosystem now share a home. The library shows <a href="{{ '/porpoise/stance-library/' | relative_url }}#how-to">how to bring one of the six free stances into a chat</a>. I rewrote the <a href="{{ '/0-about/porpoise-ai-case-study.html' | relative_url }}">case study</a> to cover what I learned from testing the stances, abandoning an essay draft and keeping several collaborators up to speed.</li>
+        <li><strong><a href="{{ '/0-things-i-do-for-fun/spotify/spotify.html' | relative_url }}">Playlist Journey</a>.</strong> You can search 162 playlists by title, <a href="{{ '/0-things-i-do-for-fun/spotify/energy.html' | relative_url }}">browse by energy</a> or combine words in <a href="{{ '/0-things-i-do-for-fun/spotify/word-web.html' | relative_url }}">Word Web</a>. Results explain why a playlist came up, including which connections I've reviewed and which are possible matches.</li>
+        <li><strong><a href="{{ '/0-things-i-do-for-fun/spotify/glossary/' | relative_url }}">The Glossary</a> and the artwork.</strong> Twelve musical concepts link to playlists and notes on how each quality shows up in the music. I also gave 71 playlists their own visual interpretation of the sound.</li>
+        <li><strong><a href="{{ '/0-about/mindsystem.html' | relative_url }}#project-completion">How do I know when a project is done?</a></strong> I added a section to <em>What It's Like to Work With Me</em> about agreeing on what counts as finished, testing it and handing it over to someone who can actually use it.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="v2-1-0-updated">
+      <h3 id="v2-1-0-updated">Updated</h3>
+      <ul>
+        <li><strong>Pantry Behavior.</strong> <a href="{{ '/0-about/what-i-sell.html' | relative_url }}">What I Sell</a> and the <a href="{{ '/site-navigation.html' | relative_url }}#directory-writing">writing directory</a> now make it clearer who I wrote the cookbook for. It's for picky eaters who want to do more with the foods they already like.</li>
+        <li><strong>Who's behind all this?</strong> My full name now appears on the <a href="{{ '/' | relative_url }}">homepage</a> and <a href="{{ '/0-about/intro.html' | relative_url }}">About</a> page. The footer links to that introduction, and the case studies and invention histories identify me as their author.</li>
+      </ul>
+      <p>I also caught up with a few projects outside the portfolio in the <a href="{{ '/show-and-tell/' | relative_url }}">Show &amp; Tell Nook</a>.</p>
+      <ul>
+        <li><a href="{{ '/show-and-tell/' | relative_url }}#tle-guided-site-tour">The Lemonade Economy</a> gained a guided tour, section search and ways to pick up where you left off. <a href="{{ '/show-and-tell/' | relative_url }}#ltms-2-mood-modes">LemonlessTMS 2.0</a> introduced eleven Mood Modes that change how you choose a task without changing the tasks themselves.</li>
+        <li><a href="{{ '/show-and-tell/' | relative_url }}#ech-release-1-0-0">Entropy Compatible Hiring 1.0.0 for Windows</a> revised all ten interview tools. A separate workflow lets employees and managers compare observations side by side without producing an overall score.</li>
+        <li><a href="{{ '/show-and-tell/' | relative_url }}#oei-retired-consultancy">Operational Entropy retired its consultancy</a>. The methodology remains available, including an <a href="{{ '/show-and-tell/' | relative_url }}#oei-operational-stack-review-field-guide">Operational Stack Review field guide</a>. The portfolio now labels my old consulting offer as historical.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="v2-1-0-fixed">
+      <h3 id="v2-1-0-fixed">Fixed</h3>
+      <ul>
+        <li>Old Porpoise bookmarks for examples, instructions and individual stances now open the corresponding section of <a href="{{ '/porpoise/stance-library/' | relative_url }}">The Stance Library</a>.</li>
+        <li>Opening a specific Show &amp; Tell dispatch keeps the receipt still so the entry stays in view. The full receipt now prints in under five seconds.</li>
+        <li>Adjusted the contrast of playlist cards, search controls and keyboard focus indicators in both themes.</li>
+        <li>Fixed a mix-up that could give unrelated pages an invention history's title and description.</li>
+      </ul>
+    </section>
+  </article>
+
   <article class="release-entry" id="v2-0-0" aria-labelledby="v2-title">
     <header class="release-header">
       <h2 id="v2-title">The Stuff I Have Online - v2.0.0</h2>
