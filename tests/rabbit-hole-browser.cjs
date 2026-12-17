@@ -159,10 +159,16 @@ function overlap(a,b){return a.x<b.x+b.width-1&&b.x<a.x+a.width-1&&a.y<b.y+b.hei
     await reader.goto(origin+'/0-about/resident-inventor.html?history=oei');
     assert.equal(await reader.locator('#invention-paths .ri-history-directory a').count(),9);
     assert.equal(await reader.locator('.ri-field-environment').count(),1);
+    // Finish the native bookmark jump before testing the link with scripting disabled.
+    await reader.emulateMedia({reducedMotion:'reduce'});
     await reader.goto(origin+'/site-navigation.html#connections');
     assert.equal(await reader.locator('.navigation-path:visible').count(),6);
     assert.equal(await reader.locator('.navigation-category:visible').count(),8);
-    await reader.locator('#connections a').click();
+    const questionLink=reader.locator('#connections a');
+    const bookmark=await questionLink.boundingBox();
+    assert.ok(bookmark.y>=0 && bookmark.y+bookmark.height<=reader.viewportSize().height);
+    await questionLink.click();
+    await reader.waitForURL(origin+'/0-about/resident-inventor.html#connections');
     assert.equal(await reader.locator('#connections article:visible').count(),3);
     await noJS.close();
     console.log('PASS browser: JS-disabled histories and index fallback, branch/back/forward, breadcrumbs/directory, legacy redirects and fragments, reduced motion, no runtime errors');

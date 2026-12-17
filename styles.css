@@ -1324,10 +1324,8 @@ footer a { color: var(--accent); }
 .navigation-directory > li + li { border-top: 1px solid var(--border-color); }
 .navigation-directory > li > a { font-weight: 650; }
 .navigation-directory p { margin: .25rem 0 0; font-size: .95rem; line-height: 1.55; }
-.navigation-related, .navigation-branch { margin: .65rem 0 0; padding-left: 1.25rem; font-size: .9rem; }
+.navigation-related { margin: .65rem 0 0; padding-left: 1.25rem; font-size: .9rem; }
 .navigation-related li + li { margin-top: .35rem; }
-.navigation-branch > a { font-weight: 600; }
-.navigation-branch .playlist-group-links { display: flex; flex-wrap: wrap; gap: .25rem 1rem; list-style: none; padding: 0; }
 .navigation-directory .ri-history-directory { display: block; margin: 1.2rem 0 0; padding: 0 0 0 1.25rem; border-left: 1px solid var(--border-color); }
 .navigation-directory .ri-history-directory li { margin: 0; font-size: .9rem; }
 .navigation-directory .ri-history-directory li + li { margin-top: .85rem; }

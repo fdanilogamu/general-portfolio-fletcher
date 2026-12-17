@@ -143,8 +143,6 @@
         - title: How emphasis changes the meaning of a sentence
           url: /0-things-i-do-for-fun/inglesrebelde.html#enfasis
           description: An interactive mini-lesson.
-        - title: Class price calculator (in Spanish)
-          url: /0-things-i-do-for-fun/ircalc.html
         - title: Teaching and teacher training at EAFIT
           url: /0-experience/jobs-prior-to-2020/eafit.html
 
@@ -196,7 +194,6 @@
           description: Combine words for the feeling you’re after to find a match.
         - title: Browse by energy
           url: /0-things-i-do-for-fun/spotify/energy.html
-      playlists: true
     - title: Inventor’s Lab
       url: https://inventors-lab.vercel.app/index.html
       description: Combine a topic, a method and a direction to get a prompt for something to make.

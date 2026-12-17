@@ -20,16 +20,6 @@
         {% if item.histories %}
           {% include resident-inventor/history-directory.html summaries=item.histories %}
         {% endif %}
-        {% if item.playlists %}
-          {% for branch in site.data.playlist_headers %}
-            {% unless branch.group or branch.provisional %}
-              <div class="navigation-branch">
-                <a href="{{ branch.placement | relative_url }}">{{ branch.title | escape }}</a>
-                {% include playlist/group-links.html branch=branch.branch %}
-              </div>
-            {% endunless %}
-          {% endfor %}
-        {% endif %}
       </li>
     {% endunless %}
   {% endfor %}
