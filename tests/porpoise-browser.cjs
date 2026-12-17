@@ -21,9 +21,14 @@ assert.deepEqual(instructions.map(text => text.split('\n\n').length), [7, 9, 7])
 
 async function run(browser, origin) {
   const home = origin + '/porpoise/';
+  const whyCare = home + 'why-care/';
+  const question = 'Why should I care about Porpoise?';
   const library = home + 'stance-library/';
   const essay = home + 'frankenessay/';
   const ecosystem = home + 'george-ecosystem/';
+  const stances = ['Archivist', 'Challenger', 'Confidante', 'The Drafter', 'Explorer', 'Panic Room'];
+  const destinations = ['archivist', 'challenger', 'confidante', 'drafter', 'explorer', 'panic-room']
+    .map(id => library + '#' + id).concat(essay, ecosystem);
   const context = await browser.newContext();
   const requests = [];
   let offline = false;
@@ -76,6 +81,54 @@ async function run(browser, origin) {
       assert.equal(georgeCard.left, libraryCard.left);
       assert.equal(georgeCard.right, essayCard.right);
     }
+    const invitation = page.getByRole('link', { name: question, exact: true });
+    const entry = await invitation.boundingBox();
+    assert.ok(entry.y + entry.height < libraryCard.top);
+    await invitation.click();
+    assert.equal(page.url(), whyCare);
+    await fits();
+    assert.equal(await page.locator('h1').innerText(), question);
+    assert.deepEqual(await page.locator('main h2').allInnerTexts(), [
+      'What do you wish you could do with AI?', 'Arriving at the picnic with a basket', 'Have a look around'
+    ]);
+    const discovery = page.getByRole('region', { name: 'What do you wish you could do with AI?' });
+    const choices = discovery.getByRole('link');
+    assert.deepEqual(await choices.locator('h3').allInnerTexts(), [...stances, ...published.slice(1)]);
+    assert.deepEqual(await choices.evaluateAll(items => items.map(el => el.href)), destinations);
+    assert.deepEqual(await choices.evaluateAll(items => items.map(el => el.querySelectorAll('.wish li').length)),
+      [0, 0, 0, 0, 0, 0, 3, 3]);
+    const rows = await choices.evaluateAll(items => items.map(el => el.offsetTop));
+    const columns = width > 900 ? 3 : width > 700 ? 2 : 1;
+    assert.equal(new Set(rows.slice(0, 6)).size, 6 / columns);
+    assert.equal(rows[6] === rows[7], width > 700);
+    assert.ok(rows[6] > rows[5]);
+    assert.ok(await choices.evaluateAll(items => items.every(el => el.scrollWidth <= el.clientWidth)));
+    for (const [i, url] of destinations.entries()) {
+      const choice = choices.nth(i);
+      if (width === 1440 || width === 390) {
+        await choice.press('Enter');
+      } else {
+        // The blank padding must be clickable as well as the text.
+        await choice.click({ position: { x: 15, y: 15 } });
+      }
+      await page.waitForURL(url, { timeout: 3000 });
+      if (i < stances.length) {
+        await selected('stances');
+        const target = page.locator('.stance-card:target');
+        assert.equal(await target.locator('h3').innerText(), stances[i]);
+        const box = await target.locator('h3').boundingBox();
+        const bar = await page.getByRole('tablist').boundingBox();
+        assert.ok(box.y >= bar.y + bar.height && box.y + box.height < page.viewportSize().height);
+      } else {
+        await selected('introduction');
+        assert.equal(await page.locator('h1').innerText(), published[i - stances.length + 1]);
+      }
+      await page.goBack();
+      assert.equal(page.url(), whyCare);
+    }
+    assert.deepEqual(requests, [], 'Discovery links must not trigger counted downloads');
+    await page.locator('.brand').click();
+    assert.equal(page.url(), home);
     await page.getByRole('link', { name: 'Explore the ecosystem' }).click();
     assert.equal(page.url(), ecosystem);
     await selected('introduction');
@@ -249,10 +302,14 @@ async function run(browser, origin) {
       assert.equal(await page.locator(':focus').getAttribute('id'), 'tab-' + id);
     }
   }
-  console.log('PASS: three offerings, ecosystem topics, flow, history, stage links, exact copies and fallback, tabs, disclosures and keyboard at five widths.');
+  console.log('PASS: eight discovery links, all three offerings, ecosystem topics, flow, history, stage links, exact copies and fallback, tabs, disclosures and keyboard at five widths.');
 
   const plain = await browser.newPage({ javaScriptEnabled: false, viewport: { width: 320, height: 700 } });
   await plain.route('**/*', route => route.request().url().startsWith(origin + '/') ? route.continue() : route.abort());
+  await plain.goto(whyCare);
+  assert.deepEqual(await plain.locator('.discovery-card:visible').evaluateAll(items => items.map(el => el.href)), destinations);
+  await plain.locator('.discovery-card').first().click();
+  assert.equal(await plain.locator('.stance-card:target h3').innerText(), 'Archivist');
   await plain.goto(essay + '#round-2');
   assert.equal(await plain.locator('.frankenessay-section:visible').count(), essayTabs.length);
   assert.equal(await plain.locator('.guide-instructions button:visible').count(), 0);

@@ -52,10 +52,11 @@ def read_page(url):
 
 
 home = '/porpoise/'
+why_care = home + 'why-care/'
 library = home + 'stance-library/'
 frankenessay = home + 'frankenessay/'
 ecosystem = home + 'george-ecosystem/'
-pages = {url: read_page(url) for url in (home, library, frankenessay, ecosystem)}
+pages = {url: read_page(url) for url in (home, why_care, library, frankenessay, ecosystem)}
 essay = Links(pages[frankenessay])
 george = Links(pages[ecosystem])
 slugs = ('archivist', 'challenger', 'confidante', 'drafter', 'explorer', 'panic-room')
@@ -68,6 +69,8 @@ assert [link for link in page.links if link in tabs] == tabs
 assert {'conversation-scope', 'drafter-demo-title', 'claude-initial-article', 'claude-revised-article'} <= page.ids
 assert html.count('<details') == 7
 assert 'Using AI with a purpose.' in pages[home]
+assert why_care in Links(pages[home]).links
+assert not Links(pages[why_care]).downloads
 assert not Links(pages[home]).downloads and not essay.downloads
 essay_tabs = ['#introduction', '#methodology', '#how-it-came-to-be', '#how-to-write-a-frankenessay', '#in-practice']
 assert all(tab[1:] in essay.ids for tab in essay_tabs)
@@ -80,6 +83,11 @@ assert [link for link in george.links if link in george_tabs] == george_tabs
 assert home + 'tabs.js' in george.links and not george.downloads
 assert '@media (max-width:' in (root / 'porpoise/porpoise.css').read_text(encoding='utf-8')
 if options.site:
+    discovery = pages[why_care]
+    assert discovery.count('<h1>Why should I care about Porpoise?</h1>') == 1
+    assert '<em>Why even read any of this?</em>' in discovery
+    cards = re.findall(r'<a class="discovery-card[^"]*" href="([^"]+)"', discovery)
+    assert cards == [library + '#' + slug for slug in slugs] + [frankenessay, ecosystem]
     assert 'Explore the library' in pages[home] and 'The Frankenessay' in pages[home]
     assert pages[home].count('class="offering"') == 3
     assert 'Explore the ecosystem' in pages[home] and 'noindex' not in pages[ecosystem]
@@ -150,7 +158,7 @@ try:
         target = urlsplit(link)
         if not target.scheme and not target.netloc:
             assert urlopen(base + target.path).status == 200, link
-    print('PASS: Porpoise, all three offerings, tab anchors, six downloads, assets, case study and existing routes.')
+    print('PASS: Porpoise, discovery page, all three offerings, tab anchors, six downloads, assets, case study and existing routes.')
 finally:
     server.shutdown()
     server.server_close()

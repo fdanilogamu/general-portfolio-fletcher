@@ -203,6 +203,16 @@ h1,h2,h3{ font-family: var(--font-display); letter-spacing: -0.02em; }
 }
 .btn-primary:hover{ transform: translateY(-2px); box-shadow: 0 12px 24px -10px rgba(12,26,34,0.4); }
 
+.why-care-link {
+  margin-top: 22px;
+  padding: 11px clamp(14px, 3vw, 22px);
+  color: var(--deep-water);
+  border: 1px solid var(--ping);
+  background: var(--accent-soft);
+  text-wrap: balance;
+}
+.why-care-link:is(:hover, :focus-visible) { border-color: var(--mid-water); background: var(--card); }
+
 /* Offerings */
 .offerings {
   display: grid;
@@ -624,6 +634,80 @@ h1,h2,h3{ font-family: var(--font-display); letter-spacing: -0.02em; }
   .essay-flow ol { margin-inline: 18px 14px; padding-left: 16px; }
   .essay-flow li::before { left: -24px; }
   .flow-checkpoint { padding: 10px; }
+}
+
+/* Why should I care about Porpoise? */
+.why-care-intro, .discovery h2, .why-care-closing h2 { text-wrap: balance; }
+.why-care-intro p { color: var(--mid-water); font-size: 18px; margin-top: 12px; }
+.discovery {
+  margin-block: clamp(32px, 4vw, 52px);
+  padding-block: clamp(32px, 4vw, 48px);
+  background: var(--bg-deep);
+}
+.discovery-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 20px;
+}
+.discovery-card {
+  display: grid;
+  grid-column: span 2;
+  grid-row: span 2;
+  grid-template-rows: subgrid;
+  padding: clamp(20px, 2vw, 26px);
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  transition: border-color .18s ease, box-shadow .18s ease;
+}
+.discovery-wide { grid-column: span 3; }
+.discovery-card:is(:hover, :focus-visible) {
+  border-color: var(--mid-water);
+  box-shadow: 0 12px 28px -18px rgba(14,58,82,.32);
+}
+.discovery-card:is(:hover, :focus-visible) h3 { text-decoration: underline; text-underline-offset: 4px; }
+.wish {
+  font: 500 clamp(19px, 1.8vw, 21px)/1.38 var(--font-display);
+  letter-spacing: -.015em;
+  text-wrap: pretty;
+}
+.discovery-wide .wish { padding-left: 1.1em; }
+.wish li::marker { color: var(--mid-water); font-size: .8em; }
+.wish li + li { margin-top: 12px; }
+.discovery-destination {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-content: start;
+  gap: 4px 10px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  color: var(--mid-water);
+}
+.discovery-destination :is(.lens-icon, .offering-icon) {
+  grid-row: span 2;
+  width: 34px;
+  height: 34px;
+  padding: 7px;
+  color: var(--mid-water);
+  background: var(--accent-soft);
+  border-radius: var(--radius-sm);
+}
+.discovery-destination h3 { font-size: 17px; line-height: 1.35; }
+.discovery-arrow { font: 500 20px/1.1 var(--font-body); }
+.discovery-destination p {
+  grid-column: 2 / -1;
+  color: var(--ink-soft);
+  font-size: 14px;
+  text-wrap: pretty;
+}
+.why-care-closing { padding-bottom: 56px; }
+.why-care-closing h2:not(:first-child) { margin-top: 40px; }
+@media (max-width: 900px) {
+  .discovery-card { grid-column: span 3; }
+}
+@media (max-width: 700px) {
+  .discovery-grid { gap: 16px; }
+  .discovery-card { grid-column: 1 / -1; }
 }
 
 /* The George Ecosystem */

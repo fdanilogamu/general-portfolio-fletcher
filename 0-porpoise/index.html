@@ -36,6 +36,7 @@ description: A growing collection of tools and methodologies for intentional AI 
     <h1>Porpoise</h1>
     <p class="tagline">Using AI with a purpose.</p>
     <p class="sub">{{ page.description }}</p>
+    <a class="btn why-care-link" href="{{ '/porpoise/why-care/' | relative_url }}">Why should I care about Porpoise? <span aria-hidden="true">→</span></a>
   </div>
 </section>
 
@@ -48,19 +49,7 @@ description: A growing collection of tools and methodologies for intentional AI 
   {% for offering in offerings %}
     <article class="offering">
       <h2>
-        <svg class="offering-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-          {% case offering.icon %}
-          {% when 'books' %}
-            <path d="M3 4h4v16H3zM7 4h4v16H7zM3 8h4M7 16h4M13 6l4-1 4 14-4 1zM16 16l4-1"/>
-          {% when 'pen' %}
-            <path d="m15 5 4 4M3 21l5-1L21 7a2.83 2.83 0 0 0-4-4L4 16zM4 16l4 4M12 21h9"/>
-          {% when 'network' %}
-            <circle cx="12" cy="4" r="2.5"/><circle cx="4" cy="18" r="2.5"/><circle cx="20" cy="18" r="2.5"/>
-            <circle cx="12" cy="12" r="3"/><path d="M12 6.5V9m-2.4 4.8L6 16.5m8.4-2.7 3.6 2.7"/>
-          {% else %}
-            <circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/>
-          {% endcase %}
-        </svg>
+        {% include porpoise/offering-icon.html icon=offering.icon %}
         {{ offering.title | escape }}
       </h2>
       <p>{{ offering.description | escape }}</p>
