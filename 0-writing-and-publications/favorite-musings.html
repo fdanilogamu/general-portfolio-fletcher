@@ -18,7 +18,13 @@ permalink: /favorite-musings/
     <article aria-labelledby="{{ heading_id }}">
       <h2 id="{{ heading_id }}">{{ musing.title | escape }}</h2>
       {% for paragraph in musing.paragraphs %}
-        <p>{{ paragraph | escape }}</p>
+        {%- assign paragraph_html = paragraph | escape %}
+        {%- if musing.internal_link and paragraph contains musing.internal_link.text %}
+          {%- assign label = musing.internal_link.text | escape %}
+          {%- capture link %}<a href="#{{ musing.internal_link.target | escape }}">{{ label }}</a>{% endcapture %}
+          {%- assign paragraph_html = paragraph_html | replace_first: label, link %}
+        {%- endif %}
+        <p>{{ paragraph_html }}</p>
       {% endfor %}
 
       <a class="writing-sample-link" href="{{ musing.url | escape }}"
