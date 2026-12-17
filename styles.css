@@ -768,6 +768,26 @@ p { margin-bottom: 1.1rem; }
   text-wrap: balance;
 }
 
+@media (min-width: 64rem) {
+  .main-content:has(.product-questions) {
+    width: min(1440px, 100%);
+    grid-template-columns: 260px minmax(0, 1fr);
+  }
+  .left-aligned-content:has(.product-questions) { max-width: none; }
+
+  .product-questions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: repeat(4, auto);
+    grid-auto-flow: column;
+    gap: 1.5rem clamp(4rem, 6vw, 6rem);
+  }
+  .product-questions li { margin-bottom: 0; }
+  .product-questions h2, .product-questions li::marker {
+    font-size: clamp(1.35rem, 1.7vw, 1.5rem);
+  }
+}
+
 .tldr-page {
   max-width: 760px;
 }
