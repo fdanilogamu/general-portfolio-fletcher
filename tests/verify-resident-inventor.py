@@ -340,12 +340,17 @@ assert [a.attrs['href'] for a in paths[-1].all(lambda item: item.tag == 'a')] ==
 assert navigation_html.index('id="guided-exploration"') < navigation_html.index('id="directory"')
 categories = nodes(navigation, 'navigation-category')
 jumps = one(navigation, 'navigation-jumps').all(lambda item: item.tag == 'a')
-assert len(categories) == 8
+assert len(categories) == 10
 assert [jump.attrs['href'] for jump in jumps] == ['#' + category.attrs['id'] for category in categories]
 sidebar = one(navigation, 'sidebar')
-start = nodes(sidebar, 'sidebar-section-links')[0]
-start_urls = [a.attrs['href'] for a in start.all(lambda item: item.tag == 'a')]
-assert start_urls[start_urls.index(base + '/0-about/questions.html') + 1] == collaboration_url
+assert [label.text() for label in nodes(sidebar, 'sidebar-label')] == [
+    'Start Here', 'Key Questions', 'What Others Already Know']
+intro_sections = nodes(sidebar, 'sidebar-section-links')[:3]
+assert [[a.attrs['href'] for a in section.all(lambda item: item.tag == 'a')] for section in intro_sections] == [
+    [base + '/index.html', base + '/0-about/intro.html', navigation_url, base + '/0-about/ideas.html'],
+    [base + '/0-about/questions.html', collaboration_url, base + '/0-about/what-i-sell.html'],
+    [base + '/0-about/mindsystem.html', base + '/0-about/testimonials.html']]
+assert [item.text() for item in intro_sections[0].all(lambda item: item.tag == 'strong')] == ['Site Navigation']
 sidebar_links = {a.attrs['href'] for a in sidebar.all(lambda item: item.tag == 'a')}
 directory_links = {a.attrs['href'] for category in categories for a in category.all(lambda item: item.tag == 'a')}
 assert sidebar_links - directory_links == {navigation_url}, sidebar_links - directory_links
@@ -355,7 +360,7 @@ assert [q.all(lambda item: item.tag == 'summary')[0].text() for q in questions] 
     'What can an idea keep when it changes form?', 'What changes when someone else looks?',
     'What work is hiding in a result that looks routine?']
 assert all(len(question.all(lambda item: item.tag == 'a')) == 3 for question in questions)
-print('PASS: seven orientation cards, eight directory jumps, sidebar coverage, internal links and relocated questions.')
+print('PASS: seven orientation cards, ten directory jumps, sidebar order and coverage, internal links and relocated questions.')
 _, homepage = read(base + '/')
 metadata(homepage, 'Fletcher Galeano — Resident Inventor | The Stuff I Have Online',
          'Fletcher Galeano is a Resident Inventor who retains, connects, shapes, and tests ideas across operations, knowledge systems, teaching, software, writing, and other forms.',
