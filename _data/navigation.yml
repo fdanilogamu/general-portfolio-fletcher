@@ -7,15 +7,21 @@
     - title: Home
       url: /index.html
       description: A quick introduction to the things I make and the questions that get me started.
+    - title: About
+      url: /0-about/intro.html
+      description: How I came to work in operations, teach English, write books and build software.
     - title: Site Navigation
       url: /site-navigation.html
+      emphasis: true
       directory: false
     - title: TL;DR
       url: /0-about/ideas.html
       description: What I do, what I’m focused on and where I tend to be useful.
-    - title: About
-      url: /0-about/intro.html
-      description: How I came to work in operations, teach English, write books and build software.
+
+- id: key-questions
+  title: Key Questions
+  sidebar: heading
+  items:
     - title: The questions you may be asking if you need me
       url: /0-about/questions.html
       description: Start with a problem, like losing expertise when someone retires, and see how I’ve approached it.
@@ -26,15 +32,20 @@
     - title: You want my brain to participate in something you're doing
       url: /0-about/creative-collaboration.html
       description: Tell me about something you wish existed or a problem you’re still trying to define.
-    - title: What It’s Like to Work With Me
+    - title: What I Sell
+      url: /0-about/what-i-sell.html
+      description: Start here for the software, calculators and books you can buy, collected by the questions they answer.
+
+- id: what-others-already-know
+  title: What Others Already Know
+  sidebar: heading
+  items:
+    - title: What It's Like to Work With Me
       url: /0-about/mindsystem.html
       description: How I investigate problems, share context and decide when a project is done.
     - title: Testimonials
       url: /0-about/testimonials.html
       description: What colleagues say about my documentation, teaching and leadership.
-    - title: What I Sell
-      url: /0-about/what-i-sell.html
-      description: Start here for the software, calculators and books you can buy, collected by the questions they answer.
 
 - id: inventions
   title: Inventions & Frameworks
