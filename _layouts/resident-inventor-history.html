@@ -9,6 +9,12 @@ layout: default
     <p class="ri-kicker">The evidence · invention history</p>
     <h1>{{ history.title | escape }}</h1>
     <p class="ri-deck">{{ history.summary | escape }}</p>
+    {% if page.history_id == 'dream-machine' %}
+    <div class="cta-box">
+      <p>Explore the interactive demo to see how dreams, recurring characters and places can be organized and visualized over time.</p>
+      <strong><a href="https://dream-machine-api-server.vercel.app/" target="_blank" rel="noopener noreferrer">Try Dream Machine <span aria-hidden="true">→</span></a></strong>
+    </div>
+    {% endif %}
     <a class="ri-model-link" href="{{ '/0-about/resident-inventor.html#invention-model' | relative_url }}">Understand the invention model →</a>
   </header>
   {% include resident-inventor/history.html history=history %}
