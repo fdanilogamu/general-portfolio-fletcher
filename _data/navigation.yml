@@ -77,6 +77,9 @@
           url: https://lemonadeeconomy.online/why-the-perspectives-differ
         - title: "LemonlessTMS: Case Study"
           url: /0-about/lemonless-tms-case-study.html
+    - title: Dream Machine
+      url: /resident-inventor/histories/dream-machine/
+      directory: false
 
 - id: software
   title: Software & AI
