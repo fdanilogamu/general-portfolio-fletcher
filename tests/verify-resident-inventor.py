@@ -24,6 +24,8 @@ class Element:
         return result
 
     def text(self):
+        if self.tag == 'br':
+            return ' '
         return ''.join(child.text() if isinstance(child, Element) else child for child in self.children)
 
 
@@ -68,6 +70,12 @@ def normalized(text):
 
 def equivalent(actual, expected):
     assert normalized(actual) == normalized(expected), (actual, expected)
+
+
+def prose(root):
+    """Compare paragraphs and quotations in order, excluding the old chapter numbers."""
+    return [(node.tag, normalized(node.text())) for node in root.all(
+        lambda item: item.tag in ('p', 'blockquote') and not item.has('ri-article-number'))]
 
 
 parser = argparse.ArgumentParser(description=__doc__)
@@ -260,13 +268,42 @@ metadata(index, 'Resident Inventor',
          'A model of invention derived from the origin histories of nine real projects by Fletcher Galeano.',
          'https://thestuffihave.online' + index_url)
 controls(index, document_ids=True)
+assert attribution(index, 'Article')['headline'] == 'Resident Inventor'
 original = Document((source / 'tests/fixtures/resident-inventor/original-index.html.txt').read_text(encoding='utf-8')).root
-for class_name in ['ri-hero', 'ri-articles', 'ri-ending', 'ri-section-heading']:
-    equivalent(one(index, class_name).text(), one(original, class_name).text())
-assert len(nodes(index, 'ri-article')) == 5
-assert html.index('id="invention-paths"') < html.index('id="invention-model"') < html.index('class="ri-articles"')
-assert len(one(index, 'ri-history-directory').all(lambda item: item.tag == 'a')) == 9
+assert [normalized(h.text()) for h in index.all(lambda item: item.tag == 'h1')] == ['Resident Inventor']
+assert prose(one(index, 'ri-hero')) == prose(one(original, 'ri-hero'))
+equivalent(one(index, 'ri-section-heading').text(), one(original, 'ri-section-heading').text())
+equivalent(one(index, 'ri-ending').text().replace('→', ''), one(original, 'ri-ending').text().replace('→', ''))
+
+page = one(index, 'ri-index')
+assert [child.attrs['class'] for child in page.children if isinstance(child, Element)] == [
+    'ri-hero', 'ri-local-nav', 'ri-diagram-section', 'ri-directory-section', 'ri-questions', 'ri-ending']
+sections = page.all(lambda item: item.tag == 'section' and 'id' in item.attrs)
+assert [section.attrs['id'] for section in sections] == ['invention-model', 'invention-paths', 'connections']
+assert [(a.text(), a.attrs['href']) for a in one(page, 'ri-local-nav').all(lambda item: item.tag == 'a')] == [
+    ('The model', '#invention-model'), ('Invention histories', '#invention-paths'), ('Follow a question', '#connections')]
+assert all(a.attrs.get('href') for a in page.all(lambda item: item.tag == 'a'))
+assert html.index('class="ri-field-environment"') < html.index('id="model-concepts"')
+concepts = sections[0].all(lambda item: item.tag == 'details')
+assert len(concepts) == 5
+for panel, old in zip(concepts, nodes(original, 'ri-article'), strict=True):
+    assert panel.all(lambda item: item.attrs.get('id') == old.attrs['id'])
+    heading = panel.all(lambda item: item.tag == 'summary')[0]
+    equivalent(heading.text(), old.all(lambda item: item.tag == 'h2')[0].text())
+    assert prose(panel) == prose(old)
+assert not nodes(page, 'ri-article-number')
+directory = one(sections[1], 'ri-history-directory').all(lambda item: item.tag == 'li')
+expected_cards = {base + history_entries[h['id']]['url']: (h['title'], h['summary']) for h in histories}
+assert len(directory) == 9
+cards = {}
+for card in directory:
+    link, = card.all(lambda item: item.tag == 'a')
+    description, = card.all(lambda item: item.tag == 'p')
+    cards[link.attrs['href']] = (link.text(), description.text())
+assert cards == expected_cards
 model = one(index, 'ri-field-environment')
+assert [a.attrs['href'] for a in model.all(lambda item: item.tag == 'a')] == [
+    '#' + article.attrs['id'] for article in nodes(original, 'ri-article')]
 renderer = (source / 'tests/fixtures/resident-inventor/original-renderer.js.txt').read_text(encoding='utf-8')
 for fragment in ['Most of what is here may never need to leave.', 'something retained', 'something newly available',
                  'Event within the Field', 'A temporary active path becomes perceptible', 'Detected signal',
@@ -306,8 +343,11 @@ sidebar_links = {a.attrs['href'] for a in one(navigation, 'sidebar').all(lambda 
 directory_links = {a.attrs['href'] for category in categories for a in category.all(lambda item: item.tag == 'a')}
 assert sidebar_links - directory_links == {navigation_url}, sidebar_links - directory_links
 assert index_url + '#connections' in directory_links
-questions = one(index, 'ri-questions').all(lambda item: item.tag == 'article')
-assert len(questions) == 3 and all(len(question.all(lambda item: item.tag == 'a')) == 3 for question in questions)
+questions = one(index, 'ri-questions').all(lambda item: item.tag == 'details')
+assert [q.all(lambda item: item.tag == 'summary')[0].text() for q in questions] == [
+    'What can an idea keep when it changes form?', 'What changes when someone else looks?',
+    'What work is hiding in a result that looks routine?']
+assert all(len(question.all(lambda item: item.tag == 'a')) == 3 for question in questions)
 print('PASS: six orientation cards, eight directory jumps, sidebar coverage, internal links and relocated questions.')
 _, homepage = read(base + '/')
 metadata(homepage, 'Fletcher Galeano — Resident Inventor | The Stuff I Have Online',
@@ -355,4 +395,4 @@ for target in site.rglob('*.html'):
 print(f'PASS: homepage, Site Navigation, Resident Inventor index and nine histories resolve independent metadata; no history metadata leaked into {checked} unrelated HTML documents.')
 assert 'Choose a tab' not in navigation_html
 assert len(one(navigation, 'ri-history-directory').all(lambda item: item.tag == 'a')) == 9
-print('PASS: exact nested parity; 9 static histories / 16 sections / 89 nodes; 6 model nodes; original introduction, diagram and five articles; metadata, links and headings; exactly 18 registry destinations and single shared controls on every exhibit.')
+print('PASS: exact nested parity; 9 static histories / 16 sections / 89 nodes; 6 model nodes; original introduction, diagram and five disclosures; metadata, links and headings; exactly 18 registry destinations and single shared controls on every exhibit.')

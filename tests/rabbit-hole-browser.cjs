@@ -116,6 +116,7 @@ function overlap(a,b){return a.x<b.x+b.width-1&&b.x<a.x+a.width-1&&a.y<b.y+b.hei
         await tab.goto(origin+'/0-about/resident-inventor.html');
         await tab.evaluate(theme=>document.documentElement.setAttribute('data-theme',theme),theme);
         assert.equal(await tab.locator('#invention-paths .ri-history-directory a').count(),9);
+        assert.ok(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Resident Inventor overflow');
         await tab.screenshot({path:path.join(artifacts,width+'-'+theme+'-index.png'),animations:'disabled'});
         await tab.goto(origin+'/site-navigation.html');
         const cards=tab.locator('.navigation-path');
@@ -146,6 +147,38 @@ function overlap(a,b){return a.x<b.x+b.width-1&&b.x<a.x+a.width-1&&a.y<b.y+b.hei
     await tab.emulateMedia({reducedMotion:'reduce'});
     await tab.goto(origin+'/resident-inventor/histories/operational-entropy-index/');
     assert.equal(await tab.locator('.ri-sequence').first().evaluate(el=>getComputedStyle(el).scrollBehavior),'auto');
+
+    const indexUrl=origin+'/0-about/resident-inventor.html';
+    await tab.goto(indexUrl);
+    for(const id of ['invention-model','invention-paths','connections']){
+      await tab.locator(`.ri-local-nav a[href="#${id}"]`).click();
+      await tab.waitForURL(indexUrl+'#'+id);
+      const title=await tab.locator('#'+id+' h2').boundingBox();
+      const nav=await tab.locator('.ri-local-nav').boundingBox();
+      assert.ok(title.y>=nav.y+nav.height && title.y<tab.viewportSize().height, id);
+    }
+    const questions=tab.locator('#connections summary');
+    await questions.first().click();
+    await questions.nth(1).focus();
+    await tab.keyboard.press('Space');
+    assert.equal(await tab.locator('#connections details[open]').count(),2);
+    await tab.getByRole('button',{name:'Expand all',exact:true}).click();
+    assert.equal(await tab.locator('#model-concepts details[open]').count(),5);
+    await tab.getByRole('button',{name:'Collapse all',exact:true}).click();
+    assert.equal(await tab.locator('#model-concepts details[open]').count(),0);
+    assert.equal(await tab.locator('#connections details[open]').count(),2);
+    await tab.locator('.ri-field-environment a[href="#a-ding"]').click();
+    await tab.waitForURL(indexUrl+'#a-ding');
+    assert.ok(await tab.locator('#a-ding blockquote').isVisible());
+    const ding=tab.locator('#model-concepts details[open] summary');
+    const bar=await tab.locator('.ri-local-nav').boundingBox();
+    assert.ok((await ding.boundingBox()).y>=bar.y+bar.height,'sticky navigation covers the target summary');
+    await ding.focus();
+    await tab.keyboard.press('Enter');
+    assert.equal(await tab.locator('#a-ding').isVisible(),false);
+    await tab.goto(indexUrl+'#connection-work');
+    await tab.reload();
+    assert.ok(await tab.locator('#connection-work li').first().isVisible());
     assert.deepEqual(errors,[],'Browser runtime errors');
 
     const noJS=await browser.newContext({javaScriptEnabled:false,viewport:{width:390,height:900}});
@@ -168,8 +201,17 @@ function overlap(a,b){return a.x<b.x+b.width-1&&b.x<a.x+a.width-1&&a.y<b.y+b.hei
     const bookmark=await questionLink.boundingBox();
     assert.ok(bookmark.y>=0 && bookmark.y+bookmark.height<=reader.viewportSize().height);
     await questionLink.click();
-    await reader.waitForURL(origin+'/0-about/resident-inventor.html#connections');
-    assert.equal(await reader.locator('#connections article:visible').count(),3);
+    await reader.waitForURL(indexUrl+'#connections');
+    assert.equal(await reader.locator('#connections summary:visible').count(),3);
+    assert.equal(await reader.locator('.ri-controls').isVisible(),false);
+    await reader.locator('#connections summary').first().click();
+    assert.equal(await reader.locator('#connection-form a:visible').count(),3);
+    await reader.locator('.ri-local-nav a[href="#invention-model"]').click();
+    await reader.locator('.ri-field-environment a[href="#the-field"]').click();
+    assert.ok(await reader.locator('#the-field').isVisible());
+    await reader.locator('#model-concepts summary').first().focus();
+    await reader.keyboard.press('Space');
+    assert.equal(await reader.locator('#the-field').isVisible(),false);
     await noJS.close();
     console.log('PASS browser: JS-disabled histories and index fallback, branch/back/forward, breadcrumbs/directory, legacy redirects and fragments, reduced motion, no runtime errors');
   }finally{if(browser)await browser.close();server.close();}
