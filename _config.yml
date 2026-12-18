@@ -1,7 +1,6 @@
 markdown: kramdown
 url: "https://thestuffihave.online"
-plugins:
-  - jekyll-sitemap
+baseurl: ""
 collections:
   glossary:
     output: true
@@ -14,7 +13,19 @@ defaults:
       layout: glossary-concept
       playlist_exhibition: true
 exclude:
-  - scripts/playlist
+  - node_modules
+  - build
+  - output
+  - audit-output
+  - README.md
+  - RABBIT-HOLE.md
+  - RESIDENT-INVENTOR.md
+  - Gemfile
+  - Gemfile.lock
+  - package.json
+  - package-lock.json
+  - babel.config.js
+  - scripts
   - playlist-review
   - tests
   - porpoise-api

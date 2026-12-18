@@ -64,7 +64,7 @@ The Frankenessay uses `0-porpoise/frankenessay.html` with its approved text and 
 
 The George Ecosystem lives at `/porpoise/george-ecosystem/`. Its three tabs are defined in `0-porpoise/george-ecosystem.html`. To extend How it works, append the approved heading to `topics` and add its Markdown body to `_includes/porpoise/george-ecosystem/` using the slug of the heading as the filename. For example, George Prime uses `george-prime.md`. The topic list supplies both the subsection headings and their navigation links. For another top-level section, add a tab and a matching panel, then update `supporting`.
 
-For an announcement without a destination, add an entry with `forthcoming: true` under `upcoming_offerings` in `0-porpoise/index.html`. Remove that entry when adding the offering page. If a page already exists, `forthcoming: true` displays a non-linked card, omits it from navigation and marks its route noindex. Use `sitemap: false` to omit that page from the sitemap until publication.
+For an announcement without a destination, add an entry with `forthcoming: true` under `upcoming_offerings` in `0-porpoise/index.html`. Remove that entry when adding the offering page. On an existing offering, `forthcoming: true` displays a non-linked card, omits the route from navigation and the sitemap, and marks it noindex.
 
 Build with `bundle exec jekyll build`. Check the product site's anchors, stance versions, and HTTP downloads with `python verify-site.py` from `porpoise/`. GitHub Pages builds and deploys automatically on a push to `main` through `.github/workflows/pages.yml`. The product page uses external Google Fonts; it has system-font fallbacks.
 
@@ -75,6 +75,21 @@ Run `python porpoise/verify-integration.py` to check source routes, or add `--si
 Run `node tests/porpoise-browser.cjs` against the built site for responsive layout, keyboard, history, disclosure, deep link and download checks. As with the Rabbit Hole browser test, `SITE_DIR`, `PLAYWRIGHT_MODULE` and `BROWSER_EXECUTABLE` can point to existing local tools and output. The test intercepts API requests to avoid recording test downloads.
 
 The independent download-counting API lives in `porpoise-api/`, excluded from Jekyll. Deploy it as a separate Vercel project with **Root Directory `porpoise-api`**; see [API setup instructions](porpoise-api/README.md). The frontend configuration in `porpoise/api-config.js` enables the verified production API. Original static YAML URLs remain available, with fallback on normal download clicks if the API fails. Aggregate statistics are available at `/porpoise/statistics.html` without a navigation link.
+
+## Sitemap and indexing checks
+
+`sitemap.xml` uses Jekyll to list public HTML pages, published collections and PDFs. It omits modification dates because the checkout and build timestamps do not track content edits. Keep development material in the excluded directories listed in `_config.yml`. A page that should stay public but outside search results needs both a `noindex` robots tag and `sitemap: false` in its front matter, as in `0-porpoise/statistics.html`.
+
+The shared layouts include `_includes/canonical.html`. Include it once in the head of each standalone public page. Use `{{ '/' | relative_url }}` for home links and keep existing permalinks when moving source files.
+
+Run a production build and check its generated output before deploying. The separate destination below preserves the historical tracked `_site` directory.
+
+```sh
+JEKYLL_ENV=production bundle exec jekyll build --destination _seo-preview
+python3 tests/verify-seo.py --site _seo-preview
+```
+
+For a prefixed build, pass the same `--baseurl` to both commands. The Pages workflow runs the SEO check before uploading the artifact. It compares the sitemap with the generated site and checks source routes, canonical URLs, homepage links, robots directives and excluded files.
 
 ## Finding page sources
 

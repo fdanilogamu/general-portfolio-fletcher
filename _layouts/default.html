@@ -16,8 +16,8 @@
   {% if page.keywords %}<meta name="keywords" content="{{ page.keywords | escape }}">{% endif %}
   {% if document_description %}
   <meta name="description" content="{{ document_description | escape }}">
-  <link rel="canonical" href="{{ page.url | absolute_url }}">
   {% endif %}
+  {% include canonical.html %}
   {% if history_metadata %}
     {% include attribution.html type="Article" title=history_metadata.title %}
   {% elsif page.schema_type %}

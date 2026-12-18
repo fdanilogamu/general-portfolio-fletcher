@@ -1,3 +1,6 @@
+---
+layout: null
+---
 # This public portfolio welcomes search, research, and AI discovery crawlers.
 # All public pages and assets may be crawled.
 
@@ -34,4 +37,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://thestuffihave.online/sitemap.xml
+Sitemap: {{ '/sitemap.xml' | absolute_url }}

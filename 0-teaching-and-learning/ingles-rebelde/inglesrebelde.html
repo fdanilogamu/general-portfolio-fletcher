@@ -5,6 +5,7 @@ permalink: /0-things-i-do-for-fun/inglesrebelde.html
 <html lang="es">
 <head>
     <meta charset="UTF-8">
+    {% include canonical.html %}
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Inglés Rebelde - Aprende Divirtiéndote</title>
     <link rel="stylesheet" href="/static/css/standalone-return.css">
@@ -598,7 +599,7 @@ permalink: /0-things-i-do-for-fun/inglesrebelde.html
 <body>
 {% capture page_controls %}<button class="language-toggle" type="button" aria-label="Read this page in English" aria-pressed="false">English</button>{% endcapture %}
 {% include rabbit-hole-standalone.html controls=page_controls %}
-    <a class="standalone-return" href="/index.html">Return to The Stuff I Have Online</a>
+    <a class="standalone-return" href="{{ '/' | relative_url }}">Return to The Stuff I Have Online</a>
     <header>
         <div class="container">
             <div class="logo-container">

@@ -1,0 +1,23 @@
+---
+layout: null
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  {%- comment -%}Build and checkout times are not content modification dates.{%- endcomment -%}
+  {%- assign entries = site.html_pages -%}
+  {%- for collection in site.collections -%}
+    {%- if collection.output -%}
+      {%- assign entries = entries | concat: collection.docs -%}
+    {%- endif -%}
+  {%- endfor -%}
+  {%- for entry in entries -%}
+    {%- unless entry.sitemap == false or entry.forthcoming or entry.url == '/404.html' %}
+  <url><loc>{{ entry.url | strip_index | absolute_url | xml_escape }}</loc></url>
+    {%- endunless -%}
+  {%- endfor -%}
+  {%- for file in site.static_files -%}
+    {%- if file.extname == '.pdf' and file.sitemap != false %}
+  <url><loc>{{ file.path | absolute_url | xml_escape }}</loc></url>
+    {%- endif -%}
+  {%- endfor %}
+</urlset>

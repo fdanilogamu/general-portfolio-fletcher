@@ -347,7 +347,7 @@ assert [label.text() for label in nodes(sidebar, 'sidebar-label')] == [
     'Start Here', 'Key Questions', 'What Others Already Know']
 intro_sections = nodes(sidebar, 'sidebar-section-links')[:3]
 assert [[a.attrs['href'] for a in section.all(lambda item: item.tag == 'a')] for section in intro_sections] == [
-    [base + '/index.html', base + '/0-about/intro.html', navigation_url, base + '/0-about/ideas.html'],
+    [base + '/', base + '/0-about/intro.html', navigation_url, base + '/0-about/ideas.html'],
     [base + '/0-about/questions.html', collaboration_url, base + '/0-about/what-i-sell.html'],
     [base + '/0-about/mindsystem.html', base + '/0-about/testimonials.html']]
 assert [item.text() for item in intro_sections[0].all(lambda item: item.tag == 'strong')] == ['Site Navigation']

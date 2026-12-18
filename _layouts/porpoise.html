@@ -6,7 +6,7 @@
   <title>{{ page.title | escape }}{% if page.porpoise_order %} · Porpoise{% else %} · Using AI with a purpose{% endif %}</title>
   <meta name="description" content="{{ page.description | escape }}">
   {% if page.forthcoming %}<meta name="robots" content="noindex, follow">{% endif %}
-  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  {% include canonical.html %}
   {% include attribution.html type="CreativeWork" title=page.title %}
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

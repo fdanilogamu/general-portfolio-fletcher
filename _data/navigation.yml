@@ -5,7 +5,7 @@
   sidebar: heading
   items:
     - title: Home
-      url: /index.html
+      url: /
       description: A quick introduction to the things I make and the questions that get me started.
     - title: About
       url: /0-about/intro.html
