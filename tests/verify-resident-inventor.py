@@ -333,13 +333,20 @@ assert attribution(navigation, 'CollectionPage')['name'] == 'Site Navigation'
 controls(navigation, document_ids=True)
 links(navigation, navigation_url)
 assert [node.text() for node in navigation.all(lambda item: item.tag == 'h1')] == ['Site Navigation']
-assert len(nodes(navigation, 'navigation-path')) == 6
+paths = nodes(navigation, 'navigation-path')
+assert len(paths) == 7
+collaboration_url = base + '/0-about/creative-collaboration.html'
+assert [a.attrs['href'] for a in paths[-1].all(lambda item: item.tag == 'a')] == [collaboration_url]
 assert navigation_html.index('id="guided-exploration"') < navigation_html.index('id="directory"')
 categories = nodes(navigation, 'navigation-category')
 jumps = one(navigation, 'navigation-jumps').all(lambda item: item.tag == 'a')
 assert len(categories) == 8
 assert [jump.attrs['href'] for jump in jumps] == ['#' + category.attrs['id'] for category in categories]
-sidebar_links = {a.attrs['href'] for a in one(navigation, 'sidebar').all(lambda item: item.tag == 'a')}
+sidebar = one(navigation, 'sidebar')
+start = nodes(sidebar, 'sidebar-section-links')[0]
+start_urls = [a.attrs['href'] for a in start.all(lambda item: item.tag == 'a')]
+assert start_urls[start_urls.index(base + '/0-about/questions.html') + 1] == collaboration_url
+sidebar_links = {a.attrs['href'] for a in sidebar.all(lambda item: item.tag == 'a')}
 directory_links = {a.attrs['href'] for category in categories for a in category.all(lambda item: item.tag == 'a')}
 assert sidebar_links - directory_links == {navigation_url}, sidebar_links - directory_links
 assert index_url + '#connections' in directory_links
@@ -348,7 +355,7 @@ assert [q.all(lambda item: item.tag == 'summary')[0].text() for q in questions] 
     'What can an idea keep when it changes form?', 'What changes when someone else looks?',
     'What work is hiding in a result that looks routine?']
 assert all(len(question.all(lambda item: item.tag == 'a')) == 3 for question in questions)
-print('PASS: six orientation cards, eight directory jumps, sidebar coverage, internal links and relocated questions.')
+print('PASS: seven orientation cards, eight directory jumps, sidebar coverage, internal links and relocated questions.')
 _, homepage = read(base + '/')
 metadata(homepage, 'Fletcher Galeano — Resident Inventor | The Stuff I Have Online',
          'Fletcher Galeano is a Resident Inventor who retains, connects, shapes, and tests ideas across operations, knowledge systems, teaching, software, writing, and other forms.',

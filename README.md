@@ -98,7 +98,7 @@ The home and navigation-directory sources remain at root as `index.html` and `si
 
 Edit [`_data/navigation.yml`](_data/navigation.yml) to change the sidebar, category jumps and directory together. Keep category IDs stable for bookmarks. Each item uses its public URL, title and directory description. Use `related` for subordinate links, `sidebar: false` for directory-only items and `sidebar_title` for a different label in the menu. The Site Navigation link itself uses `directory: false`. Contact details still come from `_data/contact.yml`.
 
-The six cards in [`site-navigation.html`](site-navigation.html) are curated separately. The directory links to the three ways of exploring Playlist Journey. Individual playlist groups stay under Browse by energy. The directory reuses the published invention histories, with optional shorter summaries under `histories` keyed by history ID. The old `/site-navigation.html#connections` bookmark lands on a link to “Follow a question” at `/0-about/resident-inventor.html#connections`.
+The “What brings you here?” cards in [`site-navigation.html`](site-navigation.html) are curated separately. The directory links to the three ways of exploring Playlist Journey. Individual playlist groups stay under Browse by energy. The directory reuses the published invention histories, with optional shorter summaries under `histories` keyed by history ID. The old `/site-navigation.html#connections` bookmark lands on a link to “Follow a question” at `/0-about/resident-inventor.html#connections`.
 
 ### Intentional asset-location exceptions
 
