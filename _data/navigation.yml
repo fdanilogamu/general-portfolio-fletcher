@@ -116,6 +116,9 @@
         - title: Invisible Load Calculator
           url: https://lemonadeeconomy.online/lemonless-tms#invisible-load-calculator
           description: A tool inside LemonlessTMS for talking about what’s taking up your mental bandwidth.
+    - title: LemonlessTMS — Get the software
+      url: https://fletchergaleano.gumroad.com/l/lemonlesstms
+      description: Buy and download the desktop app from Gumroad.
     - title: "Porpoise: Case Study"
       url: /0-about/porpoise-ai-case-study.html
       description: What I learned from testing AI conversation stances, abandoning an essay draft and handing projects between assistants.

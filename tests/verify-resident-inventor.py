@@ -333,16 +333,37 @@ assert attribution(navigation, 'CollectionPage')['name'] == 'Site Navigation'
 controls(navigation, document_ids=True)
 links(navigation, navigation_url)
 assert [node.text() for node in navigation.all(lambda item: item.tag == 'h1')] == ['Site Navigation']
-paths = nodes(navigation, 'navigation-path')
-assert len(paths) == 7
+paths = nodes(one(navigation, 'navigation-paths'), 'navigation-path')
+assert len(paths) == 8
+path_links = {}
+for card in paths:
+    label = card.attrs['aria-labelledby']
+    assert card.all(lambda item: item.tag == 'h3' and item.attrs.get('id') == label)
+    anchors = card.all(lambda item: item.tag == 'a')
+    assert anchors and all(a.attrs.get('href') and a.text().strip() for a in anchors), label
+    path_links[label] = [a.attrs['href'] for a in anchors]
+assert path_links['path-professional'] == [
+    base + '/0-about/questions.html',
+    'https://fdanilogamu.github.io/fletcherlite/knowledge-architecture-stories.html',
+    base + '/0-resources/Fletcher_Galeano_Knowledge_Leader.pdf',
+    base + '/0-about/testimonials.html']
+assert path_links['path-returning'] == [base + '/show-and-tell/', base + '/release-notes/']
 collaboration_url = base + '/0-about/creative-collaboration.html'
-assert [a.attrs['href'] for a in paths[-1].all(lambda item: item.tag == 'a')] == [collaboration_url]
+assert path_links['path-collaboration'] == [collaboration_url]
 assert navigation_html.index('id="guided-exploration"') < navigation_html.index('id="directory"')
 categories = nodes(navigation, 'navigation-category')
 jumps = one(navigation, 'navigation-jumps').all(lambda item: item.tag == 'a')
 assert len(categories) == 10
 assert [jump.attrs['href'] for jump in jumps] == ['#' + category.attrs['id'] for category in categories]
 sidebar = one(navigation, 'sidebar')
+software = next(category for category in categories if category.attrs['id'] == 'directory-software')
+software_menu = next(section for section in nodes(sidebar, 'sidebar-disclosure')
+                     if section.all(lambda item: item.tag == 'summary' and item.text() == 'Software & AI'))
+for section in (software, software_menu):
+    lemonless_links = [(a.text(), a.attrs['href']) for a in section.all(
+        lambda item: item.tag == 'a' and item.text().startswith('LemonlessTMS'))]
+    assert ('LemonlessTMS: Case Study', base + '/0-about/lemonless-tms-case-study.html') in lemonless_links
+    assert lemonless_links.count(('LemonlessTMS — Get the software', 'https://fletchergaleano.gumroad.com/l/lemonlesstms')) == 1
 assert [label.text() for label in nodes(sidebar, 'sidebar-label')] == [
     'Start Here', 'Key Questions', 'What Others Already Know']
 intro_sections = nodes(sidebar, 'sidebar-section-links')[:3]
@@ -360,7 +381,7 @@ assert [q.all(lambda item: item.tag == 'summary')[0].text() for q in questions] 
     'What can an idea keep when it changes form?', 'What changes when someone else looks?',
     'What work is hiding in a result that looks routine?']
 assert all(len(question.all(lambda item: item.tag == 'a')) == 3 for question in questions)
-print('PASS: seven orientation cards, ten directory jumps, sidebar order and coverage, internal links and relocated questions.')
+print('PASS: eight orientation cards, ten directory jumps, sidebar order and coverage, internal links and relocated questions.')
 _, homepage = read(base + '/')
 metadata(homepage, 'Fletcher Galeano — Resident Inventor | The Stuff I Have Online',
          'Fletcher Galeano is a Resident Inventor who retains, connects, shapes, and tests ideas across operations, knowledge systems, teaching, software, writing, and other forms.',

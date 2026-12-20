@@ -120,7 +120,7 @@ function overlap(a,b){return a.x<b.x+b.width-1&&b.x<a.x+a.width-1&&a.y<b.y+b.hei
         await tab.screenshot({path:path.join(artifacts,width+'-'+theme+'-index.png'),animations:'disabled'});
         await tab.goto(origin+'/site-navigation.html');
         const cards=tab.locator('.navigation-path');
-        assert.equal(await cards.count(),7);
+        assert.equal(await cards.count(),8);
         const columns=await cards.evaluateAll(items=>new Set(items.map(item=>item.getBoundingClientRect().left)).size);
         assert.equal(columns,width===1440?2:1);
         const grid=await tab.locator('.navigation-paths').boundingBox();
@@ -203,8 +203,10 @@ function overlap(a,b){return a.x<b.x+b.width-1&&b.x<a.x+a.width-1&&a.y<b.y+b.hei
     // Finish the native bookmark jump before testing the link with scripting disabled.
     await reader.emulateMedia({reducedMotion:'reduce'});
     await reader.goto(origin+'/site-navigation.html#connections');
-    assert.equal(await reader.locator('.navigation-path:visible').count(),7);
-    assert.equal(await reader.locator('.navigation-category:visible').count(),8);
+    const pathways=reader.getByRole('region',{name:'What brings you here?'});
+    assert.equal(await pathways.getByRole('article').count(),8);
+    assert.equal(await pathways.getByRole('link').count(),22);
+    assert.equal(await reader.locator('.navigation-category:visible').count(),10);
     const questionLink=reader.locator('#connections a');
     const bookmark=await questionLink.boundingBox();
     assert.ok(bookmark.y>=0 && bookmark.y+bookmark.height<=reader.viewportSize().height);
