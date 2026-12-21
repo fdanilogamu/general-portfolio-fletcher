@@ -272,10 +272,13 @@ async function run(browser, origin) {
     await selected('in-practice');
     const practice = page.getByRole('tabpanel');
     assert.equal(await practice.getByRole('heading').innerText(), essayTabs[4]);
-    for (const name of ['The Era of Showing Our Work', 'Read the essay on Substack']) {
-      assert.equal(await practice.getByRole('link', { name, exact: true }).getAttribute('href'),
-        'https://fletchergaleano.substack.com/p/the-era-of-showing-our-work');
-    }
+    assert.equal(await practice.locator('p').innerText(), 'These essays use the Frankenessay methodology.');
+    const essays = [
+      ['The Era of Showing Our Work', 'https://fletchergaleano.substack.com/p/the-era-of-showing-our-work'],
+      ['Seventy-four days of making a thing', 'https://fletchergaleano.substack.com/p/seventy-four-days-of-making-a-thing']
+    ];
+    assert.deepEqual(await practice.getByRole('listitem').allInnerTexts(), essays.map(([title]) => title));
+    assert.deepEqual(await practice.getByRole('link').evaluateAll(links => links.map(a => [a.innerText, a.href])), essays);
     await fits();
     await page.locator('.brand').click();
     assert.equal(page.url(), home);

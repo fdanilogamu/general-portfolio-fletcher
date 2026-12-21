@@ -107,7 +107,9 @@ if options.site:
     assert 'class="essay-flow"' in pages[frankenessay] and 'class="flow-checkpoint"' in pages[frankenessay]
     assert pages[frankenessay].count('class="guide-instructions"') == 3
     assert {'round-1', 'round-2', 'stage-3', 'stage-4'} <= essay.ids
-    assert essay.links.count('https://fletchergaleano.substack.com/p/the-era-of-showing-our-work') == 2
+    assert 'These essays use the Frankenessay methodology.' in pages[frankenessay]
+    for slug in ('the-era-of-showing-our-work', 'seventy-four-days-of-making-a-thing'):
+        assert essay.links.count(f'https://fletchergaleano.substack.com/p/{slug}') == 1
     for document in pages.values():
         assert '{%' not in document and '{{' not in document
         assert 'name="viewport"' in document and "I'm lost" in document
