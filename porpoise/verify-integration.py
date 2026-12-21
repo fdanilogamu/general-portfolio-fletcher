@@ -56,7 +56,8 @@ why_care = home + 'why-care/'
 library = home + 'stance-library/'
 frankenessay = home + 'frankenessay/'
 ecosystem = home + 'george-ecosystem/'
-pages = {url: read_page(url) for url in (home, why_care, library, frankenessay, ecosystem)}
+contact = home + 'contact/'
+pages = {url: read_page(url) for url in (home, why_care, library, frankenessay, ecosystem, contact)}
 essay = Links(pages[frankenessay])
 george = Links(pages[ecosystem])
 slugs = ('archivist', 'challenger', 'confidante', 'drafter', 'explorer', 'panic-room')
@@ -83,6 +84,12 @@ assert [link for link in george.links if link in george_tabs] == george_tabs
 assert home + 'tabs.js' in george.links and not george.downloads
 assert '@media (max-width:' in (root / 'porpoise/porpoise.css').read_text(encoding='utf-8')
 if options.site:
+    assert '<h1>Get in touch</h1>' in pages[contact] and 'noindex' not in pages[contact]
+    contact_links = Links(pages[contact]).links
+    assert [link for link in contact_links if link.startswith('mailto:')] == [
+        'mailto:fletcher@operationalentropy.com', 'mailto:fletcherdgaleano@gmail.com']
+    assert {'https://calendar.app.google/bQnqLecoRTD26T139?utm_source=chatgpt.com',
+            'https://thestuffihave.online/?utm_source=chatgpt.com'} <= set(contact_links)
     discovery = pages[why_care]
     assert discovery.count('<h1>Why should I care about Porpoise?</h1>') == 1
     assert '<em>Why even read any of this?</em>' in discovery
@@ -106,6 +113,8 @@ if options.site:
         assert 'name="viewport"' in document and "I'm lost" in document
         assert document.count('id="rabbit-hole-destinations"') == 1
         assert document.count('src="/static/js/rabbit-hole.js"') == 1
+        assert contact in Links(document.split('<main', 1)[0]).links
+        assert contact in Links(document.split('<footer', 1)[1]).links
         assert {home, library, frankenessay, ecosystem, '/resident-inventor/histories/porpoise/',
                 '/0-about/porpoise-ai-case-study.html', '/porpoise/porpoise.css'} <= set(Links(document).links)
     assert not (root / 'Porpoise AI').exists()
@@ -158,7 +167,7 @@ try:
         target = urlsplit(link)
         if not target.scheme and not target.netloc:
             assert urlopen(base + target.path).status == 200, link
-    print('PASS: Porpoise, discovery page, all three offerings, tab anchors, six downloads, assets, case study and existing routes.')
+    print('PASS: Porpoise, contact and discovery pages, all three offerings, tab anchors, six downloads, assets, case study and existing routes.')
 finally:
     server.shutdown()
     server.server_close()

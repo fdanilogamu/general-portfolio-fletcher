@@ -637,6 +637,7 @@ h1,h2,h3{ font-family: var(--font-display); letter-spacing: -0.02em; }
 }
 
 /* Get in touch */
+.contact-intro p { text-wrap: balance; }
 .contact-layout {
   display: grid;
   grid-template-columns: 1fr 380px;
@@ -659,6 +660,7 @@ h1,h2,h3{ font-family: var(--font-display); letter-spacing: -0.02em; }
   overflow-wrap: anywhere;
 }
 .contact-details h2 { font-size: 22px; color: var(--deep-water); }
+.contact-details p a { display: inline-block; max-width: 100%; }
 .contact-details address { font-style: normal; }
 .contact-details dt { margin-top: 16px; font-weight: 600; color: var(--ink); }
 .contact-details address + h2 {
@@ -1099,6 +1101,7 @@ a:focus-visible, button:focus-visible, .lens-card:focus-visible{
   .offering-icon { width: 38px; padding: 8px; border-radius: 10px; }
 }
 @media (max-width: 360px) {
+  .contact-details { margin-inline: -8px; padding-inline: 16px; }
   .offering h2 { font-size: 20px; }
   .offering .btn { padding-inline: 10px; font-size: 14px; }
   .library-tabs a { padding-inline: 1.25vw; }

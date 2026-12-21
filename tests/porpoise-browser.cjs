@@ -14,6 +14,7 @@ const ecosystemTabs = ['Introduction', 'How it came to be', 'How it works'];
 const topics = ['The Georges', 'Gossip George', 'George Prime', 'How knowledge travels',
   'A project moving through the ecosystem', 'The George Constitution', 'Preserving continuity'];
 const published = ['The Stance Library', 'The Frankenessay', 'The George Ecosystem'];
+const navigation = [...published, 'Get in touch'];
 // Compare clipboard writes with the source blockquotes, independently of the rendered markup.
 const guideSource = fs.readFileSync('_includes/porpoise/frankenessay/guide.md', 'utf8').replace(/\r\n/g, '\n');
 const instructions = guideSource.match(/^>.*(?:\n>.*)*/gm).map(text => text.replace(/^> ?/gm, ''));
@@ -26,6 +27,7 @@ async function run(browser, origin) {
   const library = home + 'stance-library/';
   const essay = home + 'frankenessay/';
   const ecosystem = home + 'george-ecosystem/';
+  const contact = home + 'contact/';
   const stances = ['Archivist', 'Challenger', 'Confidante', 'The Drafter', 'Explorer', 'Panic Room'];
   const destinations = ['archivist', 'challenger', 'confidante', 'drafter', 'explorer', 'panic-room']
     .map(id => library + '#' + id).concat(essay, ecosystem);
@@ -67,7 +69,7 @@ async function run(browser, origin) {
     await fits();
     const cards = page.locator('.offering');
     assert.deepEqual(await cards.locator('h2').allInnerTexts(), published);
-    assert.deepEqual(await page.locator('.offering-nav a').allInnerTexts(), published);
+    assert.deepEqual(await page.locator('.offering-nav a').allInnerTexts(), navigation);
     assert.equal(await cards.locator('.forthcoming').count(), 0);
     const [libraryCard, essayCard, georgeCard] = await cards.evaluateAll(items =>
       items.map(item => item.getBoundingClientRect().toJSON()));
@@ -134,7 +136,7 @@ async function run(browser, origin) {
     await selected('introduction');
     await fits();
     assert.deepEqual(await page.getByRole('tab').allTextContents(), ecosystemTabs);
-    assert.deepEqual(await page.locator('.offering-nav a').allInnerTexts(), published);
+    assert.deepEqual(await page.locator('.offering-nav a').allInnerTexts(), navigation);
     assert.equal(await page.locator('.offering-nav [aria-current="page"]').innerText(), published[2]);
     await page.locator('#tab-introduction').press('ArrowRight');
     await selected('how-it-came-to-be');
@@ -301,8 +303,19 @@ async function run(browser, origin) {
       await selected(id);
       assert.equal(await page.locator(':focus').getAttribute('id'), 'tab-' + id);
     }
+
+    await page.getByRole('banner').getByRole('link', { name: 'Get in touch' }).press('Enter');
+    await page.waitForURL(contact);
+    await fits();
+    assert.equal(await page.locator('h1').innerText(), 'Get in touch');
+    assert.equal(await page.locator('.offering-nav [aria-current="page"]').innerText(), 'Get in touch');
+    const emails = page.locator('main a[href^="mailto:"]');
+    assert.equal(await emails.count(), 2);
+    for (const link of await emails.all()) {
+      assert.equal(await link.getAttribute('href'), 'mailto:' + await link.innerText());
+    }
   }
-  console.log('PASS: eight discovery links, all three offerings, ecosystem topics, flow, history, stage links, exact copies and fallback, tabs, disclosures and keyboard at five widths.');
+  console.log('PASS: contact page, eight discovery links, all three offerings, ecosystem topics, flow, history, stage links, exact copies and fallback, tabs, disclosures and keyboard at five widths.');
 
   const plain = await browser.newPage({ javaScriptEnabled: false, viewport: { width: 320, height: 700 } });
   await plain.route('**/*', route => route.request().url().startsWith(origin + '/') ? route.continue() : route.abort());
@@ -318,8 +331,11 @@ async function run(browser, origin) {
   assert.equal(await plain.locator('.ecosystem-section:visible').count(), ecosystemTabs.length);
   assert.deepEqual(await plain.locator('#how-it-works h3:visible').allInnerTexts(), topics);
   assert.equal(await plain.locator('.project-flow ol > li:visible').count(), 6);
+  await plain.getByRole('contentinfo').getByRole('link', { name: 'Get in touch' }).click();
+  assert.equal(plain.url(), contact);
+  assert.equal(await plain.locator('main a:visible').count(), 4);
   await plain.close();
-  console.log('PASS: both editorial offerings remain readable without JavaScript.');
+  console.log('PASS: both editorial offerings and the contact links work without JavaScript.');
 
   const targets = { 'conversation-scope': 'how-to', 'conversation-scope-heading': 'how-to',
     'drafter-demo-title': 'demo', 'claude-initial-article': 'demo', 'claude-revised-article': 'demo',
