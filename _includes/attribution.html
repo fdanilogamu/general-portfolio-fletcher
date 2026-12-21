@@ -27,7 +27,7 @@
       "url": {{ page_url | jsonify }},
       "isPartOf": { "@id": {{ website_id | jsonify }} },
       {% case include.type %}
-      {% when 'AboutPage' %}
+      {% when 'AboutPage', 'ContactPage' %}
       "name": {{ include.title | jsonify }},
       "mainEntity": { "@id": {{ person_id | jsonify }} }
       {% when 'Article' %}

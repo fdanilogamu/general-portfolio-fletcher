@@ -140,6 +140,8 @@
         - title: The George Ecosystem
           url: /porpoise/george-ecosystem/
           description: How specialized AI collaborators pass along context and the reasoning behind decisions.
+        - title: Get in touch
+          url: /porpoise/contact/
     - title: Entropy Compatible Hiring
       url: https://operationalentropy.com/entropy-compatible-hiring/
       description: Version 1.0.0 for Windows includes ten interview tools that distinguish observed behavior from what went untested. Employees and managers can also compare observations side by side without an overall score.
