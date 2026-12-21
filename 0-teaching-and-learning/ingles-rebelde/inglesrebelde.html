@@ -406,20 +406,13 @@ permalink: /0-things-i-do-for-fun/inglesrebelde.html
             margin: 0 auto;
         }
 
-        .phone-display {
+        .contact-handle {
             font-size: 32px;
             font-weight: 700;
             color: var(--neon-green);
             margin-bottom: 30px;
             letter-spacing: 2px;
             font-family: 'Courier New', monospace;
-        }
-
-        .button-group {
-            display: flex;
-            gap: 20px;
-            justify-content: center;
-            flex-wrap: wrap;
         }
 
         .btn {
@@ -447,17 +440,6 @@ permalink: /0-things-i-do-for-fun/inglesrebelde.html
         .btn-whatsapp:hover {
             transform: translateY(-3px);
             box-shadow: 0 0 40px rgba(57, 255, 20, 0.6);
-        }
-
-        .btn-call {
-            background: var(--neon-blue);
-            color: var(--black);
-            box-shadow: 0 0 20px rgba(0, 212, 255, 0.4);
-        }
-
-        .btn-call:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 0 40px rgba(0, 212, 255, 0.6);
         }
 
         /* ===== FOOTER ===== */
@@ -553,10 +535,6 @@ permalink: /0-things-i-do-for-fun/inglesrebelde.html
                 grid-template-columns: 1fr;
             }
 
-            .button-group {
-                gap: 15px;
-            }
-
             .btn {
                 padding: 15px 30px;
                 font-size: 16px;
@@ -588,7 +566,7 @@ permalink: /0-things-i-do-for-fun/inglesrebelde.html
                 padding: 25px;
             }
 
-            .phone-display {
+            .contact-handle {
                 font-size: 24px;
             }
         }
@@ -821,15 +799,10 @@ permalink: /0-things-i-do-for-fun/inglesrebelde.html
         <section id="contacto" class="contact-section">
             <h2 class="section-title">Conectemos</h2>
             <div class="contact-content">
-                <div class="phone-display">+57 310 628 3490</div>
-                <div class="button-group">
-                    <a href="https://wa.me/573106283490?text=Hola%20Danilo%2C%20me%20interesa%20conocer%20más%20sobre%20Inglés%20Rebelde" class="btn btn-whatsapp">
-                        💬 WhatsApp
-                    </a>
-                    <a href="tel:+573106283490" class="btn btn-call">
-                        ☎️ Llamar
-                    </a>
-                </div>
+                <div class="contact-handle">@fletchitou</div>
+                <a href="https://wa.me/fletchitou?text=Hola%20Danilo%2C%20me%20interesa%20conocer%20m%C3%A1s%20sobre%20Ingl%C3%A9s%20Rebelde" class="btn btn-whatsapp">
+                    💬 WhatsApp
+                </a>
             </div>
         </section>
     </main>
@@ -906,7 +879,6 @@ permalink: /0-things-i-do-for-fun/inglesrebelde.html
             'Crece': 'Grow',
             'Hablas, practicas, crecen tus habilidades. Y lo mejor: no sufres en el proceso.': 'You speak, practice, and build your skills. Best of all, you enjoy the process.',
             'Conectemos': 'Let’s Connect',
-            '☎️ Llamar': '☎️ Call',
             '© 2026 Inglés Rebelde. Hecho con ganas de que aprendas.': '© 2026 Inglés Rebelde. Made with a genuine desire to help you learn.'
         };
 
@@ -932,9 +904,10 @@ permalink: /0-things-i-do-for-fun/inglesrebelde.html
             toggle.setAttribute('aria-label', english ? 'Leer esta página en español' : 'Read this page in English');
             toggle.setAttribute('aria-pressed', String(english));
             const whatsapp = document.querySelector('.btn-whatsapp');
-            whatsapp.href = english
-                ? 'https://wa.me/573106283490?text=Hi%20Danilo%2C%20I%20would%20like%20to%20learn%20more%20about%20Ingl%C3%A9s%20Rebelde'
-                : 'https://wa.me/573106283490?text=Hola%20Danilo%2C%20me%20interesa%20conocer%20más%20sobre%20Inglés%20Rebelde';
+            const message = english
+                ? 'Hi Danilo, I would like to learn more about Inglés Rebelde'
+                : 'Hola Danilo, me interesa conocer más sobre Inglés Rebelde';
+            whatsapp.search = '?text=' + encodeURIComponent(message);
             localStorage.setItem('ingles-rebelde-language', language);
         }
 
