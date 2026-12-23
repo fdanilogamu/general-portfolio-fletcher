@@ -120,19 +120,31 @@ function overlap(a,b){return a.x<b.x+b.width-1&&b.x<a.x+a.width-1&&a.y<b.y+b.hei
         await tab.screenshot({path:path.join(artifacts,width+'-'+theme+'-index.png'),animations:'disabled'});
         await tab.goto(origin+'/site-navigation.html');
         const cards=tab.locator('.navigation-path');
-        assert.equal(await cards.count(),8);
+        assert.equal(await cards.count(),9);
         const columns=await cards.evaluateAll(items=>new Set(items.map(item=>item.getBoundingClientRect().left)).size);
         assert.equal(columns,width===1440?2:1);
         const grid=await tab.locator('.navigation-paths').boundingBox();
-        const invitation=await cards.last().boundingBox();
-        assert.equal(invitation.width,grid.width,'Collaboration card should span the grid');
+        for(const card of [cards.nth(7),cards.nth(8)]){
+          assert.equal((await card.boundingBox()).width,grid.width,'Collaboration card should span the grid');
+        }
         assert.ok(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'navigation overflow');
         await tab.screenshot({path:path.join(artifacts,width+'-'+theme+'-navigation.png'),animations:'disabled'});
-        await cards.last().locator('a').click();
+        await cards.nth(7).locator('a').click();
         await tab.waitForURL('**/0-about/creative-collaboration.html');
         assert.ok(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'collaboration overflow');
         const contact=await tab.locator('.sidebar').getByRole('link',{name:'Contact',exact:true,includeHidden:true}).getAttribute('href');
         assert.equal(await tab.locator('article a').getAttribute('href'),contact);
+        await tab.goBack();
+        await cards.nth(8).locator('a').click();
+        await tab.waitForURL('**/make-it-loud/');
+        assert.ok(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'marketing invitation overflow');
+        assert.equal(await tab.locator('article a').last().getAttribute('href'),contact);
+        await tab.locator('article').getByRole('link',{name:'Site Navigation'}).click();
+        await tab.waitForURL('**/site-navigation.html');
+        if(width<=800)await tab.getByRole('button',{name:'Menu',exact:true}).click();
+        await tab.locator('.sidebar').getByRole('link',{name:'Make it loud',exact:true}).click();
+        await tab.waitForURL('**/make-it-loud/');
+        assert.equal(await tab.locator('.sidebar').isVisible(),width>800);
       }
     }
     console.log('PASS browser: '+historyChecks+' direct-history/theme/viewport checks and '+controlChecks+' exhibit-control/viewport checks');
@@ -204,8 +216,8 @@ function overlap(a,b){return a.x<b.x+b.width-1&&b.x<a.x+a.width-1&&a.y<b.y+b.hei
     await reader.emulateMedia({reducedMotion:'reduce'});
     await reader.goto(origin+'/site-navigation.html#connections');
     const pathways=reader.getByRole('region',{name:'What brings you here?'});
-    assert.equal(await pathways.getByRole('article').count(),8);
-    assert.equal(await pathways.getByRole('link').count(),22);
+    assert.equal(await pathways.getByRole('article').count(),9);
+    assert.equal(await pathways.getByRole('link').count(),23);
     assert.equal(await reader.locator('.navigation-category:visible').count(),10);
     const questionLink=reader.locator('#connections a');
     const bookmark=await questionLink.boundingBox();

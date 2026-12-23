@@ -751,6 +751,8 @@ p { margin-bottom: 1.1rem; }
   text-wrap: balance;
 }
 
+.collaboration-resources { margin-bottom: 1.1rem; }
+
 .intro-page h2 {
   margin-top: 2.75rem;
   font-size: clamp(2rem, 4vw, 2.6rem);

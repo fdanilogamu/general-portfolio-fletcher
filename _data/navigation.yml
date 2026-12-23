@@ -32,6 +32,10 @@
     - title: You want my brain to participate in something you're doing
       url: /0-about/creative-collaboration.html
       description: Tell me about something you wish existed or a problem you’re still trying to define.
+    - title: Man, I wanna market something cool.
+      sidebar_title: Make it loud
+      url: /make-it-loud/
+      description: Pick a project you’d like to promote and tell me who you think would love it.
     - title: What I Sell
       url: /0-about/what-i-sell.html
       description: Start here for the software, calculators and books you can buy, collected by the questions they answer.

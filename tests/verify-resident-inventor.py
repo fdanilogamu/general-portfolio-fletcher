@@ -123,7 +123,7 @@ def read(url):
     return html, Document(html).root
 
 
-def metadata(root, title, description=None, canonical=None, keywords=None):
+def metadata(root, title, description=None, canonical=None, keywords=None, open_graph=None):
     """Assert actual document metadata, including its absence where convention requires it."""
     titles = root.all(lambda item: item.tag == 'title')
     assert [item.text() for item in titles] == [title], ('titles', title, [item.text() for item in titles])
@@ -134,9 +134,12 @@ def metadata(root, title, description=None, canonical=None, keywords=None):
     canonicals = [item.attrs.get('href') for item in root.all(
         lambda item: item.tag == 'link' and item.attrs.get('rel') == 'canonical')]
     assert canonicals == ([] if canonical is None else [canonical]), (title, 'canonical', canonicals)
-    # The shared layout has no social metadata convention; do not silently introduce it.
-    assert not root.all(lambda item: item.tag == 'meta' and (
-        item.attrs.get('property', '').startswith('og:') or item.attrs.get('name', '').startswith('twitter:'))), title
+    # Social metadata is opt-in. Check for duplicates as well as unexpected tags.
+    social = root.all(lambda item: item.tag == 'meta' and (
+        item.attrs.get('property', '').startswith('og:') or item.attrs.get('name', '').startswith('twitter:')))
+    expected_social = open_graph or {}
+    assert len(social) == len(expected_social), title
+    assert {item.attrs.get('property'): item.attrs.get('content') for item in social} == expected_social, title
 
 
 def attribution(root, kind):
@@ -334,7 +337,7 @@ controls(navigation, document_ids=True)
 links(navigation, navigation_url)
 assert [node.text() for node in navigation.all(lambda item: item.tag == 'h1')] == ['Site Navigation']
 paths = nodes(one(navigation, 'navigation-paths'), 'navigation-path')
-assert len(paths) == 8
+assert len(paths) == 9
 path_links = {}
 for card in paths:
     label = card.attrs['aria-labelledby']
@@ -349,7 +352,12 @@ assert path_links['path-professional'] == [
     base + '/0-about/testimonials.html']
 assert path_links['path-returning'] == [base + '/show-and-tell/', base + '/release-notes/']
 collaboration_url = base + '/0-about/creative-collaboration.html'
+marketing_url = base + '/make-it-loud/'
+marketing_heading = 'Man, I wanna market something cool.'
 assert path_links['path-collaboration'] == [collaboration_url]
+assert path_links['path-marketing'] == [marketing_url]
+assert [card.attrs['aria-labelledby'] for card in paths[-2:]] == ['path-collaboration', 'path-marketing']
+assert paths[-1].all(lambda item: item.tag == 'h3')[0].text() == marketing_heading
 assert navigation_html.index('id="guided-exploration"') < navigation_html.index('id="directory"')
 categories = nodes(navigation, 'navigation-category')
 jumps = one(navigation, 'navigation-jumps').all(lambda item: item.tag == 'a')
@@ -369,9 +377,12 @@ assert [label.text() for label in nodes(sidebar, 'sidebar-label')] == [
 intro_sections = nodes(sidebar, 'sidebar-section-links')[:3]
 assert [[a.attrs['href'] for a in section.all(lambda item: item.tag == 'a')] for section in intro_sections] == [
     [base + '/', base + '/0-about/intro.html', navigation_url, base + '/0-about/ideas.html'],
-    [base + '/0-about/questions.html', collaboration_url, base + '/0-about/what-i-sell.html'],
+    [base + '/0-about/questions.html', collaboration_url, marketing_url, base + '/0-about/what-i-sell.html'],
     [base + '/0-about/mindsystem.html', base + '/0-about/testimonials.html']]
 assert [item.text() for item in intro_sections[0].all(lambda item: item.tag == 'strong')] == ['Site Navigation']
+assert [a.text() for a in sidebar.all(lambda item: item.attrs.get('href') == marketing_url)] == ['Make it loud']
+assert [a.text() for a in one(navigation, 'site-navigation-page').all(
+    lambda item: item.attrs.get('href') == marketing_url)] == ['Make it loud', marketing_heading]
 sidebar_links = {a.attrs['href'] for a in sidebar.all(lambda item: item.tag == 'a')}
 directory_links = {a.attrs['href'] for category in categories for a in category.all(lambda item: item.tag == 'a')}
 assert sidebar_links - directory_links == {navigation_url}, sidebar_links - directory_links
@@ -381,7 +392,29 @@ assert [q.all(lambda item: item.tag == 'summary')[0].text() for q in questions] 
     'What can an idea keep when it changes form?', 'What changes when someone else looks?',
     'What work is hiding in a result that looks routine?']
 assert all(len(question.all(lambda item: item.tag == 'a')) == 3 for question in questions)
-print('PASS: eight orientation cards, ten directory jumps, sidebar order and coverage, internal links and relocated questions.')
+print('PASS: nine orientation cards, ten directory jumps, sidebar order and coverage, internal links and relocated questions.')
+
+_, marketing = read(marketing_url)
+links(marketing, marketing_url)
+marketing_title = 'Marketing & Creative Partnerships | Fletcher Galeano'
+marketing_description = ('Explore marketing, revenue-sharing and creative partnership opportunities with '
+                         'Fletcher Galeano across independent software, books and inventions.')
+canonical = 'https://thestuffihave.online' + marketing_url
+image_path = base + '/images/selfie.jpeg'
+assert file_for(image_path).is_file()
+metadata(marketing, marketing_title, marketing_description, canonical, open_graph={
+    'og:title': marketing_title, 'og:description': marketing_description, 'og:url': canonical,
+    'og:type': 'article', 'og:site_name': 'The Stuff I Have Online',
+    'og:image': 'https://thestuffihave.online' + image_path, 'og:image:alt': 'Fletcher Galeano'})
+assert attribution(marketing, 'Article')['url'] == canonical
+assert [h.text() for h in marketing.all(lambda item: item.tag == 'h1')] == [marketing_heading]
+invitation = marketing.all(lambda item: item.tag == 'article')[0]
+assert [h.text() for h in invitation.all(lambda item: item.tag == 'h2')] == ["What's in it for you?", 'Where do I start?']
+contact = next(a.attrs['href'] for a in sidebar.all(lambda item: item.tag == 'a') if a.text() == 'Contact')
+assert [(a.text(), a.attrs['href']) for a in invitation.all(lambda item: item.tag == 'a')] == [
+    ('What I sell', base + '/0-about/what-i-sell.html'), ('Resident Inventor', index_url),
+    ('Site Navigation', navigation_url), ("Found something you wanna make loud? Let's talk.", contact)]
+print('PASS: marketing invitation headings, metadata, resource links and shared Contact destination.')
 _, homepage = read(base + '/')
 metadata(homepage, 'Fletcher Galeano — Resident Inventor | The Stuff I Have Online',
          'Fletcher Galeano is a Resident Inventor who retains, connects, shapes, and tests ideas across operations, knowledge systems, teaching, software, writing, and other forms.',

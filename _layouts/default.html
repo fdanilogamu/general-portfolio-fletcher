@@ -18,6 +18,15 @@
   <meta name="description" content="{{ document_description | escape }}">
   {% endif %}
   {% include canonical.html %}
+  {% if page.open_graph %}
+  <meta property="og:title" content="{{ document_title | escape }}">
+  <meta property="og:description" content="{{ document_description | escape }}">
+  <meta property="og:url" content="{{ page.url | strip_index | absolute_url | escape }}">
+  <meta property="og:type" content="{{ page.open_graph.type | escape }}">
+  <meta property="og:site_name" content="The Stuff I Have Online">
+  <meta property="og:image" content="{{ page.open_graph.image | absolute_url | escape }}">
+  <meta property="og:image:alt" content="{{ page.open_graph.image_alt | escape }}">
+  {% endif %}
   {% if history_metadata %}
     {% include attribution.html type="Article" title=history_metadata.title %}
   {% elsif page.schema_type %}
