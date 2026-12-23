@@ -380,7 +380,8 @@ assert [[a.attrs['href'] for a in section.all(lambda item: item.tag == 'a')] for
     [base + '/0-about/questions.html', collaboration_url, marketing_url, base + '/0-about/what-i-sell.html'],
     [base + '/0-about/mindsystem.html', base + '/0-about/testimonials.html']]
 assert [item.text() for item in intro_sections[0].all(lambda item: item.tag == 'strong')] == ['Site Navigation']
-assert [a.text() for a in sidebar.all(lambda item: item.attrs.get('href') == marketing_url)] == ['Make it loud']
+assert [a.text() for a in sidebar.all(lambda item: item.attrs.get('href') == marketing_url)] == [
+    "You're craving something cool to market"]
 assert [a.text() for a in one(navigation, 'site-navigation-page').all(
     lambda item: item.attrs.get('href') == marketing_url)] == ['Make it loud', marketing_heading]
 sidebar_links = {a.attrs['href'] for a in sidebar.all(lambda item: item.tag == 'a')}

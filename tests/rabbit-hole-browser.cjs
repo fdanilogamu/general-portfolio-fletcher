@@ -142,7 +142,7 @@ function overlap(a,b){return a.x<b.x+b.width-1&&b.x<a.x+a.width-1&&a.y<b.y+b.hei
         await tab.locator('article').getByRole('link',{name:'Site Navigation'}).click();
         await tab.waitForURL('**/site-navigation.html');
         if(width<=800)await tab.getByRole('button',{name:'Menu',exact:true}).click();
-        await tab.locator('.sidebar').getByRole('link',{name:'Make it loud',exact:true}).click();
+        await tab.locator('.sidebar').getByRole('link',{name:"You're craving something cool to market",exact:true}).click();
         await tab.waitForURL('**/make-it-loud/');
         assert.equal(await tab.locator('.sidebar').isVisible(),width>800);
       }
