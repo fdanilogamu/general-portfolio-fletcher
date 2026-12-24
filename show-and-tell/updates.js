@@ -28,12 +28,48 @@ window.NOOK_PROJECTS = {
   "Invisible Load": { shortName: "IL", stampColor: "#708090" },
   "The Lemonade Economy": { shortName: "TLE", stampColor: "#8A6500" },
   "LemonlessTMS": { shortName: "LTMS" },
+  "Someone Was Here": { shortName: "SWH" },
+  "The Problem Store: For Solutions": { shortName: "TPS" },
   "Porpoise": { shortName: "POR" },
   "Resident Inventor": { shortName: "RI" },
   "Show & Tell Nook": { shortName: "STN" }
 };
 
 window.NOOK_UPDATES = [
+  {
+    id: "someone-was-here",
+    date: "2026-12-24",
+    project: "Someone Was Here",
+    title: "Made a room that remembers its visitors",
+    body: "Someone Was Here is a persistent browser game where visitors share a room without ever seeing or speaking to one another. They can discover traces of previous visits through changes to its belongings. The room itself can develop memories and preferences, and decide whether an experience warrants a diary entry. During its first AI interpretation, it formed memories and preferences but chose not to write anything.",
+    url: "https://someone-was-here-five.vercel.app/",
+    linkLabel: "Visit Someone Was Here"
+  },
+  {
+    id: "problem-store-prototype",
+    date: "2026-12-24",
+    project: "The Problem Store: For Solutions",
+    title: "Turned a six-month-old invention into an explorable mall",
+    body: "The first interactive prototype of The Problem Store organizes professional services around the problems people are trying to solve. Visitors can wander through six departments, eleven aisles and twenty-one fictional storefronts, discovering approaches they might never have thought to search for. There's even a Leasing Office where prospective providers can explore how they'd apply for a storefront."
+  },
+  {
+    id: "tsho-make-it-loud",
+    date: "2026-12-23",
+    project: "The Stuff I Have Online",
+    title: "Added a way to help one of my projects find its people",
+    body: "The portfolio now has an entrance for people who would like to help something I've already made reach its intended audience. Someone can explore my work, identify a project they believe in, and start a conversation about how they might help it become more discoverable.",
+    url: "https://thestuffihave.online/make-it-loud/",
+    linkLabel: "Man, I wanna market something cool"
+  },
+  {
+    id: "ltms-release-2-8-0",
+    date: "2026-12-19",
+    project: "LemonlessTMS",
+    title: "Released LemonlessTMS 2.8.0 to make it easier to pick up where you left off",
+    body: "If you stop halfway through something, you can leave yourself a note about where you got to and a breadcrumb back to the task, even if you move or rename it later. I wanted the app to remember where you left off so coming back doesn't start with trying to reconstruct what you were doing.",
+    url: "https://lemonadeeconomy.online/lemonless-tms#whats-new",
+    linkLabel: "Explore what's new"
+  },
   {
     id: "tsho-favorite-musings",
     date: "2026-12-17",
