@@ -19,6 +19,7 @@ EXCLUDED_PATHS = (
     'porpoise/verify-integration.py', 'Gemfile', 'Gemfile.lock', 'package.json',
     'package-lock.json', 'babel.config.js', 'README.md', 'RABBIT-HOLE.md',
     'RESIDENT-INVENTOR.md', 'RABBIT-HOLE.html', 'RESIDENT-INVENTOR.html',
+    'vendor', 'api', 'vercel.json', 'VERCEL-MIGRATION.md', 'VERCEL-MIGRATION.html',
 )
 
 
