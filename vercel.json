@@ -2,7 +2,7 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": "jekyll",
   "installCommand": "bundle install",
-  "buildCommand": "JEKYLL_ENV=production bundle exec jekyll build",
+  "buildCommand": "RUBYOPT=-EUTF-8 JEKYLL_ENV=production bundle exec jekyll build",
   "outputDirectory": "_site",
   "redirects": [
     {

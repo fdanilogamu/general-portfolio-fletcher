@@ -2,11 +2,11 @@
 
 ## Preview only
 
-Once the reviewed files are on GitHub, import fdanilogamu/general-portfolio-fletcher into a new Vercel website project. Leave porpoise-api, GitHub Pages, CNAME and DNS untouched.
+Use the existing Vercel website project for fdanilogamu/general-portfolio-fletcher. Preview the new revision containing the UTF-8 fix. Leave porpoise-api, GitHub Pages, CNAME and DNS untouched.
 
 Use root ./, production branch main, preset Jekyll and root vercel.json.
 - Install `bundle install`
-- Build `JEKYLL_ENV=production bundle exec jekyll build`
+- Build `RUBYOPT=-EUTF-8 JEKYLL_ENV=production bundle exec jekyll build`
 - Output `_site` from a fresh build
 - No dashboard variables. Keep baseurl empty.
 
