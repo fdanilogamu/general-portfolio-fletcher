@@ -1,4 +1,4 @@
-## Unfamiliarity is a resource
+## Unfamiliarity is a resource {#unfamiliarity-is-a-resource-title}
 
 At some point while collaborating with AI, I started wondering whether I was inadvertently constructing an echo chamber of my own way of thinking.
 

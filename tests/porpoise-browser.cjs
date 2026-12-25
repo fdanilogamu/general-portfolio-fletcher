@@ -15,12 +15,13 @@ const topics = ['The Georges', 'Gossip George', 'George Prime', 'How knowledge t
   'A project moving through the ecosystem', 'The George Constitution', 'Preserving continuity'];
 const published = ['The Stance Library', 'The Frankenessay', 'The George Ecosystem', 'The Richard Methodology'];
 const navigation = [...published, 'Get in touch'];
+const richardTabs = ['Unfamiliarity is a resource', 'Meet Richard', 'The architecture of ignorance'];
 // The first Richard section is prose with two heading levels and one emphasized phrase.
 const richardSource = fs.readFileSync('_includes/porpoise/richard-methodology/unfamiliarity-is-a-resource.md', 'utf8')
   .replace(/\r\n/g, '\n').trim();
 const richardBlocks = richardSource.split(/\n[ \t]*\n/).map(block => [
   block.startsWith('### ') ? 'h3' : block.startsWith('## ') ? 'h2' : 'p',
-  block.trim().replace(/^#{2,3} /, '').replace(/_([^_]+)_/g, '$1').replace(/ {2}\n/g, '\n')
+  block.trim().replace(/^#{2,3} /, '').replace(/ \{#[\w-]+\}$/, '').replace(/_([^_]+)_/g, '$1').replace(/ {2}\n/g, '\n')
 ]);
 // Compare clipboard writes with the source blockquotes, independently of the rendered markup.
 const guideSource = fs.readFileSync('_includes/porpoise/frankenessay/guide.md', 'utf8').replace(/\r\n/g, '\n');
@@ -99,10 +100,47 @@ async function run(browser, origin) {
     assert.equal(await page.locator('h1').innerText(), published[3]);
     assert.equal(await page.locator('main header em').innerText(),
       'The deliberate cultivation of unfamiliar perspectives in AI collaboration.');
-    const section = page.getByRole('region', { name: 'Unfamiliarity is a resource' });
+    assert.deepEqual(await page.getByRole('tab').allInnerTexts(), richardTabs);
+    await selected('unfamiliarity-is-a-resource');
+    const section = page.getByRole('tabpanel', { name: richardTabs[0] });
     assert.deepEqual(await section.locator('.essay-copy > *').evaluateAll(items =>
       items.map(el => [el.localName, el.innerText.trim()])), richardBlocks);
     assert.equal(await section.locator('em').innerText(), richardSource.match(/_([^_]+)_/)[1]);
+    assert.equal(await section.locator('p:has(em) br').count(), 2);
+    await page.getByRole('tab', { name: richardTabs[0] }).press('ArrowRight');
+    await selected('meet-richard');
+    await fits();
+    const comparison = page.getByRole('figure', { name: 'Two ways of knowing' });
+    assert.ok(await comparison.evaluate(el => el.matches('h2 + p + figure')));
+    assert.deepEqual(await comparison.locator('.richard-path > div').allInnerTexts(),
+      ['The creator', 'Understanding the work', 'The work', 'Understanding the creator']);
+    const [georges, mrRichard] = await comparison.getByRole('group').evaluateAll(items =>
+      items.map(el => el.getBoundingClientRect().toJSON()));
+    assert.equal(georges.top, mrRichard.top);
+    assert.equal(georges.height, mrRichard.height);
+    assert.ok(Math.abs(georges.width - mrRichard.width) < 1 && georges.right < mrRichard.left);
+    assert.ok((await comparison.locator('.richard-correspondence').boundingBox()).y > georges.bottom);
+    assert.equal(await page.locator('#meet-richard p:has(br)').count(), 1);
+    assert.equal(await page.locator('#meet-richard p br').count(), 2);
+    await page.getByRole('tab', { name: richardTabs[2] }).click();
+    await selected('the-architecture-of-ignorance');
+    await fits();
+    for (const [name, labels, count] of [
+      ['Four dimensions of unfamiliarity', ['The creator', 'The creation', 'The creative process', 'Other interpretations'], width > 640 ? 2 : 1],
+      ['The order of discovery', ['Encounter first', 'Then history', 'Then encounter again'], width > 760 ? 3 : 1]
+    ]) {
+      const list = page.getByRole('list', { name });
+      assert.deepEqual(await list.locator('strong').allInnerTexts(), labels);
+      assert.equal(await list.locator('li > p').count(), labels.length);
+      assert.equal(await list.locator('li > svg[aria-hidden="true"]').count(), labels.length);
+      const lefts = await list.locator('li').evaluateAll(items => items.map(el => el.offsetLeft));
+      assert.equal(new Set(lefts).size, count);
+    }
+    await page.goBack();
+    await selected('meet-richard');
+    await page.goto(richard + '#the-order-of-discovery');
+    await selected('the-architecture-of-ignorance');
+    assert.ok((await page.locator('#the-order-of-discovery').boundingBox()).y >= 0);
     await page.locator('.brand').click();
     const invitation = page.getByRole('link', { name: question, exact: true });
     const entry = await invitation.boundingBox();
@@ -360,6 +398,10 @@ async function run(browser, origin) {
   await plain.locator('.offering-nav').getByRole('link', { name: published[3] }).click();
   assert.equal(plain.url(), richard);
   assert.ok(await plain.getByRole('heading', { name: 'Controlled bias' }).isVisible());
+  assert.deepEqual(await plain.locator('.richard-section:visible h2').allInnerTexts(), richardTabs);
+  await plain.getByRole('link', { name: richardTabs[1], exact: true }).click();
+  assert.equal(plain.url(), richard + '#meet-richard');
+  assert.ok(await plain.locator('.richard-comparison').isVisible());
   await plain.getByRole('contentinfo').getByRole('link', { name: 'Get in touch' }).click();
   assert.equal(plain.url(), contact);
   assert.equal(await plain.locator('main a:visible').count(), 4);

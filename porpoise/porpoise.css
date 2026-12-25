@@ -833,6 +833,163 @@ h1,h2,h3{ font-family: var(--font-display); letter-spacing: -0.02em; }
 .project-flow ol > li:last-child strong { color: inherit; }
 .ecosystem-section .essay-guide > ul li + li { margin-top: .5em; }
 
+/* The Richard Methodology */
+.richard-tabs a {
+  display: grid;
+  place-items: center;
+  text-wrap: balance;
+}
+.richard-section h2 { text-wrap: balance; }
+.richard-section h3 { margin-top: 36px; }
+.richard-section .essay-copy > :is(.richard-comparison, .richard-dimensions, .richard-sequence) {
+  margin-block: 24px;
+  padding: 0;
+  font-size: 15px;
+  line-height: 1.5;
+  list-style: none;
+}
+.richard-section :is(.richard-comparison, .richard-dimensions, .richard-sequence) :is(strong, figcaption) {
+  display: block;
+  color: var(--deep-water);
+  font: 600 18px/1.3 var(--font-display);
+  text-wrap: balance;
+}
+.richard-icon {
+  width: 38px;
+  padding: 7px;
+  border-radius: var(--radius-sm);
+  background: var(--accent-soft);
+  color: var(--mid-water);
+}
+.richard-path, .richard-correspondence, .richard-dimensions li, .richard-sequence li {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+}
+.richard-arrow, .richard-sequence li:not(:last-child)::after {
+  content: "";
+  display: block;
+  width: 20px;
+  height: 20px;
+  background: var(--mid-water);
+  clip-path: polygon(45% 5%, 55% 5%, 55% 76%, 79% 52%, 86% 59%, 50% 95%, 14% 59%, 21% 52%, 45% 76%);
+}
+
+/* Each pair of steps shares a row, including when a label wraps. */
+.richard-comparison {
+  --gap: clamp(10px, 3vw, 20px);
+  text-align: center;
+  text-wrap: balance;
+}
+.richard-section .richard-comparison figcaption { margin-bottom: 14px; font-size: 21px; }
+.richard-paths {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px var(--gap);
+}
+.richard-path {
+  display: grid;
+  grid-template-rows: subgrid;
+  grid-row: span 6;
+  justify-items: center;
+  align-items: center;
+  padding: 18px var(--gap);
+  background: var(--bg-deep);
+}
+.richard-path:last-child { background: var(--accent-soft); }
+.richard-path strong { margin-bottom: 4px; }
+.richard-path > div { color: var(--ink); font-weight: 600; }
+.richard-path .richard-icon { margin: 0 auto 5px; background: var(--card); }
+.richard-paths::after {
+  content: "";
+  position: absolute;
+  inset: 100% calc((100% - var(--gap)) / 4) auto;
+  height: 14px;
+  border: 2px solid var(--mid-water);
+  border-top: 0;
+  border-radius: 0 0 10px 10px;
+}
+.richard-correspondence {
+  position: relative;
+  margin: 40px auto 0;
+  max-width: 480px;
+  padding: 14px 18px;
+  border-color: var(--ping);
+}
+.richard-correspondence .richard-arrow { position: absolute; top: -27px; left: calc(50% - 10px); }
+.richard-correspondence p { margin-top: 4px; }
+
+.richard-dimensions, .richard-sequence { display: grid; gap: 16px; }
+.richard-dimensions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.richard-dimensions li {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 10px 12px;
+  align-content: start;
+  align-items: center;
+  padding: 20px;
+}
+.richard-dimensions p { grid-column: 1 / -1; text-wrap: pretty; }
+/* Let the sequence widen while keeping the surrounding prose at its usual measure. */
+.richard-section .wrap.essay-copy { max-width: 904px; }
+.richard-section .essay-copy > :not(.richard-sequence) { max-width: 680px; margin-inline: auto; }
+.richard-sequence {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 36px;
+  text-align: center;
+  text-wrap: balance;
+}
+.richard-sequence li {
+  display: grid;
+  position: relative;
+  grid-template-rows: subgrid;
+  grid-row: span 3;
+  justify-items: center;
+  row-gap: 10px;
+  padding: 18px 14px;
+}
+.richard-sequence li:last-child { background: var(--accent-soft); border-color: var(--ping); }
+.richard-sequence li:last-child .richard-icon { background: var(--card); }
+.richard-sequence li:not(:last-child)::after {
+  position: absolute;
+  left: calc(100% + 9px);
+  top: calc(50% - 10px);
+  transform: rotate(-90deg);
+}
+@media (max-width: 760px) {
+  .richard-tabs {
+    display: grid;
+    grid-template-columns: 37fr 24fr 39fr;
+  }
+  .library-tabs.richard-tabs a {
+    padding: 12px 5px;
+    font-size: clamp(12px, 3.5vw, 15px);
+    line-height: 1.3;
+  }
+  .richard-sequence { grid-template-columns: 1fr; text-align: left; text-wrap: pretty; }
+  .richard-sequence li {
+    grid-row: auto;
+    grid-template-rows: auto auto;
+    grid-template-columns: auto 1fr;
+    justify-items: start;
+    gap: 4px 14px;
+    padding: 16px;
+  }
+  .richard-sequence .richard-icon { grid-row: span 2; }
+  .richard-sequence li:not(:last-child)::after {
+    left: calc(50% - 10px);
+    top: calc(100% + 9px);
+    transform: none;
+  }
+}
+@media (max-width: 640px) {
+  .richard-dimensions { grid-template-columns: 1fr; }
+  .richard-dimensions li { padding: 16px; }
+  .richard-path { padding: 14px 7px; font-size: 14px; line-height: 1.4; }
+  .richard-section .richard-path strong { font-size: 16px; }
+}
+
 /* ---------- Demo section ---------- */
 .demo{
   padding: 38px 0 56px;

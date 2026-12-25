@@ -9,20 +9,31 @@ supporting: Unfamiliarity is a resource
 cta: Explore the methodology
 icon: telescope
 sections:
-  - unfamiliarity-is-a-resource
+  - Unfamiliarity is a resource
+  - Meet Richard
+  - The architecture of ignorance
 ---
 <header class="library-intro wrap">
   <h1>{{ page.title | escape }}</h1>
   <p><em>{{ page.subtitle | escape }}</em></p>
 </header>
 
+<nav class="library-tabs richard-tabs" aria-label="The Richard Methodology sections">
+  {% for section in page.sections %}
+    <a href="#{{ section | slugify }}">{{ section | escape }}</a>
+  {% endfor %}
+</nav>
+
 {% for section in page.sections %}
-  <section class="richard-section" aria-labelledby="{{ section }}">
+  {% assign slug = section | slugify %}
+  <section class="richard-section" id="{{ slug }}" aria-labelledby="{{ slug }}-title">
     <div class="wrap essay-copy">
-      {% assign article_path = 'porpoise/richard-methodology/' | append: section | append: '.md' %}
+      {% assign article_path = 'porpoise/richard-methodology/' | append: slug | append: '.md' %}
       {% capture article_text %}{% include {{ article_path }} %}{% endcapture %}
-      {% comment %}Preserve straight quotes and three-dot ellipses through Kramdown.{% endcomment %}
-      {{ article_text | replace: "'", "&#39;" | replace: '"', "&quot;" | replace: "...", "&#46;&#46;&#46;" | markdownify }}
+      {% comment %}Keep straight apostrophes and ellipses. Use &quot; in prose so HTML attributes stay intact.{% endcomment %}
+      {{ article_text | replace: "'", "&#39;" | replace: "...", "&#46;&#46;&#46;" | markdownify }}
     </div>
   </section>
 {% endfor %}
+
+<script src="{{ '/porpoise/tabs.js' | relative_url }}"></script>

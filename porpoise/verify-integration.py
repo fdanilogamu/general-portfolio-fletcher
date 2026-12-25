@@ -102,7 +102,14 @@ if options.site:
     landing = pages[home].split('<main', 1)[1].split('</main>', 1)[0]
     assert [url for url in Links(landing).links if url in offerings] == offerings
     assert '<h1>The Richard Methodology</h1>' in pages[richard] and 'noindex' not in pages[richard]
-    assert {'unfamiliarity-is-a-resource', 'controlled-bias'} <= Links(pages[richard]).ids
+    methodology = Links(pages[richard])
+    richard_tabs = ['#unfamiliarity-is-a-resource', '#meet-richard', '#the-architecture-of-ignorance']
+    assert [link for link in methodology.links if link.startswith('#') and link not in ('#main', '#top')] == richard_tabs
+    assert home + 'tabs.js' in methodology.links
+    assert {'controlled-bias', 'the-correspondence', 'four-dimensions-of-unfamiliarity',
+            'the-order-of-discovery', 'the-changing-nature-of-unfamiliarity'} <= methodology.ids
+    for component in ('comparison', 'dimensions', 'sequence'):
+        assert pages[richard].count(f'class="richard-{component}"') == 1
     assert 'Explore the ecosystem' in pages[home] and 'noindex' not in pages[ecosystem]
     topics = ['#the-georges', '#gossip-george', '#george-prime', '#how-knowledge-travels',
               '#a-project-moving-through-the-ecosystem', '#the-george-constitution', '#preserving-continuity']
