@@ -103,9 +103,12 @@ if options.site:
     assert [url for url in Links(landing).links if url in offerings] == offerings
     assert '<h1>The Richard Methodology</h1>' in pages[richard] and 'noindex' not in pages[richard]
     methodology = Links(pages[richard])
-    richard_tabs = ['#unfamiliarity-is-a-resource', '#meet-richard', '#the-architecture-of-ignorance']
+    richard_tabs = ['#unfamiliarity-is-a-resource', '#meet-richard', '#the-architecture-of-ignorance',
+                    '#what-unfamiliarity-can-produce', '#how-to-establish-your-own-richard', '#limitations-and-considerations']
     assert [link for link in methodology.links if link.startswith('#') and link not in ('#main', '#top')] == richard_tabs
-    assert home + 'tabs.js' in methodology.links
+    assert {home + 'tabs.js', home + 'richard-methodology.js'} <= set(methodology.links)
+    assert pages[richard].count('class="richard-case"') == 4
+    assert pages[richard].count('class="richard-practice"') == 3
     assert {'controlled-bias', 'the-correspondence', 'four-dimensions-of-unfamiliarity',
             'the-order-of-discovery', 'the-changing-nature-of-unfamiliarity'} <= methodology.ids
     for component in ('comparison', 'dimensions', 'sequence'):
@@ -154,7 +157,8 @@ server = ThreadingHTTPServer(('127.0.0.1', 0), partial(SourceHandler, directory=
 Thread(target=server.serve_forever, daemon=True).start()
 base = f'http://127.0.0.1:{server.server_port}'
 try:
-    for asset in ('porpoise.pdf', 'porpoise.css', 'api-config.js', 'downloads.js', 'statistics.js', 'tabs.js', 'frankenessay.js'):
+    for asset in ('porpoise.pdf', 'porpoise.css', 'api-config.js', 'downloads.js', 'statistics.js',
+                  'tabs.js', 'frankenessay.js', 'richard-methodology.js'):
         assert urlopen(base + home + asset).read() == (source / 'porpoise' / asset).read_bytes()
     for slug in slugs:
         asset = f'stances/{slug}.yaml'
