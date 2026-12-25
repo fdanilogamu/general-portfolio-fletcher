@@ -1031,17 +1031,18 @@ h1,h2,h3{ font-family: var(--font-display); letter-spacing: -0.02em; }
   cursor: pointer;
   border-radius: calc(var(--radius-md) - 1px);
 }
-.richard-case summary::-webkit-details-marker { display: none; }
-.richard-case summary::after {
+:is(.richard-case, .richard-prompt) summary::-webkit-details-marker { display: none; }
+:is(.richard-case, .richard-prompt) summary::after {
   content: "";
+  flex: none;
   width: 9px;
   height: 9px;
   border: solid var(--mid-water);
   border-width: 0 2px 2px 0;
   transform: translateY(-3px) rotate(45deg);
 }
-.richard-case[open] summary::after { transform: translateY(3px) rotate(225deg); }
-.richard-case summary:focus-visible { outline: 2px solid var(--mid-water); outline-offset: 2px; }
+:is(.richard-case, .richard-prompt)[open] summary::after { transform: translateY(3px) rotate(225deg); }
+:is(.richard-case, .richard-prompt) summary:focus-visible { outline: 2px solid var(--mid-water); outline-offset: 2px; }
 .richard-case-controls button:hover, .richard-case summary:hover { background: var(--accent-soft); }
 .richard-case summary strong, .richard-practice h3 {
   display: block;
@@ -1074,6 +1075,23 @@ h1,h2,h3{ font-family: var(--font-display); letter-spacing: -0.02em; }
 .richard-practice { padding: var(--inset); }
 .richard-practice h3 { display: flex; align-items: center; gap: 12px; margin: 0 0 14px; }
 .richard-practice .richard-icon { flex: none; }
+.richard-prompt { margin-top: 18px; border-top: 1px solid var(--line); }
+.richard-prompt summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 16px 6px 4px 0;
+  list-style: none;
+  color: var(--deep-water);
+  font: 600 18px/1.35 var(--font-display);
+  cursor: pointer;
+}
+.richard-prompt summary:hover { color: var(--mid-water); }
+.richard-prompt summary + p { margin-top: 12px; }
+.richard-prompt .guide-instructions { margin-block: 18px; padding: clamp(14px, 3vw, 22px); }
+.richard-prompt .instructions-header { justify-content: flex-end; }
+.richard-prompt .instructions-header[hidden] { display: none; }
 .richard-section .essay-copy > h4 {
   margin-top: 28px;
   border-top: 1px solid var(--line);

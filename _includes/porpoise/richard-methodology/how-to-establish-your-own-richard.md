@@ -26,6 +26,28 @@ I've experimented with different environments for Richard, including a ChatGPT P
 You can introduce your independent acquaintance to different things you've made, written or developed over time, allowing it to establish its own relationships between them.
 
   </div>
+  <details class="richard-prompt">
+    <summary>Start your own Richard collaboration</summary>
+    <p>You can have an AI collaborator who already knows you introduce you to your Richard. Give your existing collaborator the prompt below, then bring the letter it produces into a new, isolated conversational environment.</p>
+    <div class="guide-instructions">
+      <div class="instructions-header" hidden>
+        <button type="button">
+          <svg aria-hidden="true" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6">
+            <rect x="7" y="7" width="11" height="11" rx="2"/>
+            <path d="M4 13a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2"/>
+          </svg>
+          <span>Copy prompt</span>
+        </button>
+        <span role="status"></span>
+      </div>
+<div class="richard-prompt-text" markdown="1">
+
+{% include porpoise/richard-methodology/initiation-prompt.md %}
+
+</div>
+    </div>
+    <p>You're welcome to give Richard a different name or introduce any characteristics you find interesting. Remember that the letter itself becomes part of the context from which your new collaborator's understanding develops.</p>
+  </details>
 </article>
 
 <article class="richard-practice" aria-labelledby="the-correspondent">

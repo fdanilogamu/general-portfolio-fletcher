@@ -24,6 +24,9 @@ const richardBlocks = richardSource.split(/\n[ \t]*\n/).map(block => [
   block.startsWith('### ') ? 'h3' : block.startsWith('## ') ? 'h2' : 'p',
   block.trim().replace(/^#{2,3} /, '').replace(/ \{#[\w-]+\}$/, '').replace(/_([^_]+)_/g, '$1').replace(/ {2}\n/g, '\n')
 ]);
+const richardPrompt = fs.readFileSync('_includes/porpoise/richard-methodology/initiation-prompt.md', 'utf8')
+  .replace(/\r\n/g, '\n').trim();
+assert.equal(richardPrompt.split('\n\n').length, 9);
 // Compare clipboard writes with the source blockquotes, independently of the rendered markup.
 const guideSource = fs.readFileSync('_includes/porpoise/frankenessay/guide.md', 'utf8').replace(/\r\n/g, '\n');
 const instructions = guideSource.match(/^>.*(?:\n>.*)*/gm).map(text => text.replace(/^> ?/gm, ''));
@@ -173,6 +176,26 @@ async function run(browser, origin) {
     assert.equal(await page.locator('.richard-section h4:visible').count(), 5);
     assert.equal(await page.locator('.richard-closing em').innerText(), "A collection of futures I haven't agreed to inhabit.");
     await fits();
+    const prompt = page.getByRole('article', { name: 'The independent acquaintance' }).locator('details');
+    const start = prompt.locator('summary');
+    assert.equal(await start.innerText(), 'Start your own Richard collaboration');
+    assert.equal(await prompt.evaluate(el => el.open), false);
+    await start.press('Enter');
+    await fits();
+    const copyPrompt = prompt.getByRole('button', { name: 'Copy prompt' });
+    await page.evaluate(() => {
+      navigator.clipboard.writeText = async text => { window.copied = text; };
+    });
+    await copyPrompt.press('Space');
+    assert.equal(await page.evaluate(() => window.copied), richardPrompt);
+    assert.equal(await prompt.getByRole('status').textContent(), 'Prompt copied.');
+    await page.evaluate(() => {
+      navigator.clipboard.writeText = async () => { throw new Error('Denied'); };
+    });
+    await prompt.getByRole('button').click();
+    assert.equal(await page.evaluate(() => getSelection().toString().trim()), richardPrompt);
+    assert.match(await prompt.getByRole('status').textContent(), /manually/);
+    await start.click();
     await page.getByRole('tab', { name: richardTabs[5] }).click();
     await selected('limitations-and-considerations');
     assert.deepEqual(await page.getByRole('tabpanel').locator('h3').allInnerTexts(),
@@ -445,6 +468,9 @@ async function run(browser, origin) {
   assert.equal(await plain.locator('.richard-case-controls button:visible').count(), 0);
   await plain.locator('.richard-case summary').first().press('Enter');
   assert.equal(await plain.locator('.richard-case[open]').count(), 1);
+  await plain.locator('.richard-prompt summary').click();
+  assert.equal(await plain.locator('.richard-prompt button:visible').count(), 0);
+  assert.equal(await plain.locator('.richard-prompt-text').innerText(), richardPrompt);
   await plain.getByRole('contentinfo').getByRole('link', { name: 'Get in touch' }).click();
   assert.equal(plain.url(), contact);
   assert.equal(await plain.locator('main a:visible').count(), 4);
