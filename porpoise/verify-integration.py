@@ -56,8 +56,10 @@ why_care = home + 'why-care/'
 library = home + 'stance-library/'
 frankenessay = home + 'frankenessay/'
 ecosystem = home + 'george-ecosystem/'
+richard = home + 'richard-methodology/'
 contact = home + 'contact/'
-pages = {url: read_page(url) for url in (home, why_care, library, frankenessay, ecosystem, contact)}
+offerings = [library, frankenessay, ecosystem, richard]
+pages = {url: read_page(url) for url in (home, why_care, *offerings, contact)}
 essay = Links(pages[frankenessay])
 george = Links(pages[ecosystem])
 slugs = ('archivist', 'challenger', 'confidante', 'drafter', 'explorer', 'panic-room')
@@ -96,7 +98,11 @@ if options.site:
     cards = re.findall(r'<a class="discovery-card[^"]*" href="([^"]+)"', discovery)
     assert cards == [library + '#' + slug for slug in slugs] + [frankenessay, ecosystem]
     assert 'Explore the library' in pages[home] and 'The Frankenessay' in pages[home]
-    assert pages[home].count('class="offering"') == 3
+    assert pages[home].count('class="offering"') == len(offerings)
+    landing = pages[home].split('<main', 1)[1].split('</main>', 1)[0]
+    assert [url for url in Links(landing).links if url in offerings] == offerings
+    assert '<h1>The Richard Methodology</h1>' in pages[richard] and 'noindex' not in pages[richard]
+    assert {'unfamiliarity-is-a-resource', 'controlled-bias'} <= Links(pages[richard]).ids
     assert 'Explore the ecosystem' in pages[home] and 'noindex' not in pages[ecosystem]
     topics = ['#the-georges', '#gossip-george', '#george-prime', '#how-knowledge-travels',
               '#a-project-moving-through-the-ecosystem', '#the-george-constitution', '#preserving-continuity']
@@ -115,9 +121,10 @@ if options.site:
         assert 'name="viewport"' in document and "I'm lost" in document
         assert document.count('id="rabbit-hole-destinations"') == 1
         assert document.count('src="/static/js/rabbit-hole.js"') == 1
-        assert contact in Links(document.split('<main', 1)[0]).links
+        header = Links(document.split('<main', 1)[0])
+        assert [url for url in header.links if url in offerings or url == contact] == offerings + [contact]
         assert contact in Links(document.split('<footer', 1)[1]).links
-        assert {home, library, frankenessay, ecosystem, '/resident-inventor/histories/porpoise/',
+        assert {home, '/resident-inventor/histories/porpoise/',
                 '/0-about/porpoise-ai-case-study.html', '/porpoise/porpoise.css'} <= set(Links(document).links)
     assert not (root / 'Porpoise AI').exists()
     assert not (root / 'porpoise-api').exists()
@@ -169,7 +176,7 @@ try:
         target = urlsplit(link)
         if not target.scheme and not target.netloc:
             assert urlopen(base + target.path).status == 200, link
-    print('PASS: Porpoise, contact and discovery pages, all three offerings, tab anchors, six downloads, assets, case study and existing routes.')
+    print('PASS: Porpoise, contact and discovery pages, all four offerings, tab anchors, six downloads, assets, case study and existing routes.')
 finally:
     server.shutdown()
     server.server_close()

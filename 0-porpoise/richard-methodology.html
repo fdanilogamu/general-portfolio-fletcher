@@ -1,0 +1,28 @@
+---
+layout: porpoise
+permalink: /porpoise/richard-methodology/
+title: The Richard Methodology
+subtitle: The deliberate cultivation of unfamiliar perspectives in AI collaboration.
+porpoise_order: 4
+description: Discover what AI can see in your work when it hasn't been exposed to the reasoning behind it. Deliberately preserve unfamiliarity as a resource for intellectual exploration, independent interpretation and discovery.
+supporting: Unfamiliarity is a resource
+cta: Explore the methodology
+icon: telescope
+sections:
+  - unfamiliarity-is-a-resource
+---
+<header class="library-intro wrap">
+  <h1>{{ page.title | escape }}</h1>
+  <p><em>{{ page.subtitle | escape }}</em></p>
+</header>
+
+{% for section in page.sections %}
+  <section class="richard-section" aria-labelledby="{{ section }}">
+    <div class="wrap essay-copy">
+      {% assign article_path = 'porpoise/richard-methodology/' | append: section | append: '.md' %}
+      {% capture article_text %}{% include {{ article_path }} %}{% endcapture %}
+      {% comment %}Preserve straight quotes and three-dot ellipses through Kramdown.{% endcomment %}
+      {{ article_text | replace: "'", "&#39;" | replace: '"', "&quot;" | replace: "...", "&#46;&#46;&#46;" | markdownify }}
+    </div>
+  </section>
+{% endfor %}

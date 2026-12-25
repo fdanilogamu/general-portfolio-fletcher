@@ -11,7 +11,7 @@
       "statusCode": 301
     },
     {
-      "source": "/porpoise/:page(contact|frankenessay|george-ecosystem|stance-library|why-care)",
+      "source": "/porpoise/:page(contact|frankenessay|george-ecosystem|richard-methodology|stance-library|why-care)",
       "destination": "/porpoise/:page/",
       "statusCode": 301
     },

@@ -13,8 +13,15 @@ const guideId = 'how-to-write-a-frankenessay';
 const ecosystemTabs = ['Introduction', 'How it came to be', 'How it works'];
 const topics = ['The Georges', 'Gossip George', 'George Prime', 'How knowledge travels',
   'A project moving through the ecosystem', 'The George Constitution', 'Preserving continuity'];
-const published = ['The Stance Library', 'The Frankenessay', 'The George Ecosystem'];
+const published = ['The Stance Library', 'The Frankenessay', 'The George Ecosystem', 'The Richard Methodology'];
 const navigation = [...published, 'Get in touch'];
+// The first Richard section is prose with two heading levels and one emphasized phrase.
+const richardSource = fs.readFileSync('_includes/porpoise/richard-methodology/unfamiliarity-is-a-resource.md', 'utf8')
+  .replace(/\r\n/g, '\n').trim();
+const richardBlocks = richardSource.split(/\n[ \t]*\n/).map(block => [
+  block.startsWith('### ') ? 'h3' : block.startsWith('## ') ? 'h2' : 'p',
+  block.trim().replace(/^#{2,3} /, '').replace(/_([^_]+)_/g, '$1')
+]);
 // Compare clipboard writes with the source blockquotes, independently of the rendered markup.
 const guideSource = fs.readFileSync('_includes/porpoise/frankenessay/guide.md', 'utf8').replace(/\r\n/g, '\n');
 const instructions = guideSource.match(/^>.*(?:\n>.*)*/gm).map(text => text.replace(/^> ?/gm, ''));
@@ -27,6 +34,7 @@ async function run(browser, origin) {
   const library = home + 'stance-library/';
   const essay = home + 'frankenessay/';
   const ecosystem = home + 'george-ecosystem/';
+  const richard = home + 'richard-methodology/';
   const contact = home + 'contact/';
   const stances = ['Archivist', 'Challenger', 'Confidante', 'The Drafter', 'Explorer', 'Panic Room'];
   const destinations = ['archivist', 'challenger', 'confidante', 'drafter', 'explorer', 'panic-room']
@@ -71,18 +79,28 @@ async function run(browser, origin) {
     assert.deepEqual(await cards.locator('h2').allInnerTexts(), published);
     assert.deepEqual(await page.locator('.offering-nav a').allInnerTexts(), navigation);
     assert.equal(await cards.locator('.forthcoming').count(), 0);
-    const [libraryCard, essayCard, georgeCard] = await cards.evaluateAll(items =>
+    const boxes = await cards.evaluateAll(items =>
       items.map(item => item.getBoundingClientRect().toJSON()));
-    assert.equal(libraryCard.top === essayCard.top, width > 720);
-    assert.equal(georgeCard.top === libraryCard.top, width >= 1000);
+    const libraryCard = boxes[0];
+    const cardColumns = width >= 1280 ? 4 : width > 720 ? 2 : 1;
+    assert.equal(new Set(boxes.map(box => box.left)).size, cardColumns);
+    assert.equal(new Set(boxes.map(box => box.top)).size, published.length / cardColumns);
+    assert.equal(await cards.locator('.offering-icon').count(), published.length);
     const buttons = await cards.locator('.btn').evaluateAll(items => items.map(item => item.clientHeight));
-    assert.equal(buttons.length, 3);
+    assert.equal(buttons.length, published.length);
     assert.equal(new Set(buttons).size, 1, 'Offering buttons should have matching heights');
-    if (width < 1000) {
-      assert.ok(georgeCard.top > essayCard.bottom);
-      assert.equal(georgeCard.left, libraryCard.left);
-      assert.equal(georgeCard.right, essayCard.right);
-    }
+    await cards.last().getByRole('link', { name: 'Explore the methodology' }).click();
+    assert.equal(page.url(), richard);
+    await fits();
+    assert.equal(await page.locator('.offering-nav [aria-current="page"]').innerText(), published[3]);
+    assert.equal(await page.locator('h1').innerText(), published[3]);
+    assert.equal(await page.locator('main header em').innerText(),
+      'The deliberate cultivation of unfamiliar perspectives in AI collaboration.');
+    const section = page.getByRole('region', { name: 'Unfamiliarity is a resource' });
+    assert.deepEqual(await section.locator('.essay-copy > *').evaluateAll(items =>
+      items.map(el => [el.localName, el.textContent.trim()])), richardBlocks);
+    assert.equal(await section.locator('em').innerText(), richardSource.match(/_([^_]+)_/)[1]);
+    await page.locator('.brand').click();
     const invitation = page.getByRole('link', { name: question, exact: true });
     const entry = await invitation.boundingBox();
     assert.ok(entry.y + entry.height < libraryCard.top);
@@ -95,7 +113,7 @@ async function run(browser, origin) {
     ]);
     const discovery = page.getByRole('region', { name: 'What do you wish you could do with AI?' });
     const choices = discovery.getByRole('link');
-    assert.deepEqual(await choices.locator('h3').allInnerTexts(), [...stances, ...published.slice(1)]);
+    assert.deepEqual(await choices.locator('h3').allInnerTexts(), [...stances, published[1], published[2]]);
     assert.deepEqual(await choices.evaluateAll(items => items.map(el => el.href)), destinations);
     assert.deepEqual(await choices.evaluateAll(items => items.map(el => el.querySelectorAll('.wish li').length)),
       [0, 0, 0, 0, 0, 0, 3, 3]);
@@ -129,6 +147,8 @@ async function run(browser, origin) {
       assert.equal(page.url(), whyCare);
     }
     assert.deepEqual(requests, [], 'Discovery links must not trigger counted downloads');
+    await page.locator('.offering-nav').getByRole('link', { name: published[3] }).press('Enter');
+    await page.waitForURL(richard);
     await page.locator('.brand').click();
     assert.equal(page.url(), home);
     await page.getByRole('link', { name: 'Explore the ecosystem' }).click();
@@ -318,7 +338,7 @@ async function run(browser, origin) {
       assert.equal(await link.getAttribute('href'), 'mailto:' + await link.innerText());
     }
   }
-  console.log('PASS: contact page, eight discovery links, all three offerings, ecosystem topics, flow, history, stage links, exact copies and fallback, tabs, disclosures and keyboard at five widths.');
+  console.log('PASS: contact page, eight discovery links, all four offerings, Richard prose, ecosystem topics, flow, history, stage links, exact copies and fallback, tabs, disclosures and keyboard at five widths.');
 
   const plain = await browser.newPage({ javaScriptEnabled: false, viewport: { width: 320, height: 700 } });
   await plain.route('**/*', route => route.request().url().startsWith(origin + '/') ? route.continue() : route.abort());
@@ -334,11 +354,14 @@ async function run(browser, origin) {
   assert.equal(await plain.locator('.ecosystem-section:visible').count(), ecosystemTabs.length);
   assert.deepEqual(await plain.locator('#how-it-works h3:visible').allInnerTexts(), topics);
   assert.equal(await plain.locator('.project-flow ol > li:visible').count(), 6);
+  await plain.locator('.offering-nav').getByRole('link', { name: published[3] }).click();
+  assert.equal(plain.url(), richard);
+  assert.ok(await plain.getByRole('heading', { name: 'Controlled bias' }).isVisible());
   await plain.getByRole('contentinfo').getByRole('link', { name: 'Get in touch' }).click();
   assert.equal(plain.url(), contact);
   assert.equal(await plain.locator('main a:visible').count(), 4);
   await plain.close();
-  console.log('PASS: both editorial offerings and the contact links work without JavaScript.');
+  console.log('PASS: all three editorial offerings and the contact links work without JavaScript.');
 
   const targets = { 'conversation-scope': 'how-to', 'conversation-scope-heading': 'how-to',
     'drafter-demo-title': 'demo', 'claude-initial-article': 'demo', 'claude-revised-article': 'demo',
