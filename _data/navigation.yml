@@ -226,6 +226,9 @@
     - title: “Prison Planet”
       url: /0-things-i-do-for-fun/prison-planet.html
       description: A collection of software bug reports filed against the human body.
+    - title: Someone Was Here
+      url: https://someone-was-here-five.vercel.app/
+      directory: false
 
 - id: experience
   title: Experience & Updates
