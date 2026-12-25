@@ -15,7 +15,8 @@ const topics = ['The Georges', 'Gossip George', 'George Prime', 'How knowledge t
   'A project moving through the ecosystem', 'The George Constitution', 'Preserving continuity'];
 const published = ['The Stance Library', 'The Frankenessay', 'The George Ecosystem', 'The Richard Methodology'];
 const navigation = [...published, 'Get in touch'];
-const richardTabs = ['Unfamiliarity is a resource', 'Meet Richard', 'The architecture of ignorance'];
+const richardTabs = ['Unfamiliarity is a resource', 'Meet Richard', 'The architecture of ignorance',
+  'What unfamiliarity can produce', 'How to establish your own Richard', 'Limitations and considerations'];
 // The first Richard section is prose with two heading levels and one emphasized phrase.
 const richardSource = fs.readFileSync('_includes/porpoise/richard-methodology/unfamiliarity-is-a-resource.md', 'utf8')
   .replace(/\r\n/g, '\n').trim();
@@ -141,6 +142,45 @@ async function run(browser, origin) {
     await page.goto(richard + '#the-order-of-discovery');
     await selected('the-architecture-of-ignorance');
     assert.ok((await page.locator('#the-order-of-discovery').boundingBox()).y >= 0);
+    await page.getByRole('tab', { name: richardTabs[3] }).click();
+    await selected('what-unfamiliarity-can-produce');
+    const studies = page.locator('.richard-case');
+    const opened = page.locator('.richard-case[open]');
+    const summaries = studies.locator('summary');
+    assert.equal(await opened.count(), 0);
+    assert.deepEqual(await summaries.locator('strong').allInnerTexts(),
+      ["That's a boat!", 'Learning to communicate value', 'Coherence Tokens', 'The possibility of a ding']);
+    assert.equal(await summaries.locator('em:visible').count(), 4);
+    assert.equal(await summaries.locator('svg:visible').count(), 4);
+    for (let i = 0; i < 4; i++) {
+      await summaries.nth(i).press(i % 2 ? 'Space' : 'Enter');
+      assert.equal(await opened.count(), i + 1);
+      assert.ok(await studies.nth(i).locator('.richard-case-copy').isVisible());
+    }
+    assert.equal(await opened.locator('blockquote').count(), 4);
+    assert.equal(await opened.locator('blockquote p').count(), 6);
+    await fits();
+    for (const summary of await summaries.all()) await summary.click();
+    assert.equal(await opened.count(), 0);
+    await page.getByRole('button', { name: 'Expand all' }).click();
+    assert.equal(await opened.count(), 4);
+    await page.getByRole('button', { name: 'Collapse all' }).press('Enter');
+    assert.equal(await opened.count(), 0);
+    await page.getByRole('tab', { name: richardTabs[3] }).press('ArrowRight');
+    await selected('how-to-establish-your-own-richard');
+    assert.deepEqual(await page.locator('.richard-practice h3').allInnerTexts(),
+      ['The unfamiliar visitor', 'The independent acquaintance', 'The correspondent']);
+    assert.equal(await page.locator('.richard-section h4:visible').count(), 5);
+    assert.equal(await page.locator('.richard-closing em').innerText(), "A collection of futures I haven't agreed to inhabit.");
+    await fits();
+    await page.getByRole('tab', { name: richardTabs[5] }).click();
+    await selected('limitations-and-considerations');
+    assert.deepEqual(await page.getByRole('tabpanel').locator('h3').allInnerTexts(),
+      ['The exercise of restraint', 'Technical isolation', 'What can I conclude from this experience?']);
+    await fits();
+    await page.goto(richard + '#coherence-tokens');
+    await selected('what-unfamiliarity-can-produce');
+    assert.equal(await opened.getAttribute('id'), 'coherence-tokens');
     await page.locator('.brand').click();
     const invitation = page.getByRole('link', { name: question, exact: true });
     const entry = await invitation.boundingBox();
@@ -402,6 +442,9 @@ async function run(browser, origin) {
   await plain.getByRole('link', { name: richardTabs[1], exact: true }).click();
   assert.equal(plain.url(), richard + '#meet-richard');
   assert.ok(await plain.locator('.richard-comparison').isVisible());
+  assert.equal(await plain.locator('.richard-case-controls button:visible').count(), 0);
+  await plain.locator('.richard-case summary').first().press('Enter');
+  assert.equal(await plain.locator('.richard-case[open]').count(), 1);
   await plain.getByRole('contentinfo').getByRole('link', { name: 'Get in touch' }).click();
   assert.equal(plain.url(), contact);
   assert.equal(await plain.locator('main a:visible').count(), 4);
