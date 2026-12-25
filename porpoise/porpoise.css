@@ -1029,7 +1029,7 @@ h1,h2,h3{ font-family: var(--font-display); letter-spacing: -0.02em; }
   padding: 18px var(--inset);
   list-style: none;
   cursor: pointer;
-  border-radius: inherit;
+  border-radius: calc(var(--radius-md) - 1px);
 }
 .richard-case summary::-webkit-details-marker { display: none; }
 .richard-case summary::after {
@@ -1084,8 +1084,10 @@ h1,h2,h3{ font-family: var(--font-display); letter-spacing: -0.02em; }
 .richard-section h4 + p { margin-top: .6em; }
 .richard-closing { color: var(--deep-water); font-size: 1.1em; }
 @media (max-width: 480px) {
-  .richard-case summary { align-items: start; }
-  .richard-case summary::after { margin-top: 9px; }
+  .richard-case summary { padding-block: 15px; }
+  .richard-case summary span { display: contents; }
+  .richard-case summary em { grid-column: 1 / -1; margin-top: 0; }
+  .richard-case summary::after { grid-area: 1 / 3; }
   .richard-case summary .richard-icon { width: 32px; padding: 5px; }
 }
 
