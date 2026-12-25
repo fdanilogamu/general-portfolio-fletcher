@@ -16,6 +16,8 @@ I'm not trying to find an unbiased opinion about myself from AI (especially beca
   
 Having different perspectives to collaborate with is great, but they usually just develop through the density of the context that a single provider's chatbot receives, and at some point there's a whole lot of it. What I can exercise some control over, however, is the context from which those perspectives develop.
 
-For instance, what might an AI make of something I've invented _if I haven't told it why I invented it?_ What relationships might it identify between my inventions if it hasn't already been exposed to my understanding of those relationships? What might then happen when I bring those interpretations into contact with the ones I've developed with my other AI collaborators?
+For instance, what might an AI make of something I've invented _if I haven't told it why I invented it?_  
+What relationships might it identify between my inventions if it hasn't already been exposed to my understanding of those relationships?  
+What might then happen when I bring those interpretations into contact with the ones I've developed with my other AI collaborators?
 
 That's what I wanted to explore through Richard.

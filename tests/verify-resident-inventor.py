@@ -386,7 +386,12 @@ assert [a.text() for a in one(navigation, 'site-navigation-page').all(
     lambda item: item.attrs.get('href') == marketing_url)] == ['Make it loud', marketing_heading]
 sidebar_links = {a.attrs['href'] for a in sidebar.all(lambda item: item.tag == 'a')}
 directory_links = {a.attrs['href'] for category in categories for a in category.all(lambda item: item.tag == 'a')}
-assert sidebar_links - directory_links == {navigation_url}, sidebar_links - directory_links
+sidebar_only = {navigation_url, 'https://someone-was-here-five.vercel.app/'}
+assert sidebar_links - directory_links == sidebar_only, sidebar_links - directory_links
+porpoise_links = [a.attrs['href'] for a in software.all(
+    lambda node: node.tag == 'a' and node.attrs.get('href', '').startswith(base + '/porpoise/'))]
+assert porpoise_links[-3:] == [base + '/porpoise/george-ecosystem/', base + '/porpoise/richard-methodology/',
+                              base + '/porpoise/contact/']
 assert index_url + '#connections' in directory_links
 questions = one(index, 'ri-questions').all(lambda item: item.tag == 'details')
 assert [q.all(lambda item: item.tag == 'summary')[0].text() for q in questions] == [

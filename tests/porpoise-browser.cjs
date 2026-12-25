@@ -20,7 +20,7 @@ const richardSource = fs.readFileSync('_includes/porpoise/richard-methodology/un
   .replace(/\r\n/g, '\n').trim();
 const richardBlocks = richardSource.split(/\n[ \t]*\n/).map(block => [
   block.startsWith('### ') ? 'h3' : block.startsWith('## ') ? 'h2' : 'p',
-  block.trim().replace(/^#{2,3} /, '').replace(/_([^_]+)_/g, '$1')
+  block.trim().replace(/^#{2,3} /, '').replace(/_([^_]+)_/g, '$1').replace(/ {2}\n/g, '\n')
 ]);
 // Compare clipboard writes with the source blockquotes, independently of the rendered markup.
 const guideSource = fs.readFileSync('_includes/porpoise/frankenessay/guide.md', 'utf8').replace(/\r\n/g, '\n');
@@ -71,13 +71,16 @@ async function run(browser, origin) {
     'Horizontal overflow at ' + page.viewportSize().width + ' on ' + page.url()
   );
 
-  for (const width of [1440, 1000, 768, 390, 320]) {
+  for (const width of [1440, 1280, 1000, 768, 390, 320]) {
     await page.setViewportSize({ width, height: 820 });
     await page.goto(home);
     await fits();
     const cards = page.locator('.offering');
     assert.deepEqual(await cards.locator('h2').allInnerTexts(), published);
     assert.deepEqual(await page.locator('.offering-nav a').allInnerTexts(), navigation);
+    const navRows = await page.locator('.offering-nav a').evaluateAll(links =>
+      links.map(link => Math.round(link.offsetTop + link.offsetHeight / 2)));
+    assert.equal(new Set(navRows).size, width > 860 ? 1 : width > 640 ? 2 : 3);
     assert.equal(await cards.locator('.forthcoming').count(), 0);
     const boxes = await cards.evaluateAll(items =>
       items.map(item => item.getBoundingClientRect().toJSON()));
@@ -98,7 +101,7 @@ async function run(browser, origin) {
       'The deliberate cultivation of unfamiliar perspectives in AI collaboration.');
     const section = page.getByRole('region', { name: 'Unfamiliarity is a resource' });
     assert.deepEqual(await section.locator('.essay-copy > *').evaluateAll(items =>
-      items.map(el => [el.localName, el.textContent.trim()])), richardBlocks);
+      items.map(el => [el.localName, el.innerText.trim()])), richardBlocks);
     assert.equal(await section.locator('em').innerText(), richardSource.match(/_([^_]+)_/)[1]);
     await page.locator('.brand').click();
     const invitation = page.getByRole('link', { name: question, exact: true });
@@ -338,7 +341,7 @@ async function run(browser, origin) {
       assert.equal(await link.getAttribute('href'), 'mailto:' + await link.innerText());
     }
   }
-  console.log('PASS: contact page, eight discovery links, all four offerings, Richard prose, ecosystem topics, flow, history, stage links, exact copies and fallback, tabs, disclosures and keyboard at five widths.');
+  console.log('PASS: contact page, eight discovery links, all four offerings, Richard prose, ecosystem topics, flow, history, stage links, exact copies and fallback, tabs, disclosures and keyboard at six widths.');
 
   const plain = await browser.newPage({ javaScriptEnabled: false, viewport: { width: 320, height: 700 } });
   await plain.route('**/*', route => route.request().url().startsWith(origin + '/') ? route.continue() : route.abort());
