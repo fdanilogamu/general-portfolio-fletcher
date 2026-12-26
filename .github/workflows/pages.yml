@@ -47,9 +47,6 @@ jobs:
       - name: Verify static invention histories and approved registry output
         run: python3 tests/verify-resident-inventor.py --site _site --baseurl "${{ steps.pages.outputs.base_path }}"
 
-      - name: Verify Porpoise integration
-        run: python3 porpoise/verify-integration.py --site _site
-
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5
         with:

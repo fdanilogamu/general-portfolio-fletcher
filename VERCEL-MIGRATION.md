@@ -10,7 +10,7 @@ Use root ./, production branch main, preset Jekyll and root vercel.json.
 - Output `_site` from a fresh build
 - No dashboard variables. Keep baseurl empty.
 
-Preview the reviewed branch. Check mobile navigation, assets, PDFs and static YAML. Avoid counted API downloads. Test /0-about/intro with and without .html and the /show-and-tell/ slash redirect. Check preview noindex, production canonicals, robots.txt and sitemap.xml.
+Preview the reviewed branch. Check mobile navigation, assets, PDFs and the external Porpoise link. Confirm the old product routes return 404. Avoid counted API downloads. Test /0-about/intro with and without .html and the /show-and-tell/ slash redirect. Check preview noindex, production canonicals, robots.txt and sitemap.xml.
 
 Report the commit, preview URL and failures. Stop before attaching domains.
 

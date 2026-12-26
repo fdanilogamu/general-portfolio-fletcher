@@ -6,17 +6,19 @@ Each entry has a stable `id`, `title`, canonical `url`, `status`, and optional
 `category`. Valid statuses are `approved`, `draft`, and `retired`. Only approved
 entries ship in `_includes/rabbit-hole.html`'s destination manifest.
 
-The currently approved tour has 18 destinations: nine invention histories and
-nine other exhibits. Adding a page, a history record, or page metadata never adds
-it to the tour. Editorial approval is required before adding an approved registry
-entry; update the explicit membership expectations in the regression tests as
-part of an approved membership change. IDs must remain stable when URLs change.
+The currently approved tour includes nine invention histories and eight other
+exhibits for a total of 17 destinations. Adding a page, a history record, or
+page metadata never adds it to the tour. Editorial approval is required before
+adding an approved registry entry. Update the explicit membership expectations in
+the regression tests as part of an approved membership change. IDs must remain
+stable when URLs change.
 Do not reuse retired IDs for unrelated exhibits.
 
 The Resident Inventor index, Porpoise case study, pricing
-calculator, playlists, orientation pages, statistics and supporting downloads
-remain accessible but are excluded from the tour. History and product/library
-pages are distinct exhibits where explicitly approved.
+calculator, playlists and orientation pages remain outside the tour.
+The Porpoise invention history stays in the tour. The Stance Library now lives
+on another site, so saved sessions discard its retired `porpoise-library` ID
+and old URLs while retaining progress on local exhibits.
 
 ## Session behavior
 
@@ -48,7 +50,6 @@ through its location.replace redirect before the canonical page commits it.
 - `node --test tests/rabbit-hole.test.cjs`
 - `bundle exec jekyll build`
 - `python tests/verify-resident-inventor.py --site _site`
-- `python porpoise/verify-integration.py --site _site`
 - `node tests/rabbit-hole-browser.cjs`
 
 Generated-output checks are mandatory before CI uploads the Pages artifact.

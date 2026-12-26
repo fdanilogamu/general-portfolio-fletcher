@@ -88,29 +88,29 @@ porpoise-study:
   url: "/0-about/porpoise-ai-case-study.html"
 porpoise:
   title: Porpoise
-  url: "/porpoise/"
+  porpoise_path: "/"
 why-porpoise:
   title: Why should I care about Porpoise?
-  url: "/porpoise/why-care/"
+  porpoise_path: "/why-care/"
 stances:
   title: The Stance Library
-  exhibit: porpoise-library
+  porpoise_path: "/stance-library/"
 how-to:
   title: How to use a stance
   parent: stances
   fragment: how-to
 frankenessay:
   title: The Frankenessay
-  url: "/porpoise/frankenessay/"
+  porpoise_path: "/frankenessay/"
 george:
   title: The George Ecosystem
-  url: "/porpoise/george-ecosystem/"
+  porpoise_path: "/george-ecosystem/"
 richard:
   title: The Richard Methodology
-  url: "/porpoise/richard-methodology/"
+  porpoise_path: "/richard-methodology/"
 porpoise-contact:
   title: Get in touch
-  url: "/porpoise/contact/"
+  porpoise_path: "/contact/"
 hiring:
   title: Entropy Compatible Hiring
   url: https://operationalentropy.com/entropy-compatible-hiring/

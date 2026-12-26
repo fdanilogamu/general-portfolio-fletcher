@@ -98,7 +98,7 @@ assert len(data[0]['nodes']) == 6
 
 registry = json.loads((source / '_data/rabbit_hole.json').read_text(encoding='utf-8'))
 approved = [entry for entry in registry if entry['status'] == 'approved']
-assert len(approved) == 18
+assert len(approved) == 17
 assert len({entry['id'] for entry in registry}) == len(registry)
 assert len({entry['url'] for entry in registry}) == len(registry)
 assert all(entry['status'] in {'approved', 'draft', 'retired'} for entry in registry)
@@ -409,10 +409,19 @@ sidebar_links = {a.attrs['href'] for a in sidebar.all(lambda item: item.tag == '
 directory_links = {a.attrs['href'] for category in categories for a in category.all(lambda item: item.tag == 'a')}
 sidebar_only = {navigation_url, 'https://someone-was-here-five.vercel.app/'}
 assert sidebar_links - directory_links == sidebar_only, sidebar_links - directory_links
+porpoise_home, = [a.attrs['href'] for a in software_menu.all(
+    lambda node: node.tag == 'a' and node.text() == 'Porpoise')]
+product = urlsplit(porpoise_home)
+assert product.scheme == 'https' and product.hostname and product.hostname not in (
+    'thestuffihave.online', 'www.thestuffihave.online')
+assert not product.hostname.endswith('.invalid')
+assert product.path == '/' and not product.query and not product.fragment
 porpoise_links = [a.attrs['href'] for a in software.all(
-    lambda node: node.tag == 'a' and node.attrs.get('href', '').startswith(base + '/porpoise/'))]
-assert porpoise_links[-3:] == [base + '/porpoise/george-ecosystem/', base + '/porpoise/richard-methodology/',
-                              base + '/porpoise/contact/']
+    lambda node: node.tag == 'a' and node.attrs.get('href', '').startswith(porpoise_home))]
+assert porpoise_links == [porpoise_home + path for path in (
+    '', 'why-care/', 'stance-library/', 'stance-library/#how-to', 'frankenessay/',
+    'george-ecosystem/', 'richard-methodology/', 'contact/')]
+assert base + '/0-about/porpoise-ai-case-study.html' in sidebar_links & directory_links
 assert index_url + '#connections' in directory_links
 questions = one(index, 'ri-questions').all(lambda item: item.tag == 'details')
 assert [q.all(lambda item: item.tag == 'summary')[0].text() for q in questions] == [
@@ -424,11 +433,18 @@ assert len(trails) == len(questions)
 for trail, question in zip(trails, questions):
     equivalent(trail.text(), question.text())
 
-# A pre-redesign inventory, independent of the current Liquid/data implementation.
+
+def expected_destination(url):
+    if url.startswith('/porpoise/'):
+        return porpoise_home + url.removeprefix('/porpoise/')
+    return base + url if url.startswith('/') else url
+
+
+# Keep the pre-redesign inventory intact. Only product paths changed origin.
 inventory = json.loads((source / 'tests/fixtures/navigation-links.json').read_text(encoding='utf-8'))
 for section in [sidebar, *paths, *categories, *trails]:
     key = section.attrs['id']
-    previous = [base + url if url.startswith('/') else url for url in inventory.pop(key)]
+    previous = [expected_destination(url) for url in inventory.pop(key)]
     actual = [a.attrs['href'] for a in section.all(lambda n: n.tag == 'a') if not a.attrs['href'].startswith('#')]
     assert actual == previous, (key, previous, actual)
 assert not inventory, inventory
@@ -473,9 +489,10 @@ metadata(about, 'About Fletcher Galeano | The Stuff I Have Online',
          'https://thestuffihave.online' + profile_path)
 attribution(about, 'AboutPage')
 assert about.all(lambda node: node.attrs.get('id') == 'fletcher' and "Hi! I'm Fletcher Galeano," in node.text())
-_, porpoise = read(base + '/porpoise/')
 _, case_study = read(base + '/0-about/porpoise-ai-case-study.html')
-assert attribution(case_study, 'Article')['about']['@id'] == attribution(porpoise, 'CreativeWork')['@id']
+assert attribution(case_study, 'Article')['about']['@id'] == porpoise_home
+assert one(case_study, 'software-case-study').all(lambda node: node.attrs.get('href') == porpoise_home)
+links(case_study, base + '/0-about/porpoise-ai-case-study.html')
 _, lemonless = read(base + '/0-about/lemonless-tms-case-study.html')
 assert attribution(lemonless, 'Article')['about']['name'] == 'LemonlessTMS'
 assert 'Built by Fletcher Galeano' in one(lemonless, 'software-case-study').text()
@@ -501,4 +518,4 @@ for target in site.rglob('*.html'):
 print(f'PASS: homepage, Site Navigation, Resident Inventor index and nine histories resolve independent metadata; no history metadata leaked into {checked} unrelated HTML documents.')
 assert 'Choose a tab' not in navigation_html
 assert len(one(directory, 'ri-history-directory').all(lambda item: item.tag == 'a')) == 9
-print('PASS: exact nested parity; 9 static histories / 16 sections / 89 nodes; 6 model nodes; original introduction, diagram and five disclosures; metadata, links and headings; exactly 18 registry destinations and single shared controls on every exhibit.')
+print('PASS: exact nested parity; 9 static histories / 16 sections / 89 nodes; 6 model nodes; original introduction, diagram and five disclosures; metadata, links and headings; exactly 17 registry destinations and single shared controls on every exhibit.')

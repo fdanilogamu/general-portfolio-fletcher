@@ -12,11 +12,10 @@ from site_sources import ROOT, page_sources
 
 HOST = (ROOT / 'CNAME').read_text(encoding='utf-8').strip()
 NS = '{http://www.sitemaps.org/schemas/sitemap/0.9}'
-STATS = '/porpoise/statistics.html'
 EXCLUDED_PATHS = (
     'node_modules', 'audit-output', 'output', 'build', 'scripts', 'tests',
-    'playlist-review', 'porpoise-api', 'Porpoise AI', 'porpoise/verify-site.py',
-    'porpoise/verify-integration.py', 'Gemfile', 'Gemfile.lock', 'package.json',
+    'playlist-review', 'porpoise', '0-porpoise', 'porpoise-api', 'Porpoise AI',
+    'Gemfile', 'Gemfile.lock', 'package.json',
     'package-lock.json', 'babel.config.js', 'README.md', 'RABBIT-HOLE.md',
     'RESIDENT-INVENTOR.md', 'RABBIT-HOLE.html', 'RESIDENT-INVENTOR.html',
     'vendor', 'api', 'vercel.json', 'VERCEL-MIGRATION.md', 'VERCEL-MIGRATION.html',
@@ -70,7 +69,7 @@ def verify(site, base):
     required.update(f'/0-things-i-do-for-fun/spotify/glossary/{p.stem}/'
                     for p in (ROOT / '_glossary').glob('*.md'))
     required.update('/' + p.relative_to(ROOT).as_posix()
-                    for folder in ('0-resources', 'porpoise') for p in (ROOT / folder).rglob('*.pdf'))
+                    for p in (ROOT / '0-resources').rglob('*.pdf'))
 
     expected = set()
     excluded = set()
@@ -91,11 +90,13 @@ def verify(site, base):
         page = Page(path)
         for href in page.links:
             target = urlsplit(urljoin(url, href))
-            if target.hostname in (HOST, 'www.' + HOST) and unquote(target.path) in (
-                    '/index.html', base + '/index.html'):
+            if target.hostname not in (HOST, 'www.' + HOST):
+                continue
+            target_path = unquote(target.path)
+            if target_path in ('/index.html', base + '/index.html'):
                 errors.append(f'{route}: use {base}/ for the homepage instead of {href}')
-        if route == STATS and 'robots' not in page.noindex:
-            errors.append(f'{route}: missing robots noindex in head')
+            if (target_path + '/').startswith(('/porpoise/', base + '/porpoise/')):
+                errors.append(f'{route}: obsolete local Porpoise link {href}')
         if page.noindex or route == '/404.html':
             excluded.add(url)
             continue

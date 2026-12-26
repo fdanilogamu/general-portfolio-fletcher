@@ -36,10 +36,6 @@
     const samePath = path => path === url.pathname || (base && path === base + url.pathname);
     const canonical = destinations.find(entry => samePath(entry.url));
     if (canonical) return canonical.id;
-    // Older sessions stored the former library URL before it became the Porpoise home.
-    if (url.pathname === '/porpoise/' || url.pathname === base + '/porpoise/') {
-      return destinations.find(entry => entry.id === 'porpoise-library')?.id || null;
-    }
     // One-way migration of old query-based history session entries.
     if (url.pathname === base + '/0-about/resident-inventor.html' || url.pathname === '/0-about/resident-inventor.html') {
       const id = url.searchParams.get('history');

@@ -7,6 +7,8 @@
 {%- elsif source.exhibit -%}
   {%- assign exhibit = site.data.rabbit_hole | where: "id", source.exhibit | first -%}
   {{- exhibit.url -}}
+{%- elsif source.porpoise_path -%}
+  {{- site.porpoise_url | append: source.porpoise_path -}}
 {%- elsif source.booking -%}
   {{- site.data.contact.booking_url -}}
 {%- else -%}

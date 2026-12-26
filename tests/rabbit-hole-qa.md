@@ -2,7 +2,7 @@
 
 ## Required automated gates
 
-- Node regression suite: exact 18 approved destinations, valid registry fields and
+- Node regression suite: exact 17 approved destinations, valid registry fields and
   unique IDs/URLs, no automatic eligibility, three complete cycles, equal candidate
   indexing, last-unvisited-current reset, selection-only tracking, stable-ID/legacy
   migration, pending commit/rollback, rapid clicks, blocked storage, permanent
@@ -13,17 +13,16 @@
   original snapshot; every node in actual article HTML; captions, notes, quotes,
   branches, state labels, suppressed returns, metadata, links, headings, diagram
   annotations, original introduction and five explanatory articles; exactly one
-  shared control and registry/script on each of the 18 approved exhibits.
-- Porpoise integration: six downloads, PDFs, assets, anchors, case-study links,
-  history/library links and existing routes. Templated source is no longer
-  byte-compared with generated HTML; the unchanged product behavior and assets
-  remain explicitly checked.
+  shared control and registry/script on each of the 17 approved exhibits.
+- Check the external Porpoise sidebar and directory destinations, case study
+  attribution, and pruning of retired library visits. Run `tests/verify-seo.py`
+  on the generated site to check for obsolete local product links and files.
 
 ## Browser QA
 
 `tests/rabbit-hole-browser.cjs` uses actual generated HTML and existing Playwright
 and Chrome tooling. It checks 1440px, 768px and 390px viewports: 54 history/theme
-combinations and 54 exhibit/control combinations, plus full-cycle uniqueness,
+combinations and 51 exhibit/control combinations, plus full-cycle uniqueness,
 both entry points, refresh, reset, rapid clicks, fresh-tab unlock, unchanged manual
 visit progress, the current-only remainder, JavaScript-disabled histories and index
 fallback, OEI/ECH Back/Forward, breadcrumbs, directory links, redirects, fragment

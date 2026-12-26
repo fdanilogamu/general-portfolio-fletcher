@@ -33,9 +33,11 @@
       {% when 'Article' %}
       "headline": {{ include.title | jsonify }},
       {% if page.project_name %}
+      {%- assign project_url = page.project_url %}
+      {%- if page.project_url_key %}{% assign project_url = site[page.project_url_key] | append: '/' %}{% endif %}
       "about": {
         "@type": "CreativeWork",
-        "@id": {% if page.project_url %}{{ page.project_url | absolute_url | jsonify }}{% else %}{{ page_url | append: '#project' | jsonify }}{% endif %},
+        "@id": {% if project_url %}{{ project_url | absolute_url | jsonify }}{% else %}{{ page_url | append: '#project' | jsonify }}{% endif %},
         "name": {{ page.project_name | jsonify }},
         "creator": { "@id": {{ person_id | jsonify }} }
       },

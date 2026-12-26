@@ -1,3 +1,6 @@
+---
+layout: null
+---
 /*
   Add new entries anywhere in this array. The feed prints the newest date first.
 
@@ -83,7 +86,7 @@ window.NOOK_UPDATES = [
     project: "Porpoise",
     title: "Showed how a project moves through the George ecosystem",
     body: "The new guide follows an idea from a conversation with Gossip George into The Lemonade Economy, where it became a more precise question about why finishing early can feel rewarding. It also explains how specialized collaborators pass along useful context and how I keep work going when a conversation reaches its limit.",
-    url: "https://thestuffihave.online/porpoise/george-ecosystem/",
+    url: {{ site.porpoise_url | append: '/george-ecosystem/' | jsonify }},
     linkLabel: "Explore The George Ecosystem"
   },
   {
@@ -92,7 +95,7 @@ window.NOOK_UPDATES = [
     project: "Porpoise",
     title: "Turned The Frankenessay into a method other writers can try",
     body: "The guide shows how to develop an essay through conversation: decide what the piece needs to say before drafting it, then keep the final edit in your own hands. *The Era of Showing Our Work* gives readers a finished essay to read alongside the method.",
-    url: "https://thestuffihave.online/porpoise/frankenessay/",
+    url: {{ site.porpoise_url | append: '/frankenessay/' | jsonify }},
     linkLabel: "Explore The Frankenessay"
   },
   {
@@ -164,7 +167,7 @@ window.NOOK_UPDATES = [
     project: "Porpoise",
     title: "Showed how to use a stance in an ordinary chat",
     body: "The landing page gained a short workflow for downloading a stance, attaching it to a new conversation, and then starting the work. Readers could see where a stance fits into a conversation they already know how to have.",
-    url: "https://thestuffihave.online/porpoise/stance-library/#how-to",
+    url: {{ site.porpoise_url | append: '/stance-library/#how-to' | jsonify }},
     linkLabel: "Explore Porpoise stances"
   },
   {

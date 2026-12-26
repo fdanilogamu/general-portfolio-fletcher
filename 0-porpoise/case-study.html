@@ -2,7 +2,7 @@
 layout: default
 schema_type: Article
 project_name: Porpoise
-project_url: /porpoise/
+project_url_key: porpoise_url
 title: Porpoise
 description: How I built The Stance Library and The Frankenessay, and what I’m learning about keeping a group of AI collaborators useful over time.
 permalink: /0-about/porpoise-ai-case-study.html
@@ -15,7 +15,7 @@ permalink: /0-about/porpoise-ai-case-study.html
     <p>Using AI with a purpose.</p>
     <p>Porpoise is where I turn the ways I work with AI into things other people can try. It started with six instructions for how an assistant should behave in a conversation. It now includes a way to develop an essay through conversation, and I’m writing about what it takes to keep a group of specialized AI collaborators useful over time.</p>
     <p>Created by Fletcher Galeano, Resident Inventor</p>
-    <p><strong><a href="{{ '/porpoise/' | relative_url }}">Explore Porpoise <span aria-hidden="true">→</span></a></strong></p>
+    <p><strong><a href="{{ site.porpoise_url | escape }}/">Explore Porpoise <span aria-hidden="true">→</span></a></strong></p>
   </header>
 
   <section>
@@ -27,11 +27,11 @@ permalink: /0-about/porpoise-ai-case-study.html
   <section>
     <h2>What Porpoise includes</h2>
     <div class="case-rule-block">
-      <h3><a href="{{ '/porpoise/stance-library/' | relative_url }}">The Stance Library</a></h3>
+      <h3><a href="{{ site.porpoise_url | escape }}/stance-library/">The Stance Library</a></h3>
       <p>Six free, downloadable YAML files you can give to an assistant you already use: Archivist, Challenger, Confidante, The Drafter, Explorer, and Panic Room. Each one specifies what the assistant should pay attention to, what it should do, and where it should hold back. Explorer leaves room for an unfinished thought. The Drafter gives a piece of writing a sequence to move through, with the person using it deciding when to advance.</p>
     </div>
     <div class="case-rule-block">
-      <h3><a href="{{ '/porpoise/frankenessay/' | relative_url }}">The Frankenessay</a></h3>
+      <h3><a href="{{ site.porpoise_url | escape }}/frankenessay/">The Frankenessay</a></h3>
       <p>I want to write an essay; I don’t want to feel like I’m writing an essay while I’m writing the essay. The Frankenessay gives me a way to talk through an idea first, choose the thoughts I want the essay to carry, and develop them before I work on the prose. I work with AI one beat at a time, then edit the assembled piece myself. Choosing the beats before growing them came out of a draft I abandoned: the individual observations were good, but I’d developed them before deciding what argument they belonged to.</p>
     </div>
     <div class="case-rule-block">
@@ -44,7 +44,7 @@ permalink: /0-about/porpoise-ai-case-study.html
     <h2>What testing taught me</h2>
     <p>I’ve tried the stances in conversations with ChatGPT and Claude and revised them when the assistant took an instruction differently than I meant it. In one Claude trial of The Drafter, the assistant read a whole draft and distinguished deliberate repetition from a rhetorical habit before redrafting. That was useful evidence that the sequence could work in that conversation. It wasn’t a benchmark or a guarantee that another model would follow it the same way.</p>
     <p>The design question I keep coming back to is where my judgment belongs. When I’m exploring, I want to decide when I’m done exploring. When I’m writing, I want to decide what the piece says. And when I hand work to another collaborator, I want it to understand why I left it where I did. Porpoise gives me ways to make those choices explicit.</p>
-    <p><strong><a href="{{ '/porpoise/' | relative_url }}">Explore Porpoise <span aria-hidden="true">→</span></a></strong></p>
+    <p><strong><a href="{{ site.porpoise_url | escape }}/">Explore Porpoise <span aria-hidden="true">→</span></a></strong></p>
     <p><a href="{{ '/resident-inventor/histories/porpoise/' | relative_url }}">Explore the Porpoise invention history →</a></p>
     <p class="case-return"><a href="{{ '/0-about/resident-inventor.html' | relative_url }}">← Back to Resident Inventor</a></p>
   </section>

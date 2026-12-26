@@ -1,6 +1,7 @@
 markdown: kramdown
 url: "https://thestuffihave.online"
 baseurl: ""
+porpoise_url: "https://porpoise-lac.vercel.app"
 collections:
   glossary:
     output: true
@@ -34,5 +35,4 @@ exclude:
   - tests
   - porpoise-api
   - "Porpoise AI"
-  - porpoise/verify-site.py
-  - porpoise/verify-integration.py
+  - porpoise

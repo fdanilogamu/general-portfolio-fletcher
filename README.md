@@ -56,31 +56,21 @@ GitHub Pages
 ```
 Intentionally lightweight.
 
-Porpoise starts at `/porpoise/` (`0-porpoise/index.html`). The original collection lives at `/porpoise/stance-library/`. Older section links such as `/porpoise/#demo` open the matching library tab. The case study keeps the default portfolio layout and its existing `/0-about/porpoise-ai-case-study.html` URL. The six YAML downloads, PDF, and browser scripts remain in `porpoise/`. The `Porpoise AI/` authoring folder is excluded from deployment.
-
-To add a Porpoise offering, create a page in `0-porpoise/` with `layout: porpoise`, an explicit permalink, a numeric `porpoise_order`, `title`, `description`, `supporting`, and `cta`. Its body defines the exhibition. The home page and shared navigation discover the page automatically. The optional `icon` can be `books`, `pen`, `network` or `telescope` and defaults to concentric rings.
-
-The Frankenessay uses `0-porpoise/frankenessay.html` with its approved text and process diagram in `_includes/porpoise/frankenessay/`. Its five sections use the shared Porpoise tabs. In `guide.md`, keep only the instructions inside each captured blockquote. The shared `instructions.html` component and `porpoise/frankenessay.js` copy those paragraphs with blank lines between them. The final section, `practice.md`, links to the published essay.
-
-The George Ecosystem lives at `/porpoise/george-ecosystem/`. Its three tabs are defined in `0-porpoise/george-ecosystem.html`. To extend How it works, append the approved heading to `topics` and add its Markdown body to `_includes/porpoise/george-ecosystem/` using the slug of the heading as the filename. For example, George Prime uses `george-prime.md`. The topic list supplies both the subsection headings and their navigation links. For another top-level section, add a tab and a matching panel, then update `supporting`.
-
-The Richard Methodology lives at `/porpoise/richard-methodology/`. The `sections` list in `0-porpoise/richard-methodology.html` supplies the tab labels and reading order. For each approved section, add its title to the list and save the Markdown in `_includes/porpoise/richard-methodology/`. The title's slug identifies the panel and names its file. Give its heading a separate ID, as in `## Meet Richard {#meet-richard-title}`. Keep each set of three questions in one paragraph with two trailing spaces for each hard break.
-
-For an announcement without a destination, add an entry with `forthcoming: true` under `upcoming_offerings` in `0-porpoise/index.html`. Remove that entry when adding the offering page. On an existing offering, `forthcoming: true` displays a non-linked card, omits the route from navigation and the sitemap, and marks it noindex.
-
-Build with `bundle exec jekyll build`. Check the product site's anchors, stance versions, and HTTP downloads with `python verify-site.py` from `porpoise/`. GitHub Pages builds and deploys automatically on a push to `main` through `.github/workflows/pages.yml`. The product page uses external Google Fonts; it has system-font fallbacks.
+Build with `bundle exec jekyll build`. GitHub Pages builds and deploys automatically on a push to `main` through `.github/workflows/pages.yml`.
 
 Resident Inventor histories are rendered from one structured dataset into nine ordinary Jekyll pages; see [RESIDENT-INVENTOR.md](RESIDENT-INVENTOR.md). Rabbit Hole membership is explicitly curated in `_data/rabbit_hole.json`; see [RABBIT-HOLE.md](RABBIT-HOLE.md). Run `node --test tests/rabbit-hole.test.cjs` and, after building, `python tests/verify-resident-inventor.py --site _site`. Both regression and generated-output validation are required before CI deploys.
 
-Run `python porpoise/verify-integration.py` to check source routes, or add `--site _site` to verify built output. Source checks resolve explicit permalinks; generated-output checks use the actual published files. The deployment workflow runs this check after Jekyll builds and before uploading the site. It verifies product links, anchors, HTTP downloads, and asset bytes; templated source HTML is not compared directly to generated HTML.
+## Porpoise
 
-Run `node tests/porpoise-browser.cjs` against the built site for responsive layout, keyboard, history, disclosure, deep link and download checks. As with the Rabbit Hole browser test, `SITE_DIR`, `PLAYWRIGHT_MODULE` and `BROWSER_EXECUTABLE` can point to existing local tools and output. The test intercepts API requests to avoid recording test downloads.
+The portfolio keeps the [case study](0-porpoise/case-study.html) at `/0-about/porpoise-ai-case-study.html` and the invention history at `/resident-inventor/histories/porpoise/`. The product and its API belong to the separate Porpoise repository. The portfolio provides no product pages or redirects. The historical `Porpoise AI/` authoring folder stays excluded.
 
-The independent download-counting API lives in `porpoise-api/`, excluded from Jekyll. Deploy it as a separate Vercel project with **Root Directory `porpoise-api`**; see [API setup instructions](porpoise-api/README.md). The frontend configuration in `porpoise/api-config.js` enables the verified production API. Original static YAML URLs remain available, with fallback on normal download clicks if the API fails. Aggregate statistics are available at `/porpoise/statistics.html` without a navigation link.
+`porpoise_url` in `_config.yml` holds the standalone site's HTTPS origin without a trailing slash. Before publishing an origin change, verify the standalone routes, deep links and API configuration in the Porpoise project. Rebuild and rerun the portfolio checks.
+
+Product links use `porpoise_path` in `_data/destinations.yml`. Jekyll combines each path with `site.porpoise_url`. The case study, related links, structured data and Show & Tell feed use the same setting.
 
 ## Sitemap and indexing checks
 
-`sitemap.xml` uses Jekyll to list public HTML pages, published collections and PDFs. It omits modification dates because the checkout and build timestamps do not track content edits. Keep development material in the excluded directories listed in `_config.yml`. A page that should stay public but outside search results needs both a `noindex` robots tag and `sitemap: false` in its front matter, as in `0-porpoise/statistics.html`.
+`sitemap.xml` uses Jekyll to list public HTML pages, published collections and PDFs. It omits modification dates because the checkout and build timestamps do not track content edits. Keep development material in the excluded directories listed in `_config.yml`. A page that should stay public but outside search results needs both a `noindex` robots tag and `sitemap: false` in its front matter.
 
 The shared layouts include `_includes/canonical.html`. Include it once in the head of each standalone public page. Use `{{ '/' | relative_url }}` for home links and keep existing permalinks when moving source files.
 
@@ -103,7 +93,7 @@ The `0-` prefix intentionally groups visitor-facing page directories at the top 
 | `0-experience/` | Professional experience, earlier jobs, job-search pages, release notes |
 | `0-resident-inventor/` | Introduction, brand guidelines, nine history route pages |
 | `0-software-and-ai/` | Custom Software Builder, AI collaboration, LemonlessTMS case study |
-| `0-porpoise/` | Porpoise home, offerings, case study, statistics page |
+| `0-porpoise/` | Porpoise case study |
 | `0-teaching-and-learning/` | Inglés Rebelde and its calculator |
 | `0-writing-and-publications/` | Technical Writing Samples and Favorite Musings. Append posts to `_data/favorite_musings.yml` in order, oldest first. |
 | `0-music-and-mischief/` | Playlist pages and Prison Planet |
@@ -127,13 +117,12 @@ After a Jekyll build, run `python tests/verify-resident-inventor.py --site _site
 
 Existing static files stay at established source paths so ordinary Jekyll builds publish their original URLs. There is no custom asset-copying step.
 
-- `porpoise/`: authoritative `stances/*.yaml`, supporting PDF, browser scripts, verification scripts. The API still reads this stance directory.
 - `show-and-tell/`: `updates.js` feed data and `assets/` renderer/styles. Its moved page still publishes at `/show-and-tell/`, so relative references work unchanged.
 - `0-about/js/`: AI collaboration and Resident Inventor scripts.
 - `0-resources/`: résumé and technical-writing PDFs. This is now an asset-only compatibility directory.
 - `images/`, `static/`, root CSS files, and `favicon.ico`: existing public images, shared runtime assets, and styles.
 
-Keep shared structured content in `_data`, reusable fragments in `_includes`, and page shells in `_layouts`. The API, tests, `.github/workflows`, and other development material remain outside the page grouping. Generated `_site`, `build`, `output`, dependencies, historical authoring material, and existing QA artifacts were not reorganized or cleaned up in the page migration.
+Keep shared structured content in `_data`, reusable fragments in `_includes`, and page shells in `_layouts`. Tests, `.github/workflows`, and other development material remain outside the page grouping. Generated `_site`, `build`, `output`, dependencies, historical authoring material, and existing QA artifacts were not reorganized or cleaned up in the page migration.
 
 ### HTML and Markdown companions
 

@@ -31,7 +31,7 @@ function overlap(a,b){return a.x<b.x+b.width-1&&b.x<a.x+a.width-1&&a.y<b.y+b.hei
     await tab.getByRole('button',{name:'Enter the Rabbit Hole',exact:true}).focus();await tab.keyboard.press('Enter');
     await tab.waitForURL(url=>url.pathname!=='/0-about/ideas.html');await tab.waitForLoadState('load');
     const selected=[new URL(tab.url()).pathname];
-    for(let i=1;i<18;i++){
+    for(let i=1;i<registry.length;i++){
       if(i%2===0)await tab.goto(origin+'/0-about/ideas.html');
       const previous=tab.url();
       const control=i%2===0?'[aria-label="Enter the Rabbit Hole"]':'.rabbit-hole-nav';
@@ -55,7 +55,7 @@ function overlap(a,b){return a.x<b.x+b.width-1&&b.x<a.x+a.width-1&&a.y<b.y+b.hei
     await tab.reload();const current=tab.url();await tab.locator('.rabbit-hole-nav').click();
     await tab.waitForURL(url=>url.href!==current);await tab.waitForLoadState('load');
     assert.equal(await tab.evaluate(()=>JSON.parse(sessionStorage.getItem('rabbit-hole-session')).visited.length),1);
-    console.log('PASS browser: 18-destination cycle, both entry controls, refresh, reset, rapid clicks, fresh-tab unlock, manual browsing unchanged, current-only remainder');
+    console.log('PASS browser: '+registry.length+'-destination cycle, both entry controls, refresh, reset, rapid clicks, fresh-tab unlock, manual browsing unchanged, current-only remainder');
 
     fs.mkdirSync(artifacts,{recursive:true});let historyChecks=0,controlChecks=0;
     for(const width of [1440,768,390]){

@@ -12,7 +12,7 @@ const excluded = ['/0-resources/oei.html','/0-about/porpoise-ai-case-study.html'
   '/0-about/mindsystem.html','/0-about/resident-inventor.html','/site-navigation.html',
   '/resident-inventor/brand-guidelines/','/release-notes/','/porpoise/statistics.html'];
 const expectedIds = ['lemonade-economy','oei','dream-machine','anchorpoint','way-they-see-it','ech',
-  'porpoise','cyoa','inventors-lab','lemonless-tms-case-study','prison-planet','porpoise-library',
+  'porpoise','cyoa','inventors-lab','lemonless-tms-case-study','prison-planet',
   'ingles-rebelde','ai-collaboration','technical-writing-samples','job-search-timeline',
   'job-search-lessons','show-and-tell-nook'];
 const fileFor = sourceFor;
@@ -25,7 +25,7 @@ function assertSingleControls(html, entryCount = 0) {
 
 test('registry exactly matches approved membership; valid unique IDs, titles, canonical paths and statuses', () => {
   assert.deepEqual(ids.slice().sort(),expectedIds.slice().sort());
-  assert.equal(destinations.length,18);
+  assert.equal(destinations.length,17);
   assert.equal(new Set(registry.map(entry=>entry.id)).size,registry.length);
   assert.equal(new Set(registry.map(entry=>normalize(entry.url))).size,registry.length);
   for (const entry of registry) {
@@ -87,14 +87,22 @@ test('legacy URL state migrates to IDs, deduplicates and prunes removed/unapprov
   const old='/0-about/resident-inventor.html?history=porpoise';
   const state=cleanState(destinations,{visited:[old,'porpoise',destinations[6].url,'/porpoise/index.html',...excluded],
     previous:'/0-about/resident-inventor.html?history=oei',pending:{destination:old,visited:[old]}});
-  assert.deepEqual(state.visited,['porpoise','porpoise-library']);
+  assert.deepEqual(state.visited,['porpoise']);
   assert.equal(state.previous,'oei');assert.equal(state.pending.destination,'porpoise');
   assert.deepEqual(state.pending.visited,['porpoise']);assert.equal(state.version,2);
   assert.equal(cleanState(destinations,{pending:{destination:'/gone'}}).pending,null);
   assert.deepEqual(cleanState(destinations,{visited:'broken'}).visited,[]);
   const prefixed=destinations.map(entry=>({...entry,url:'/portfolio'+entry.url}));
   assert.equal(identify(prefixed,old,'/portfolio'),'porpoise');
-  assert.equal(identify(prefixed,'/porpoise/index.html','/portfolio'),'porpoise-library');
+  assert.equal(identify(prefixed,'/porpoise/index.html','/portfolio'),null);
+});
+
+test('retired library IDs and URLs drop out of existing sessions without losing local progress', () => {
+  for (const retired of ['porpoise-library','/porpoise/','/porpoise/stance-library/']) {
+    const state=cleanState(destinations,{visited:['oei',retired,'porpoise'],previous:retired,
+      pending:{destination:retired,visited:['oei',retired]}});
+    assert.deepEqual(state,{version:2,visited:['oei','porpoise'],previous:null,pending:null});
+  }
 });
 
 test('normalization handles aliases, fragments and query order but rejects external paths', () => {
@@ -124,7 +132,7 @@ function harness(local=new Map(),storage=new Map(),options={}){
 test('selection reservations commit only on arrival; cycles and unlock survive refresh', () => {
   const local=new Map(),storage=new Map();let loaded=harness(local,storage);
   assert.equal(loaded.button.hidden,true);
-  for(let i=0;i<18;i++){
+  for(let i=0;i<ids.length;i++){
     loaded.click();assert.equal(JSON.parse(storage.get('rabbit-hole-session')).visited.length,i);
     loaded=harness(local,storage,{route:loaded.navigations[0]});
     assert.equal(JSON.parse(storage.get('rabbit-hole-session')).visited.length,i+1);
@@ -143,7 +151,7 @@ test('selection reservations commit only on arrival; cycles and unlock survive r
 test('manual arrivals do not change tour progress; pageshow restores controls', () => {
   const local=new Map([['rabbit-hole-unlocked','true']]);
   const storage=new Map([['rabbit-hole-session',JSON.stringify({visited:['oei'],previous:'oei'})]]);
-  const loaded=harness(local,storage,{route:'/porpoise/'});
+  const loaded=harness(local,storage,{route:'/0-about/porpoise-ai-case-study.html'});
   assert.deepEqual(JSON.parse(storage.get('rabbit-hole-session')).visited,['oei']);
   loaded.button.hidden=true;loaded.events.pageshow();assert.equal(loaded.button.hidden,false);
   assert.deepEqual(JSON.parse(storage.get('rabbit-hole-session')).visited,['oei']);

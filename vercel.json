@@ -6,13 +6,8 @@
   "outputDirectory": "_site",
   "redirects": [
     {
-      "source": "/:page(favorite-musings|make-it-loud|porpoise|release-notes|show-and-tell)",
+      "source": "/:page(favorite-musings|make-it-loud|release-notes|show-and-tell)",
       "destination": "/:page/",
-      "statusCode": 301
-    },
-    {
-      "source": "/porpoise/:page(contact|frankenessay|george-ecosystem|richard-methodology|stance-library|why-care)",
-      "destination": "/porpoise/:page/",
       "statusCode": 301
     },
     {
@@ -32,7 +27,7 @@
       "destination": "/:page.html"
     },
     {
-      "source": "/:section(0-about|0-experience|0-resources|0-things-i-do-for-fun|favorite-musings|make-it-loud|porpoise|release-notes|resident-inventor|show-and-tell)/:page([a-z0-9_/-]*[a-z0-9_-])",
+      "source": "/:section(0-about|0-experience|0-resources|0-things-i-do-for-fun|favorite-musings|make-it-loud|release-notes|resident-inventor|show-and-tell)/:page([a-z0-9_/-]*[a-z0-9_-])",
       "destination": "/:section/:page.html"
     }
   ]
