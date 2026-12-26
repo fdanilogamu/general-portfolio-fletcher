@@ -1,0 +1,268 @@
+# Stable navigation IDs. Resolve public routes via url, exhibit, history or booking.
+# A fragment adds a section to a parent destination.
+home:
+  title: Home
+  url: "/"
+about:
+  title: About
+  url: "/0-about/intro.html"
+navigation:
+  title: Site Navigation
+  url: "/site-navigation.html"
+tldr:
+  title: TL;DR
+  url: "/0-about/ideas.html"
+professional-questions:
+  title: The questions you may be asking if you need me
+  url: "/0-about/questions.html"
+fletcher-lite:
+  title: Fletcher Lite
+  url: https://fdanilogamu.github.io/fletcherlite/
+collaborate:
+  title: You want my brain to participate in something you're doing
+  url: "/0-about/creative-collaboration.html"
+marketing:
+  title: Man, I wanna market something cool.
+  url: "/make-it-loud/"
+products:
+  title: What I Sell
+  url: "/0-about/what-i-sell.html"
+work-style:
+  title: What It's Like to Work With Me
+  url: "/0-about/mindsystem.html"
+testimonials:
+  title: Testimonials
+  url: "/0-about/testimonials.html"
+inventor:
+  title: 'Resident Inventor: Model & Histories'
+  url: "/0-about/resident-inventor.html"
+connections:
+  title: Follow a question
+  parent: inventor
+  fragment: connections
+brand:
+  title: Resident Inventor Brand Guidelines
+  url: "/resident-inventor/brand-guidelines/"
+oei:
+  title: Operational Entropy Index
+  url: https://operationalentropy.com/
+methodology:
+  title: About the methodology
+  url: https://operationalentropy.com/about/operational-entropy-index/
+forensics:
+  title: Operational Forensics
+  url: https://operationalentropy.com/about/
+oei-background:
+  title: How the consultancy became a public reference
+  url: https://operationalentropy.com/about/history/
+lemonade:
+  title: The Lemonade Economy
+  url: https://lemonadeeconomy.online/
+perspectives:
+  title: Why the two perspectives differ
+  url: https://lemonadeeconomy.online/why-the-perspectives-differ
+lemonless-study:
+  title: 'LemonlessTMS: Case Study'
+  exhibit: lemonless-tms-case-study
+history-dream-machine:
+  title: Dream Machine
+  history: dream-machine
+builder:
+  title: Custom Software Builder
+  url: "/0-about/custom-software-builder.html"
+ai-collaboration:
+  title: How I Collaborate With AI
+  exhibit: ai-collaboration
+lemonless:
+  title: LemonlessTMS
+  url: https://lemonadeeconomy.online/lemonless-tms
+invisible-load:
+  title: Invisible Load Calculator
+  parent: lemonless
+  fragment: invisible-load-calculator
+buy-lemonless:
+  title: LemonlessTMS — Get the software
+  url: https://fletchergaleano.gumroad.com/l/lemonlesstms
+porpoise-study:
+  title: 'Porpoise: Case Study'
+  url: "/0-about/porpoise-ai-case-study.html"
+porpoise:
+  title: Porpoise
+  url: "/porpoise/"
+why-porpoise:
+  title: Why should I care about Porpoise?
+  url: "/porpoise/why-care/"
+stances:
+  title: The Stance Library
+  exhibit: porpoise-library
+how-to:
+  title: How to use a stance
+  parent: stances
+  fragment: how-to
+frankenessay:
+  title: The Frankenessay
+  url: "/porpoise/frankenessay/"
+george:
+  title: The George Ecosystem
+  url: "/porpoise/george-ecosystem/"
+richard:
+  title: The Richard Methodology
+  url: "/porpoise/richard-methodology/"
+porpoise-contact:
+  title: Get in touch
+  url: "/porpoise/contact/"
+hiring:
+  title: Entropy Compatible Hiring
+  url: https://operationalentropy.com/entropy-compatible-hiring/
+contribution-mapping:
+  title: Existing Employee Contribution Mapping
+  parent: hiring
+  fragment: contribution-mapping-title
+hiring-release:
+  title: Version 1.0.0 release note
+  parent: nook
+  fragment: ech-release-1-0-0
+quit:
+  title: Should I Quit? Calculator
+  url: https://fletchergaleano.gumroad.com/l/shouldiquit
+ingles:
+  title: Inglés Rebelde
+  exhibit: ingles-rebelde
+emphasis:
+  title: How emphasis changes the meaning of a sentence
+  parent: ingles
+  fragment: enfasis
+eafit:
+  title: Teaching and teacher training at EAFIT
+  url: "/0-experience/jobs-prior-to-2020/eafit.html"
+substack:
+  title: Longer Thoughts (Substack)
+  url: https://fletchergaleano.substack.com/
+musings:
+  title: Favorite Musings
+  url: "/favorite-musings/"
+toddler:
+  title: The Toddler in The Machine
+  url: https://ttitmnabyco.substack.com/p/how-do-you-prepare-a-child-for-a
+pantry:
+  title: Pantry Behavior
+  url: https://www.amazon.com/Pantry-Behavior-Relax-Youre-failing-ebook/dp/B0GQQZ2J61/
+letters:
+  title: Letters to a Living Ghost
+  url: https://a.co/d/0e7aaz7M
+samples:
+  title: Technical Writing Samples
+  exhibit: technical-writing-samples
+sales-orders:
+  title: Sales Order Workflow Documentation (PDF)
+  url: "/0-resources/technical-writing-samples/sales_orders.pdf"
+cybersecurity:
+  title: Cybersecurity Installation Guide (PDF)
+  url: "/0-resources/technical-writing-samples/airgap_installation_guide.pdf"
+customer-accounts:
+  title: Customer Account Management Guide (PDF)
+  url: "/0-resources/technical-writing-samples/customer_accounts.pdf"
+disaster-recovery:
+  title: Disaster Recovery Troubleshooting Guide (PDF)
+  url: "/0-resources/technical-writing-samples/failover_recovery.pdf"
+playlists:
+  title: Playlist Journey
+  url: "/0-things-i-do-for-fun/spotify/spotify.html"
+glossary:
+  title: The Glossary
+  url: "/0-things-i-do-for-fun/spotify/glossary/"
+word-web:
+  title: Word Web
+  url: "/0-things-i-do-for-fun/spotify/word-web.html"
+energy:
+  title: Browse by energy
+  url: "/0-things-i-do-for-fun/spotify/energy.html"
+lab:
+  title: Inventor’s Lab
+  url: https://inventors-lab.vercel.app/index.html
+prison:
+  title: "“Prison Planet”"
+  exhibit: prison-planet
+someone:
+  title: Someone Was Here
+  url: https://someone-was-here-five.vercel.app/
+coupa:
+  title: Coupa
+  url: "/0-experience/coupa.html"
+qount:
+  title: Qount
+  url: "/0-experience/qount.html"
+superna:
+  title: Superna
+  url: "/0-experience/superna.html"
+traze:
+  title: Traze
+  url: "/0-experience/traze.html"
+twl:
+  title: TWL
+  url: "/0-experience/twl.html"
+earlier-jobs:
+  title: Jobs prior to 2020
+  url: "/0-experience/jobs-prior-to-2020/old_jobs.html"
+fig-tree:
+  title: Fig Tree
+  url: "/0-experience/jobs-prior-to-2020/figtree.html"
+coltejer:
+  title: Coltejer
+  url: "/0-experience/jobs-prior-to-2020/coltejer.html"
+friendcodes:
+  title: Friendcodes
+  url: "/0-experience/jobs-prior-to-2020/friendcodes.html"
+stories:
+  title: Knowledge Architecture Stories
+  url: https://fdanilogamu.github.io/fletcherlite/knowledge-architecture-stories.html
+job-search:
+  title: My Recent Job Search
+  exhibit: job-search-timeline
+job-lessons:
+  title: Job-search lessons
+  exhibit: job-search-lessons
+consulting:
+  title: Historical consulting offer
+  url: "/0-about/hireme.html"
+nook:
+  title: Show & Tell Nook
+  exhibit: show-and-tell-nook
+swipet:
+  title: Swipet · From pet matches to shelter inquiries
+  parent: nook
+  fragment: swipet-adoption-inquiries
+invisible-update:
+  title: Invisible Load · From spreadsheet to a local app
+  parent: nook
+  fragment: invisible-load-local-app
+releases:
+  title: Release notes
+  url: "/release-notes/"
+resume:
+  title: Professional Background (PDF)
+  url: "/0-resources/Fletcher_Galeano_Knowledge_Leader.pdf"
+gumroad:
+  title: My Gumroad Products
+  url: https://fletchergaleano.gumroad.com/
+contact:
+  title: Contact
+  booking: true
+histories:
+  parent: inventor
+  fragment: invention-paths
+  title: Invention histories
+stance-examples:
+  parent: stances
+  fragment: demo
+  title: Porpoise’s conversation examples
+history-anchorpoint:
+  history: anchorpoint
+history-cyoa:
+  history: cyoa
+history-lemonade-economy:
+  history: lemonade-economy
+history-way-they-see-it:
+  history: way-they-see-it
+history-oei:
+  history: oei

@@ -1,6 +1,8 @@
+{% unless page.navigation_view %}
 <button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false">
   <span class="mobile-menu-icon" aria-hidden="true"></span><span>Menu</span>
 </button>
+{% endunless %}
 <nav class="sidebar" id="site-sidebar" aria-label="Portfolio navigation">
   <h2>Navigation</h2>
   {% for category in site.data.navigation %}
@@ -30,6 +32,7 @@
     {% unless category.sidebar %}</details>{% endunless %}
   {% endfor %}
 </nav>
+{% unless page.navigation_view %}
 <script>
   const mobileMenuToggle = document.querySelector('.mobile-menu-toggle');
   const siteSidebar = document.getElementById('site-sidebar');
@@ -60,3 +63,4 @@
     if (event.matches) setMobileMenu(false);
   });
 </script>
+{% endunless %}

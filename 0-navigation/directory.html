@@ -1,0 +1,49 @@
+---
+layout: navigation
+navigation_view: directory
+navigation_order: 3
+permalink: /navigation/directory/
+content_h1: true
+title: The directory
+invitation: Browse the complete collection by category.
+introduction: Already know what you're looking for? Here's everything, organized by category.
+illustration: archives
+description: Browse Fletcher Galeano’s inventions, software, AI projects, teaching, writing, music, experience, updates and contact information.
+schema_type: CollectionPage
+---
+<div id="directory">
+  <div class="directory-columns">
+    <div class="directory-index">
+      <div class="directory-tools" hidden>
+        <div role="search">
+          <label for="directory-search">Search the directory</label>
+          <input type="search" id="directory-search" placeholder="Try Porpoise or résumé" autocomplete="off" aria-controls="directory-entries">
+        </div>
+        <button type="button" data-expand>Expand all</button>
+        <button type="button" data-collapse>Collapse all</button>
+      </div>
+      <p role="status" id="directory-status"></p>
+      <nav class="navigation-jumps" aria-label="Directory categories">
+        {% for category in site.data.navigation %}
+          <a href="#directory-{{ category.id }}">{{ category.title | escape }}</a>
+        {% endfor %}
+      </nav>
+    </div>
+    <div id="directory-entries">
+      {% for category in site.data.navigation %}
+        <details class="navigation-category" id="directory-{{ category.id }}">
+          <summary><h2 id="category-{{ category.id }}">{{ category.title | escape }}</h2></summary>
+          {% for group in category.groups %}
+            <section id="{{ group.id }}" aria-labelledby="{{ group.id }}-title">
+              <h3 id="{{ group.id }}-title">{{ group.title | escape }}</h3>
+              {% include navigation/directory-list.html items=group.items %}
+            </section>
+          {% else %}
+            {% include navigation/directory-list.html items=category.items %}
+          {% endfor %}
+          <a class="directory-return" href="#directory">All categories <span aria-hidden="true">↑</span></a>
+        </details>
+      {% endfor %}
+    </div>
+  </div>
+</div>

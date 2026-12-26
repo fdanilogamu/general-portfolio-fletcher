@@ -1,7 +1,7 @@
 {% for item in include.items %}
   {% unless item.sidebar == false %}
-    {% assign href = item.url %}
-    {% if item.booking %}{% assign href = site.data.contact.booking_url %}{% endif %}
-    <li><a href="{{ href | relative_url | escape }}">{% if item.emphasis %}<strong>{% endif %}{{ item.sidebar_title | default: item.title | escape }}{% if item.emphasis %}</strong>{% endif %}</a></li>
+    {% assign destination = site.data.destinations[item.ref] %}
+    {% capture href %}{% include navigation/url.html ref=item.ref %}{% endcapture %}
+    <li><a href="{{ href | relative_url | escape }}">{% if item.emphasis %}<strong>{% endif %}{{ item.sidebar_title | default: item.title | default: destination.title | escape }}{% if item.emphasis %}</strong>{% endif %}</a></li>
   {% endunless %}
 {% endfor %}

@@ -1,5 +1,12 @@
-{%- if include.url contains '://' -%}
-  <a href="{{ include.url | escape }}" aria-describedby="external-link-description">{{ include.title | escape }}<span class="navigation-external-icon" aria-hidden="true"></span></a>
+{%- assign destination = site.data.destinations[include.item.ref] -%}
+{%- capture href -%}{% include navigation/url.html ref=include.item.ref %}{%- endcapture -%}
+{%- assign label = include.item.title | default: destination.title -%}
+{%- if destination.history and label == nil -%}
+  {%- assign record = site.data.resident_inventor | where: "id", destination.history | first -%}
+  {%- assign label = record.title -%}
+{%- endif -%}
+{%- if href contains '://' -%}
+  <a href="{{ href | escape }}" aria-describedby="external-link-description">{{ label | escape }}<span class="navigation-external-icon" aria-hidden="true"></span></a>
 {%- else -%}
-  <a href="{{ include.url | relative_url | escape }}">{{ include.title | escape }}</a>
+  <a href="{{ href | relative_url | escape }}">{{ label | escape }}</a>
 {%- endif -%}

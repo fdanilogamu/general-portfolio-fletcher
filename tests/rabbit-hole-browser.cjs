@@ -13,7 +13,7 @@ function overlap(a,b){return a.x<b.x+b.width-1&&b.x<a.x+a.width-1&&a.y<b.y+b.hei
     const route=decodeURIComponent(new URL(req.url,'http://localhost').pathname);
     const file=path.resolve(output,'.'+(route.endsWith('/')?route+'index.html':route));
     if(!file.startsWith(output+path.sep)||!fs.existsSync(file)){res.writeHead(404);res.end();return;}
-    res.setHeader('Content-Type',({'.html':'text/html','.js':'application/javascript','.css':'text/css','.json':'application/json','.svg':'image/svg+xml','.png':'image/png'})[path.extname(file)]||'application/octet-stream');
+    res.setHeader('Content-Type',({'.html':'text/html','.js':'application/javascript','.css':'text/css','.json':'application/json','.svg':'image/svg+xml','.png':'image/png','.webp':'image/webp'})[path.extname(file)]||'application/octet-stream');
     res.end(fs.readFileSync(file));
   });
   await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
@@ -119,29 +119,38 @@ function overlap(a,b){return a.x<b.x+b.width-1&&b.x<a.x+a.width-1&&a.y<b.y+b.hei
         assert.ok(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Resident Inventor overflow');
         await tab.screenshot({path:path.join(artifacts,width+'-'+theme+'-index.png'),animations:'disabled'});
         await tab.goto(origin+'/site-navigation.html');
+        const entrances=tab.locator('.entrances a');
+        assert.equal(await entrances.count(),3);
+        assert.equal(await tab.locator('.sidebar').isVisible(),false);
+        assert.equal(await tab.locator('.rabbit-hole-nav').isVisible(),true);
+        const columns=await entrances.evaluateAll(items=>new Set(items.map(item=>item.getBoundingClientRect().left)).size);
+        assert.equal(columns,width>760?3:1);
+        assert.ok(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'landing overflow');
+        await tab.screenshot({path:path.join(artifacts,width+'-'+theme+'-navigation.png'),animations:'disabled'});
+        await entrances.first().press('Enter');
+        await tab.waitForURL('**/navigation/start/');
         const cards=tab.locator('.navigation-path');
         assert.equal(await cards.count(),9);
-        const columns=await cards.evaluateAll(items=>new Set(items.map(item=>item.getBoundingClientRect().left)).size);
-        assert.equal(columns,width===1440?2:1);
         const grid=await tab.locator('.navigation-paths').boundingBox();
         for(const card of [cards.nth(7),cards.nth(8)]){
           assert.equal((await card.boundingBox()).width,grid.width,'Collaboration card should span the grid');
         }
         assert.ok(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'navigation overflow');
-        await tab.screenshot({path:path.join(artifacts,width+'-'+theme+'-navigation.png'),animations:'disabled'});
+        await cards.nth(7).locator('summary').press('Space');
         await cards.nth(7).locator('a').click();
         await tab.waitForURL('**/0-about/creative-collaboration.html');
         assert.ok(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'collaboration overflow');
         const contact=await tab.locator('.sidebar').getByRole('link',{name:'Contact',exact:true,includeHidden:true}).getAttribute('href');
         assert.equal(await tab.locator('article a').getAttribute('href'),contact);
         await tab.goBack();
+        await cards.nth(8).locator('summary').press('Enter');
         await cards.nth(8).locator('a').click();
         await tab.waitForURL('**/make-it-loud/');
         assert.ok(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'marketing invitation overflow');
         assert.equal(await tab.locator('article a').last().getAttribute('href'),contact);
         await tab.locator('article').getByRole('link',{name:'Site Navigation'}).click();
         await tab.waitForURL('**/site-navigation.html');
-        if(width<=800)await tab.getByRole('button',{name:'Menu',exact:true}).click();
+        await tab.locator('.portfolio-menu > summary').click();
         await tab.locator('.sidebar').getByRole('link',{name:"You're craving something cool to market",exact:true}).click();
         await tab.waitForURL('**/make-it-loud/');
         assert.equal(await tab.locator('.sidebar').isVisible(),width>800);
@@ -215,14 +224,23 @@ function overlap(a,b){return a.x<b.x+b.width-1&&b.x<a.x+a.width-1&&a.y<b.y+b.hei
     // Finish the native bookmark jump before testing the link with scripting disabled.
     await reader.emulateMedia({reducedMotion:'reduce'});
     await reader.goto(origin+'/site-navigation.html#connections');
-    const pathways=reader.getByRole('region',{name:'What brings you here?'});
-    assert.equal(await pathways.getByRole('article').count(),9);
-    assert.equal(await pathways.getByRole('link').count(),23);
-    assert.equal(await reader.locator('.navigation-category:visible').count(),10);
-    const questionLink=reader.locator('#connections a');
+    const questionLink=reader.locator('.bookmarks a:target');
     const bookmark=await questionLink.boundingBox();
     assert.ok(bookmark.y>=0 && bookmark.y+bookmark.height<=reader.viewportSize().height);
     await questionLink.click();
+    await reader.waitForURL('**/navigation/questions/');
+    assert.equal(await reader.locator('.trail a:visible').count(),9);
+    await reader.locator('.route-strip a[href$="/start/"]').click();
+    const pathways=reader.getByRole('region',{name:'What brings you here?'});
+    assert.equal(await pathways.locator('details').count(),9);
+    for(const summary of await pathways.locator('summary').all())await summary.press('Enter');
+    assert.equal(await pathways.getByRole('link').count(),23);
+    await reader.locator('.route-strip a[href$="/directory/"]').click();
+    assert.equal(await reader.locator('#directory-search').isVisible(),false);
+    assert.equal(await reader.locator('.navigation-category:visible').count(),10);
+    for(const summary of await reader.locator('.navigation-category summary').all())await summary.press('Space');
+    assert.equal(await reader.locator('.navigation-directory a:visible').count(),90);
+    await reader.locator('#connections a').click();
     await reader.waitForURL(indexUrl+'#connections');
     assert.equal(await reader.locator('#connections summary:visible').count(),3);
     assert.equal(await reader.locator('.ri-controls').isVisible(),false);
@@ -235,6 +253,7 @@ function overlap(a,b){return a.x<b.x+b.width-1&&b.x<a.x+a.width-1&&a.y<b.y+b.hei
     await reader.keyboard.press('Space');
     assert.equal(await reader.locator('#the-field').isVisible(),false);
     await noJS.close();
+    await require('./navigation-browser.cjs')(browser,origin,artifacts);
     console.log('PASS browser: JS-disabled histories and index fallback, branch/back/forward, breadcrumbs/directory, legacy redirects and fragments, reduced motion, no runtime errors');
   }finally{if(browser)await browser.close();server.close();}
 })().catch(error=>{console.error(error);process.exitCode=1;});

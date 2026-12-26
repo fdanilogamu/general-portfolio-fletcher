@@ -1,0 +1,15 @@
+{%- assign target = site.data.destinations[include.ref] -%}
+{%- assign source_id = target.parent | default: include.ref -%}
+{%- assign source = site.data.destinations[source_id] -%}
+{%- if source.history -%}
+  {%- assign history_page = site.pages | where: "history_id", source.history | first -%}
+  {{- history_page.url -}}
+{%- elsif source.exhibit -%}
+  {%- assign exhibit = site.data.rabbit_hole | where: "id", source.exhibit | first -%}
+  {{- exhibit.url -}}
+{%- elsif source.booking -%}
+  {{- site.data.contact.booking_url -}}
+{%- else -%}
+  {{- source.url -}}
+{%- endif -%}
+{%- if target.fragment -%}#{{ target.fragment }}{%- endif -%}

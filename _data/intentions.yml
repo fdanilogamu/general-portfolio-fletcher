@@ -1,0 +1,75 @@
+- id: about
+  title: I wanna know more about Fletcher
+  description: Get to know me, my background and the way I work.
+  links:
+    - ref: about
+    - ref: tldr
+    - ref: work-style
+
+- id: professional
+  title: I'm here for professional reasons
+  description: Explore my capabilities and what I've done with them.
+  links:
+    - ref: professional-questions
+    - ref: stories
+    - ref: resume
+    - ref: testimonials
+
+- id: inventions
+  title: I wanna see what you've invented
+  description: Inventions, experiments and the stories behind them.
+  links:
+    - ref: inventor
+      title: Resident Inventor
+    - ref: histories
+
+- id: useful
+  title: I'm looking for something useful
+  description: Tools, books, frameworks and resources you can use.
+  links:
+    - ref: products
+    - ref: lemonade
+    - ref: why-porpoise
+
+- id: reading
+  title: Give me something to read
+  description: Essays, books, observations and things I've thought out loud about.
+  links:
+    - ref: musings
+    - ref: substack
+    - group: My books
+      items:
+        - ref: pantry
+        - ref: letters
+
+- id: explore
+  title: I'm just here to explore
+  description: Music, creative experiments and miscellaneous nonsense.
+  links:
+    - ref: playlists
+    - ref: lab
+      title: Inventor's Lab
+    - ref: prison
+      title: Prison Planet
+
+- id: returning
+  title: You've been here before and want to see what's new
+  description: If you've already had a look around and are curious about what I've been making since your last visit, here's where I keep track of that.
+  links:
+    - ref: nook
+    - ref: releases
+      title: Release Notes
+
+- id: collaboration
+  title: I want your brain to participate in something I'm doing
+  description: I've got an idea, an observation or an interesting problem, and I'd like to think through it with you.
+  links:
+    - ref: collaborate
+      title: Read the invitation
+
+- id: marketing
+  title: Man, I wanna market something cool.
+  description: I've spotted something you've made and I know just who'd love it.
+  links:
+    - ref: marketing
+      title: Make it loud

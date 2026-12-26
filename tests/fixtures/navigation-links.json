@@ -1,0 +1,213 @@
+{
+  "site-sidebar": [
+    "/",
+    "/0-about/intro.html",
+    "/site-navigation.html",
+    "/0-about/ideas.html",
+    "/0-about/questions.html",
+    "/0-about/creative-collaboration.html",
+    "/make-it-loud/",
+    "/0-about/what-i-sell.html",
+    "/0-about/mindsystem.html",
+    "/0-about/testimonials.html",
+    "/0-about/resident-inventor.html",
+    "/resident-inventor/brand-guidelines/",
+    "https://operationalentropy.com/",
+    "https://lemonadeeconomy.online/",
+    "/resident-inventor/histories/dream-machine/",
+    "/0-about/custom-software-builder.html",
+    "/0-about/how-i-collaborate-with-ai.html",
+    "/0-about/lemonless-tms-case-study.html",
+    "https://fletchergaleano.gumroad.com/l/lemonlesstms",
+    "/0-about/porpoise-ai-case-study.html",
+    "/porpoise/",
+    "https://operationalentropy.com/entropy-compatible-hiring/",
+    "/0-things-i-do-for-fun/inglesrebelde.html",
+    "https://fletchergaleano.substack.com/",
+    "/favorite-musings/",
+    "https://ttitmnabyco.substack.com/p/how-do-you-prepare-a-child-for-a",
+    "https://www.amazon.com/Pantry-Behavior-Relax-Youre-failing-ebook/dp/B0GQQZ2J61/",
+    "/0-resources/technical-writing-samples/writing.html",
+    "/0-things-i-do-for-fun/spotify/spotify.html",
+    "https://inventors-lab.vercel.app/index.html",
+    "/0-things-i-do-for-fun/prison-planet.html",
+    "https://someone-was-here-five.vercel.app/",
+    "/0-experience/coupa.html",
+    "/0-experience/qount.html",
+    "/0-experience/superna.html",
+    "/0-experience/traze.html",
+    "/0-experience/twl.html",
+    "/0-experience/jobs-prior-to-2020/old_jobs.html",
+    "/0-about/job-search-timeline.html",
+    "/show-and-tell/",
+    "/0-resources/Fletcher_Galeano_Knowledge_Leader.pdf",
+    "https://fletchergaleano.gumroad.com/",
+    "https://calendar.app.google/bQnqLecoRTD26T139"
+  ],
+  "path-about": [
+    "/0-about/intro.html",
+    "/0-about/ideas.html",
+    "/0-about/mindsystem.html"
+  ],
+  "path-professional": [
+    "/0-about/questions.html",
+    "https://fdanilogamu.github.io/fletcherlite/knowledge-architecture-stories.html",
+    "/0-resources/Fletcher_Galeano_Knowledge_Leader.pdf",
+    "/0-about/testimonials.html"
+  ],
+  "path-inventions": [
+    "/0-about/resident-inventor.html",
+    "/0-about/resident-inventor.html#invention-paths"
+  ],
+  "path-useful": [
+    "/0-about/what-i-sell.html",
+    "https://lemonadeeconomy.online/",
+    "/porpoise/why-care/"
+  ],
+  "path-reading": [
+    "/favorite-musings/",
+    "https://fletchergaleano.substack.com/",
+    "https://www.amazon.com/Pantry-Behavior-Relax-Youre-failing-ebook/dp/B0GQQZ2J61/",
+    "https://a.co/d/0e7aaz7M"
+  ],
+  "path-explore": [
+    "/0-things-i-do-for-fun/spotify/spotify.html",
+    "https://inventors-lab.vercel.app/index.html",
+    "/0-things-i-do-for-fun/prison-planet.html"
+  ],
+  "path-returning": [
+    "/show-and-tell/",
+    "/release-notes/"
+  ],
+  "path-collaboration": [
+    "/0-about/creative-collaboration.html"
+  ],
+  "path-marketing": [
+    "/make-it-loud/"
+  ],
+  "directory-start": [
+    "/",
+    "/0-about/intro.html",
+    "/0-about/ideas.html"
+  ],
+  "directory-key-questions": [
+    "/0-about/questions.html",
+    "https://fdanilogamu.github.io/fletcherlite/",
+    "/0-about/creative-collaboration.html",
+    "/make-it-loud/",
+    "/0-about/what-i-sell.html"
+  ],
+  "directory-what-others-already-know": [
+    "/0-about/mindsystem.html",
+    "/0-about/testimonials.html"
+  ],
+  "directory-inventions": [
+    "/0-about/resident-inventor.html",
+    "/0-about/resident-inventor.html#connections",
+    "/resident-inventor/histories/lemonade-economy/",
+    "/resident-inventor/histories/operational-entropy-index/",
+    "/resident-inventor/histories/entropy-compatible-hiring/",
+    "/resident-inventor/histories/dream-machine/",
+    "/resident-inventor/histories/anchorpoint/",
+    "/resident-inventor/histories/way-they-see-it/",
+    "/resident-inventor/histories/porpoise/",
+    "/resident-inventor/histories/cyoa-video-game-graphic-novels/",
+    "/resident-inventor/histories/inventors-lab/",
+    "/resident-inventor/brand-guidelines/",
+    "https://operationalentropy.com/",
+    "https://operationalentropy.com/about/operational-entropy-index/",
+    "https://operationalentropy.com/about/",
+    "https://operationalentropy.com/about/history/",
+    "https://lemonadeeconomy.online/",
+    "https://lemonadeeconomy.online/why-the-perspectives-differ",
+    "/0-about/lemonless-tms-case-study.html"
+  ],
+  "directory-software": [
+    "/0-about/custom-software-builder.html",
+    "/0-about/how-i-collaborate-with-ai.html",
+    "/0-about/lemonless-tms-case-study.html",
+    "https://lemonadeeconomy.online/lemonless-tms",
+    "https://lemonadeeconomy.online/lemonless-tms#invisible-load-calculator",
+    "https://fletchergaleano.gumroad.com/l/lemonlesstms",
+    "/0-about/porpoise-ai-case-study.html",
+    "/porpoise/",
+    "/porpoise/why-care/",
+    "/porpoise/stance-library/",
+    "/porpoise/stance-library/#how-to",
+    "/porpoise/frankenessay/",
+    "/porpoise/george-ecosystem/",
+    "/porpoise/richard-methodology/",
+    "/porpoise/contact/",
+    "https://operationalentropy.com/entropy-compatible-hiring/",
+    "https://operationalentropy.com/entropy-compatible-hiring/#contribution-mapping-title",
+    "/show-and-tell/#ech-release-1-0-0",
+    "https://fletchergaleano.gumroad.com/l/shouldiquit"
+  ],
+  "directory-teaching": [
+    "/0-things-i-do-for-fun/inglesrebelde.html",
+    "/0-things-i-do-for-fun/inglesrebelde.html#enfasis",
+    "/0-experience/jobs-prior-to-2020/eafit.html"
+  ],
+  "directory-writing": [
+    "https://fletchergaleano.substack.com/",
+    "/favorite-musings/",
+    "https://ttitmnabyco.substack.com/p/how-do-you-prepare-a-child-for-a",
+    "https://www.amazon.com/Pantry-Behavior-Relax-Youre-failing-ebook/dp/B0GQQZ2J61/",
+    "https://a.co/d/0e7aaz7M",
+    "/0-resources/technical-writing-samples/writing.html",
+    "/0-resources/technical-writing-samples/sales_orders.pdf",
+    "/0-resources/technical-writing-samples/airgap_installation_guide.pdf",
+    "/0-resources/technical-writing-samples/customer_accounts.pdf",
+    "/0-resources/technical-writing-samples/failover_recovery.pdf"
+  ],
+  "directory-music": [
+    "/0-things-i-do-for-fun/spotify/spotify.html",
+    "/0-things-i-do-for-fun/spotify/glossary/",
+    "/0-things-i-do-for-fun/spotify/word-web.html",
+    "/0-things-i-do-for-fun/spotify/energy.html",
+    "https://inventors-lab.vercel.app/index.html",
+    "/0-things-i-do-for-fun/prison-planet.html"
+  ],
+  "directory-experience": [
+    "/0-experience/coupa.html",
+    "/0-experience/qount.html",
+    "/0-experience/superna.html",
+    "/0-experience/traze.html",
+    "/0-experience/twl.html",
+    "/0-experience/jobs-prior-to-2020/old_jobs.html",
+    "/0-experience/jobs-prior-to-2020/figtree.html",
+    "/0-experience/jobs-prior-to-2020/eafit.html",
+    "/0-experience/jobs-prior-to-2020/coltejer.html",
+    "/0-experience/jobs-prior-to-2020/friendcodes.html",
+    "https://fdanilogamu.github.io/fletcherlite/knowledge-architecture-stories.html",
+    "/0-about/job-search-timeline.html",
+    "/0-about/job-search-lessons.html",
+    "/0-about/hireme.html",
+    "/show-and-tell/",
+    "/show-and-tell/#swipet-adoption-inquiries",
+    "/show-and-tell/#invisible-load-local-app",
+    "/release-notes/"
+  ],
+  "directory-resources": [
+    "/0-resources/Fletcher_Galeano_Knowledge_Leader.pdf",
+    "https://fletchergaleano.gumroad.com/",
+    "https://calendar.app.google/bQnqLecoRTD26T139",
+    "mailto:fletcher@operationalentropy.com",
+    "mailto:fletcherdgaleano@gmail.com"
+  ],
+  "connection-form": [
+    "/resident-inventor/histories/anchorpoint/",
+    "/resident-inventor/histories/cyoa-video-game-graphic-novels/",
+    "/resident-inventor/histories/lemonade-economy/"
+  ],
+  "connection-perspective": [
+    "/resident-inventor/histories/way-they-see-it/",
+    "/porpoise/stance-library/#demo",
+    "/resident-inventor/histories/lemonade-economy/"
+  ],
+  "connection-work": [
+    "/resident-inventor/histories/operational-entropy-index/",
+    "/0-about/lemonless-tms-case-study.html",
+    "/0-experience/jobs-prior-to-2020/coltejer.html"
+  ]
+}

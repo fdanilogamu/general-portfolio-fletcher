@@ -1,0 +1,42 @@
+{% comment %}
+  Each legacy hash targets an ordinary continuation link. With scripting enabled,
+  navigation.js follows the link automatically without adding a Back entry.
+{% endcomment %}
+<div class="bookmarks">
+  {% for route in entrances %}
+    {% case route.navigation_view %}
+    {% when 'start' %}
+      <a id="guided-exploration" href="{{ route.url | relative_url }}">Continue to {{ route.title | escape }}</a>
+      <a id="guided-title" href="{{ route.url | relative_url }}">Continue to {{ route.title | escape }}</a>
+      {% for intention in site.data.intentions %}
+        <a id="path-{{ intention.id }}" href="{{ route.url | relative_url }}#path-{{ intention.id }}">Continue to “{{ intention.title | escape }}”</a>
+      {% endfor %}
+      <a id="path-0" href="{{ route.url | relative_url }}#path-inventions">Continue to inventions</a>
+      <a id="path-5" href="{{ route.url | relative_url }}#path-reading">Continue to reading</a>
+      <a id="path-6" href="{{ route.url | relative_url }}#path-explore">Continue exploring</a>
+    {% when 'questions' %}
+      <a id="connections" href="{{ route.url | relative_url }}">Continue to Follow a question</a>
+      <a id="connections-title" href="{{ route.url | relative_url }}">Continue to Follow a question</a>
+      {% for trail in site.data.question_trails %}
+        <a id="connection-{{ trail.id }}" href="{{ route.url | relative_url }}#connection-{{ trail.id }}">{{ trail.title | escape }}</a>
+      {% endfor %}
+    {% when 'directory' %}
+      <a id="path-1" href="{{ route.url | relative_url }}#directory-software">Continue to software</a>
+      <a id="path-2" href="{{ route.url | relative_url }}#directory-software">Continue to AI collaboration</a>
+      <a id="path-3" href="{{ route.url | relative_url }}#work-experience">Continue to work experience</a>
+      <a id="path-4" href="{{ route.url | relative_url }}#directory-teaching">Continue to teaching</a>
+      <a id="path-7" href="{{ route.url | relative_url }}#career-story">Continue to the job-search story</a>
+      <a id="directory" href="{{ route.url | relative_url }}">Continue to the directory</a>
+      <a id="directory-title" href="{{ route.url | relative_url }}">Continue to the directory</a>
+      <a id="resources-title" href="{{ route.url | relative_url }}#directory-resources">Continue to Contact &amp; Resources</a>
+      {% for category in site.data.navigation %}
+        <a id="directory-{{ category.id }}" href="{{ route.url | relative_url }}#directory-{{ category.id }}">Continue to {{ category.title | escape }}</a>
+        <a id="category-{{ category.id }}" href="{{ route.url | relative_url }}#directory-{{ category.id }}">Continue to {{ category.title | escape }}</a>
+        {% for group in category.groups %}
+          <a id="{{ group.id }}" href="{{ route.url | relative_url }}#{{ group.id }}">Continue to {{ group.title | escape }}</a>
+          <a id="{{ group.id }}-title" href="{{ route.url | relative_url }}#{{ group.id }}">Continue to {{ group.title | escape }}</a>
+        {% endfor %}
+      {% endfor %}
+    {% endcase %}
+  {% endfor %}
+</div>

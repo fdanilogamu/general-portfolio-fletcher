@@ -1,0 +1,37 @@
+- id: form
+  title: What can an idea keep when it changes form?
+  description: A chair, a game and a guide each change form to make their original purpose easier to reach.
+  examples:
+    - ref: history-anchorpoint
+      note: carries a posture-support idea from a whole chair to an attachment.
+    - ref: history-cyoa
+      note: asks which choices and puzzles can survive the move from screen to page.
+    - ref: history-lemonade-economy
+      title: The Lemonade Economy history
+      note: traces a long guide’s shift into a reference people can enter at the problem they recognize.
+
+- id: perspective
+  title: What changes when someone else looks?
+  description: Keep the scene, situation or problem the same and see how roles and habits of attention change what comes into view.
+  examples:
+    - ref: history-way-they-see-it
+      note: proposes showing one scene to people trained in different fields.
+    - ref: stance-examples
+      note: illustrate what different stances notice in the same situation.
+    - ref: history-lemonade-economy
+      title: The Lemonade Economy history
+      note: shows why the person needing help and the person offering it get different routes into the same material.
+
+- id: work
+  title: What work is hiding in a result that looks routine?
+  description: A process can look fine because someone keeps absorbing the extra work. These examples look for that work in different places.
+  examples:
+    - ref: history-oei
+      title: Operational Entropy Index history
+      note: describes how meetings and oversight can hide structural strain.
+    - ref: lemonless-study
+      title: LemonlessTMS case study
+      note: gives a helper’s work its own assignment and record.
+    - ref: coltejer
+      title: Coltejer experience
+      note: recounts how a whitening project traced waste to rework earlier in production.

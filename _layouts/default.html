@@ -33,28 +33,41 @@
     {% include attribution.html type=page.schema_type title=document_title %}
   {% endif %}
   <link rel="stylesheet" href="{{ '/styles.css' | relative_url }}">
+  {% if page.navigation_view %}<link rel="stylesheet" href="{{ '/assets/css/navigation.css' | relative_url }}">{% endif %}
   {% if page.playlist_exhibition or page.playlist_branch %}<link rel="stylesheet" href="{{ '/assets/css/playlists.css' | relative_url }}">{% endif %}
   <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" type="image/x-icon"> 
 </head>
 
 
 
-<body>
+<body{% if page.navigation_view %} class="navigation-view view-{{ page.navigation_view }}"{% endif %}>
+  {% if page.navigation_view %}<a class="navigation-skip" href="#navigation-content">Skip to content</a>{% endif %}
   <header>
-    {% if page.content_h1 %}<span class="site-title">The Stuff I Have Online</span>{% else %}<h1>The Stuff I Have Online</h1>{% endif %}
+    {% if page.navigation_view %}<a class="site-title" href="{{ '/' | relative_url }}">The Stuff I Have Online</a>{% elsif page.content_h1 %}<span class="site-title">The Stuff I Have Online</span>{% else %}<h1>The Stuff I Have Online</h1>{% endif %}
     <div class="header-actions">
+      {% unless page.navigation_view %}
       <a class="knowledge-architect-link" href="https://fdanilogamu.github.io/fletcherlite/">
         <span class="knowledge-architect-button">I'm lost</span>
         <span class="knowledge-architect-prompt">Looking for the knowledge architect?</span>
       </a>
+      {% endunless %}
       <button class="rabbit-hole-nav" type="button" data-rabbit-hole hidden>Take me somewhere else</button>
       <button id="theme-toggle" type="button" aria-label="Toggle color theme">
         🌓
       </button>
+      {% if page.navigation_view %}
+        <details class="portfolio-menu">
+          <summary><span class="mobile-menu-icon" aria-hidden="true"></span>Menu</summary>
+          <div class="portfolio-panel">
+            {% include sidebar.html %}
+            <a href="{{ site.data.destinations.fletcher-lite.url }}">Looking for the knowledge architect?</a>
+          </div>
+        </details>
+      {% endif %}
     </div>
   </header>
   <div class="main-content">
-    {% include sidebar.html %}
+    {% unless page.navigation_view %}{% include sidebar.html %}{% endunless %}
     <div class="left-aligned-content{% if page.playlist_exhibition or page.playlist_branch %} playlist-container{% endif %}">
       {% unless page.playlist_landing %}
         {% if page.playlist_exhibition or page.playlist_branch %}{% include playlist/navigation.html %}{% endif %}

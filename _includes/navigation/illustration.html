@@ -1,0 +1,6 @@
+{% assign image_root = '/images/navigation/' | append: include.route.illustration | relative_url %}
+<img src="{{ image_root }}-360.webp" width="360" height="240" alt=""
+  {% if page.navigation_view == 'landing' %}
+    srcset="{{ image_root }}-360.webp 360w, {{ image_root }}-840.webp 840w"
+    sizes="(max-width: 760px) 32vw, (max-width: 1200px) 27vw, 330px"
+  {% endif %}>

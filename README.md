@@ -109,13 +109,19 @@ The `0-` prefix intentionally groups visitor-facing page directories at the top 
 | `0-music-and-mischief/` | Playlist pages and Prison Planet |
 | `0-show-and-tell/` | Show & Tell page |
 
-The home and navigation-directory sources remain at root as `index.html` and `site-navigation.html`. External navigation destinations do not need empty local sections. Rabbit Hole is shared infrastructure spanning these pages, not a separate page directory.
+The home and navigation landing pages remain at the root as `index.html` and `site-navigation.html`. The three navigation subpages live in `0-navigation/`. External navigation destinations do not need empty local sections. Rabbit Hole is shared infrastructure spanning these pages.
 
 ### Maintaining navigation
 
-Edit [`_data/navigation.yml`](_data/navigation.yml) to change the sidebar, category jumps and directory together. Keep category IDs stable for bookmarks. Each item uses its public URL, title and directory description. Use `related` for subordinate links, `sidebar: false` for directory-only items and `sidebar_title` for a different label in the menu. The Site Navigation link itself uses `directory: false`. Contact details still come from `_data/contact.yml`.
+Each page in [`0-navigation/`](0-navigation/) supplies its title, permalink, illustration, invitation and order to the landing page and shared switcher. Use the existing public permalinks. The four navigation pages use the native Menu disclosure. Ordinary pages retain their existing sidebar.
 
-The “What brings you here?” cards in [`site-navigation.html`](site-navigation.html) are curated separately. The directory links to the three ways of exploring Playlist Journey. Individual playlist groups stay under Browse by energy. The directory reuses the published invention histories, with optional shorter summaries under `histories` keyed by history ID. The old `/site-navigation.html#connections` bookmark lands on a link to “Follow a question” at `/0-about/resident-inventor.html#connections`.
+- Give each destination a stable key in [`_data/destinations.yml`](_data/destinations.yml). Reference it with `ref` wherever it belongs. Store the public URL once, or use `parent` and `fragment` for a section. A local `title` overrides the default link label.
+- [`_includes/navigation/url.html`](_includes/navigation/url.html) resolves `booking` from contact data, `history` from the published history page and `exhibit` from the stable Rabbit Hole record. The latter lookup ignores approval status. Retire exhibits by changing status, keeping their ID and URL. Adding a navigation destination never enrolls it in the tour.
+- [`_data/navigation.yml`](_data/navigation.yml) controls category order, directory descriptions, related links and menu membership. Use `sidebar: false` or `directory: false` to omit an item from that view and `sidebar_title` to relabel it. All published histories are included automatically. The optional `histories` mapping supplies short summaries keyed by history ID. The directory search indexes the rendered entries, related links and histories in the browser.
+- [`_data/intentions.yml`](_data/intentions.yml) independently selects guided links. [`_data/question_trails.yml`](_data/question_trails.yml) supplies the questions, observations, examples and connecting explanations for both the discovery page and Resident Inventor.
+- Keep category, intention, group and question IDs stable. [`bookmarks.html`](_includes/navigation/bookmarks.html) supplies ordinary links for legacy fragments. JavaScript forwards recognized links and reveals their destination. Keep any retired IDs as explicit aliases, including the numbered paths. The oldest and most recent versions used `#path-0` for different topics. It follows the more recent inventions route.
+
+After a Jekyll build, run `python tests/verify-resident-inventor.py --site _site`, `python tests/verify-seo.py --site _site` and `node tests/rabbit-hole-browser.cjs`. The browser suite runs navigation checks and writes the desktop, tablet and phone screenshots to `QA_ARTIFACTS`. The independent pre-redesign URL inventory in `tests/fixtures/navigation-links.json` guards against lost destinations. Review intentional membership or route changes alongside that fixture.
 
 ### Intentional asset-location exceptions
 

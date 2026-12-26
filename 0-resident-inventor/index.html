@@ -94,39 +94,16 @@ permalink: /0-about/resident-inventor.html
 
   <section class="ri-questions" id="connections" aria-labelledby="connections-title">
     <h2 id="connections-title">Follow a question</h2>
-    <details>
-      <summary><h3>What can an idea keep when it changes form?</h3></summary>
-      <div id="connection-form">
-        <p>A chair, a game and a guide each change form to make their original purpose easier to reach.</p>
-        <ul>
-          <li><a href="{{ '/resident-inventor/histories/anchorpoint/' | relative_url }}">Anchorpoint / LeanMate</a> carries a posture-support idea from a whole chair to an attachment.</li>
-          <li><a href="{{ '/resident-inventor/histories/cyoa-video-game-graphic-novels/' | relative_url }}">CYOA Video Game Graphic Novels</a> asks which choices and puzzles can survive the move from screen to page.</li>
-          <li><a href="{{ '/resident-inventor/histories/lemonade-economy/' | relative_url }}">The Lemonade Economy history</a> traces a long guide’s shift into a reference people can enter at the problem they recognize.</li>
-        </ul>
-      </div>
-    </details>
-    <details>
-      <summary><h3>What changes when someone else looks?</h3></summary>
-      <div id="connection-perspective">
-        <p>Keep the scene, situation or problem the same and see how roles and habits of attention change what comes into view.</p>
-        <ul>
-          <li><a href="{{ '/resident-inventor/histories/way-they-see-it/' | relative_url }}">The Way They See It</a> proposes showing one scene to people trained in different fields.</li>
-          <li><a href="{{ '/porpoise/stance-library/' | relative_url }}#demo">Porpoise’s conversation examples</a> illustrate what different stances notice in the same situation.</li>
-          <li><a href="{{ '/resident-inventor/histories/lemonade-economy/' | relative_url }}">The Lemonade Economy history</a> shows why the person needing help and the person offering it get different routes into the same material.</li>
-        </ul>
-      </div>
-    </details>
-    <details>
-      <summary><h3>What work is hiding in a result that looks routine?</h3></summary>
-      <div id="connection-work">
-        <p>A process can look fine because someone keeps absorbing the extra work. These examples look for that work in different places.</p>
-        <ul>
-          <li><a href="{{ '/resident-inventor/histories/operational-entropy-index/' | relative_url }}">Operational Entropy Index history</a> describes how meetings and oversight can hide structural strain.</li>
-          <li><a href="{{ '/0-about/lemonless-tms-case-study.html' | relative_url }}">LemonlessTMS case study</a> gives a helper’s work its own assignment and record.</li>
-          <li><a href="{{ '/0-experience/jobs-prior-to-2020/coltejer.html' | relative_url }}">Coltejer experience</a> recounts how a whitening project traced waste to rework earlier in production.</li>
-        </ul>
-      </div>
-    </details>
+    {% for trail in site.data.question_trails %}
+      <details>
+        <summary><h3>{{ trail.title | escape }}</h3></summary>
+        <div id="connection-{{ trail.id }}">
+          {% include navigation/trail-examples.html trail=trail %}
+        </div>
+      </details>
+    {% endfor %}
+    {% assign question_page = site.pages | where: "navigation_view", "questions" | first %}
+    <p><a href="{{ question_page.url | relative_url }}">See the connections side by side</a></p>
   </section>
 
   <footer class="ri-ending">

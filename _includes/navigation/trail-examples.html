@@ -1,0 +1,6 @@
+<p>{{ include.trail.description | escape }}</p>
+<ul>
+  {% for example in include.trail.examples %}
+    <li>{% include navigation/link.html item=example %} {{ example.note | escape }}</li>
+  {% endfor %}
+</ul>

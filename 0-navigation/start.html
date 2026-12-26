@@ -1,0 +1,36 @@
+---
+layout: navigation
+navigation_view: start
+navigation_order: 1
+permalink: /navigation/start/
+content_h1: true
+title: What brings you here?
+invitation: Tell me what you're looking for and I'll point you in the right direction.
+introduction: Pick whichever sounds most like you. You can pick a few.
+illustration: reception
+description: Find a starting point for getting to know Fletcher, exploring his inventions, reading, working together or catching up on recent projects.
+schema_type: CollectionPage
+---
+<section class="navigation-paths" id="guided-exploration" aria-label="What brings you here?">
+  {% for intention in site.data.intentions %}
+    <details class="navigation-path" id="path-{{ intention.id }}">
+      <summary>
+        <h2><span class="index-number" aria-hidden="true">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span> <span>{{ intention.title | escape }}</span></h2>
+      </summary>
+      <div class="intent-content">
+        <p>{{ intention.description | escape }}</p>
+        <ul>
+          {% for choice in intention.links %}
+            {% if choice.group %}
+              <li>{{ choice.group | escape }}
+                <ul>{% for child in choice.items %}<li>{% include navigation/link.html item=child %}</li>{% endfor %}</ul>
+              </li>
+            {% else %}
+              <li>{% include navigation/link.html item=choice %}</li>
+            {% endif %}
+          {% endfor %}
+        </ul>
+      </div>
+    </details>
+  {% endfor %}
+</section>

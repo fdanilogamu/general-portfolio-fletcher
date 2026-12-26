@@ -1,17 +1,15 @@
 <ul class="navigation-directory">
   {% for item in include.items %}
     {% unless item.directory == false %}
-      {% assign href = item.url %}
-      {% if item.booking %}{% assign href = site.data.contact.booking_url %}{% endif %}
-      <li>
-        {% include navigation/link.html url=href title=item.title %}
+      <li data-entry="{{ item.ref }}">
+        {% include navigation/link.html item=item %}
         <p>{{ item.description | escape }}</p>
-        {% if item.booking %}<p>{% include contact-emails.html %}</p>{% endif %}
+        {% if site.data.destinations[item.ref].booking %}<p>{% include contact-emails.html %}</p>{% endif %}
         {% if item.related %}
           <ul class="navigation-related">
             {% for related in item.related %}
               <li{% if related.id %} id="{{ related.id }}"{% endif %}>
-                {% include navigation/link.html url=related.url title=related.title %}
+                {% include navigation/link.html item=related %}
                 {% if related.description %} · {{ related.description | escape }}{% endif %}
               </li>
             {% endfor %}

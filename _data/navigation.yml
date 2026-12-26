@@ -1,316 +1,225 @@
-# Shared in sidebar order. Use sidebar: false for directory-only entries.
-# Related links and descriptions appear only in the directory.
+# Shared category order and directory copy. See destinations.yml for targets.
 - id: start
   title: Start Here
   sidebar: heading
   items:
-    - title: Home
-      url: /
-      description: A quick introduction to the things I make and the questions that get me started.
-    - title: About
-      url: /0-about/intro.html
-      description: How I came to work in operations, teach English, write books and build software.
-    - title: Site Navigation
-      url: /site-navigation.html
-      emphasis: true
-      directory: false
-    - title: TL;DR
-      url: /0-about/ideas.html
-      description: What I do, what I’m focused on and where I tend to be useful.
-
+  - ref: home
+    description: A quick introduction to the things I make and the questions that get me started.
+  - ref: about
+    description: How I came to work in operations, teach English, write books and build software.
+  - ref: navigation
+    emphasis: true
+    directory: false
+  - ref: tldr
+    description: What I do, what I’m focused on and where I tend to be useful.
 - id: key-questions
   title: Key Questions
   sidebar: heading
   items:
-    - title: The questions you may be asking if you need me
-      url: /0-about/questions.html
-      description: Start with a problem, like losing expertise when someone retires, and see how I’ve approached it.
-      related:
-        - title: Fletcher Lite
-          url: https://fdanilogamu.github.io/fletcherlite/
-          description: A shorter introduction to my work in knowledge architecture.
-    - title: You want my brain to participate in something you're doing
-      url: /0-about/creative-collaboration.html
-      description: Tell me about something you wish existed or a problem you’re still trying to define.
-    - title: Man, I wanna market something cool.
-      sidebar_title: You're craving something cool to market
-      url: /make-it-loud/
-      description: Pick a project you’d like to promote and tell me who you think would love it.
-    - title: What I Sell
-      url: /0-about/what-i-sell.html
-      description: Start here for the software, calculators and books you can buy, collected by the questions they answer.
-
+  - ref: professional-questions
+    description: Start with a problem, like losing expertise when someone retires, and see how I’ve approached it.
+    related:
+    - ref: fletcher-lite
+      description: A shorter introduction to my work in knowledge architecture.
+  - ref: collaborate
+    description: Tell me about something you wish existed or a problem you’re still trying to define.
+  - ref: marketing
+    sidebar_title: You're craving something cool to market
+    description: Pick a project you’d like to promote and tell me who you think would love it.
+  - ref: products
+    description: Start here for the software, calculators and books you can buy, collected by the questions they answer.
 - id: what-others-already-know
   title: What Others Already Know
   sidebar: heading
   items:
-    - title: What It's Like to Work With Me
-      url: /0-about/mindsystem.html
-      description: How I investigate problems, share context and decide when a project is done.
-    - title: Testimonials
-      url: /0-about/testimonials.html
-      description: What colleagues say about my documentation, teaching and leadership.
-
+  - ref: work-style
+    description: How I investigate problems, share context and decide when a project is done.
+  - ref: testimonials
+    description: What colleagues say about my documentation, teaching and leadership.
 - id: inventions
   title: Inventions & Frameworks
   items:
-    - title: "Resident Inventor: Model & Histories"
-      url: /0-about/resident-inventor.html
-      emphasis: true
-      description: Nine stories about how ideas took shape, changed direction or got put on hold.
-      related:
-        - title: Follow a question
-          id: connections
-          url: /0-about/resident-inventor.html#connections
-          description: Explore what different inventions have in common.
-      histories:
-        lemonade-economy: Why a long guide became a reference with two ways in.
-        oei: How everyday workarounds led me to investigate hidden strain in organizations.
-        ech: How a set of interview questions grew into software for interviewers.
-        dream-machine: What I’d want from a tool that turns a dream into video.
-        anchorpoint: How a chair designed for sitting backwards became an attachment concept.
-        way-they-see-it: An experiment I imagined to compare what different people notice in one scene.
-        porpoise: How my early conversations with AI led me to name different stances.
-        cyoa: Could I turn a video game into a playable book and keep the puzzles?
-        inventors-lab: The urban legend I came up with using three random prompts.
-    - title: Resident Inventor Brand Guidelines
-      url: /resident-inventor/brand-guidelines/
-      emphasis: true
-      description: My working notes on voice, habits and editorial choices.
-    - title: Operational Entropy Index
-      url: https://operationalentropy.com/
-      description: A method for investigating why organizations get harder to run as they grow.
-      related:
-        - title: About the methodology
-          url: https://operationalentropy.com/about/operational-entropy-index/
-        - title: Operational Forensics
-          url: https://operationalentropy.com/about/
-        - title: How the consultancy became a public reference
-          url: https://operationalentropy.com/about/history/
-    - title: The Lemonade Economy
-      url: https://lemonadeeconomy.online/
-      description: A free guide to everyday problems with executive function, with advice for the person facing each problem and the person helping.
-      related:
-        - title: Why the two perspectives differ
-          url: https://lemonadeeconomy.online/why-the-perspectives-differ
-        - title: "LemonlessTMS: Case Study"
-          url: /0-about/lemonless-tms-case-study.html
-    - title: Dream Machine
-      url: /resident-inventor/histories/dream-machine/
-      directory: false
-
+  - ref: inventor
+    emphasis: true
+    description: Nine stories about how ideas took shape, changed direction or got put on hold.
+    related:
+    - ref: connections
+      id: connections
+      description: Explore what different inventions have in common.
+    histories:
+      lemonade-economy: Why a long guide became a reference with two ways in.
+      oei: How everyday workarounds led me to investigate hidden strain in organizations.
+      ech: How a set of interview questions grew into software for interviewers.
+      dream-machine: What I’d want from a tool that turns a dream into video.
+      anchorpoint: How a chair designed for sitting backwards became an attachment concept.
+      way-they-see-it: An experiment I imagined to compare what different people notice in one scene.
+      porpoise: How my early conversations with AI led me to name different stances.
+      cyoa: Could I turn a video game into a playable book and keep the puzzles?
+      inventors-lab: The urban legend I came up with using three random prompts.
+  - ref: brand
+    emphasis: true
+    description: My working notes on voice, habits and editorial choices.
+  - ref: oei
+    description: A method for investigating why organizations get harder to run as they grow.
+    related:
+    - ref: methodology
+    - ref: forensics
+    - ref: oei-background
+  - ref: lemonade
+    description: A free guide to everyday problems with executive function, with advice for the person facing each problem and the person helping.
+    related:
+    - ref: perspectives
+    - ref: lemonless-study
+  - ref: history-dream-machine
+    directory: false
 - id: software
   title: Software & AI
   items:
-    - title: Custom Software Builder
-      url: /0-about/custom-software-builder.html
-      emphasis: true
-      description: How I study a workflow, anticipate edge cases and test a prototype with real tasks.
-    - title: How I Collaborate With AI
-      url: /0-about/how-i-collaborate-with-ai.html
-      emphasis: true
-      description: A playable model of what I ask AI to do and which decisions I keep for myself.
-    - title: "LemonlessTMS: Case Study"
-      url: /0-about/lemonless-tms-case-study.html
-      description: Why a task manager tracks the work of helping someone, and what happens when a shared task changes.
-      related:
-        - title: LemonlessTMS
-          url: https://lemonadeeconomy.online/lemonless-tms
-          description: Eleven Mood Modes help you pick tasks that fit your time and energy.
-        - title: Invisible Load Calculator
-          url: https://lemonadeeconomy.online/lemonless-tms#invisible-load-calculator
-          description: A tool inside LemonlessTMS for talking about what’s taking up your mental bandwidth.
-    - title: LemonlessTMS — Get the software
-      url: https://fletchergaleano.gumroad.com/l/lemonlesstms
-      description: Buy and download the desktop app from Gumroad.
-    - title: "Porpoise: Case Study"
-      url: /0-about/porpoise-ai-case-study.html
-      description: What I learned from testing AI conversation stances, abandoning an essay draft and handing projects between assistants.
-    - title: Porpoise
-      url: /porpoise/
-      description: Ways to give an AI conversation a purpose and keep control of the ideas you develop together.
-      related:
-        - title: Why should I care about Porpoise?
-          url: /porpoise/why-care/
-          description: Pick something you wish AI would do differently.
-        - title: The Stance Library
-          url: /porpoise/stance-library/
-          description: Six free YAML downloads that guide how an assistant responds.
-        - title: How to use a stance
-          url: /porpoise/stance-library/#how-to
-        - title: The Frankenessay
-          url: /porpoise/frankenessay/
-          description: Talk through an idea and develop it into an essay in your own voice.
-        - title: The George Ecosystem
-          url: /porpoise/george-ecosystem/
-          description: How specialized AI collaborators pass along context and the reasoning behind decisions.
-        - title: The Richard Methodology
-          url: /porpoise/richard-methodology/
-          description: The deliberate cultivation of unfamiliar perspectives in AI collaboration.
-        - title: Get in touch
-          url: /porpoise/contact/
-    - title: Entropy Compatible Hiring
-      url: https://operationalentropy.com/entropy-compatible-hiring/
-      description: Version 1.0.0 for Windows includes ten interview tools that distinguish observed behavior from what went untested. Employees and managers can also compare observations side by side without an overall score.
-      related:
-        - title: Existing Employee Contribution Mapping
-          url: https://operationalentropy.com/entropy-compatible-hiring/#contribution-mapping-title
-        - title: Version 1.0.0 release note
-          url: /show-and-tell/#ech-release-1-0-0
-    - title: Should I Quit? Calculator
-      url: https://fletchergaleano.gumroad.com/l/shouldiquit
-      sidebar: false
-      description: A tool for weighing whether to stay in a job or move on.
-
+  - ref: builder
+    emphasis: true
+    description: How I study a workflow, anticipate edge cases and test a prototype with real tasks.
+  - ref: ai-collaboration
+    emphasis: true
+    description: A playable model of what I ask AI to do and which decisions I keep for myself.
+  - ref: lemonless-study
+    description: Why a task manager tracks the work of helping someone, and what happens when a shared task changes.
+    related:
+    - ref: lemonless
+      description: Eleven Mood Modes help you pick tasks that fit your time and energy.
+    - ref: invisible-load
+      description: A tool inside LemonlessTMS for talking about what’s taking up your mental bandwidth.
+  - ref: buy-lemonless
+    description: Buy and download the desktop app from Gumroad.
+  - ref: porpoise-study
+    description: What I learned from testing AI conversation stances, abandoning an essay draft and handing projects between assistants.
+  - ref: porpoise
+    description: Ways to give an AI conversation a purpose and keep control of the ideas you develop together.
+    related:
+    - ref: why-porpoise
+      description: Pick something you wish AI would do differently.
+    - ref: stances
+      description: Six free YAML downloads that guide how an assistant responds.
+    - ref: how-to
+    - ref: frankenessay
+      description: Talk through an idea and develop it into an essay in your own voice.
+    - ref: george
+      description: How specialized AI collaborators pass along context and the reasoning behind decisions.
+    - ref: richard
+      description: The deliberate cultivation of unfamiliar perspectives in AI collaboration.
+    - ref: porpoise-contact
+  - ref: hiring
+    description: Version 1.0.0 for Windows includes ten interview tools that distinguish observed behavior from what went untested. Employees and managers can also compare observations side by side without an overall score.
+    related:
+    - ref: contribution-mapping
+    - ref: hiring-release
+  - ref: quit
+    sidebar: false
+    description: A tool for weighing whether to stay in a job or move on.
 - id: teaching
   title: Teaching & Learning
   items:
-    - title: Inglés Rebelde
-      url: /0-things-i-do-for-fun/inglesrebelde.html
-      description: Practice English through conversation and everyday examples, with explanations in Spanish.
-      related:
-        - title: How emphasis changes the meaning of a sentence
-          url: /0-things-i-do-for-fun/inglesrebelde.html#enfasis
-          description: An interactive mini-lesson.
-        - title: Teaching and teacher training at EAFIT
-          url: /0-experience/jobs-prior-to-2020/eafit.html
-
+  - ref: ingles
+    description: Practice English through conversation and everyday examples, with explanations in Spanish.
+    related:
+    - ref: emphasis
+      description: An interactive mini-lesson.
+    - ref: eafit
 - id: writing
   title: Writing & Publications
   items:
-    - title: Longer Thoughts (Substack)
-      url: https://fletchergaleano.substack.com/
-      description: Essays and project notes about work, teaching, organizations and the things I’m making.
-    - title: Favorite Musings
-      url: /favorite-musings/
-      description: A collection of some of my favorite things that I've thought out loud on LinkedIn.
-    - title: The Toddler in The Machine
-      url: https://ttitmnabyco.substack.com/p/how-do-you-prepare-a-child-for-a
-      description: A collaborative research project about raising children in a world shaped by AI.
-    - title: Pantry Behavior
-      url: https://www.amazon.com/Pantry-Behavior-Relax-Youre-failing-ebook/dp/B0GQQZ2J61/
-      description: A cookbook for picky eaters who want to do more with the foods they already like.
-    - title: Letters to a Living Ghost
-      url: https://a.co/d/0e7aaz7M
-      sidebar: false
-      description: My memoir.
-    - title: Technical Writing Samples
-      url: /0-resources/technical-writing-samples/writing.html
-      description: Step-by-step guides for people using business software and deploying cybersecurity systems.
-      related:
-        - title: Sales Order Workflow Documentation (PDF)
-          url: /0-resources/technical-writing-samples/sales_orders.pdf
-        - title: Cybersecurity Installation Guide (PDF)
-          url: /0-resources/technical-writing-samples/airgap_installation_guide.pdf
-        - title: Customer Account Management Guide (PDF)
-          url: /0-resources/technical-writing-samples/customer_accounts.pdf
-        - title: Disaster Recovery Troubleshooting Guide (PDF)
-          url: /0-resources/technical-writing-samples/failover_recovery.pdf
-
+  - ref: substack
+    description: Essays and project notes about work, teaching, organizations and the things I’m making.
+  - ref: musings
+    description: A collection of some of my favorite things that I've thought out loud on LinkedIn.
+  - ref: toddler
+    description: A collaborative research project about raising children in a world shaped by AI.
+  - ref: pantry
+    description: A cookbook for picky eaters who want to do more with the foods they already like.
+  - ref: letters
+    sidebar: false
+    description: My memoir.
+  - ref: samples
+    description: Step-by-step guides for people using business software and deploying cybersecurity systems.
+    related:
+    - ref: sales-orders
+    - ref: cybersecurity
+    - ref: customer-accounts
+    - ref: disaster-recovery
 - id: music
   title: Music & Other Mischief
   items:
-    - title: Playlist Journey
-      sidebar_title: My never-ending quest for the perfect playlist
-      url: /0-things-i-do-for-fun/spotify/spotify.html
-      description: Search my playlists by title or explore how I classify music by energy, mood and the words I use to describe a sound.
-      related:
-        - title: The Glossary
-          url: /0-things-i-do-for-fun/spotify/glossary/
-          description: Learn the vocabulary and hear it in the playlists.
-        - title: Word Web
-          url: /0-things-i-do-for-fun/spotify/word-web.html
-          description: Combine words for the feeling you’re after to find a match.
-        - title: Browse by energy
-          url: /0-things-i-do-for-fun/spotify/energy.html
-    - title: Inventor’s Lab
-      url: https://inventors-lab.vercel.app/index.html
-      description: Combine a topic, a method and a direction to get a prompt for something to make.
-    - title: “Prison Planet”
-      url: /0-things-i-do-for-fun/prison-planet.html
-      description: A collection of software bug reports filed against the human body.
-    - title: Someone Was Here
-      url: https://someone-was-here-five.vercel.app/
-      directory: false
-
+  - ref: playlists
+    sidebar_title: My never-ending quest for the perfect playlist
+    description: Search my playlists by title or explore how I classify music by energy, mood and the words I use to describe a sound.
+    related:
+    - ref: glossary
+      description: Learn the vocabulary and hear it in the playlists.
+    - ref: word-web
+      description: Combine words for the feeling you’re after to find a match.
+    - ref: energy
+  - ref: lab
+    description: Combine a topic, a method and a direction to get a prompt for something to make.
+  - ref: prison
+    description: A collection of software bug reports filed against the human body.
+  - ref: someone
+    directory: false
 - id: experience
   title: Experience & Updates
   groups:
-    - id: work-experience
-      title: Work experience
-      disclosure: Professional Experience
-      items:
-        - title: Coupa
-          url: /0-experience/coupa.html
-          description: My responsibilities for knowledge governance, documentation standards and quality.
-        - title: Qount
-          url: /0-experience/qount.html
-          description: How I laid the groundwork for a knowledge base rebuild as the sole technical writer.
-        - title: Superna
-          url: /0-experience/superna.html
-          description: Leading a team of three writers through a docs-as-code rebuild of more than 100 articles.
-        - title: Traze
-          url: /0-experience/traze.html
-          description: Building a documentation library of over 250 articles from scratch.
-        - title: TWL
-          url: /0-experience/twl.html
-          description: Coordinating more than 50 people across 13 projects, from marketing to virtual reality.
-        - title: Jobs prior to 2020
-          url: /0-experience/jobs-prior-to-2020/old_jobs.html
-          description: Earlier work in collections, education, manufacturing and online communities.
-          related:
-            - title: Fig Tree
-              url: /0-experience/jobs-prior-to-2020/figtree.html
-            - title: EAFIT
-              url: /0-experience/jobs-prior-to-2020/eafit.html
-            - title: Coltejer
-              url: /0-experience/jobs-prior-to-2020/coltejer.html
-            - title: Friendcodes
-              url: /0-experience/jobs-prior-to-2020/friendcodes.html
-    - id: career-story
-      title: Career story
-      items:
-        - title: Knowledge Architecture Stories
-          url: https://fdanilogamu.github.io/fletcherlite/knowledge-architecture-stories.html
-          sidebar: false
-          description: Examples of how I help teams preserve expertise and find the information they need.
-        - title: My Recent Job Search
-          url: /0-about/job-search-timeline.html
-          description: The applications, interviews and eventual offer that brought me to Coupa.
-        - title: Job-search lessons
-          url: /0-about/job-search-lessons.html
-          sidebar: false
-          description: Ten lessons about applying, interviewing and keeping a life outside the search.
-        - title: Historical consulting offer
-          url: /0-about/hireme.html
-          sidebar: false
-          description: An archive of the Operations Deep Dive and monthly retainers. I no longer offer consulting services.
-    - id: project-updates
-      title: Project updates
-      items:
-        - title: Show & Tell Nook
-          url: /show-and-tell/
-          description: Dated notes on launches, fixes and experiments, including these development stories.
-          related:
-            - title: Swipet · From pet matches to shelter inquiries
-              url: /show-and-tell/#swipet-adoption-inquiries
-            - title: Invisible Load · From spreadsheet to a local app
-              url: /show-and-tell/#invisible-load-local-app
-        - title: Release notes
-          url: /release-notes/
-          sidebar: false
-          description: What changed in each version of this portfolio.
-
+  - id: work-experience
+    title: Work experience
+    disclosure: Professional Experience
+    items:
+    - ref: coupa
+      description: My responsibilities for knowledge governance, documentation standards and quality.
+    - ref: qount
+      description: How I laid the groundwork for a knowledge base rebuild as the sole technical writer.
+    - ref: superna
+      description: Leading a team of three writers through a docs-as-code rebuild of more than 100 articles.
+    - ref: traze
+      description: Building a documentation library of over 250 articles from scratch.
+    - ref: twl
+      description: Coordinating more than 50 people across 13 projects, from marketing to virtual reality.
+    - ref: earlier-jobs
+      description: Earlier work in collections, education, manufacturing and online communities.
+      related:
+      - ref: fig-tree
+      - ref: eafit
+        title: EAFIT
+      - ref: coltejer
+      - ref: friendcodes
+  - id: career-story
+    title: Career story
+    items:
+    - ref: stories
+      sidebar: false
+      description: Examples of how I help teams preserve expertise and find the information they need.
+    - ref: job-search
+      description: The applications, interviews and eventual offer that brought me to Coupa.
+    - ref: job-lessons
+      sidebar: false
+      description: Ten lessons about applying, interviewing and keeping a life outside the search.
+    - ref: consulting
+      sidebar: false
+      description: An archive of the Operations Deep Dive and monthly retainers. I no longer offer consulting services.
+  - id: project-updates
+    title: Project updates
+    items:
+    - ref: nook
+      description: Dated notes on launches, fixes and experiments, including these development stories.
+      related:
+      - ref: swipet
+      - ref: invisible-update
+    - ref: releases
+      sidebar: false
+      description: What changed in each version of this portfolio.
 - id: resources
   title: Contact & Resources
   sidebar: utilities
   items:
-    - title: Professional Background (PDF)
-      url: /0-resources/Fletcher_Galeano_Knowledge_Leader.pdf
-      description: My résumé, with roles, skills and selected results in knowledge systems, documentation and operations.
-    - title: My Gumroad Products
-      url: https://fletchergaleano.gumroad.com/
-      description: My Gumroad storefront for tools including LemonlessTMS and the Should I Quit? Calculator.
-    - title: Contact
-      booking: true
-      description: Choose a time for a conversation or send me an email.
+  - ref: resume
+    description: My résumé, with roles, skills and selected results in knowledge systems, documentation and operations.
+  - ref: gumroad
+    description: My Gumroad storefront for tools including LemonlessTMS and the Should I Quit? Calculator.
+  - ref: contact
+    description: Choose a time for a conversation or send me an email.

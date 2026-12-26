@@ -336,12 +336,33 @@ assert attribution(navigation, 'CollectionPage')['name'] == 'Site Navigation'
 controls(navigation, document_ids=True)
 links(navigation, navigation_url)
 assert [node.text() for node in navigation.all(lambda item: item.tag == 'h1')] == ['Site Navigation']
-paths = nodes(one(navigation, 'navigation-paths'), 'navigation-path')
+entrances = one(navigation, 'entrances').all(lambda n: n.tag == 'a')
+routes = [base + '/navigation/' + key + '/' for key in ('start', 'questions', 'directory')]
+assert [a.attrs['href'] for a in entrances] == routes
+assert 'open' not in one(navigation, 'portfolio-menu').attrs
+subpages = []
+for entrance, route in zip(entrances, routes):
+    _, subpage = read(route)
+    title = entrance.all(lambda n: n.tag == 'h2')[0].text().removesuffix('→')
+    assert attribution(subpage, 'CollectionPage')['name'] == title
+    assert [h.text() for h in subpage.all(lambda n: n.tag == 'h1')] == [title]
+    assert subpage.all(lambda n: n.attrs.get('name') == 'description' and n.attrs.get('content'))
+    for img in entrance.all(lambda n: n.tag == 'img'):
+        for asset in img.attrs['srcset'].split(','):
+            assert file_for(asset.strip().split()[0]).is_file()
+    controls(subpage, document_ids=True)
+    links(subpage, route)
+    switcher = one(subpage, 'route-strip').all(lambda n: n.tag == 'a')
+    assert [a.attrs['href'] for a in switcher] == [navigation_url, *routes]
+    assert [a.attrs['href'] for a in switcher if a.attrs.get('aria-current') == 'page'] == [route]
+    subpages.append(subpage)
+guided, discovery, directory = subpages
+paths = nodes(one(guided, 'navigation-paths'), 'navigation-path')
 assert len(paths) == 9
 path_links = {}
 for card in paths:
-    label = card.attrs['aria-labelledby']
-    assert card.all(lambda item: item.tag == 'h3' and item.attrs.get('id') == label)
+    label = card.attrs['id']
+    assert card.tag == 'details' and card.all(lambda item: item.tag == 'summary' and item.text().strip())
     anchors = card.all(lambda item: item.tag == 'a')
     assert anchors and all(a.attrs.get('href') and a.text().strip() for a in anchors), label
     path_links[label] = [a.attrs['href'] for a in anchors]
@@ -356,11 +377,11 @@ marketing_url = base + '/make-it-loud/'
 marketing_heading = 'Man, I wanna market something cool.'
 assert path_links['path-collaboration'] == [collaboration_url]
 assert path_links['path-marketing'] == [marketing_url]
-assert [card.attrs['aria-labelledby'] for card in paths[-2:]] == ['path-collaboration', 'path-marketing']
-assert paths[-1].all(lambda item: item.tag == 'h3')[0].text() == marketing_heading
-assert navigation_html.index('id="guided-exploration"') < navigation_html.index('id="directory"')
-categories = nodes(navigation, 'navigation-category')
-jumps = one(navigation, 'navigation-jumps').all(lambda item: item.tag == 'a')
+assert [card.attrs['id'] for card in paths[-2:]] == ['path-collaboration', 'path-marketing']
+assert paths[-1].all(lambda item: item.tag == 'h2')[0].text().endswith(marketing_heading)
+assert sum(map(len, path_links.values())) == 23
+categories = nodes(directory, 'navigation-category')
+jumps = one(directory, 'navigation-jumps').all(lambda item: item.tag == 'a')
 assert len(categories) == 10
 assert [jump.attrs['href'] for jump in jumps] == ['#' + category.attrs['id'] for category in categories]
 sidebar = one(navigation, 'sidebar')
@@ -382,7 +403,7 @@ assert [[a.attrs['href'] for a in section.all(lambda item: item.tag == 'a')] for
 assert [item.text() for item in intro_sections[0].all(lambda item: item.tag == 'strong')] == ['Site Navigation']
 assert [a.text() for a in sidebar.all(lambda item: item.attrs.get('href') == marketing_url)] == [
     "You're craving something cool to market"]
-assert [a.text() for a in one(navigation, 'site-navigation-page').all(
+assert [a.text() for page in (guided, directory) for a in one(page, 'site-navigation-page').all(
     lambda item: item.attrs.get('href') == marketing_url)] == ['Make it loud', marketing_heading]
 sidebar_links = {a.attrs['href'] for a in sidebar.all(lambda item: item.tag == 'a')}
 directory_links = {a.attrs['href'] for category in categories for a in category.all(lambda item: item.tag == 'a')}
@@ -398,7 +419,20 @@ assert [q.all(lambda item: item.tag == 'summary')[0].text() for q in questions] 
     'What can an idea keep when it changes form?', 'What changes when someone else looks?',
     'What work is hiding in a result that looks routine?']
 assert all(len(question.all(lambda item: item.tag == 'a')) == 3 for question in questions)
-print('PASS: nine orientation cards, ten directory jumps, sidebar order and coverage, internal links and relocated questions.')
+trails = nodes(discovery, 'trail')
+assert len(trails) == len(questions)
+for trail, question in zip(trails, questions):
+    equivalent(trail.text(), question.text())
+
+# A pre-redesign inventory, independent of the current Liquid/data implementation.
+inventory = json.loads((source / 'tests/fixtures/navigation-links.json').read_text(encoding='utf-8'))
+for section in [sidebar, *paths, *categories, *trails]:
+    key = section.attrs['id']
+    previous = [base + url if url.startswith('/') else url for url in inventory.pop(key)]
+    actual = [a.attrs['href'] for a in section.all(lambda n: n.tag == 'a') if not a.attrs['href'].startswith('#')]
+    assert actual == previous, (key, previous, actual)
+assert not inventory, inventory
+print('PASS: three entrances, nine intentions, ten categories, all original destinations, sidebar, cross-links and question parity.')
 
 _, marketing = read(marketing_url)
 links(marketing, marketing_url)
@@ -466,5 +500,5 @@ for target in site.rglob('*.html'):
     checked += 1
 print(f'PASS: homepage, Site Navigation, Resident Inventor index and nine histories resolve independent metadata; no history metadata leaked into {checked} unrelated HTML documents.')
 assert 'Choose a tab' not in navigation_html
-assert len(one(navigation, 'ri-history-directory').all(lambda item: item.tag == 'a')) == 9
+assert len(one(directory, 'ri-history-directory').all(lambda item: item.tag == 'a')) == 9
 print('PASS: exact nested parity; 9 static histories / 16 sections / 89 nodes; 6 model nodes; original introduction, diagram and five disclosures; metadata, links and headings; exactly 18 registry destinations and single shared controls on every exhibit.')

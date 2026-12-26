@@ -1,137 +1,25 @@
 ---
-layout: default
+layout: navigation
+navigation_view: landing
 content_h1: true
 title: Site Navigation
 description: "Find a starting point that fits your interests or browse Fletcher Galeano’s directory of inventions, software, teaching, writing, music and professional experience."
 schema_type: CollectionPage
 ---
-<main class="site-navigation-page" id="navigation-content">
-  <header class="navigation-intro">
-    <h1>Site Navigation</h1>
-    <p>There's quite a bit in here. Let's figure out where you wanna go.</p>
-    <a href="#directory">Browse the directory <span aria-hidden="true">↓</span></a>
-  </header>
-  <span id="external-link-description" hidden>Leads to an external site.</span>
-
-  <section id="guided-exploration" aria-labelledby="guided-title">
-    <h2 id="guided-title">What brings you here?</h2>
-    <div class="navigation-paths">
-      <article class="navigation-path" aria-labelledby="path-about">
-        <h3 id="path-about">I wanna know more about Fletcher</h3>
-        <p>Get to know me, my background and the way I work.</p>
-        <ul>
-          <li><a href="{{ '/0-about/intro.html' | relative_url }}">About</a></li>
-          <li><a href="{{ '/0-about/ideas.html' | relative_url }}">TL;DR</a></li>
-          <li><a href="{{ '/0-about/mindsystem.html' | relative_url }}">What It's Like to Work With Me</a></li>
-        </ul>
-      </article>
-
-      <article class="navigation-path" aria-labelledby="path-professional">
-        <h3 id="path-professional">I'm here for professional reasons</h3>
-        <p>Explore my capabilities and what I've done with them.</p>
-        <ul>
-          <li><a href="{{ '/0-about/questions.html' | relative_url }}">The questions you may be asking if you need me</a></li>
-          <li>{% include navigation/link.html url="https://fdanilogamu.github.io/fletcherlite/knowledge-architecture-stories.html" title="Knowledge Architecture Stories" %}</li>
-          <li><a href="{{ '/0-resources/Fletcher_Galeano_Knowledge_Leader.pdf' | relative_url }}">Professional Background (PDF)</a></li>
-          <li><a href="{{ '/0-about/testimonials.html' | relative_url }}">Testimonials</a></li>
-        </ul>
-      </article>
-
-      <article class="navigation-path" aria-labelledby="path-inventions">
-        <h3 id="path-inventions">I wanna see what you've invented</h3>
-        <p>Inventions, experiments and the stories behind them.</p>
-        <ul>
-          <li><a href="{{ '/0-about/resident-inventor.html' | relative_url }}">Resident Inventor</a></li>
-          <li><a href="{{ '/0-about/resident-inventor.html' | relative_url }}#invention-paths">Invention histories</a></li>
-        </ul>
-      </article>
-
-      <article class="navigation-path" aria-labelledby="path-useful">
-        <h3 id="path-useful">I'm looking for something useful</h3>
-        <p>Tools, books, frameworks and resources you can use.</p>
-        <ul>
-          <li><a href="{{ '/0-about/what-i-sell.html' | relative_url }}">What I Sell</a></li>
-          <li>{% include navigation/link.html url="https://lemonadeeconomy.online/" title="The Lemonade Economy" %}</li>
-          <li><a href="{{ '/porpoise/why-care/' | relative_url }}">Why should I care about Porpoise?</a></li>
-        </ul>
-      </article>
-
-      <article class="navigation-path" aria-labelledby="path-reading">
-        <h3 id="path-reading">Give me something to read</h3>
-        <p>Essays, books, observations and things I've thought out loud about.</p>
-        <ul>
-          <li><a href="{{ '/favorite-musings/' | relative_url }}">Favorite Musings</a></li>
-          <li>{% include navigation/link.html url="https://fletchergaleano.substack.com/" title="Longer Thoughts (Substack)" %}</li>
-          <li>My books
-            <ul>
-              <li>{% include navigation/link.html url="https://www.amazon.com/Pantry-Behavior-Relax-Youre-failing-ebook/dp/B0GQQZ2J61/" title="Pantry Behavior" %}</li>
-              <li>{% include navigation/link.html url="https://a.co/d/0e7aaz7M" title="Letters to a Living Ghost" %}</li>
-            </ul>
-          </li>
-        </ul>
-      </article>
-
-      <article class="navigation-path" aria-labelledby="path-explore">
-        <h3 id="path-explore">I'm just here to explore</h3>
-        <p>Music, creative experiments and miscellaneous nonsense.</p>
-        <ul>
-          <li><a href="{{ '/0-things-i-do-for-fun/spotify/spotify.html' | relative_url }}">Playlist Journey</a></li>
-          <li>{% include navigation/link.html url="https://inventors-lab.vercel.app/index.html" title="Inventor's Lab" %}</li>
-          <li><a href="{{ '/0-things-i-do-for-fun/prison-planet.html' | relative_url }}">Prison Planet</a></li>
-        </ul>
-      </article>
-
-      <article class="navigation-path navigation-path-wide" aria-labelledby="path-returning">
-        <h3 id="path-returning">You've been here before and want to see what's new</h3>
-        <p>If you've already had a look around and are curious about what I've been making since your last visit, here's where I keep track of that.</p>
-        <ul>
-          <li><a href="{{ '/show-and-tell/' | relative_url }}">Show &amp; Tell Nook</a></li>
-          <li><a href="{{ '/release-notes/' | relative_url }}">Release Notes</a></li>
-        </ul>
-      </article>
-
-      <article class="navigation-path navigation-path-wide" aria-labelledby="path-collaboration">
-        <h3 id="path-collaboration">I want your brain to participate in something I'm doing</h3>
-        <p>I've got an idea, an observation or an interesting problem, and I'd like to think through it with you.</p>
-        <ul>
-          <li><a href="{{ '/0-about/creative-collaboration.html' | relative_url }}">Read the invitation</a></li>
-        </ul>
-      </article>
-
-      <article class="navigation-path navigation-path-wide" aria-labelledby="path-marketing">
-        <h3 id="path-marketing">Man, I wanna market something cool.</h3>
-        <p>I've spotted something you've made and I know just who'd love it.</p>
-        <ul>
-          <li><a href="{{ '/make-it-loud/' | relative_url }}">Make it loud</a></li>
-        </ul>
-      </article>
-    </div>
-  </section>
-
-  <section id="directory" aria-labelledby="directory-title">
-    <h2 id="directory-title">The directory</h2>
-    <p>Already know what you're looking for? Here's everything, organized by category.</p>
-    <nav class="navigation-jumps" aria-label="Directory categories">
-      {% for category in site.data.navigation %}
-        <a href="#directory-{{ category.id }}">{{ category.title | escape }}</a>
-      {% endfor %}
-    </nav>
-
-    {% for category in site.data.navigation %}
-      <section class="navigation-category" id="directory-{{ category.id }}" aria-labelledby="category-{{ category.id }}">
-        <div class="navigation-category-heading">
-          <h3 id="category-{{ category.id }}">{{ category.title | escape }}</h3>
-          <a href="#directory">All categories <span aria-hidden="true">↑</span></a>
-        </div>
-        {% for group in category.groups %}
-          <section id="{{ group.id }}" aria-labelledby="{{ group.id }}-title">
-            <h4 id="{{ group.id }}-title">{{ group.title | escape }}</h4>
-            {% include navigation/directory-list.html items=group.items %}
-          </section>
-        {% else %}
-          {% include navigation/directory-list.html items=category.items %}
-        {% endfor %}
-      </section>
-    {% endfor %}
-  </section>
-</main>
+{% assign entrances = site.pages | where_exp: "entry", "entry.navigation_order != nil" | sort: "navigation_order" %}
+<header class="navigation-intro">
+  <h1>Site Navigation</h1>
+  <p>There's quite a bit in here. How do you wanna explore?</p>
+</header>
+<nav class="entrances" aria-label="Ways to explore">
+  {% for route in entrances %}
+    <a href="{{ route.url | relative_url }}" aria-labelledby="entrance-{{ route.navigation_view }}" aria-describedby="description-{{ route.navigation_view }}">
+      {% include navigation/illustration.html route=route %}
+      <div>
+        <h2 id="entrance-{{ route.navigation_view }}">{{ route.title | escape }}<span aria-hidden="true">→</span></h2>
+        <p id="description-{{ route.navigation_view }}">{{ route.invitation | escape }}</p>
+      </div>
+    </a>
+  {% endfor %}
+</nav>
+{% include navigation/bookmarks.html %}

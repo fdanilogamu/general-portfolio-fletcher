@@ -1,0 +1,24 @@
+---
+layout: default
+---
+{% assign entrances = site.pages | where_exp: "entry", "entry.navigation_order != nil" | sort: "navigation_order" %}
+<main class="site-navigation-page" id="navigation-content" tabindex="-1">
+  {% unless page.navigation_view == 'landing' %}
+    <nav class="route-strip" aria-label="Ways to explore">
+      <a class="return-link" href="{{ site.data.destinations.navigation.url | relative_url }}"><span aria-hidden="true">←</span> Site Navigation</a>
+      {% for route in entrances %}
+        <a href="{{ route.url | relative_url }}"{% if page.url == route.url %} aria-current="page"{% endif %}>{{ route.title | escape }}</a>
+      {% endfor %}
+    </nav>
+    <header class="route-intro">
+      <div>
+        <h1>{{ page.title | escape }}</h1>
+        <p>{{ page.introduction | escape }}</p>
+      </div>
+      {% include navigation/illustration.html route=page %}
+    </header>
+  {% endunless %}
+  <span id="external-link-description" hidden>Leads to an external site.</span>
+  {{ content }}
+</main>
+<script src="{{ '/assets/js/navigation.js' | relative_url }}" defer></script>

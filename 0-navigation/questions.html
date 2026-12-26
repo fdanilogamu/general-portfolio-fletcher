@@ -1,0 +1,21 @@
+---
+layout: navigation
+navigation_view: questions
+navigation_order: 2
+permalink: /navigation/questions/
+content_h1: true
+title: Follow a question
+invitation: Explore the unexpected connections between things I've made.
+introduction: What could a chair, a video game and a guide possibly have in common?
+illustration: workshop
+description: Follow three questions across Fletcher Galeano’s inventions, AI experiments and professional work to see where apparently unrelated projects meet.
+schema_type: CollectionPage
+---
+<div class="trails" id="connections">
+  {% for trail in site.data.question_trails %}
+    <section class="trail" id="connection-{{ trail.id }}" aria-labelledby="question-{{ trail.id }}">
+      <h2 id="question-{{ trail.id }}">{{ trail.title | escape }}</h2>
+      {% include navigation/trail-examples.html trail=trail %}
+    </section>
+  {% endfor %}
+</div>
