@@ -1,7 +1,7 @@
 markdown: kramdown
 url: "https://thestuffihave.online"
 baseurl: ""
-porpoise_url: "https://porpoise-lac.vercel.app"
+porpoise_url: "https://withaporpoise.online"
 collections:
   glossary:
     output: true
