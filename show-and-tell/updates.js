@@ -45,7 +45,7 @@ window.NOOK_UPDATES = [
     project: "Someone Was Here",
     title: "Made a room that remembers its visitors",
     body: "Someone Was Here is a persistent browser game where visitors share a room without ever seeing or speaking to one another. They can discover traces of previous visits through changes to its belongings. The room itself can develop memories and preferences, and decide whether an experience warrants a diary entry. During its first AI interpretation, it formed memories and preferences but chose not to write anything.",
-    url: "https://someone-was-here-five.vercel.app/",
+    url: "https://someonewashere.online/",
     linkLabel: "Visit Someone Was Here"
   },
   {
