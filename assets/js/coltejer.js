@@ -25,6 +25,11 @@ const dialog = document.querySelector('dialog');
 if (dialog.showModal) {
   const pan = dialog.querySelector('.pan');
   pan.append(drawing.querySelector('img').cloneNode());
+  pan.addEventListener('keydown', event => {
+    if (event.key !== 'Home' && event.key !== 'End') return;
+    event.preventDefault();
+    pan.scrollLeft = event.key === 'Home' ? 0 : pan.scrollWidth;
+  });
   drawing.addEventListener('click', event => {
     if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     event.preventDefault();

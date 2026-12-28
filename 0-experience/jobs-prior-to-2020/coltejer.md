@@ -96,7 +96,7 @@ permalink: /0-experience/jobs-prior-to-2020/coltejer.html
     <div class="body">
       <h2 id="joins">Follow the problem upstream</h2>
       <p class="lead">Why was the entrance assistant spending so much time sewing fabric that had already been sewn?</p>
-      <p>Correcting joins accounted for most of the assistant’s recorded work. If I stopped at the stopwatch, all that sewing would look like a normal part of running a bleaching machine. I wanted to know where the rolls came from.</p>
+      <p>Correcting joins accounted for most of the assistant’s recorded work. If I’d stopped there, all that sewing would have looked like a normal part of running a bleaching machine. I wanted to know where the rolls came from.</p>
       <figure class="study route" data-study>
         <figcaption><b>Fig. 03</b><span>Tracing a fabric join</span><span class="ref">Report pp. 10–11, 26, 30–31</span></figcaption>
         <fieldset class="choices" hidden>
@@ -157,9 +157,14 @@ permalink: /0-experience/jobs-prior-to-2020/coltejer.html
           </section>
         </div>
       </figure>
-      <p>Another surprise came from a few drops of water. Operators used them to check how quickly the cloth absorbed moisture. Each person did the test a little differently, so the times varied. We worked out a common method with the area lead and the operators. That method and a schedule for thorough cleaning went into the written instructions.</p>
+      <p>Another surprise came from a few drops of water. Operators used them to check how quickly the cloth absorbed moisture. The test had no standard method and the times varied. We worked out a common method with the area lead and the operators. That method and a schedule for thorough cleaning went into the written instructions.</p>
+      <p class="ref">Report pp. 13, 30–31</p>
+      <h3 class="subhead">What could we do with the time?</h3>
+      <p>Assuming the improvement in joins held, I modeled shifting the front and rear inspection rounds from the exit operator to the entrance assistant. Keeping both people and moving those two rounds would bring their shares of timed work from the 19% and 47% in Fig. 02 to about a third of the cycle each.</p>
+      <p>I also considered sharing a relief operator between the machines. That idea was tentative. I hadn’t measured the work at the mercerizer yet.</p>
+      <p class="ref">Staffing proposals · Report pp. 31–34</p>
       <p><strong>Later, while studying the mercerizer,</strong> I saw that the changes in working methods had held. Teams across the bleaching area were also keeping better records of stoppages. My report includes no longer-term count of joins.</p>
-      <p class="ref">Report pp. 13, 30–31, 35</p>
+      <p class="ref">Follow-up · Report p. 35</p>
     </div>
   </section>
 
@@ -176,15 +181,12 @@ permalink: /0-experience/jobs-prior-to-2020/coltejer.html
       <p>With ordinary non-stretch fabric, the entrance operator could build up a reserve of cloth in the Jota and change rolls while the machine ran. With Lycra and Córcega, the operator stopped the machine for the change.</p>
       <p class="ref">Report pp. 4, 15–22, 27</p>
       <details class="evidence" open>
-        <summary>Staffing alternatives I examined</summary>
-        <p class="aside">Calculations and proposals from the report</p>
-        <h3>Keep both Kusters operators and move the rounds</h3>
-        <p>After the join improvements, I modeled shifting the front and rear inspection rounds from the exit operator to the entrance assistant. That would bring their shares of timed work close together, from 19% and 47% in Fig. 02 to about a third of the cycle each. I also considered sharing a relief operator between the two machines, pending the Goller study.</p>
-        <h3>One permanent Goller operator with backup</h3>
+        <summary>Could one permanent operator cover the Goller?</summary>
+        <p class="aside">Staffing calculation and proposed conditions</p>
         <p>Adding the two modeled workloads gave 67% for cotton or cotton blends and 83% for Lycra. The production mix put the weighted average at 68%. The entrance operator already visited the exit regularly. Operators also reported steadier running after motor changes.</p>
         <p>That made a single permanent assignment worth considering. It depended on regular patrols and another person being available for overlapping roll changes, short runs and breaks.</p>
         <p class="aside">The report presents alternatives. It leaves the final staffing decision open.</p>
-        <p class="ref">Report pp. 30–34, 36–39</p>
+        <p class="ref">Report pp. 36–39</p>
       </details>
     </div>
   </section>

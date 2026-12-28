@@ -137,6 +137,7 @@ dialog::backdrop { background: #111e28b0; }
 .pan { overflow: auto; margin: 1.5rem 0; }
 .pan img { display: block; width: max(100%, 1350px); height: auto; }
 .pan:focus-visible { outline: 2px solid var(--red); }
+@media (min-width: 1480px) { .pan-hint { display: none; } }
 body:has(dialog[open]) { overflow: hidden; }
 figcaption {
   display: flex;
@@ -248,8 +249,7 @@ footer p { line-height: 1.9; }
 .evidence summary:hover { text-decoration: underline; }
 .evidence .aside { font-style: italic; }
 .evidence summary + p { margin-top: 0; }
-.evidence h3 { margin-top: 1.4rem; }
-.body .recollections { margin: 2.5rem 0 .5rem; color: var(--blue); font: 1.7rem/1.25 var(--serif); }
+.body .subhead, .body .recollections { margin: 2.5rem 0 .5rem; color: var(--blue); font: 1.7rem/1.25 var(--serif); }
 
 @media (max-width: 1000px) {
   .mast .wrap { gap: .5rem 1rem; }
