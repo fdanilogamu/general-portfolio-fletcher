@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 180" fill="none" stroke="#164f74" stroke-width="1.25">
+  <title>Schematic of two defects in stitched fabric joins</title>
+  <defs>
+    <pattern id="weave" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path d="M0 0h4v4" stroke-width=".5" opacity=".5"/>
+    </pattern>
+    <pattern id="loops" width="9" height="28" patternUnits="userSpaceOnUse">
+      <path d="M-1 4Q7-3 6 4L3 23Q3 28 9 24M1 4l-4 19M9 4L5 23"/>
+      <path d="M0 5h9M0 23h9" stroke-width=".7"/>
+    </pattern>
+    <g id="cloth">
+      <path d="M0-17h280v62H0z" fill="url(#weave)" stroke-width=".7"/>
+      <path d="M0 0h280v28H0z" stroke="none" fill="#f9f7ef"/>
+      <path d="M0 0h280v28H0z" fill="url(#loops)" stroke-width=".7"/>
+    </g>
+  </defs>
+  <g transform="translate(57 35) rotate(-3)">
+    <use href="#cloth"/>
+    <path d="M4 1C-10-3-10-14-27-8M4 7C-17 0-35 8-27 14S-17-5 3 13M6 18C-14 28-13 5-40 28M4 24C-13 27-15 47-31 31M-4 12l-19 11M3 24l-10 16M-1 3l-16-6"/>
+    <circle cx="-7" cy="14" r="35" stroke="#ae3829" stroke-width="2.2"/>
+  </g>
+  <g transform="translate(21 111) rotate(3)">
+    <use href="#cloth"/>
+    <path d="M175 22c-6-33 3-14 11-21s20 29 7 26-20-26-12-20 8 21 17 13-20-31-13-6 21-9 7-12-27 23-8 20 1-33-3-18-11 19 5 20 15-27 8-24-20 21-11 22 8-14 4-15-8 15 4 14 8-10-2-13" stroke-width="2"/>
+    <circle cx="186" cy="14" r="35" stroke="#ae3829" stroke-width="2.2"/>
+  </g>
+</svg>

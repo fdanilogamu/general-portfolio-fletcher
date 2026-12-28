@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 318" fill="none" stroke="#18496b" stroke-width="1.4" stroke-linejoin="round">
+  <title>Tren Kusters · bleaching range schematic</title>
+  <desc>From left to right, a roll feeds cloth through the scour and wash stages. An elevated steamer sits above the second bank of washers. Cylinders dry the fabric before the exit accumulator and final roll.</desc>
+  <defs>
+    <pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path d="M-1 1l2-2M0 4l4-4M3 5l2-2" stroke-width=".8"/>
+    </pattern>
+    <pattern id="mesh" width="6" height="6" patternUnits="userSpaceOnUse">
+      <path d="M0 0h6v6" stroke-width=".7"/>
+    </pattern>
+    <pattern id="ladder" width="18" height="8" patternUnits="userSpaceOnUse">
+      <path d="M0 2h18"/>
+    </pattern>
+    <linearGradient id="steel" x2="0" y2="1">
+      <stop stop-color="#9bb7c6"/><stop offset=".28" stop-color="#fcfbf0"/><stop offset=".68" stop-color="#e6eef0"/><stop offset="1" stop-color="#94afc1"/>
+    </linearGradient>
+    <g id="bearing">
+      <circle r="5" fill="#fcfaf0"/><circle r="2" fill="#18496b"/>
+    </g>
+    <g id="end">
+      <circle r="15" fill="#fbf8ed"/><circle r="12.5" fill="#d5e1e3" stroke-width=".85"/>
+      <path d="M0-12v24M-12 0h24M-8-8L8 8M-8 8L8-8" stroke-width=".85"/>
+      <use xlink:href="#bearing"/>
+    </g>
+    <g id="foot">
+      <path d="M-3 0h6v12h-6zM-8 12H8v4H-8z" fill="#b7cbd5"/>
+    </g>
+    <g id="roll">
+      <path d="M-20-31L6-47A37 37 0 0 1 45 15L20 31Z" fill="#eef1ea"/>
+      <path d="M16-33l18-11M22-28l19-11M28-23l18-11M32-16l18-11M35-11l19-11M37-5l18-11M36 2l20-12M35 8l20-12M33 14L53 2" stroke-width=".8"/>
+      <circle r="37" fill="#fcfaf0" stroke-width="1.8"/>
+      <g stroke-width=".75"><circle r="34"/><circle r="31"/><circle r="27"/><circle r="23"/><circle r="20"/><circle r="16"/><circle r="12"/></g>
+      <path d="M-14 40L-5-1H5l11 41Z" fill="#d5e1e3"/><path d="M-4 34V17l-4 17ZM4 34V17l4 17Z" fill="url(#hatch)"/>
+      <circle r="8" fill="#b3c5cf"/><use xlink:href="#bearing"/>
+      <path d="M-33 40h65v6h-65zM-27 46v7h8v-7m38 0v7h8v-7" fill="#eff1e9"/>
+      <path d="M-31 42h58" stroke-width=".7"/>
+    </g>
+    <g id="press">
+      <use xlink:href="#foot" x="7" y="63"/><use xlink:href="#foot" x="39" y="63"/>
+      <path fill="#a3bccc" d="M46 0l17-11v62L46 63Z"/><path fill="url(#hatch)" d="M46 0l17-11v62L46 63Z"/>
+      <path fill="#f7f6eb" d="M0 0l17-11h46L46 0Z"/>
+      <path fill="#d9e4e5" d="M0 0h46v63H0z"/>
+      <path d="M3 4h40v54H3zM0 42h46M8 6V0m30 6V0M8 63v-5m30 5v-5" stroke-width=".8"/>
+      <path fill="#fffdf2" d="M9 12h28v23H9z"/>
+      <path fill="#b8ced7" d="M12 15h22v17H12z"/>
+      <path d="M13 30l14-14m-9 15l14-14m-9 14l10-10" stroke-width=".85"/>
+      <path d="M8 45v9m30-9v9M11 52h24m-24-3h24" stroke-width=".75"/>
+      <use xlink:href="#bearing" x="4" y="39"/><use xlink:href="#bearing" x="42" y="39"/>
+      <path fill="#eff1e9" d="M2 0v-18h6V0m-9-13h12v6H-1zm39-5h6V0h-6z"/>
+      <use xlink:href="#bearing" x="5" y="-8"/><use xlink:href="#bearing" x="41" y="-8"/>
+    </g>
+    <g id="window">
+      <rect width="43" height="38" fill="#b8ced7"/><rect x="3" y="3" width="37" height="32" fill="#f7f7ef"/>
+      <path d="M7 25V10a3 3 0 0 1 6 0v17a3 3 0 0 0 6 0V10a3 3 0 0 1 6 0v17a3 3 0 0 0 6 0V10a3 3 0 0 1 6 0v16" stroke-width="1"/>
+      <path d="M3 15h37M3 23h37" stroke-width=".65"/>
+    </g>
+    <g id="steam">
+      <path fill="#f9f7ef" d="M0 0l21-14h111L111 0z"/>
+      <path fill="#8eafc1" d="M111 0l21-14v90l-21 14z"/>
+      <path fill="url(#hatch)" d="M111 0l21-14v90l-21 14z"/>
+      <path fill="#e0eaeb" d="M0 0h111v90H0z"/>
+      <path d="M0 5h111M0 10h111M4 0v90M107 0v90M55 0v90M0 60h111M0 86h111" stroke-width=".9"/>
+      <use xlink:href="#window" x="8" y="15"/><use xlink:href="#window" x="60" y="15"/>
+      <path d="M10 76h91m-91 4h91M13 62v22m85-22v22M-3 90h116v4H-3z" fill="#aec6d0"/>
+      <use xlink:href="#bearing" x="11" y="66"/><use xlink:href="#bearing" x="100" y="66"/>
+      <path d="M6-4v-24h49v24m0-24h53v24M6-16h102" stroke-width="1.3"/>
+    </g>
+    <g id="dryer">
+      <path d="M0-15h43a15 15 0 1 1 0 30H0Z" fill="url(#steel)"/>
+      <path d="M0 10h47M0 12h44M0-11h48" stroke-width=".8"/>
+      <use xlink:href="#end"/>
+    </g>
+    <g id="vat">
+      <use xlink:href="#foot" x="8" y="57"/><use xlink:href="#foot" x="39" y="57"/>
+      <path d="M0 0h48v57H0z" fill="#e4eaeb"/><path d="M48 0l15-10v57L48 57z" fill="url(#hatch)"/>
+      <path d="M0 0l15-10h48L48 0z" fill="#fbf9ed"/>
+      <path d="M6 15h36v29H6z" fill="url(#mesh)"/>
+      <path d="M2 50h44M3 6h42M9 0v-25h5V0m20 0v-25h5V0" stroke-width=".9"/>
+      <use xlink:href="#bearing" x="12" y="-19"/><use xlink:href="#bearing" x="37" y="-19"/>
+    </g>
+    <g id="arrow" stroke="#af392b" stroke-width="2">
+      <path d="M0 0h32m-8-5l8 5-8 5"/>
+    </g>
+  </defs>
+  <!-- Ground line, support structure, pipework and service platforms. -->
+  <path d="M20 274h1160M20 278h1160" stroke-width="1"/>
+  <path d="M36 279h1125v6H36Z" fill="url(#hatch)" stroke="none" opacity=".48"/>
+  <path d="M216 258h117v16H216zM216 253h117v6H216zM550 179h289v5H550z" fill="url(#hatch)"/>
+  <path d="M544 274V157h299v117M552 274V162h283v112M546 181l28-19m239 0 25 19M705 160v114m6-114v114" stroke-width="2"/>
+  <path d="M250 157V99h7v58M247 108h13m-13 4h13M609 80V43h7v37M606 48h13m-13 6h13M801 88V60h7v28" fill="#d9e2df"/>
+  <path d="M349 229V149h174v69M353 229v-76h166v65M373 153v38m51-38v38m51-38v38M575 206v-36h234v37M578 206v-33h228v34" stroke-width="1"/>
+  <path d="M533 127h311v31H533Z" fill="#f9f8ee"/>
+  <path d="M550 124V99h52m215 1h19v29" stroke-width="1.2"/>
+  <!-- Entrance and first treatment. -->
+  <use xlink:href="#roll" x="60" y="221"/>
+  <path fill="#f7f6eb" d="M96 268h55v6H96zM113 268V143h5v125zM132 268V160h5v108z"/>
+  <path d="M92 221q17 44 42 0M94 225q14 52 40 0M102 233l4 35m26-32-4 32M108 158h36v9h-36z" fill="#d0dee2"/>
+  <path d="M39 190l73-50 32-17-66 50Z" fill="#fffdf2"/>
+  <path d="M116 146l26-18 3 70-25 16z" fill="url(#hatch)"/>
+  <use xlink:href="#bearing" x="115" y="143"/><use xlink:href="#bearing" x="134" y="163"/>
+  <use xlink:href="#vat" x="156" y="201"/>
+  <use xlink:href="#steam" x="219" y="160"/>
+  <use xlink:href="#press" x="351" y="195"/><use xlink:href="#press" x="404" y="195"/><use xlink:href="#press" x="457" y="195"/>
+  <!-- Elevated bleaching stage and lower wash bank. -->
+  <path d="M499 183l57-75 22-10-59 76z" fill="#f9f7ec"/>
+  <use xlink:href="#vat" transform="translate(554 108) scale(.74 .66)"/>
+  <use xlink:href="#steam" transform="translate(605 83) scale(.87 .73)"/>
+  <use xlink:href="#steam" transform="translate(700 83) scale(.87 .73)"/>
+  <path d="M528 153h316v7H528z" fill="#97b3c4"/>
+  <path d="M536 153v-28h297v28M536 139h297M597 125v28m52-28v28m52-28v28m52-28v28m52-28v28" stroke-width="1"/>
+  <use xlink:href="#press" x="557" y="195"/><use xlink:href="#press" x="611" y="195"/><use xlink:href="#press" x="665" y="195"/><use xlink:href="#press" x="719" y="195"/><use xlink:href="#press" x="773" y="195"/>
+  <path d="M520 274l20-119h16l-20 119z" fill="url(#ladder)"/>
+  <path d="M522 274l20-119m-8 119 20-119" stroke-width="1.2"/>
+  <!-- Cylinder dryer, compensator, accumulator and winding arm. -->
+  <path d="M858 270V93h112v177z" fill="url(#mesh)" stroke-width="1.6"/>
+  <path d="M852 93l19-12h121l-17 12zM975 93l17-12v172l-17 17z" fill="#c7d7df"/>
+  <path d="M975 93l17-12v172l-17 17z" fill="url(#hatch)"/>
+  <path d="M864 88V60h106v28M864 73h106m-53-13v28M851 93h126v6H851zM851 264h126v9H851z" fill="#e1e7e3"/>
+  <use xlink:href="#dryer" x="881" y="116"/><use xlink:href="#dryer" x="923" y="133"/>
+  <use xlink:href="#dryer" x="881" y="151"/><use xlink:href="#dryer" x="923" y="168"/>
+  <use xlink:href="#dryer" x="881" y="186"/><use xlink:href="#dryer" x="923" y="203"/>
+  <use xlink:href="#dryer" x="881" y="221"/><use xlink:href="#dryer" x="923" y="238"/>
+  <path d="M854 99h8v165h-8zM963 99h9v165h-9z" fill="#c7d7df"/>
+  <path d="M987 268h99v6h-99zM1004 268V134h8v134zM1072 268V134h7v134zM1003 134h79v5h-79z" fill="#c7d7df"/>
+  <path d="M989 200q51 118 91 0v17q-36 108-91-11z" fill="url(#hatch)"/>
+  <path d="M1012 140l29 79 32-79h-14l-18 46-17-46z" fill="#fcfaf0"/>
+  <use xlink:href="#bearing" x="1008" y="140"/><use xlink:href="#bearing" x="1075" y="140"/><use xlink:href="#end" transform="translate(1041 216) scale(.58)"/>
+  <path d="M1083 266l51-87 6 4-48 83z" fill="url(#hatch)"/>
+  <use xlink:href="#roll" x="1121" y="221"/>
+  <path d="M1073 141l22-12 63 42-18 18z" fill="#f8f8ec"/>
+  <path d="M1078 245l57-72 8 7-59 73z" fill="#c7d9dc"/>
+  <use xlink:href="#bearing" x="1080" y="246"/><use xlink:href="#bearing" x="1138" y="177"/>
+  <path d="M1060 270v-39h29v39z" fill="#e0e8e7"/><path d="M1064 235h20v14h-20zm1 19h17m-17 4h17m-17 4h17" stroke-width="1"/>
+  <!-- Direction arrows indicate flow, not measured travel or threading. -->
+  <use xlink:href="#arrow" transform="translate(39 173) rotate(-34)"/>
+  <use xlink:href="#arrow" x="396" y="135"/>
+  <use xlink:href="#arrow" x="681" y="32"/>
+  <use xlink:href="#arrow" x="670" y="296"/>
+  <use xlink:href="#arrow" transform="translate(1102 131) rotate(34)"/>
+  <g stroke-width="1">
+    <path d="M112 121V76H51M296 115V58h-53M577 77V36h-79M767 252v50h43M930 48V24h83M1062 117V79h99"/>
+    <g fill="#18496b">
+      <circle cx="112" cy="121" r="2.4"/><circle cx="296" cy="115" r="2.4"/><circle cx="577" cy="77" r="2.4"/>
+      <circle cx="767" cy="252" r="2.4"/><circle cx="930" cy="48" r="2.4"/><circle cx="1062" cy="117" r="2.4"/>
+    </g>
+  </g>
+  <g stroke="none" fill="#174769" font-family="Consolas, monospace" font-size="15" letter-spacing="1">
+    <text x="51" y="67">FEED &amp; JOIN</text><text x="243" y="49">SCOUR &amp; WASH</text>
+    <text x="498" y="27">BLEACH</text><text x="819" y="307">RINSE &amp; PRESS</text>
+    <text x="1022" y="29">DRY</text><text x="1062" y="70">REWIND</text>
+  </g>
+</svg>
