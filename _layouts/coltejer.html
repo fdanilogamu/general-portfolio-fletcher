@@ -17,11 +17,7 @@
   <header class="mast">
     <div class="wrap">
       <a class="home" href="{{ '/' | relative_url }}" aria-label="Fletcher Galeano, portfolio home">
-        <svg viewBox="0 0 36 36" width="34" height="34" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true">
-          <path d="M2 10l8-8m-8 16L18 2M2 26L26 2M6 30L30 6M10 34L34 10M18 34L34 18M26 34l8-8"/>
-          <path stroke-width="4" stroke="var(--paper)" d="M2 10l24 24M10 2l24 24M2 26l8 8M26 2l8 8"/>
-          <path d="M2 10l24 24M10 2l24 24M2 26l8 8M26 2l8 8"/>
-        </svg>
+        {% include coltejer-weave.html size=34 %}
         Fletcher Galeano
       </a>
       <a class="identity" href="{{ site.data.destinations.inventor.url | relative_url }}">Resident Inventor</a>
