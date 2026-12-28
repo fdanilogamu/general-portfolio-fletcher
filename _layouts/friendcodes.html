@@ -35,7 +35,7 @@
     </div>
 
     <header class="thread">
-      <h1 id="friendcodes">{{ page.title | escape }} ({{ page.years }})</h1>
+      <h1 id="friendcodes">{{ page.title | escape }} <span>({{ page.years }})</span></h1>
       <nav aria-label="Jump to a post">
         {% for post in page.thread %}
           <a href="#post-{{ forloop.index }}">{{ post.link | escape }}</a>
@@ -58,9 +58,9 @@
               <img src="{{ images }}badges.png" width="157" height="56" alt="Administrator, member badges and 11 green reputation bars">
             </div>
             <dl>
-              <dt>Join Date:</dt><dd>Jul 2008</dd>
-              <dt>Posts:</dt><dd>4,342</dd>
-              <dt>Blog Entries:</dt><dd>77</dd>
+              <div><dt>Join Date:</dt><dd>Jul 2008</dd></div>
+              <div><dt>Posts:</dt><dd>4,342</dd></div>
+              <div><dt>Blog Entries:</dt><dd>77</dd></div>
             </dl>
           </div>
         </header>
@@ -77,9 +77,9 @@
   </main>
 
   <nav class="bottom" aria-label="Return links">
-    <a href="{{ home }}">Portfolio Home</a> -
-    <a href="{{ directory }}">Site Navigation</a> -
-    <a href="{{ jobs }}">Jobs held prior to 2020</a> -
+    <a href="{{ home }}">Portfolio Home</a>
+    <a href="{{ directory }}">Site Navigation</a>
+    <a href="{{ jobs }}">Jobs held prior to 2020</a>
     <a href="#top">Top</a>
   </nav>
   {% include rabbit-hole.html %}

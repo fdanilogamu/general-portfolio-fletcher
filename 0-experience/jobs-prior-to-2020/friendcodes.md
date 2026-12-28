@@ -10,17 +10,19 @@ thread:
     body: |
       **Position(s):** Events - Moderation - Administration - Manager
 
-      ### How did this role help me grow as a professional?
-
-      This role enhanced my ability to manage and coordinate large teams, develop clear communication protocols, and ensure that complex guidelines were easily understood and implemented by diverse community members.
-
       ### Industry
+      {: .sr-only}
 
       **Industry:** Online Forums: Video Games
 
       ### Type of Work
+      {: .field}
 
       Remote
+
+      ### How did this role help me grow as a professional?
+
+      This role enhanced my ability to manage and coordinate large teams, develop clear communication protocols, and ensure that complex guidelines were easily understood and implemented by diverse community members.
 
   - id: projects
     subject: Projects
