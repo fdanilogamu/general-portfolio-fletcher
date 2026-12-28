@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="portfolio-version" content="{{ site.data.release.current_version }}">
+  <title>{{ page.title | escape }}</title>
+  {% include canonical.html %}
+  <link rel="icon" href="{{ '/favicon.ico' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/friendcodes.css' | relative_url }}">
+</head>
+<body id="top">
+  {% assign home = '/' | relative_url %}
+  {% assign jobs = site.data.destinations.earlier-jobs.url | relative_url %}
+  {% assign directory = site.data.destinations.navigation.url | relative_url %}
+  {% assign images = '/images/friendcodes/' | relative_url %}
+  <nav class="menu" aria-label="Portfolio">
+    <a href="{{ home }}">Portfolio Home</a>
+    <a href="{{ directory }}">Site Navigation</a>
+    <a href="{{ jobs }}">Jobs held prior to 2020</a>
+    <button type="button" class="rabbit-hole-nav" data-rabbit-hole hidden>Take me somewhere else</button>
+  </nav>
+
+  <main>
+    <img class="logo" src="{{ images }}wordmark.png" width="168" height="54" alt="FriendCodes">
+    <div class="location">
+      <nav aria-label="Breadcrumb">
+        <a href="{{ home }}">The Stuff I Have Online</a> &raquo; <a href="{{ jobs }}">Jobs held prior to 2020</a>
+        <strong aria-current="page">FriendCodes</strong>
+      </nav>
+      <div class="thread-info">
+        <b>Thread by <span>AnaBanana</span></b>
+        <span>Showing posts 1 to {{ page.thread.size }} of {{ page.thread.size }}</span>
+      </div>
+    </div>
+
+    <header class="thread">
+      <h1 id="friendcodes">{{ page.title | escape }} ({{ page.years }})</h1>
+      <nav aria-label="Jump to a post">
+        {% for post in page.thread %}
+          <a href="#post-{{ forloop.index }}">{{ post.link | escape }}</a>
+        {% endfor %}
+      </nav>
+    </header>
+
+    {% for post in page.thread %}
+      <article id="post-{{ forloop.index }}" aria-labelledby="{{ post.id }}">
+        <header>
+          <div class="post-bar">
+            <h2 id="{{ post.id }}">{{ post.subject | escape }}</h2>
+            <a href="#post-{{ forloop.index }}" aria-label="Link to post {{ forloop.index }}">#{{ forloop.index }}</a>
+          </div>
+          <div class="profile">
+            <img class="avatar" src="{{ images }}avatar.png" width="118" height="119" alt="">
+            <div class="member">
+              <strong class="username"><span aria-hidden="true">****A-n-a-B-a-n-a-n-a****</span><span class="sr-only">AnaBanana</span></strong>
+              <b>Rambunctiously Soft-spoken</b>
+              <img src="{{ images }}badges.png" width="157" height="56" alt="Administrator, member badges and 11 green reputation bars">
+            </div>
+            <dl>
+              <dt>Join Date:</dt><dd>Jul 2008</dd>
+              <dt>Posts:</dt><dd>4,342</dd>
+              <dt>Blog Entries:</dt><dd>77</dd>
+            </dl>
+          </div>
+        </header>
+        <div class="message">{{ post.body | markdownify }}</div>
+      </article>
+    {% endfor %}
+
+    <footer>
+      &copy; 2026 Built with <a href="https://github.com/fdanilogamu/fdanilogamu.github.io">Git</a> and grit by
+      <a href="{{ site.data.destinations.about.url | relative_url }}">Fletcher Galeano</a> &middot;
+      <a href="{{ site.data.destinations.releases.url | relative_url }}#{{ site.data.release.current_version | replace: '.', '-' }}">Release notes {{ site.data.release.current_version }}</a>
+      <br>{% include contact-emails.html %}
+    </footer>
+  </main>
+
+  <nav class="bottom" aria-label="Return links">
+    <a href="{{ home }}">Portfolio Home</a> -
+    <a href="{{ directory }}">Site Navigation</a> -
+    <a href="{{ jobs }}">Jobs held prior to 2020</a> -
+    <a href="#top">Top</a>
+  </nav>
+  {% include rabbit-hole.html %}
+</body>
+</html>
