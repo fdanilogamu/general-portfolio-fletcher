@@ -1,98 +1,55 @@
 ---
 layout: default
+navigation_view: workshop
+content_h1: true
 title: "Fletcher Galeano — Resident Inventor | The Stuff I Have Online"
 schema_type: WebSite
 description: "Fletcher Galeano is a Resident Inventor who retains, connects, shapes, and tests ideas across operations, knowledge systems, teaching, software, writing, and other forms."
 keywords: "COO consultant, Director of Operations, Operations Leader, Systems Design, Fletcher Galeano, Documentation, Workflow Optimization, Colombia, Operational Entropy Index, OEI, Founder transition"
 ---
-
-
-  <div class="content">
-
-
-    <div class="photo-container">
-      <img src="{{ '/images/selfie.jpeg' | relative_url }}" alt="Fletcher Galeano" class="profile-photo">
+{% assign routes = site.data.destinations %}
+<main class="workshop-home" id="navigation-content" tabindex="-1">
+  <section class="workshop-intro hero" aria-labelledby="inventor-name">
+    <div class="workshop-identity">
+      <img class="profile-photo" src="{{ '/images/selfie.jpeg' | relative_url }}" width="190" height="190" alt="Fletcher Galeano" fetchpriority="high">
+      <div>
+        <h1 id="inventor-name">Fletcher Galeano</h1>
+        <a class="workshop-role tagline" href="{{ routes.inventor.url | relative_url }}">Resident Inventor</a>
+      </div>
     </div>
+    <div class="workshop-welcome">
+      <p>I make things, and to the untrained eye they can seem unrelated.</p>
+      <div class="workshop-links">
+        <a href="#workshop">Explore the workshop <span aria-hidden="true">↓</span></a>
+        <a href="{{ routes.navigation.url | relative_url }}">Site Navigation <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
 
+  {% include workshop/gallery.html %}
 
-    <main class="centered-content">
-
-
-      <section class="hero">
-        <h1>Fletcher Galeano</h1>
-        <p class="tagline">Resident Inventor</p>
-
-        <p class="subtitle">Knowledge Systems | Teaching | Operations | Other Stuff</p>
-                     
-        <p style="font-size: 0.9rem; color: #666; margin-top: 0.5rem;">
-          📍 Medellín, Colombia (Remote-first, AMER time zones)
-        </p>
-      </section>
-      <p class="navigation-entry"><a class="site-navigation-button" href="{{ '/site-navigation.html' | relative_url }}">Whoa there's a lot here...where do I start?</a></p>
-      <section>
-        <h2>What you get when you dig into this site</h2>
-
-        <div class="intro-copy">
-          <p>This site is part portfolio, part laboratory, and part field notebook. I keep what I notice, learn, make, experience, and wonder about. Sometimes pieces connect in a way that matters; I give that connection enough form to meet reality and see what happens.</p>
-
-          <p><a href="/0-about/resident-inventor.html">Resident Inventor</a> is the professional identity I use for that tendency. The medium follows the idea, so the results don’t always resemble each other.</p>
-
-          <p>Professional work and playful work coexist here because they keep informing each other. Some projects are finished, some are active, and others are snapshots of my thinking in motion.</p>
-
-          <p>For the quick version, start with the TL;DR. Otherwise, follow whichever title makes you curious: the pages are more connected than they first appear.</p>
-        </div>
-
-      </section>
-<br>
-<br>
-<section class="highlights">
-        <h2>What I Build</h2>
-
-
-        <ul class="impact-list">
-          <li><strong>Operational frameworks</strong> → Turn recurring organizational problems into practical systems and shared language</li>
-
-          <li><strong>Knowledge systems</strong> → Documentation and information architecture that people actually use</li>
-
-          <li><strong>Human–AI systems</strong> → Ways to use computation, mixing, challenge, and implementation while keeping judgment with the person doing the work</li>
-
-          <li><strong>Conceptual tools</strong> → Names, models, and mental frameworks that make invisible patterns easier to see</li>
-
-          <li><strong>Educational resources</strong> → Books, courses, and teaching systems that make complex ideas accessible</li>
-
-          <li><strong>Games</strong> → I gamify life's systems for myself and for others</li>
-        </ul>
-      </section>
-
-<br>
-      <section class="cta-box">
-        <h2>Things That Changed</h2>
-        <ul style="line-height: 1.8; margin-top: 0.5rem;">
-          <li><strong>45% reduction</strong> in onboarding time by restructuring how information flows</li>
-          <li><strong>Documentation coverage</strong> went from near-zero to 85%, enabling consistent execution</li>
-          <li><strong>Operational oversight</strong> across 13 simultaneous projects and 50+ staff with clear ownership</li>
-          <li><strong>Systems that returned leadership’s focus</strong> to strategy</li>
-        </ul>
-      </section>
-      <br>
-      <br>
-      <br>
-      <section class="nav-links">
-        <h3>Working on something interesting?</h3>
-        <p style="margin-bottom: 1.5rem;"><a href="https://calendar.app.google/bQnqLecoRTD26T139"><strong>Book a 30-min call</strong></a> If you're building a company, product, or idea that has reached the point where "normal" no longer feels good enough, I'd love to hear about it. </p>
-        <p style="font-size: 0.9rem; color: #666; margin-top: 2rem;">Or explore more:</p>
-        <ul style="margin-top: 0.5rem; list-style: none; padding: 0;">
-          <li><a href="/0-about/ideas.html">TL;DR</a></li>
-          <li><a href="/0-about/intro.html">About Me</a></li>
-          <li><a href="/0-about/resident-inventor.html">What Resident Inventor Means</a></li>
-          <li><a href="/0-about/how-i-collaborate-with-ai.html">How I Collaborate With AI</a></li>
-          <li><a href="/0-about/mindsystem.html">What It’s Like to Work With Me</a></li>
-          <li><a href="/0-about/testimonials.html">Testimonials</a></li>
-          <li><a href="https://operationalentropy.com">The Operational Entropy Index</a></li>
-        </ul>
-      </section>
-
-      
-
-    </main>
+  <div class="workshop-after">
+    <section>
+      <h2>What I do at work</h2>
+      <p>This site is part portfolio, part laboratory, and part field notebook. At work, I investigate questions like <a href="{{ routes.professional-questions.url | relative_url }}">how do we capture an employee’s knowledge before they retire?</a></p>
+      <p>I build knowledge systems around the way people work. Restructuring how information flowed cut onboarding time by 45%. Documentation coverage went from close to zero to 85%. I’ve also coordinated more than 50 people across 13 simultaneous projects.</p>
+      <div class="workshop-links">
+        <a href="{{ routes.fletcher-lite.url }}">Knowledge architecture at Fletcher Lite <span aria-hidden="true">↗</span></a>
+        <a href="{{ routes.testimonials.url | relative_url }}">Testimonials</a>
+      </div>
+    </section>
+    <section id="contact">
+      <h2>Working on something interesting?</h2>
+      <p>If you’re building a company, a product or an idea and “normal” no longer feels good enough, I’d love to hear about it.</p>
+      <p><a href="{{ site.data.contact.booking_url }}">Book a 30-minute call <span aria-hidden="true">↗</span></a> or <a href="mailto:{{ site.data.contact.emails.first }}">email me</a>.</p>
+      <p class="workshop-location">Medellín, Colombia · Remote-first, AMER time zones</p>
+      <div class="workshop-links">
+        <a href="{{ routes.about.url | relative_url }}">About me</a>
+        <a href="{{ routes.inventor.url | relative_url }}">What Resident Inventor means</a>
+        <a href="{{ routes.navigation.url | relative_url }}">Site Navigation</a>
+      </div>
+    </section>
   </div>
+</main>
+<script src="{{ '/assets/js/navigation.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/workshop.js' | relative_url }}" defer></script>

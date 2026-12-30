@@ -1,0 +1,81 @@
+{% assign gallery = site.data.workshop %}
+{% assign art = '/images/workshop/' | relative_url %}
+<section class="workshop" id="workshop" aria-labelledby="workshop-title" tabindex="-1">
+  <div class="workshop-tools">
+    <h2 id="workshop-title">The workshop</h2>
+    <p id="workshop-hint" hidden>Select a toy for a closer look.</p>
+    <button type="button" id="workshop-toggle" aria-controls="workshop-list" aria-expanded="false" hidden>
+      <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1 4h3m3 0h12M1 10h3m3 0h12M1 16h3m3 0h12"/></svg>
+      <span>View as a list</span>
+    </button>
+  </div>
+  <div class="workshop-frame" hidden>
+    <div class="workshop-viewport" role="group" aria-label="Workshop views">
+      {% for wall in gallery.views %}
+        {% assign first = forloop.first %}
+        {% assign exhibits = gallery.objects | where: "view", wall.id %}
+        {% assign background = art | append: 'rooms/' | append: wall.id %}
+        <div class="workshop-wall" data-view="{{ wall.id }}" role="group" aria-label="{{ wall.title | escape }}"{% unless first %} hidden{% endunless %}>
+          <img class="workshop-room" alt="{{ wall.scene | escape }}" width="1672" height="941"
+            {% if first %}fetchpriority="high"{% endif %}
+            sizes="(max-width: 820px) 780px, (min-width: 1660px) 1560px, 94vw"
+            {% unless first %}data-{% endunless %}srcset="{{ background }}-960.webp 960w, {{ background }}.webp 1672w"
+            {% unless first %}data-{% endunless %}src="{{ background }}.webp">
+          {% for item in exhibits %}
+            {% capture name %}{% include workshop/title.html %}{% endcapture %}
+            {% assign image = item.variant | default: item.id %}
+            <button type="button" class="workshop-piece" data-piece="{{ item.id }}" aria-haspopup="dialog"{% if item.featured %} data-featured{% endif %}
+              aria-label="Inspect {{ name | escape }} — {{ item.object | escape }}"
+              style="left:{{ item.x }}%;top:{{ item.y }}%;width:{{ item.width }}%;{% if item.z %}--layer:{{ item.z }};{% endif %}{% if item.angle %}--angle:{{ item.angle }}deg;{% endif %}{% if item.shadow %}--contact:{{ item.shadow }}%;{% endif %}{% if item.hit %}--hit:{{ item.hit }};{% endif %}">
+              <img {% unless first %}data-{% endunless %}src="{{ art }}objects/{{ image }}.webp" alt="" draggable="false">
+              <span aria-hidden="true">{{ name | escape }}</span>
+            </button>
+          {% endfor %}
+        </div>
+      {% endfor %}
+    </div>
+    <p class="workshop-pan">Drag the scene to look around. Swipe the names to turn.</p>
+    <div class="workshop-controls" role="group" aria-label="Change workshop view">
+      <button type="button" class="workshop-arrow" data-step="-1" aria-label="Previous view"><span aria-hidden="true">←</span></button>
+      {% for wall in gallery.views %}
+        <button type="button" data-wall="{{ wall.id }}"{% if forloop.first %} aria-current="true"{% endif %}>{{ wall.label }}</button>
+      {% endfor %}
+      <button type="button" class="workshop-arrow" data-step="1" aria-label="Next view"><span aria-hidden="true">→</span></button>
+    </div>
+    <div class="workshop-announcement" role="status"></div>
+  </div>
+  <div id="workshop-list">
+    {% for wall in gallery.views %}
+      {% assign exhibits = gallery.objects | where: "view", wall.id %}
+      <section>
+        <h3>{{ wall.title }}</h3>
+        <ul>
+          {% for item in exhibits %}
+            {% assign key = item.ref | default: item.id %}
+            {% capture dest %}{% include navigation/url.html ref=key %}{% endcapture %}
+            <li id="entry-{{ item.id }}">
+              <div class="workshop-record">
+                {% if item.status %}<small>{{ item.status | escape }}</small>{% endif %}
+                <h4>{% capture name %}{% include workshop/title.html %}{% endcapture %}{{ name | escape }}</h4>
+                <p class="workshop-question">{{ item.question | escape }}</p>
+                <p>{{ item.description | escape }}</p>
+                <div class="workshop-links">
+                  <a href="{{ dest | relative_url | escape }}">{{ item.action | escape }} <span aria-hidden="true">{% if dest contains '://' %}↗{% else %}→{% endif %}</span></a>
+                  {% if item.related %}
+                    {% capture secondary %}{% include navigation/url.html ref=item.related %}{% endcapture %}
+                    <a href="{{ secondary | relative_url | escape }}">{{ item.related_label | default: 'Read the invention history' | escape }}</a>
+                  {% endif %}
+                </div>
+              </div>
+            </li>
+          {% endfor %}
+        </ul>
+      </section>
+    {% endfor %}
+  </div>
+  <dialog id="workshop-dialog" aria-labelledby="inspected-title">
+    <form method="dialog"><button type="submit" aria-label="Close inspection" autofocus>×</button></form>
+    <div class="workshop-display"><img alt=""></div>
+    <div class="workshop-details"></div>
+  </dialog>
+</section>

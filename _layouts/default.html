@@ -34,6 +34,7 @@
   {% endif %}
   <link rel="stylesheet" href="{{ '/styles.css' | relative_url }}">
   {% if page.navigation_view %}<link rel="stylesheet" href="{{ '/assets/css/navigation.css' | relative_url }}">{% endif %}
+  {% if page.navigation_view == 'workshop' %}<link rel="stylesheet" href="{{ '/assets/css/workshop.css' | relative_url }}">{% endif %}
   {% if page.playlist_exhibition or page.playlist_branch %}<link rel="stylesheet" href="{{ '/assets/css/playlists.css' | relative_url }}">{% endif %}
   <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" type="image/x-icon"> 
 </head>
@@ -45,6 +46,7 @@
   <header>
     {% if page.navigation_view %}<a class="site-title" href="{{ '/' | relative_url }}">The Stuff I Have Online</a>{% elsif page.content_h1 %}<span class="site-title">The Stuff I Have Online</span>{% else %}<h1>The Stuff I Have Online</h1>{% endif %}
     <div class="header-actions">
+      {% if page.navigation_view == 'workshop' %}<a class="workshop-professional" href="{{ site.data.destinations.fletcher-lite.url }}">Fletcher Lite <span aria-hidden="true">↗</span><span>Knowledge architecture</span></a>{% endif %}
       {% unless page.navigation_view %}
       <a class="knowledge-architect-link" href="https://fdanilogamu.github.io/fletcherlite/">
         <span class="knowledge-architect-button">I'm lost</span>

@@ -1,0 +1,8 @@
+{%- assign ref = item.ref | default: item.id -%}
+{%- assign target = site.data.destinations[ref] -%}
+{%- assign title = item.title | default: target.title -%}
+{%- if title == nil and target.history -%}
+  {%- assign history = site.data.resident_inventor | where: 'id', target.history | first -%}
+  {%- assign title = history.title -%}
+{%- endif -%}
+{{- title -}}

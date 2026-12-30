@@ -101,6 +101,10 @@ The `0-` prefix intentionally groups visitor-facing page directories at the top 
 
 The home and navigation landing pages remain at the root as `index.html` and `site-navigation.html`. The three navigation subpages live in `0-navigation/`. External navigation destinations do not need empty local sections. Rabbit Hole is shared infrastructure spanning these pages.
 
+### Maintaining the homepage workshop
+
+See [the workshop guide](scripts/workshop.md) for the collection, image preparation, positioning and browser checks. The homepage shares Site Navigation’s compact menu. The workshop does not change directory membership.
+
 ### Maintaining navigation
 
 Each page in [`0-navigation/`](0-navigation/) supplies its title, permalink, illustration, invitation and order to the landing page and shared switcher. Use the existing public permalinks. The four navigation pages use the native Menu disclosure. Ordinary pages retain their existing sidebar.

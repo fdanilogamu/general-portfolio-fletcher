@@ -1,0 +1,316 @@
+# Objects are in reading order. Place by bottom centre (x, y) and width, all in % of the plate.
+# Unless overridden, id is both the destination key and the artwork basename.
+views:
+  - id: workbench
+    label: Workbench
+    title: The Workbench
+    scene: Afternoon light falls across a green cutting mat, an empty leather chair and a walnut workbench.
+  - id: machine-shop
+    label: Machine Shop
+    title: The Machine Shop
+    scene: A brass lamp illuminates a tool wall, a shelf of instruments and a long industrial bench.
+  - id: library
+    label: Library
+    title: The Library
+    scene: Two bookshelves and a writing desk beside a green reading chair hold books and teaching tools.
+  - id: curiosities
+    label: Curiosities
+    title: The Cabinet of Curiosities
+    scene: Eight small experiments share a walnut cabinet with minerals, butterflies and an old telescope.
+
+objects:
+  - id: navigation
+    title: The Stuff I Have Online
+    view: workbench
+    object: Red filing cabinet
+    question: Where do you start when there’s this much stuff?
+    description: Pick a reason you’re here, follow a question from one project to the next, or go straight to the directory.
+    action: Open Site Navigation
+    x: 21
+    y: 53.6
+    width: 13.3
+  - id: lemonade
+    view: workbench
+    object: Wind-up lemon
+    question: What if everyday activities cost different people different amounts of energy?
+    description: A guide to the moments when getting things done gets complicated. There’s a way in for the person having trouble and another for the person trying to help.
+    action: Explore the guide
+    related: history-lemonade-economy
+    x: 34.2
+    y: 66.5
+    width: 12.1
+    shadow: 86
+  - id: problem
+    view: workbench
+    object: Striped storefront
+    status: Demonstration
+    question: What if you could shop for a solution by browsing the problems?
+    description: The prototype is a mall of fictional storefronts. You can start with what’s going wrong before you know what kind of professional might help.
+    action: Read about the prototype
+    featured: true
+    x: 50
+    y: 62.6
+    width: 15.5
+  - id: lemonless
+    view: workbench
+    object: Yellow card organizer
+    question: How can a task manager help you get things done without relying on urgency or shame?
+    description: LemonlessTMS lets you pick tasks that fit the time and energy you have today. It also keeps track of the work involved in helping someone else.
+    action: Explore LemonlessTMS
+    related: lemonless-study
+    related_label: Read the case study
+    x: 65.7
+    y: 67.7
+    width: 13.3
+  - id: someone
+    view: workbench
+    object: Red armchair and diary
+    question: Can a room develop a relationship with the people who visit it?
+    description: Visitors to this browser game never meet. They leave traces in the room, which develops preferences and decides what’s worth writing in its diary.
+    action: Visit the room
+    x: 80
+    y: 63.1
+    width: 11.6
+  - id: porpoise
+    view: workbench
+    object: Blue porpoise on waves
+    question: How can we make more deliberate use of artificial intelligence?
+    description: Try giving an AI conversation a particular purpose. Each stance changes how the assistant responds and what it helps you notice.
+    action: Explore Porpoise
+    related: history-porpoise
+    x: 88.9
+    y: 37.1
+    width: 10.2
+
+  - id: oei
+    view: machine-shop
+    object: Pressure gauge
+    question: Why does an organization get harder to run as it grows?
+    description: The Operational Entropy Index is a way to investigate the hidden strain behind extra meetings, workarounds and constant oversight.
+    action: Explore the methodology
+    related: history-oei
+    x: 29
+    y: 46.4
+    width: 10.3
+    shadow: 94
+  - id: hiring
+    view: machine-shop
+    object: Mechanical sorting bench
+    question: What can you learn from watching a candidate work through a real operational problem?
+    description: Interview exercises and software help separate what you actually observed from what you didn’t get a chance to test.
+    action: Explore the interview tools
+    related: history-ech
+    x: 50.5
+    y: 46.4
+    width: 17.1
+  - id: history-anchorpoint
+    view: machine-shop
+    object: Articulated chair support
+    status: Design concept
+    question: Could a chair support someone who spends hours leaning forward?
+    description: An idea for a chair you could sit on backwards became a much smaller attachment for a chair you already own.
+    action: Read the invention history
+    x: 73
+    y: 46.4
+    width: 9.5
+  - id: stack
+    view: machine-shop
+    object: Nesting toolboxes
+    question: What do we do when managing our productivity tools becomes another source of work?
+    description: A field guide for investigating how tools fit the work people do, where they overlap and who looks after them.
+    action: Read the overview
+    x: 23
+    y: 74.4
+    width: 14.8
+  - id: coltejer
+    view: machine-shop
+    object: Textile finishing line
+    status: Field notebook · 2014
+    question: How many people does it take to keep a machine running?
+    description: My engineering notebook from a textile finishing plant follows the work a stopwatch missed and a repair that started upstream.
+    action: Open the field notebook
+    x: 43.1
+    y: 75.4
+    width: 21
+  - id: invisible-load
+    view: machine-shop
+    object: Brass scales
+    question: How can I discern why my life feels overwhelming or even begin to talk about it?
+    description: The calculator in LemonlessTMS gives you a way to see and discuss what’s taking up your mental bandwidth.
+    action: See the calculator
+    related: invisible-update
+    related_label: Read its development story
+    x: 63
+    y: 74.8
+    width: 12.7
+    shadow: 78
+  - id: quit
+    title: Should I Quit? Calculator
+    view: machine-shop
+    object: Railway switch
+    question: What if I’m vacillating between quitting my job or staying?
+    description: A calculator for weighing the reasons to leave a job against the reasons to stay.
+    action: View on Gumroad
+    x: 80.5
+    y: 75.3
+    width: 13.6
+
+  - id: toddler
+    view: library
+    object: Blocks and a gear
+    question: How do you prepare a child for a future you can’t accurately imagine?
+    description: A collaborative research project about raising children in a world shaped by AI.
+    action: Read the article
+    x: 30
+    y: 30.7
+    width: 11.6
+  - id: history-way-they-see-it
+    view: library
+    object: Stereoscopic viewer
+    status: Thought experiment
+    question: What would people trained in different fields notice in the very same scene?
+    description: A proposal to show one scene to several observers and compare the details each of them picks up.
+    action: Read the invention history
+    x: 49.8
+    y: 30.7
+    width: 11.2
+  - id: samples
+    view: library
+    object: Blue instruction manual
+    question: What does someone need in front of them to do this on their own?
+    description: Sample instructions for working with sales orders, installing software and troubleshooting disaster recovery.
+    action: Browse the samples
+    x: 71
+    y: 30.7
+    width: 8
+  - id: ingles
+    view: library
+    object: School chalkboard
+    question: What changes when you put the emphasis on a different word in the same English sentence?
+    description: Conversational English lessons with explanations in Spanish and everyday examples you can try.
+    action: Try a lesson
+    x: 39.4
+    y: 47.6
+    width: 7.3
+  - id: ai-collaboration
+    view: library
+    object: Conductor’s stand
+    question: How can employees use AI without surrendering their independent judgment?
+    description: A playable model of how I work with AI, from the tasks I hand over to the decisions I keep for myself.
+    action: Try the model
+    x: 61
+    y: 47.6
+    width: 8.1
+  - id: letters
+    view: library
+    object: Bundle of letters
+    status: Memoir
+    question: What’s wrong with this guy anyway?
+    description: My memoir, Letters to a Living Ghost.
+    action: Find it on Amazon
+    x: 28.4
+    y: 75.5
+    width: 14.5
+  - id: pantry
+    view: library
+    object: Cookbook and spoon
+    question: How do I have fun with cooking and flavors when I’m a picky eater to begin with?
+    description: A cookbook that starts with foods you already like and shows you what else you can do with them.
+    action: Find it on Amazon
+    x: 49.5
+    y: 76
+    width: 16.6
+    shadow: 90
+  - id: musings
+    view: library
+    object: Turquoise typewriter
+    question: Which of the things I’ve thought out loud would I like to keep?
+    description: A collection of favorite observations and short pieces I first shared on LinkedIn.
+    action: Read the musings
+    x: 72.5
+    y: 75.5
+    width: 15.4
+
+  - id: history-dream-machine
+    ref: dream-demo
+    view: curiosities
+    object: Crescent moon recorder
+    status: Sample-data demo
+    question: What if you could keep track of the places you visit in your dreams?
+    description: Explore a sample dream journal to see how recurring people, places and scenes can be organized and visualized.
+    action: Try the demo
+    related: history-dream-machine
+    x: 27.2
+    y: 34.4
+    width: 8.55
+  - id: playlists
+    view: curiosities
+    object: Jukebox
+    question: What if you could explore music through the way it feels?
+    description: Search my playlists by energy, mood or the words I use to describe a particular sound.
+    action: Explore the playlists
+    x: 42.2
+    y: 34.4
+    width: 9.3
+  - id: swipet
+    title: Swipet
+    view: curiosities
+    object: Paired pet tags
+    status: Development story
+    question: What happens after someone finds a pet they’d like to adopt?
+    description: A look at the step between matching with a pet and sending an inquiry to the shelter.
+    action: Read the project update
+    x: 58
+    y: 34.4
+    width: 10.4
+  - id: history-cyoa
+    view: curiosities
+    object: Pop-up adventure book
+    status: Book concept
+    question: Could I turn a video game into a playable book and keep the puzzles?
+    description: An experiment in carrying choices, puzzles and branching stories from the screen to the printed page.
+    action: Read the invention history
+    x: 73.5
+    y: 34.4
+    width: 12.4
+  - id: friendcodes
+    title: FriendCodes
+    view: curiosities
+    object: Blue computer and controller
+    status: Forum reconstruction · 2008–2012
+    question: How do you keep an online gaming community running?
+    description: A reconstructed forum thread about the events, moderators and community rules I worked on at FriendCodes.
+    action: Open the thread
+    x: 26
+    y: 59.3
+    width: 11.6
+  - id: fletcher-lite
+    view: curiosities
+    object: Drafting board
+    question: Why does nobody use our knowledge base?
+    description: My shorter professional portfolio looks at the work of organizing information so people can find, trust and use it.
+    action: Visit Fletcher Lite
+    x: 41
+    y: 59.3
+    width: 12.4
+  - id: prison
+    title: Prison Planet
+    view: curiosities
+    object: Globe in a birdcage
+    question: Where do I file a bug report against the human body?
+    description: A collection of software issues filed against the biological system we all have to use.
+    action: Read the bug reports
+    x: 56.6
+    y: 59.3
+    width: 8
+  - id: lab
+    view: curiosities
+    object: Brass microscope
+    question: What can you make from three random prompts?
+    description: Combine a topic, a method and a direction. One combination gave me an urban legend about a masked tuk-tuk driver.
+    action: Get a prompt
+    related: history-lab
+    x: 72
+    y: 56.9
+    width: 5.7
+    shadow: 115

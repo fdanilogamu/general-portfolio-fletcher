@@ -266,3 +266,19 @@ history-way-they-see-it:
   history: way-they-see-it
 history-oei:
   history: oei
+history-ech:
+  history: ech
+history-porpoise:
+  history: porpoise
+history-lab:
+  history: inventors-lab
+problem:
+  title: The Problem Store
+  parent: nook
+  fragment: problem-store-prototype
+stack:
+  title: Operational Stack Review
+  url: https://operationalentropy.com/services/focused-operational-investigations/operational-stack-review/
+dream-demo:
+  title: Dream Machine
+  url: https://dream-machine-api-server.vercel.app/
