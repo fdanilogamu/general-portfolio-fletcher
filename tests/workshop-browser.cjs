@@ -59,6 +59,7 @@ async function checkLayout(page, walls) {
         assert.equal(await page.locator(active).getAttribute('data-view'),wall);
         assert.equal(await page.locator('[data-wall][aria-current]').getAttribute('data-wall'),wall);
         assert.equal(await page.locator('.is-named').count(),0);
+        assert.equal(await page.locator('.workshop-pan').isVisible(),false);
         assert.equal(await page.locator(active).evaluate(el=>getComputedStyle(el).animationName),'none');
         assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth <= innerWidth + 1));
         const boxes = await page.locator(pieces).evaluateAll(buttons=>buttons.map(el=>{
@@ -145,6 +146,7 @@ async function checkPieces(page, walls) {
 async function checkTouch(browser) {
   const page = await open(browser,{hasTouch:true, isMobile:true, viewport:{width:390,height:844}});
   await page.locator('.workshop-welcome a').first().tap();
+  assert.ok(await page.locator('.workshop-pan').isVisible());
   const session = await page.context().newCDPSession(page);
   async function swipe(selector) {
     const {y,height} = await page.locator(selector).boundingBox();
@@ -173,8 +175,17 @@ async function checkTouch(browser) {
       await page.locator('dialog button').tap();
     }
   }
+  await page.setViewportSize({width:1440,height:900});
+  await page.emulateMedia({reducedMotion:'no-preference'});
+  await page.locator('[data-wall="workbench"]').tap();
+  await page.locator('[data-wall="machine-shop"]').tap();
+  await page.locator(active).evaluate(el => Promise.all(el.getAnimations().map(a => a.finished)));
+  assert.equal(await page.locator('.workshop-pan').isVisible(),false);
+  assert.equal(await page.locator('.workshop-viewport.can-pan').count(),0);
+  await swipe('.workshop-viewport');
+  assert.equal(await page.locator(active).getAttribute('data-view'),'library');
   await page.close();
-  console.log('PASS touch taps on every toy, close, pan and separate wall swipe');
+  console.log('PASS touch taps on every toy, close, pan, wall swipe and animated full-width turns');
 }
 
 (async()=>{

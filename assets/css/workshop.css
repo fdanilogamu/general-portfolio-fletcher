@@ -152,7 +152,9 @@
 .workshop-controls .workshop-arrow:last-child { justify-self: end; }
 .workshop-announcement { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
 .workshop-pan { display: none; }
-.can-pan + .workshop-pan { display: block; font-size: .8rem; text-align: center; padding: .54rem .4rem; border-bottom: 1px solid var(--rule); color: var(--ink-muted); }
+@media (any-pointer: coarse) {
+  .can-pan + .workshop-pan { display: block; font-size: .8rem; text-align: center; padding: .54rem .4rem; border-bottom: 1px solid var(--rule); color: var(--ink-muted); }
+}
 
 #workshop-list { border-top: 1px solid var(--rule); }
 #workshop-list h3 { margin-block: 2rem 1.25rem; font: italic 1.8rem/1.2 var(--book); color: var(--brass); }

@@ -29,10 +29,12 @@
   function centerScene() {
     if (!viewport.clientWidth || lastWidth === viewport.clientWidth) return;
     lastWidth = viewport.clientWidth;
-    const featured = walls[current].querySelector('[data-featured]');
-    const middle = featured ? featured.offsetLeft : viewport.scrollWidth / 2;
-    viewport.scrollLeft = middle - viewport.clientWidth / 2;
-    viewport.classList.toggle('can-pan', viewport.scrollWidth > viewport.clientWidth);
+    // The turn animation temporarily increases scrollWidth. Measure the untransformed wall.
+    const wall = walls[current];
+    const canPan = wall.offsetWidth > viewport.clientWidth;
+    viewport.classList.toggle('can-pan', canPan);
+    const middle = wall.querySelector('[data-featured]')?.offsetLeft ?? wall.offsetWidth / 2;
+    viewport.scrollLeft = canPan ? middle - viewport.clientWidth / 2 : 0;
   }
 
   function showWall(index, direction = 0) {
