@@ -40,6 +40,60 @@ window.NOOK_PROJECTS = {
 
 window.NOOK_UPDATES = [
   {
+    id: "tle-simplified-reading",
+    date: "2026-12-31",
+    project: "The Lemonade Economy",
+    title: "Added a way to read only what you have the lemons for",
+    body: "The new “UGH, this is still too much” option lets you choose the sections of a problem guide that you actually want to read, then presents them in the order you selected them. The Support side has its own equivalent, because someone can be trying to help another person while being lemonless themselves. Both options use the existing articles rather than requiring a separate set of abbreviated guides.",
+    url: "https://lemonadeeconomy.online/me/cant-start/ugh",
+    linkLabel: "Try simplified reading"
+  },
+  {
+    id: "tsho-workshop-homepage",
+    date: "2026-12-30",
+    project: "The Stuff I Have Online",
+    title: "Turned my portfolio homepage into a workshop",
+    body: "The homepage now lets you wander through four illustrated views of a workshop and inspect the toys scattered around it. Each toy introduces a project or piece of my history through a question and gives you somewhere to go next. I borrowed the room navigation from Someone Was Here. There's also a list view if you'd rather explore the collection directly.",
+    url: "/#workshop",
+    linkLabel: "Explore the workshop"
+  },
+  {
+    id: "porpoise-delegating-coordination",
+    date: "2026-12-29",
+    project: "Porpoise",
+    title: "Published a guide to delegating coordination between AI collaborators",
+    body: "When several AI collaborators have different pieces of context, I don't necessarily need to be the person carrying every message between them. The guide uses the reconstruction of my Coltejer experience to illustrate how I handed off that back-and-forth, kept editorial direction in my hands, and ended the coordination arrangement once there was nothing left to coordinate.",
+    url: {{ site.porpoise_url | append: '/delegating-coordination/' | jsonify }},
+    linkLabel: "Read Delegating Coordination"
+  },
+  {
+    id: "tle-problem-catalog-everyday-discoveries",
+    date: "2026-12-27",
+    project: "The Lemonade Economy",
+    title: "Expanded the Problem Catalog with two discoveries from everyday life",
+    body: "One problem guide explores why something can still feel unavailable even after the circumstances that made it difficult have changed. Another explores how imagining a different role, such as a guest or a person who would readily do the task, can help you find a way into an activity. Both have guidance for the person experiencing the problem and the person supporting them.",
+    url: "https://lemonadeeconomy.online/problems",
+    linkLabel: "Explore the Problem Catalog"
+  },
+  {
+    id: "ltms-release-2-9-0",
+    date: "2026-12-26",
+    project: "LemonlessTMS",
+    title: "Released version 2.9.0 and introduced macOS builds",
+    body: "Alongside the Windows release, LemonlessTMS now has builds for Intel and Apple Silicon Macs. This version also helps you find errands when you're about to leave the house and lets you pause automatic notifications when you're returning after a long absence. Testing on physical Macs and Apple notarization remain outstanding.",
+    url: "https://lemonadeeconomy.online/lemonless-tms#whats-new",
+    linkLabel: "What's new in 2.9.0"
+  },
+  {
+    id: "porpoise-richard-methodology",
+    date: "2026-12-25",
+    project: "Porpoise",
+    title: "Published The Richard Methodology",
+    body: "The fourth Porpoise offering explores how deliberately preserving an AI collaborator's unfamiliarity with your work can help you encounter questions and interpretations that wouldn't necessarily emerge from a context-rich conversation. It explains how to establish a collaborator like Richard and bring its perspective into conversation with those you've already developed.",
+    url: {{ site.porpoise_url | append: '/richard-methodology/' | jsonify }},
+    linkLabel: "Explore The Richard Methodology"
+  },
+  {
     id: "someone-was-here",
     date: "2026-12-24",
     project: "Someone Was Here",
