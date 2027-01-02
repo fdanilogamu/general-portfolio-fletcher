@@ -1,0 +1,4709 @@
+{
+  "phase": "1A",
+  "snapshot": "2027-01-02",
+  "repository": "fdanilogamu.github.io",
+  "revision": "a81bacd5cd04dbd98d40c1d781031a1016c3b13f",
+  "origin": "https://thestuffihave.online",
+  "schema_version": "1.0",
+  "evidence_labels": {
+    "DOCUMENTED": "Explicit source statement or reported experience. Does not independently verify outcomes.",
+    "OBSERVED": "Independently seen in files, data, public responses or a named interface check.",
+    "INFERRED": "Audit interpretation grounded in cited evidence.",
+    "HYPOTHETICAL": "Possible audience, application or language to test. No demand or effectiveness claim.",
+    "UNKNOWN": "Evidence is insufficient."
+  },
+  "interpretation": "Read source to destination with the verb in relationship_type. A route or collection membership has no causal implication. Inferred readings are audit judgments only. Shared comparisons use a question hub. The full portfolio link register appears separately in FP-ASSET-INVENTORY.json. The cited work can be a dispatch describing an inaccessible artifact.",
+  "counts": {
+    "edges": 272,
+    "nodes": 158,
+    "by_evidence": {
+      "DOCUMENTED": 70,
+      "OBSERVED": 177,
+      "INFERRED": 25
+    }
+  },
+  "nodes": [
+    {
+      "id": "FP-001",
+      "name": "The Stuff I Have Online"
+    },
+    {
+      "id": "FP-002",
+      "name": "The workshop"
+    },
+    {
+      "id": "FP-003",
+      "name": "Site Navigation"
+    },
+    {
+      "id": "FP-004",
+      "name": "Follow a question"
+    },
+    {
+      "id": "FP-005",
+      "name": "The questions you may be asking if you need me"
+    },
+    {
+      "id": "FP-006",
+      "name": "Resident Inventor"
+    },
+    {
+      "id": "FP-007",
+      "name": "Invention histories"
+    },
+    {
+      "id": "FP-008",
+      "name": "Resident Inventor Brand Guidelines"
+    },
+    {
+      "id": "FP-009",
+      "name": "Portfolio PDF styling guide"
+    },
+    {
+      "id": "FP-010",
+      "name": "What It's Like to Work With Me"
+    },
+    {
+      "id": "FP-011",
+      "name": "Project completion and handoff"
+    },
+    {
+      "id": "FP-012",
+      "name": "Creative collaboration, Make It Loud and What I Sell"
+    },
+    {
+      "id": "FP-013",
+      "name": "Show & Tell Nook"
+    },
+    {
+      "id": "FP-014",
+      "name": "Release notes"
+    },
+    {
+      "id": "FP-015",
+      "name": "Rabbit Hole"
+    },
+    {
+      "id": "FP-016",
+      "name": "Testimonials and Professional Background"
+    },
+    {
+      "id": "FP-017",
+      "name": "Morgan's Encyclopedia"
+    },
+    {
+      "id": "FP-018",
+      "name": "FDG Portfolio"
+    },
+    {
+      "id": "FP-020",
+      "name": "Fletcher Lite"
+    },
+    {
+      "id": "FP-021",
+      "name": "How I build knowledge systems"
+    },
+    {
+      "id": "FP-022",
+      "name": "Knowledge Architecture Stories"
+    },
+    {
+      "id": "FP-023",
+      "name": "01 — Playlist Journey"
+    },
+    {
+      "id": "FP-024",
+      "name": "02 — The Lemonade Economy"
+    },
+    {
+      "id": "FP-025",
+      "name": "Coupa knowledge governance and quality"
+    },
+    {
+      "id": "FP-026",
+      "name": "Qount documentation rebuild"
+    },
+    {
+      "id": "FP-027",
+      "name": "Superna documentation rebuild"
+    },
+    {
+      "id": "FP-028",
+      "name": "Traze documentation library"
+    },
+    {
+      "id": "FP-029",
+      "name": "TWL multi-project management"
+    },
+    {
+      "id": "FP-030",
+      "name": "Fig Tree team control spreadsheet redesign"
+    },
+    {
+      "id": "FP-031",
+      "name": "FriendCodes Moderation Code"
+    },
+    {
+      "id": "FP-032",
+      "name": "Coltejer field notebook"
+    },
+    {
+      "id": "FP-033",
+      "name": "What the stopwatch missed"
+    },
+    {
+      "id": "FP-034",
+      "name": "Follow the problem upstream"
+    },
+    {
+      "id": "FP-035",
+      "name": "Goller mercerizer staffing study"
+    },
+    {
+      "id": "FP-036",
+      "name": "Forklift project"
+    },
+    {
+      "id": "FP-037",
+      "name": "Technical Writing Samples"
+    },
+    {
+      "id": "FP-038",
+      "name": "Sales Order Workflow Documentation"
+    },
+    {
+      "id": "FP-039",
+      "name": "Customer Account Management Guide"
+    },
+    {
+      "id": "FP-040",
+      "name": "Cybersecurity Installation Guide"
+    },
+    {
+      "id": "FP-041",
+      "name": "Disaster Recovery Troubleshooting Guide"
+    },
+    {
+      "id": "FP-042",
+      "name": "Operational Forensics"
+    },
+    {
+      "id": "FP-043",
+      "name": "Operational Entropy Index"
+    },
+    {
+      "id": "FP-044",
+      "name": "Compensation masking structural weakness"
+    },
+    {
+      "id": "FP-045",
+      "name": "Traze mock diagnosis"
+    },
+    {
+      "id": "FP-046",
+      "name": "OEI practitioner workspace"
+    },
+    {
+      "id": "FP-047",
+      "name": "Focused Operational Investigations"
+    },
+    {
+      "id": "FP-048",
+      "name": "Founder Absence Simulation"
+    },
+    {
+      "id": "FP-049",
+      "name": "Institutional Memory Recovery"
+    },
+    {
+      "id": "FP-050",
+      "name": "Workflow Momentum Analysis"
+    },
+    {
+      "id": "FP-051",
+      "name": "Operational Stack Review"
+    },
+    {
+      "id": "FP-052",
+      "name": "Handoff Failure Analysis"
+    },
+    {
+      "id": "FP-053",
+      "name": "Process Drift"
+    },
+    {
+      "id": "FP-054",
+      "name": "OEI Institute"
+    },
+    {
+      "id": "FP-055",
+      "name": "Institutional knowledge layer and curator"
+    },
+    {
+      "id": "FP-056",
+      "name": "OEI identity governance"
+    },
+    {
+      "id": "FP-057",
+      "name": "OEI practitioner certification environment"
+    },
+    {
+      "id": "FP-058",
+      "name": "OEI engagement assessment"
+    },
+    {
+      "id": "FP-059",
+      "name": "Operations Deep Dive and monthly retainers"
+    },
+    {
+      "id": "FP-060",
+      "name": "Entropy Compatible Hiring"
+    },
+    {
+      "id": "FP-061",
+      "name": "ECH sample workflow and observation boundary"
+    },
+    {
+      "id": "FP-062",
+      "name": "Existing Employee Contribution Mapping"
+    },
+    {
+      "id": "FP-063",
+      "name": "The Lemonade Economy"
+    },
+    {
+      "id": "FP-064",
+      "name": "Lemonless and Support perspectives"
+    },
+    {
+      "id": "FP-065",
+      "name": "UGH, this is still too much"
+    },
+    {
+      "id": "FP-066",
+      "name": "Return and orientation tools"
+    },
+    {
+      "id": "FP-067",
+      "name": "Custom Software Builder"
+    },
+    {
+      "id": "FP-068",
+      "name": "LemonlessTMS"
+    },
+    {
+      "id": "FP-069",
+      "name": "LemonlessTMS case study"
+    },
+    {
+      "id": "FP-070",
+      "name": "Support work as linked work"
+    },
+    {
+      "id": "FP-071",
+      "name": "Mood Modes"
+    },
+    {
+      "id": "FP-072",
+      "name": "Return notes and breadcrumbs"
+    },
+    {
+      "id": "FP-073",
+      "name": "Momentum and heaviness"
+    },
+    {
+      "id": "FP-074",
+      "name": "Invisible Load Calculator"
+    },
+    {
+      "id": "FP-075",
+      "name": "Should I Quit? Calculator"
+    },
+    {
+      "id": "FP-076",
+      "name": "The List"
+    },
+    {
+      "id": "FP-077",
+      "name": "How I Collaborate With AI"
+    },
+    {
+      "id": "FP-078",
+      "name": "Hmmm. No, but…"
+    },
+    {
+      "id": "FP-079",
+      "name": "Porpoise"
+    },
+    {
+      "id": "FP-080",
+      "name": "Porpoise case study"
+    },
+    {
+      "id": "FP-081",
+      "name": "The Stance Library"
+    },
+    {
+      "id": "FP-082",
+      "name": "Archivist"
+    },
+    {
+      "id": "FP-083",
+      "name": "Challenger"
+    },
+    {
+      "id": "FP-084",
+      "name": "Confidante"
+    },
+    {
+      "id": "FP-085",
+      "name": "The Drafter"
+    },
+    {
+      "id": "FP-086",
+      "name": "Explorer"
+    },
+    {
+      "id": "FP-087",
+      "name": "Panic Room"
+    },
+    {
+      "id": "FP-088",
+      "name": "The Frankenessay"
+    },
+    {
+      "id": "FP-089",
+      "name": "The George Ecosystem"
+    },
+    {
+      "id": "FP-090",
+      "name": "The George Constitution"
+    },
+    {
+      "id": "FP-091",
+      "name": "Preserving continuity"
+    },
+    {
+      "id": "FP-092",
+      "name": "The Richard Methodology"
+    },
+    {
+      "id": "FP-093",
+      "name": "Delegating Coordination"
+    },
+    {
+      "id": "FP-094",
+      "name": "Playlist Journey"
+    },
+    {
+      "id": "FP-095",
+      "name": "Browse by energy"
+    },
+    {
+      "id": "FP-096",
+      "name": "The Glossary"
+    },
+    {
+      "id": "FP-097",
+      "name": "Word Web"
+    },
+    {
+      "id": "FP-098",
+      "name": "Word Web evidence and display rules"
+    },
+    {
+      "id": "FP-099",
+      "name": "Word Web contextual knowledge review"
+    },
+    {
+      "id": "FP-100",
+      "name": "Word Web retrieval experiments"
+    },
+    {
+      "id": "FP-101",
+      "name": "Playlist import and reconciliation"
+    },
+    {
+      "id": "FP-102",
+      "name": "Inglés Rebelde"
+    },
+    {
+      "id": "FP-103",
+      "name": "Mismas palabras, distinto significado"
+    },
+    {
+      "id": "FP-104",
+      "name": "Calculadora de Precios"
+    },
+    {
+      "id": "FP-105",
+      "name": "EAFIT teaching and teacher training"
+    },
+    {
+      "id": "FP-106",
+      "name": "Excel for Teachers"
+    },
+    {
+      "id": "FP-107",
+      "name": "Rehearsal Tasks: Kill the Comfort Zone"
+    },
+    {
+      "id": "FP-108",
+      "name": "Case File: Fletcher’s Job Search Reality"
+    },
+    {
+      "id": "FP-109",
+      "name": "The 10 Commandments of My Job Search"
+    },
+    {
+      "id": "FP-110",
+      "name": "Favorite Musings"
+    },
+    {
+      "id": "FP-111",
+      "name": "Why documentation portals need intentional user journeys"
+    },
+    {
+      "id": "FP-112",
+      "name": "Using AI as a learning companion beyond the Rewrite button"
+    },
+    {
+      "id": "FP-113",
+      "name": "Reverse job hunting: the time I posted a vacancy for my own boss"
+    },
+    {
+      "id": "FP-114",
+      "name": "An experiment in getting ChatGPT to do mathematics in words"
+    },
+    {
+      "id": "FP-115",
+      "name": "Prioritizing documentation and operational audit findings by user impact"
+    },
+    {
+      "id": "FP-116",
+      "name": "When job interviews test the wrong things"
+    },
+    {
+      "id": "FP-117",
+      "name": "When behavioral interview questions disadvantage autistic candidates"
+    },
+    {
+      "id": "FP-118",
+      "name": "How the way I think helps me analyze systems and optimize processes"
+    },
+    {
+      "id": "FP-119",
+      "name": "Why startups should organize their operations and documentation before a crisis"
+    },
+    {
+      "id": "FP-120",
+      "name": "When growing companies need better systems before more people"
+    },
+    {
+      "id": "FP-121",
+      "name": "AI-assisted work: does credibility depend on performing every task yourself?"
+    },
+    {
+      "id": "FP-122",
+      "name": "Impostor syndrome and professional self-comparison"
+    },
+    {
+      "id": "FP-123",
+      "name": "Why do we discount AI-assisted writing while valuing our own AI interactions?"
+    },
+    {
+      "id": "FP-124",
+      "name": "Longer Thoughts"
+    },
+    {
+      "id": "FP-125",
+      "name": "Seventy-four days of making a thing"
+    },
+    {
+      "id": "FP-126",
+      "name": "Are you a picky eater? You may be entitled to Pantry Behavior"
+    },
+    {
+      "id": "FP-127",
+      "name": "The Era of Showing Our Work"
+    },
+    {
+      "id": "FP-128",
+      "name": "The Backpack Analogy of the Mind"
+    },
+    {
+      "id": "FP-129",
+      "name": "The Lemonade Economy — announcement"
+    },
+    {
+      "id": "FP-130",
+      "name": "My Framework has a Website Now"
+    },
+    {
+      "id": "FP-131",
+      "name": "Where does our job begin and end?"
+    },
+    {
+      "id": "FP-132",
+      "name": "So I made an app for your grandmother"
+    },
+    {
+      "id": "FP-133",
+      "name": "Inglés Rebelde — teaching essay"
+    },
+    {
+      "id": "FP-134",
+      "name": "Should I quit today...or should I wait?"
+    },
+    {
+      "id": "FP-135",
+      "name": "You’re Probably Misallocating Orchid Labor"
+    },
+    {
+      "id": "FP-136",
+      "name": "I May Have Typecast Myself"
+    },
+    {
+      "id": "FP-137",
+      "name": "Pantry Behavior"
+    },
+    {
+      "id": "FP-138",
+      "name": "Letters to a Living Ghost"
+    },
+    {
+      "id": "FP-139",
+      "name": "The People v. Leonard Malum Wolf"
+    },
+    {
+      "id": "FP-140",
+      "name": "The Archive"
+    },
+    {
+      "id": "FP-141",
+      "name": "The Toddler in The Machine"
+    },
+    {
+      "id": "FP-142",
+      "name": "Prison Planet"
+    },
+    {
+      "id": "FP-143",
+      "name": "Anchorpoint / LeanMate"
+    },
+    {
+      "id": "FP-144",
+      "name": "CYOA Video Game Graphic Novels"
+    },
+    {
+      "id": "FP-145",
+      "name": "The Way They See It"
+    },
+    {
+      "id": "FP-146",
+      "name": "Dream Machine"
+    },
+    {
+      "id": "FP-147",
+      "name": "Inventor’s Lab"
+    },
+    {
+      "id": "FP-148",
+      "name": "The Workbench"
+    },
+    {
+      "id": "FP-149",
+      "name": "The Masked Tuk-Tuk Driver"
+    },
+    {
+      "id": "FP-150",
+      "name": "Someone Was Here"
+    },
+    {
+      "id": "FP-151",
+      "name": "The Problem Store: For Solutions"
+    },
+    {
+      "id": "FP-152",
+      "name": "Swipet"
+    },
+    {
+      "id": "FP-153",
+      "name": "Match-to-inquiry handoff"
+    },
+    {
+      "id": "FP-154",
+      "name": "Hierarchy as guidance"
+    },
+    {
+      "id": "FP-155",
+      "name": "Knowledge readiness and publication"
+    },
+    {
+      "id": "FP-156",
+      "name": "Known-song and open-ended discovery paths"
+    },
+    {
+      "id": "FP-157",
+      "name": "The Field and the return of history"
+    },
+    {
+      "id": "FP-158",
+      "name": "My Gumroad Products"
+    },
+    {
+      "id": "FP-159",
+      "name": "Observation First, Scope Filter and Selective Intervention"
+    }
+  ],
+  "relationships": [
+    {
+      "id": "R-0001",
+      "source": "FP-150",
+      "destination": "FP-002",
+      "relationship_type": "informed",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "The workshop dispatch explicitly credits the room’s viewpoint navigation.",
+      "references": [
+        "https://thestuffihave.online/show-and-tell/#tsho-workshop-homepage",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js",
+        "_data/workshop.yml",
+        "assets/js/workshop.js",
+        "_includes/workshop/gallery.html",
+        "index.html"
+      ]
+    },
+    {
+      "id": "R-0002",
+      "source": "FP-136",
+      "destination": "FP-043",
+      "relationship_type": "triggered_recognition",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "The OEI history locates recognition of the recurring pattern while writing this essay.",
+      "references": [
+        "https://thestuffihave.online/resident-inventor/histories/operational-entropy-index/",
+        "https://fletchergaleano.substack.com/p/i-may-have-typecast-myself",
+        "_data/navigation.yml",
+        "0-resident-inventor/histories/operational-entropy-index/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js"
+      ]
+    },
+    {
+      "id": "R-0003",
+      "source": "FP-136",
+      "destination": "FP-137",
+      "relationship_type": "interprets",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "The essay connects the cookbook to shame around food.",
+      "references": [
+        "https://fletchergaleano.substack.com/p/i-may-have-typecast-myself",
+        "https://www.amazon.com/Pantry-Behavior-Relax-Youre-failing-ebook/dp/B0GQQZ2J61/",
+        "_data/navigation.yml",
+        "0-about/what-i-sell.html"
+      ]
+    },
+    {
+      "id": "R-0004",
+      "source": "FP-136",
+      "destination": "FP-138",
+      "relationship_type": "interprets",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "The essay uses the memoir to examine a family system.",
+      "references": [
+        "https://fletchergaleano.substack.com/p/i-may-have-typecast-myself",
+        "https://www.amazon.com/dp/B0HTQDD4DF",
+        "_data/navigation.yml",
+        "0-about/what-i-sell.html"
+      ]
+    },
+    {
+      "id": "R-0005",
+      "source": "FP-136",
+      "destination": "FP-139",
+      "relationship_type": "describes",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "The comparative essay supplies the premise and its then-current status.",
+      "references": [
+        "https://fletchergaleano.substack.com/p/i-may-have-typecast-myself",
+        "_data/navigation.yml"
+      ]
+    },
+    {
+      "id": "R-0006",
+      "source": "FP-136",
+      "destination": "FP-140",
+      "relationship_type": "describes",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "The same essay supplies the archival fiction premise and queue status.",
+      "references": [
+        "https://fletchergaleano.substack.com/p/i-may-have-typecast-myself",
+        "_data/navigation.yml"
+      ]
+    },
+    {
+      "id": "R-0007",
+      "source": "FP-043",
+      "destination": "FP-060",
+      "relationship_type": "produced_branch",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "The history branches to ECH when a new hire could destabilize repaired operations.",
+      "references": [
+        "https://thestuffihave.online/resident-inventor/histories/operational-entropy-index/",
+        "https://thestuffihave.online/resident-inventor/histories/entropy-compatible-hiring/",
+        "0-resident-inventor/histories/operational-entropy-index/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js",
+        "0-resident-inventor/histories/entropy-compatible-hiring/index.html"
+      ]
+    },
+    {
+      "id": "R-0008",
+      "source": "FP-027",
+      "destination": "FP-060",
+      "relationship_type": "origin_context",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "The ECH history identifies an earlier hiring question at Superna. The employer context matters, not the documentation migration itself.",
+      "references": [
+        "https://thestuffihave.online/resident-inventor/histories/entropy-compatible-hiring/",
+        "https://thestuffihave.online/0-experience/superna.html",
+        "0-experience/superna.md",
+        "0-resident-inventor/histories/entropy-compatible-hiring/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js"
+      ]
+    },
+    {
+      "id": "R-0009",
+      "source": "FP-028",
+      "destination": "FP-045",
+      "relationship_type": "supplied_case_context",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "Knowledge of the former workplace informed a simulation without a client engagement.",
+      "references": [
+        "https://thestuffihave.online/0-experience/traze.html",
+        "https://thestuffihave.online/resident-inventor/histories/operational-entropy-index/",
+        "0-experience/traze.md",
+        "0-resident-inventor/histories/operational-entropy-index/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html"
+      ]
+    },
+    {
+      "id": "R-0010",
+      "source": "FP-045",
+      "destination": "FP-043",
+      "relationship_type": "shaped",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "A simulated diagnosis forced a report format, interpretive vocabulary and intervention logic.",
+      "references": [
+        "https://thestuffihave.online/resident-inventor/histories/operational-entropy-index/",
+        "https://operationalentropy.com/about/operational-entropy-index/",
+        "0-resident-inventor/histories/operational-entropy-index/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js"
+      ]
+    },
+    {
+      "id": "R-0011",
+      "source": "FP-046",
+      "destination": "FP-043",
+      "relationship_type": "refined",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "Workspace design surfaced unequal source authority, contradictions and validation needs.",
+      "references": [
+        "https://thestuffihave.online/resident-inventor/histories/operational-entropy-index/",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js",
+        "0-resident-inventor/histories/operational-entropy-index/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html"
+      ]
+    },
+    {
+      "id": "R-0012",
+      "source": "FP-043",
+      "destination": "FP-054",
+      "relationship_type": "motivated",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "Dependence on the inventor became a governance and transfer problem for OEI itself.",
+      "references": [
+        "https://thestuffihave.online/resident-inventor/histories/operational-entropy-index/",
+        "https://operationalentropy.com/about/history/",
+        "0-resident-inventor/histories/operational-entropy-index/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js"
+      ]
+    },
+    {
+      "id": "R-0013",
+      "source": "FP-054",
+      "destination": "FP-055",
+      "relationship_type": "organized",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "The Institute’s knowledge layer preserves originals and routes ambiguous changes to review.",
+      "references": [
+        "https://operationalentropy.com/about/history/",
+        "https://thestuffihave.online/show-and-tell/#oei-knowledge-base-curator",
+        "0-resident-inventor/histories/operational-entropy-index/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js"
+      ]
+    },
+    {
+      "id": "R-0014",
+      "source": "FP-054",
+      "destination": "FP-057",
+      "relationship_type": "specified",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "Bounded practice required assessable competence and auditable investigation work.",
+      "references": [
+        "https://operationalentropy.com/about/history/",
+        "https://thestuffihave.online/show-and-tell/#oei-practitioner-assessment",
+        "0-resident-inventor/histories/operational-entropy-index/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js"
+      ]
+    },
+    {
+      "id": "R-0015",
+      "source": "FP-047",
+      "destination": "FP-051",
+      "relationship_type": "yielded_guide",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "Tool Discipline developed into a stand-alone practitioner guide per December history and dispatch.",
+      "references": [
+        "https://operationalentropy.com/about/history/",
+        "https://thestuffihave.online/show-and-tell/#oei-operational-stack-review-field-guide",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js",
+        "0-resident-inventor/histories/operational-entropy-index/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html"
+      ]
+    },
+    {
+      "id": "R-0016",
+      "source": "FP-043",
+      "destination": "FP-025",
+      "relationship_type": "applied_principle",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "The role description explicitly applies compensation for fragmented information to planned governance work.",
+      "references": [
+        "https://thestuffihave.online/0-experience/coupa.html",
+        "https://thestuffihave.online/resident-inventor/histories/operational-entropy-index/",
+        "0-resident-inventor/histories/operational-entropy-index/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js",
+        "0-experience/coupa.md",
+        "0-about/questions.html"
+      ]
+    },
+    {
+      "id": "R-0017",
+      "source": "FP-060",
+      "destination": "FP-062",
+      "relationship_type": "extended_to",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "The contribution question moves from prospective hires to current employees without an aggregate score.",
+      "references": [
+        "https://thestuffihave.online/resident-inventor/histories/entropy-compatible-hiring/",
+        "https://operationalentropy.com/entropy-compatible-hiring/",
+        "0-resident-inventor/histories/entropy-compatible-hiring/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js"
+      ]
+    },
+    {
+      "id": "R-0018",
+      "source": "FP-043",
+      "destination": "FP-058",
+      "relationship_type": "informed",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "OEI friction and primary pain once routed visitors to recommended engagement pathways.",
+      "references": [
+        "https://operationalentropy.com/about/operational-entropy-index/",
+        "https://thestuffihave.online/show-and-tell/#oei-engagement-assessment",
+        "0-resident-inventor/histories/operational-entropy-index/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js"
+      ]
+    },
+    {
+      "id": "R-0019",
+      "source": "FP-063",
+      "destination": "FP-068",
+      "relationship_type": "produced",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "Fletcher identifies the software as part of the Lemonade project. Free reference access remains separate.",
+      "references": [
+        "https://thestuffihave.online/0-about/lemonless-tms-case-study.html",
+        "https://thestuffihave.online/show-and-tell/#tle-reference-and-software-separation",
+        "0-resident-inventor/histories/lemonade-economy/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js",
+        "0-software-and-ai/lemonless-tms-case-study.html"
+      ]
+    },
+    {
+      "id": "R-0020",
+      "source": "FP-063",
+      "destination": "FP-064",
+      "relationship_type": "shaped",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "The two-part document exposed incompatible reading demands.",
+      "references": [
+        "https://thestuffihave.online/resident-inventor/histories/lemonade-economy/",
+        "https://lemonadeeconomy.online/why-the-perspectives-differ",
+        "0-resident-inventor/histories/lemonade-economy/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js"
+      ]
+    },
+    {
+      "id": "R-0021",
+      "source": "FP-064",
+      "destination": "FP-065",
+      "relationship_type": "extended_by",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "Both reading perspectives can need reduced load, including the person offering help.",
+      "references": [
+        "https://thestuffihave.online/show-and-tell/#tle-simplified-reading",
+        "0-resident-inventor/histories/lemonade-economy/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js"
+      ]
+    },
+    {
+      "id": "R-0022",
+      "source": "FP-024",
+      "destination": "FP-155",
+      "relationship_type": "articulates",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "The second story explains why cataloguing, publication and immediate-help readiness are distinct.",
+      "references": [
+        "https://fdanilogamu.github.io/fletcherlite/the-lemonade-economy.html",
+        "0-resident-inventor/histories/lemonade-economy/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html"
+      ]
+    },
+    {
+      "id": "R-0023",
+      "source": "FP-024",
+      "destination": "FP-063",
+      "relationship_type": "analyzes",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "A missing recovery path made the schema a tool for locating incomplete knowledge.",
+      "references": [
+        "https://fdanilogamu.github.io/fletcherlite/the-lemonade-economy.html",
+        "https://lemonadeeconomy.online/",
+        "0-resident-inventor/histories/lemonade-economy/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js"
+      ]
+    },
+    {
+      "id": "R-0024",
+      "source": "FP-023",
+      "destination": "FP-094",
+      "relationship_type": "analyzes",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "The first architecture story makes elicitation and reuse visible behind the music interface.",
+      "references": [
+        "https://fdanilogamu.github.io/fletcherlite/playlist-journey.html",
+        "https://thestuffihave.online/0-things-i-do-for-fun/spotify/spotify.html",
+        "0-about/questions.html",
+        "0-music-and-mischief/spotify/spotify.html",
+        "_data/playlists.json",
+        "_data/playlist_headers.json",
+        "_data/playlist_journeys.json",
+        "_includes/playlist/module.html",
+        "assets/js/playlist-title-search.js",
+        "0-music-and-mischief/spotify/energy.html",
+        "0-music-and-mischief/spotify/glossary.html",
+        "0-music-and-mischief/spotify/word-web.html"
+      ]
+    },
+    {
+      "id": "R-0025",
+      "source": "FP-099",
+      "destination": "FP-096",
+      "relationship_type": "supplied_knowledge",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "The playlist story credits work to improve retrieval with later definitions and navigational relations. No one-to-one import is implied.",
+      "references": [
+        "https://fdanilogamu.github.io/fletcherlite/playlist-journey.html",
+        "https://thestuffihave.online/0-things-i-do-for-fun/spotify/glossary/",
+        "scripts/playlist/contextual-knowledge/README.md",
+        "scripts/playlist/check-contextual-knowledge.mjs",
+        "playlist-review/word-web-operational-checkpoint/integration.md",
+        "scripts/playlist/contextual-knowledge/batch-015.json",
+        "0-music-and-mischief/spotify/word-web-data.json",
+        "_data/word_web_active_terms.json",
+        "_data/word_web_active_semantic.json",
+        "_data/word_web_contextual.json",
+        "_data/word_web_settings.json",
+        "assets/js/word-web.mjs",
+        "0-music-and-mischief/spotify/word-web.html",
+        "0-music-and-mischief/spotify/glossary.html",
+        "_data/glossary_memberships.json",
+        "_layouts/glossary-concept.html",
+        "assets/js/glossary.js"
+      ]
+    },
+    {
+      "id": "R-0026",
+      "source": "FP-101",
+      "destination": "FP-094",
+      "relationship_type": "supplies_records",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Import documentation and the landing template connect canonical records to title and group discovery.",
+      "references": [
+        "https://thestuffihave.online/0-things-i-do-for-fun/spotify/spotify.html",
+        "scripts/playlist/README.md",
+        "scripts/playlist/import_playlists.py",
+        "scripts/playlist/legacy.json",
+        "scripts/playlist/reconciliation.txt",
+        "_data/playlists.json",
+        "_data/playlist_headers.json",
+        "_data/playlist_journeys.json",
+        "_includes/playlist/module.html",
+        "assets/js/playlist-title-search.js",
+        "0-music-and-mischief/spotify/spotify.html",
+        "0-music-and-mischief/spotify/energy.html",
+        "0-music-and-mischief/spotify/glossary.html",
+        "0-music-and-mischief/spotify/word-web.html"
+      ]
+    },
+    {
+      "id": "R-0027",
+      "source": "FP-098",
+      "destination": "FP-097",
+      "relationship_type": "implements",
+      "evidence_classification": "OBSERVED",
+      "explanation": "The display adapter calls the ranker and applies an evidence threshold to visible cards.",
+      "references": [
+        "https://thestuffihave.online/0-things-i-do-for-fun/spotify/word-web.html",
+        "0-music-and-mischief/spotify/word-web.html",
+        "0-music-and-mischief/spotify/word-web-data.json",
+        "_data/word_web_active_terms.json",
+        "_data/word_web_active_semantic.json",
+        "_data/word_web_contextual.json",
+        "_data/word_web_settings.json",
+        "assets/js/word-web.mjs",
+        "assets/js/word-web-ranking.mjs",
+        "assets/js/word-web-display.mjs",
+        "assets/js/word-web-explanations.mjs",
+        "_data/word_web_editorial.json"
+      ]
+    },
+    {
+      "id": "R-0028",
+      "source": "FP-099",
+      "destination": "FP-097",
+      "relationship_type": "supplies_evidence",
+      "evidence_classification": "OBSERVED",
+      "explanation": "The delivered contextual payload includes 118 profiles and suppression evidence read by the ranker.",
+      "references": [
+        "https://thestuffihave.online/0-things-i-do-for-fun/spotify/word-web.html",
+        "scripts/playlist/contextual-knowledge/README.md",
+        "scripts/playlist/check-contextual-knowledge.mjs",
+        "playlist-review/word-web-operational-checkpoint/integration.md",
+        "scripts/playlist/contextual-knowledge/batch-015.json",
+        "0-music-and-mischief/spotify/word-web-data.json",
+        "_data/word_web_active_terms.json",
+        "_data/word_web_active_semantic.json",
+        "_data/word_web_contextual.json",
+        "_data/word_web_settings.json",
+        "assets/js/word-web.mjs",
+        "0-music-and-mischief/spotify/word-web.html"
+      ]
+    },
+    {
+      "id": "R-0029",
+      "source": "FP-100",
+      "destination": "FP-097",
+      "relationship_type": "evaluates",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "Investigation reports compare alternative methods against a production baseline at the time.",
+      "references": [
+        "https://thestuffihave.online/0-things-i-do-for-fun/spotify/word-web.html",
+        "playlist-review/word-web-whole-query/README.md",
+        "playlist-review/word-web-candidate-context/README.md",
+        "playlist-review/word-web-evidence-authority/report.md",
+        "scripts/playlist/experiment-word-web-authority.mjs",
+        "0-music-and-mischief/spotify/word-web.html",
+        "0-music-and-mischief/spotify/word-web-data.json",
+        "_data/word_web_active_terms.json",
+        "_data/word_web_active_semantic.json",
+        "_data/word_web_contextual.json",
+        "_data/word_web_settings.json",
+        "assets/js/word-web.mjs"
+      ]
+    },
+    {
+      "id": "R-0030",
+      "source": "FP-069",
+      "destination": "FP-067",
+      "relationship_type": "demonstrates",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "The case identifies workflow analysis, state reasoning and iterative testing as elements of the builder offer.",
+      "references": [
+        "https://thestuffihave.online/0-about/lemonless-tms-case-study.html",
+        "https://thestuffihave.online/0-about/custom-software-builder.html",
+        "0-software-and-ai/lemonless-tms-case-study.html",
+        "0-software-and-ai/custom-software-builder.html",
+        "_includes/custom-software-body.md",
+        "0-about/mindsystem.html"
+      ]
+    },
+    {
+      "id": "R-0031",
+      "source": "FP-067",
+      "destination": "FP-011",
+      "relationship_type": "links_to",
+      "evidence_classification": "OBSERVED",
+      "explanation": "The builder material points to the working-style completion section.",
+      "references": [
+        "https://thestuffihave.online/0-about/custom-software-builder.html",
+        "https://thestuffihave.online/0-about/mindsystem.html#project-completion",
+        "0-software-and-ai/custom-software-builder.html",
+        "_includes/custom-software-body.md",
+        "0-about/mindsystem.html"
+      ]
+    },
+    {
+      "id": "R-0032",
+      "source": "FP-069",
+      "destination": "FP-070",
+      "relationship_type": "documents",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "The case replaces support metadata with separate assigned work and explicit lifecycle behavior.",
+      "references": [
+        "https://thestuffihave.online/0-about/lemonless-tms-case-study.html",
+        "0-software-and-ai/lemonless-tms-case-study.html",
+        "0-about/questions.html"
+      ]
+    },
+    {
+      "id": "R-0033",
+      "source": "FP-069",
+      "destination": "FP-154",
+      "relationship_type": "documents",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "The case distinguishes atypical parentage from structurally impossible cycles.",
+      "references": [
+        "https://thestuffihave.online/0-about/lemonless-tms-case-study.html",
+        "0-software-and-ai/lemonless-tms-case-study.html"
+      ]
+    },
+    {
+      "id": "R-0034",
+      "source": "FP-069",
+      "destination": "FP-073",
+      "relationship_type": "documents",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "The case bounds the visual while retaining numeric mass.",
+      "references": [
+        "https://thestuffihave.online/0-about/lemonless-tms-case-study.html",
+        "0-software-and-ai/lemonless-tms-case-study.html"
+      ]
+    },
+    {
+      "id": "R-0035",
+      "source": "FP-074",
+      "destination": "FP-068",
+      "relationship_type": "integrated_into",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "The historical standalone trajectory and current product section establish integration.",
+      "references": [
+        "https://thestuffihave.online/show-and-tell/#invisible-load-local-app",
+        "https://lemonadeeconomy.online/lemonless-tms#invisible-load-calculator",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js",
+        "0-software-and-ai/lemonless-tms-case-study.html"
+      ]
+    },
+    {
+      "id": "R-0036",
+      "source": "FP-077",
+      "destination": "FP-006",
+      "relationship_type": "extends",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "The playable model adds computation and human voting to the inventor loop.",
+      "references": [
+        "https://thestuffihave.online/0-about/how-i-collaborate-with-ai.html",
+        "https://thestuffihave.online/0-about/resident-inventor.html",
+        "0-software-and-ai/how-i-collaborate-with-ai.html",
+        "0-about/js/ai-collaboration-data.js",
+        "0-about/js/ai-collaboration.js",
+        "0-resident-inventor/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html",
+        "0-resident-inventor/brand-guidelines.html"
+      ]
+    },
+    {
+      "id": "R-0037",
+      "source": "FP-077",
+      "destination": "FP-060",
+      "relationship_type": "worked_run",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "Retrieval of an old recruiting artifact precedes correction and specification.",
+      "references": [
+        "https://thestuffihave.online/0-about/how-i-collaborate-with-ai.html",
+        "https://operationalentropy.com/entropy-compatible-hiring/",
+        "0-software-and-ai/how-i-collaborate-with-ai.html",
+        "0-about/js/ai-collaboration-data.js",
+        "0-about/js/ai-collaboration.js",
+        "0-resident-inventor/histories/entropy-compatible-hiring/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js"
+      ]
+    },
+    {
+      "id": "R-0038",
+      "source": "FP-077",
+      "destination": "FP-145",
+      "relationship_type": "worked_run",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "An unusual question brings back an old bus observation.",
+      "references": [
+        "https://thestuffihave.online/0-about/how-i-collaborate-with-ai.html",
+        "https://thestuffihave.online/resident-inventor/histories/way-they-see-it/",
+        "0-software-and-ai/how-i-collaborate-with-ai.html",
+        "0-about/js/ai-collaboration-data.js",
+        "0-about/js/ai-collaboration.js",
+        "0-resident-inventor/histories/way-they-see-it/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html"
+      ]
+    },
+    {
+      "id": "R-0039",
+      "source": "FP-077",
+      "destination": "FP-079",
+      "relationship_type": "worked_run",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "The Porpoise preset shows human selection among specialized assistant operations.",
+      "references": [
+        "https://thestuffihave.online/0-about/how-i-collaborate-with-ai.html",
+        "https://withaporpoise.online/",
+        "0-software-and-ai/how-i-collaborate-with-ai.html",
+        "0-about/js/ai-collaboration-data.js",
+        "0-about/js/ai-collaboration.js",
+        "0-resident-inventor/histories/porpoise/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html",
+        "0-porpoise/case-study.html",
+        "Porpoise AI/Porpoise AI/Concept idea.md",
+        "Porpoise AI/Porpoise AI/Taglines.md",
+        "README.md",
+        "_config.yml"
+      ]
+    },
+    {
+      "id": "R-0040",
+      "source": "FP-077",
+      "destination": "FP-157",
+      "relationship_type": "returns_to",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "Both the result and the collaboration record return to the Field.",
+      "references": [
+        "https://thestuffihave.online/0-about/how-i-collaborate-with-ai.html",
+        "https://thestuffihave.online/0-about/resident-inventor.html#the-field",
+        "0-software-and-ai/how-i-collaborate-with-ai.html",
+        "0-about/js/ai-collaboration-data.js",
+        "0-about/js/ai-collaboration.js",
+        "0-resident-inventor/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html"
+      ]
+    },
+    {
+      "id": "R-0041",
+      "source": "FP-006",
+      "destination": "FP-147",
+      "relationship_type": "names_exception",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "The Collision article identifies the Lab as a deliberate way to provoke contact.",
+      "references": [
+        "https://thestuffihave.online/0-about/resident-inventor.html",
+        "https://inventors-lab.vercel.app/generator.html",
+        "0-resident-inventor/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html",
+        "0-software-and-ai/how-i-collaborate-with-ai.html",
+        "0-resident-inventor/brand-guidelines.html",
+        "0-resident-inventor/histories/inventors-lab/index.html"
+      ]
+    },
+    {
+      "id": "R-0042",
+      "source": "FP-147",
+      "destination": "FP-149",
+      "relationship_type": "prompted",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "Three constraints set the scene. The driver’s behavior and signup mechanism were Fletcher’s resolution.",
+      "references": [
+        "https://inventors-lab.vercel.app/generator.html",
+        "https://thestuffihave.online/resident-inventor/histories/inventors-lab/",
+        "0-resident-inventor/histories/inventors-lab/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html"
+      ]
+    },
+    {
+      "id": "R-0043",
+      "source": "FP-080",
+      "destination": "FP-085",
+      "relationship_type": "reports_trial",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "A Claude example distinguishes intentional repetition before revision.",
+      "references": [
+        "https://thestuffihave.online/0-about/porpoise-ai-case-study.html",
+        "https://withaporpoise.online/stance-library/#drafter",
+        "0-porpoise/case-study.html",
+        "0-resident-inventor/histories/porpoise/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html",
+        "0-about/questions.html"
+      ]
+    },
+    {
+      "id": "R-0044",
+      "source": "FP-080",
+      "destination": "FP-088",
+      "relationship_type": "reports_origin",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "Expanding observations before choosing their argument led to a discarded essay and a revised order.",
+      "references": [
+        "https://thestuffihave.online/0-about/porpoise-ai-case-study.html",
+        "https://withaporpoise.online/frankenessay/",
+        "0-porpoise/case-study.html",
+        "0-resident-inventor/histories/porpoise/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js"
+      ]
+    },
+    {
+      "id": "R-0045",
+      "source": "FP-080",
+      "destination": "FP-089",
+      "relationship_type": "describes",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "The case explains why decisions and compromises must survive a conversation limit.",
+      "references": [
+        "https://thestuffihave.online/0-about/porpoise-ai-case-study.html",
+        "https://withaporpoise.online/george-ecosystem/",
+        "0-porpoise/case-study.html",
+        "0-resident-inventor/histories/porpoise/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js"
+      ]
+    },
+    {
+      "id": "R-0046",
+      "source": "FP-089",
+      "destination": "FP-063",
+      "relationship_type": "informed",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "A question about the reward of finishing early moved from Gossip George into the reference project.",
+      "references": [
+        "https://thestuffihave.online/show-and-tell/#porpoise-george-ecosystem",
+        "https://withaporpoise.online/george-ecosystem/",
+        "0-porpoise/case-study.html",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js",
+        "0-resident-inventor/histories/lemonade-economy/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html"
+      ]
+    },
+    {
+      "id": "R-0047",
+      "source": "FP-093",
+      "destination": "FP-032",
+      "relationship_type": "used_case",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "The coordination guide treats reconstruction of the field notebook as Operation Coltejer. The original internship predates the guide.",
+      "references": [
+        "https://withaporpoise.online/delegating-coordination/",
+        "https://thestuffihave.online/0-experience/jobs-prior-to-2020/coltejer.html",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js",
+        "0-experience/jobs-prior-to-2020/coltejer.md",
+        "assets/js/coltejer.js",
+        "images/coltejer/kusters.svg",
+        "images/coltejer/joins.svg"
+      ]
+    },
+    {
+      "id": "R-0048",
+      "source": "FP-088",
+      "destination": "FP-125",
+      "relationship_type": "worked_example",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "The guide’s practice section links the release reflection as an application.",
+      "references": [
+        "https://withaporpoise.online/frankenessay/",
+        "https://fletchergaleano.substack.com/p/seventy-four-days-of-making-a-thing",
+        "0-porpoise/case-study.html",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js",
+        "_data/navigation.yml"
+      ]
+    },
+    {
+      "id": "R-0049",
+      "source": "FP-088",
+      "destination": "FP-127",
+      "relationship_type": "worked_example",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "The guide links the essay about showing work as an application.",
+      "references": [
+        "https://withaporpoise.online/frankenessay/",
+        "https://fletchergaleano.substack.com/p/the-era-of-showing-our-work",
+        "0-porpoise/case-study.html",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js",
+        "_data/navigation.yml"
+      ]
+    },
+    {
+      "id": "R-0050",
+      "source": "FP-125",
+      "destination": "FP-068",
+      "relationship_type": "reflects_on",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "The release essay is anchored in version 2.8.0.",
+      "references": [
+        "https://fletchergaleano.substack.com/p/seventy-four-days-of-making-a-thing",
+        "https://lemonadeeconomy.online/lemonless-tms",
+        "_data/navigation.yml",
+        "0-software-and-ai/lemonless-tms-case-study.html",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js"
+      ]
+    },
+    {
+      "id": "R-0051",
+      "source": "FP-126",
+      "destination": "FP-137",
+      "relationship_type": "explains",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "The supporting essay explains assumed vocabulary, familiar foods and perceptible cues.",
+      "references": [
+        "https://fletchergaleano.substack.com/p/are-you-a-picky-eater-you-may-be",
+        "https://www.amazon.com/Pantry-Behavior-Relax-Youre-failing-ebook/dp/B0GQQZ2J61/",
+        "_data/navigation.yml",
+        "0-about/what-i-sell.html"
+      ]
+    },
+    {
+      "id": "R-0052",
+      "source": "FP-126",
+      "destination": "FP-063",
+      "relationship_type": "cites_principle",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "The cookbook essay explicitly invokes a Lemonade principle about making a changing condition noticeable.",
+      "references": [
+        "https://fletchergaleano.substack.com/p/are-you-a-picky-eater-you-may-be",
+        "https://lemonadeeconomy.online/",
+        "_data/navigation.yml",
+        "0-resident-inventor/histories/lemonade-economy/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js"
+      ]
+    },
+    {
+      "id": "R-0053",
+      "source": "FP-129",
+      "destination": "FP-063",
+      "relationship_type": "introduces",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "The announcement describes the two routes and staged publication.",
+      "references": [
+        "https://fletchergaleano.substack.com/p/the-lemonade-economy",
+        "https://lemonadeeconomy.online/",
+        "_data/navigation.yml",
+        "0-resident-inventor/histories/lemonade-economy/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js"
+      ]
+    },
+    {
+      "id": "R-0054",
+      "source": "FP-130",
+      "destination": "FP-043",
+      "relationship_type": "announces",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "The piece records formalization and website launch.",
+      "references": [
+        "https://fletchergaleano.substack.com/p/my-framework-has-a-website-now",
+        "https://operationalentropy.com/about/operational-entropy-index/",
+        "_data/navigation.yml",
+        "0-resident-inventor/histories/operational-entropy-index/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js"
+      ]
+    },
+    {
+      "id": "R-0055",
+      "source": "FP-132",
+      "destination": "FP-076",
+      "relationship_type": "links_to",
+      "evidence_classification": "OBSERVED",
+      "explanation": "The grocery announcement targets the product listing for The List.",
+      "references": [
+        "https://fletchergaleano.substack.com/p/so-i-made-an-app-for-your-grandmother",
+        "https://fletchergaleano.gumroad.com/l/grocery-list-app",
+        "_data/navigation.yml",
+        "0-about/what-i-sell.html"
+      ]
+    },
+    {
+      "id": "R-0056",
+      "source": "FP-133",
+      "destination": "FP-102",
+      "relationship_type": "explains",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "The Spanish essay motivates the teaching approach.",
+      "references": [
+        "https://fletchergaleano.substack.com/p/ingles-rebelde",
+        "https://thestuffihave.online/0-things-i-do-for-fun/inglesrebelde.html",
+        "_data/navigation.yml",
+        "0-teaching-and-learning/ingles-rebelde/inglesrebelde.html",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js",
+        "0-teaching-and-learning/ingles-rebelde/ircalc.html"
+      ]
+    },
+    {
+      "id": "R-0057",
+      "source": "FP-134",
+      "destination": "FP-075",
+      "relationship_type": "applies",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "The author reports running two past departures through the aid.",
+      "references": [
+        "https://fletchergaleano.substack.com/p/should-i-quit-todayor-should-i-wait",
+        "https://fletchergaleano.gumroad.com/l/shouldiquit",
+        "_data/navigation.yml",
+        "0-about/what-i-sell.html"
+      ]
+    },
+    {
+      "id": "R-0058",
+      "source": "FP-135",
+      "destination": "FP-043",
+      "relationship_type": "illustrates",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "The essay explicitly connects a costly input masked by its environment to OEI.",
+      "references": [
+        "https://fletchergaleano.substack.com/p/youre-probably-misallocating-orchid",
+        "https://operationalentropy.com/about/operational-entropy-index/",
+        "_data/navigation.yml",
+        "0-resident-inventor/histories/operational-entropy-index/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js"
+      ]
+    },
+    {
+      "id": "R-0059",
+      "source": "FP-118",
+      "destination": "FP-117",
+      "relationship_type": "reinterprets",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "The author refers back to the prior interview difficulty while considering its value in systems work.",
+      "references": [
+        "https://thestuffihave.online/favorite-musings/#how-the-way-i-think-helps-me-analyze-systems-and-optimize-processes",
+        "https://thestuffihave.online/favorite-musings/#when-behavioral-interview-questions-disadvantage-autistic-candidates",
+        "0-writing-and-publications/favorite-musings.html",
+        "_data/favorite_musings.yml"
+      ]
+    },
+    {
+      "id": "R-0060",
+      "source": "FP-108",
+      "destination": "FP-043",
+      "relationship_type": "situates",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "The timeline records the framework emerging and becoming concrete during career repositioning.",
+      "references": [
+        "https://thestuffihave.online/0-about/job-search-timeline.html",
+        "https://operationalentropy.com/about/operational-entropy-index/",
+        "0-experience/job-search/job-search-timeline.html",
+        "0-experience/job-search/job-search-lessons.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js",
+        "0-show-and-tell/index.html",
+        "0-resident-inventor/histories/operational-entropy-index/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html"
+      ]
+    },
+    {
+      "id": "R-0061",
+      "source": "FP-108",
+      "destination": "FP-109",
+      "relationship_type": "condensed_as",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "The timeline directs readers to the ten condensed lessons.",
+      "references": [
+        "https://thestuffihave.online/0-about/job-search-timeline.html",
+        "https://thestuffihave.online/0-about/job-search-lessons.html",
+        "0-experience/job-search/job-search-timeline.html",
+        "0-experience/job-search/job-search-lessons.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js",
+        "0-show-and-tell/index.html"
+      ]
+    },
+    {
+      "id": "R-0062",
+      "source": "FP-108",
+      "destination": "FP-025",
+      "relationship_type": "culminates_in",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "The directory identifies Coupa as the destination of the search. The timeline records the role.",
+      "references": [
+        "https://thestuffihave.online/navigation/directory/",
+        "https://thestuffihave.online/0-about/job-search-timeline.html",
+        "https://thestuffihave.online/0-experience/coupa.html",
+        "0-experience/job-search/job-search-timeline.html",
+        "0-experience/job-search/job-search-lessons.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js",
+        "0-show-and-tell/index.html",
+        "0-experience/coupa.md",
+        "0-about/questions.html"
+      ]
+    },
+    {
+      "id": "R-0063",
+      "source": "FP-105",
+      "destination": "FP-037",
+      "relationship_type": "skill_transfer",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "The EAFIT account explicitly links teaching clear explanations to documentation ability. No direct production lineage is claimed.",
+      "references": [
+        "https://thestuffihave.online/0-experience/jobs-prior-to-2020/eafit.html",
+        "https://thestuffihave.online/0-resources/technical-writing-samples/writing.html",
+        "0-experience/jobs-prior-to-2020/eafit.md",
+        "0-writing-and-publications/technical-writing-samples/writing.html",
+        "0-resources/technical-writing-samples/airgap_installation_guide.pdf",
+        "0-resources/technical-writing-samples/customer_accounts.pdf",
+        "0-resources/technical-writing-samples/failover_recovery.pdf",
+        "0-resources/technical-writing-samples/sales_orders.pdf"
+      ]
+    },
+    {
+      "id": "R-0064",
+      "source": "FP-079",
+      "destination": "FP-080",
+      "relationship_type": "links_back",
+      "evidence_classification": "OBSERVED",
+      "explanation": "The standalone project links back to the portfolio case.",
+      "references": [
+        "https://withaporpoise.online/",
+        "https://thestuffihave.online/0-about/porpoise-ai-case-study.html",
+        "0-resident-inventor/histories/porpoise/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html",
+        "0-porpoise/case-study.html",
+        "Porpoise AI/Porpoise AI/Concept idea.md",
+        "Porpoise AI/Porpoise AI/Taglines.md",
+        "README.md",
+        "_config.yml"
+      ]
+    },
+    {
+      "id": "R-0065",
+      "source": "FP-079",
+      "destination": "FP-007",
+      "relationship_type": "links_back",
+      "evidence_classification": "OBSERVED",
+      "explanation": "The external footer points to its own invention history in the corpus.",
+      "references": [
+        "https://withaporpoise.online/",
+        "https://thestuffihave.online/resident-inventor/histories/porpoise/",
+        "0-resident-inventor/histories/porpoise/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html",
+        "0-porpoise/case-study.html",
+        "Porpoise AI/Porpoise AI/Concept idea.md",
+        "Porpoise AI/Porpoise AI/Taglines.md",
+        "README.md",
+        "_config.yml",
+        "0-resident-inventor/index.html"
+      ]
+    },
+    {
+      "id": "R-0066",
+      "source": "FP-023",
+      "destination": "FP-094",
+      "relationship_type": "links_back",
+      "evidence_classification": "OBSERVED",
+      "explanation": "The external story links back to the portfolio playlist experience.",
+      "references": [
+        "https://fdanilogamu.github.io/fletcherlite/playlist-journey.html",
+        "https://thestuffihave.online/0-things-i-do-for-fun/spotify/spotify.html",
+        "0-about/questions.html",
+        "0-music-and-mischief/spotify/spotify.html",
+        "_data/playlists.json",
+        "_data/playlist_headers.json",
+        "_data/playlist_journeys.json",
+        "_includes/playlist/module.html",
+        "assets/js/playlist-title-search.js",
+        "0-music-and-mischief/spotify/energy.html",
+        "0-music-and-mischief/spotify/glossary.html",
+        "0-music-and-mischief/spotify/word-web.html"
+      ]
+    },
+    {
+      "id": "R-0067",
+      "source": "FP-021",
+      "destination": "FP-020",
+      "relationship_type": "shares_site",
+      "evidence_classification": "OBSERVED",
+      "explanation": "The practice map lives in the professional site’s navigation.",
+      "references": [
+        "https://fdanilogamu.github.io/fletcherlite/my-practice.html",
+        "https://fdanilogamu.github.io/fletcherlite/",
+        "0-about/questions.html",
+        "_data/workshop.yml",
+        "assets/js/workshop.js",
+        "_includes/workshop/gallery.html",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js"
+      ]
+    },
+    {
+      "id": "R-0068",
+      "source": "FP-077",
+      "destination": "FP-080",
+      "relationship_type": "links_to",
+      "evidence_classification": "OBSERVED",
+      "explanation": "The playable model offers a link to the Porpoise case.",
+      "references": [
+        "https://thestuffihave.online/0-about/how-i-collaborate-with-ai.html",
+        "https://thestuffihave.online/0-about/porpoise-ai-case-study.html",
+        "0-software-and-ai/how-i-collaborate-with-ai.html",
+        "0-about/js/ai-collaboration-data.js",
+        "0-about/js/ai-collaboration.js",
+        "0-porpoise/case-study.html",
+        "0-resident-inventor/histories/porpoise/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html"
+      ]
+    },
+    {
+      "id": "R-0069",
+      "source": "FP-059",
+      "destination": "FP-020",
+      "relationship_type": "routes_to",
+      "evidence_classification": "OBSERVED",
+      "explanation": "The retired offer directs readers to current professional information on Fletcher Lite.",
+      "references": [
+        "https://thestuffihave.online/0-about/hireme.html",
+        "https://fdanilogamu.github.io/fletcherlite/",
+        "0-about/hireme.html",
+        "0-about/questions.html",
+        "_data/workshop.yml",
+        "assets/js/workshop.js",
+        "_includes/workshop/gallery.html",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js"
+      ]
+    },
+    {
+      "id": "R-0070",
+      "source": "FP-037",
+      "destination": "FP-038",
+      "relationship_type": "links_to",
+      "evidence_classification": "OBSERVED",
+      "explanation": "The sample index links to the sales order PDF.",
+      "references": [
+        "https://thestuffihave.online/0-resources/technical-writing-samples/writing.html",
+        "https://thestuffihave.online/0-resources/technical-writing-samples/sales_orders.pdf",
+        "0-writing-and-publications/technical-writing-samples/writing.html",
+        "0-resources/technical-writing-samples/airgap_installation_guide.pdf",
+        "0-resources/technical-writing-samples/customer_accounts.pdf",
+        "0-resources/technical-writing-samples/failover_recovery.pdf",
+        "0-resources/technical-writing-samples/sales_orders.pdf"
+      ]
+    },
+    {
+      "id": "R-0071",
+      "source": "FP-037",
+      "destination": "FP-039",
+      "relationship_type": "links_to",
+      "evidence_classification": "OBSERVED",
+      "explanation": "The sample index links to the accounts PDF.",
+      "references": [
+        "https://thestuffihave.online/0-resources/technical-writing-samples/writing.html",
+        "https://thestuffihave.online/0-resources/technical-writing-samples/customer_accounts.pdf",
+        "0-writing-and-publications/technical-writing-samples/writing.html",
+        "0-resources/technical-writing-samples/airgap_installation_guide.pdf",
+        "0-resources/technical-writing-samples/customer_accounts.pdf",
+        "0-resources/technical-writing-samples/failover_recovery.pdf",
+        "0-resources/technical-writing-samples/sales_orders.pdf"
+      ]
+    },
+    {
+      "id": "R-0072",
+      "source": "FP-037",
+      "destination": "FP-040",
+      "relationship_type": "links_to",
+      "evidence_classification": "OBSERVED",
+      "explanation": "The sample index links to the AirGap PDF.",
+      "references": [
+        "https://thestuffihave.online/0-resources/technical-writing-samples/writing.html",
+        "https://thestuffihave.online/0-resources/technical-writing-samples/airgap_installation_guide.pdf",
+        "0-writing-and-publications/technical-writing-samples/writing.html",
+        "0-resources/technical-writing-samples/airgap_installation_guide.pdf",
+        "0-resources/technical-writing-samples/customer_accounts.pdf",
+        "0-resources/technical-writing-samples/failover_recovery.pdf",
+        "0-resources/technical-writing-samples/sales_orders.pdf"
+      ]
+    },
+    {
+      "id": "R-0073",
+      "source": "FP-037",
+      "destination": "FP-041",
+      "relationship_type": "links_to",
+      "evidence_classification": "OBSERVED",
+      "explanation": "The sample index links to the recovery PDF.",
+      "references": [
+        "https://thestuffihave.online/0-resources/technical-writing-samples/writing.html",
+        "https://thestuffihave.online/0-resources/technical-writing-samples/failover_recovery.pdf",
+        "0-writing-and-publications/technical-writing-samples/writing.html",
+        "0-resources/technical-writing-samples/airgap_installation_guide.pdf",
+        "0-resources/technical-writing-samples/customer_accounts.pdf",
+        "0-resources/technical-writing-samples/failover_recovery.pdf",
+        "0-resources/technical-writing-samples/sales_orders.pdf"
+      ]
+    },
+    {
+      "id": "R-0074",
+      "source": "FP-038",
+      "destination": "FP-028",
+      "relationship_type": "work_sample_from",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "Fletcher Lite describes the Traze export. The portfolio presents the sample.",
+      "references": [
+        "https://fdanilogamu.github.io/fletcherlite/writing.html",
+        "https://thestuffihave.online/0-resources/technical-writing-samples/sales_orders.pdf",
+        "0-resources/technical-writing-samples/sales_orders.pdf",
+        "0-writing-and-publications/technical-writing-samples/writing.html",
+        "0-experience/traze.md"
+      ]
+    },
+    {
+      "id": "R-0075",
+      "source": "FP-039",
+      "destination": "FP-028",
+      "relationship_type": "work_sample_from",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "The external sample page places account configuration in Traze.",
+      "references": [
+        "https://fdanilogamu.github.io/fletcherlite/writing.html",
+        "https://thestuffihave.online/0-resources/technical-writing-samples/customer_accounts.pdf",
+        "0-resources/technical-writing-samples/customer_accounts.pdf",
+        "0-writing-and-publications/technical-writing-samples/writing.html",
+        "0-experience/traze.md"
+      ]
+    },
+    {
+      "id": "R-0076",
+      "source": "FP-040",
+      "destination": "FP-027",
+      "relationship_type": "work_sample_from",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "Superna branding and the external sample description establish employer context.",
+      "references": [
+        "https://fdanilogamu.github.io/fletcherlite/writing.html",
+        "https://thestuffihave.online/0-resources/technical-writing-samples/airgap_installation_guide.pdf",
+        "0-resources/technical-writing-samples/airgap_installation_guide.pdf",
+        "0-writing-and-publications/technical-writing-samples/writing.html",
+        "0-experience/superna.md"
+      ]
+    },
+    {
+      "id": "R-0077",
+      "source": "FP-041",
+      "destination": "FP-027",
+      "relationship_type": "work_sample_from",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Superna branding is visible on the local recovery PDF. No particular rebuild batch inferred.",
+      "references": [
+        "https://thestuffihave.online/0-resources/technical-writing-samples/failover_recovery.pdf",
+        "https://thestuffihave.online/0-experience/superna.html",
+        "0-resources/technical-writing-samples/failover_recovery.pdf",
+        "0-writing-and-publications/technical-writing-samples/writing.html",
+        "0-experience/superna.md"
+      ]
+    },
+    {
+      "id": "R-0078",
+      "source": "FP-033",
+      "destination": "FP-061",
+      "relationship_type": "shared_evidence_problem",
+      "evidence_classification": "INFERRED",
+      "explanation": "Untimed vigilance and unobserved interview behavior both resist treating missing measurement as absence.",
+      "references": [
+        "https://thestuffihave.online/0-experience/jobs-prior-to-2020/coltejer.html#stopwatch",
+        "https://operationalentropy.com/entropy-compatible-hiring/#sample-workflow",
+        "0-experience/jobs-prior-to-2020/coltejer.md",
+        "assets/js/coltejer.js",
+        "images/coltejer/kusters.svg",
+        "images/coltejer/joins.svg",
+        "0-resident-inventor/histories/entropy-compatible-hiring/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js"
+      ]
+    },
+    {
+      "id": "R-0079",
+      "source": "FP-061",
+      "destination": "FP-074",
+      "relationship_type": "shared_evidence_problem",
+      "evidence_classification": "INFERRED",
+      "explanation": "No opportunity in an interview and a deliberately skipped workload input each require state beyond a single numeric value. Their scoring rules differ.",
+      "references": [
+        "https://operationalentropy.com/entropy-compatible-hiring/#sample-workflow",
+        "https://lemonadeeconomy.online/lemonless-tms#invisible-load-calculator",
+        "0-resident-inventor/histories/entropy-compatible-hiring/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js"
+      ]
+    },
+    {
+      "id": "R-0080",
+      "source": "FP-033",
+      "destination": "FP-074",
+      "relationship_type": "shared_visibility_problem",
+      "evidence_classification": "INFERRED",
+      "explanation": "Timed tasks omit readiness just as task counts omit competing demands. Neither measure can substitute for the other.",
+      "references": [
+        "https://thestuffihave.online/0-experience/jobs-prior-to-2020/coltejer.html#stopwatch",
+        "https://lemonadeeconomy.online/lemonless-tms#invisible-load-calculator",
+        "0-experience/jobs-prior-to-2020/coltejer.md",
+        "assets/js/coltejer.js",
+        "images/coltejer/kusters.svg",
+        "images/coltejer/joins.svg",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js"
+      ]
+    },
+    {
+      "id": "R-0081",
+      "source": "FP-034",
+      "destination": "FP-052",
+      "relationship_type": "shared_method",
+      "evidence_classification": "INFERRED",
+      "explanation": "Tracing a defective incoming seam upstream resembles reconstruction of the transfer that made downstream rework necessary.",
+      "references": [
+        "https://thestuffihave.online/0-experience/jobs-prior-to-2020/coltejer.html#upstream",
+        "https://operationalentropy.com/services/focused-operational-investigations/handoff-failure-analysis/",
+        "0-experience/jobs-prior-to-2020/coltejer.md",
+        "assets/js/coltejer.js",
+        "images/coltejer/kusters.svg",
+        "images/coltejer/joins.svg"
+      ]
+    },
+    {
+      "id": "R-0082",
+      "source": "FP-055",
+      "destination": "FP-091",
+      "relationship_type": "shared_governance_problem",
+      "evidence_classification": "INFERRED",
+      "explanation": "Changing a classification and carrying old claims into a new chat both raise the question of who can revise meaning.",
+      "references": [
+        "https://thestuffihave.online/show-and-tell/#oei-knowledge-base-curator",
+        "https://withaporpoise.online/george-ecosystem/#preserving-continuity",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js",
+        "0-resident-inventor/histories/operational-entropy-index/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html",
+        "0-porpoise/case-study.html",
+        "0-about/questions.html"
+      ]
+    },
+    {
+      "id": "R-0083",
+      "source": "FP-055",
+      "destination": "FP-099",
+      "relationship_type": "shared_method",
+      "evidence_classification": "INFERRED",
+      "explanation": "Both keep human decisions about meaning distinct from automated processing. No shared code or derivation is implied.",
+      "references": [
+        "https://thestuffihave.online/show-and-tell/#oei-knowledge-base-curator",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js",
+        "0-resident-inventor/histories/operational-entropy-index/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html",
+        "scripts/playlist/contextual-knowledge/README.md",
+        "scripts/playlist/check-contextual-knowledge.mjs",
+        "playlist-review/word-web-operational-checkpoint/integration.md",
+        "scripts/playlist/contextual-knowledge/batch-015.json",
+        "0-music-and-mischief/spotify/word-web-data.json",
+        "_data/word_web_active_terms.json",
+        "_data/word_web_active_semantic.json",
+        "_data/word_web_contextual.json",
+        "_data/word_web_settings.json",
+        "assets/js/word-web.mjs",
+        "0-music-and-mischief/spotify/word-web.html"
+      ]
+    },
+    {
+      "id": "R-0084",
+      "source": "FP-046",
+      "destination": "FP-057",
+      "relationship_type": "shared_method",
+      "evidence_classification": "INFERRED",
+      "explanation": "Both make the path to a conclusion inspectable for different readers, a diagnostician and an assessor.",
+      "references": [
+        "https://thestuffihave.online/show-and-tell/#oei-practitioner-workspace",
+        "https://thestuffihave.online/show-and-tell/#oei-practitioner-assessment",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js",
+        "0-resident-inventor/histories/operational-entropy-index/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html"
+      ]
+    },
+    {
+      "id": "R-0085",
+      "source": "FP-024",
+      "destination": "FP-023",
+      "relationship_type": "complementary",
+      "evidence_classification": "INFERRED",
+      "explanation": "An incomplete article and an incomplete retrieval result reveal gaps in the represented knowledge under different tests.",
+      "references": [
+        "https://fdanilogamu.github.io/fletcherlite/the-lemonade-economy.html",
+        "https://fdanilogamu.github.io/fletcherlite/playlist-journey.html",
+        "0-resident-inventor/histories/lemonade-economy/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html",
+        "0-about/questions.html",
+        "0-music-and-mischief/spotify/spotify.html"
+      ]
+    },
+    {
+      "id": "R-0086",
+      "source": "FP-092",
+      "destination": "FP-145",
+      "relationship_type": "related_experiments",
+      "evidence_classification": "INFERRED",
+      "explanation": "One varies the disclosures to an unfamiliar collaborator. The other proposes varying observers while keeping footage constant.",
+      "references": [
+        "https://withaporpoise.online/richard-methodology/",
+        "https://thestuffihave.online/resident-inventor/histories/way-they-see-it/",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js",
+        "0-resident-inventor/histories/way-they-see-it/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html",
+        "0-software-and-ai/how-i-collaborate-with-ai.html"
+      ]
+    },
+    {
+      "id": "R-0087",
+      "source": "FP-103",
+      "destination": "FP-081",
+      "relationship_type": "related_demonstrations",
+      "evidence_classification": "INFERRED",
+      "explanation": "An unchanged sentence with shifted stress and an unchanged scenario with shifted stance isolate interpretive differences.",
+      "references": [
+        "https://thestuffihave.online/0-things-i-do-for-fun/inglesrebelde.html#enfasis",
+        "https://withaporpoise.online/stance-library/",
+        "0-teaching-and-learning/ingles-rebelde/inglesrebelde.html",
+        "0-teaching-and-learning/ingles-rebelde/contrastive-stress.js",
+        "_data/workshop.yml",
+        "assets/js/workshop.js",
+        "_includes/workshop/gallery.html",
+        "0-porpoise/case-study.html",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js"
+      ]
+    },
+    {
+      "id": "R-0088",
+      "source": "FP-128",
+      "destination": "FP-157",
+      "relationship_type": "related_distinction",
+      "evidence_classification": "INFERRED",
+      "explanation": "The backpack separates custody from identification. The Field separates retention from activation. Their subject matter differs.",
+      "references": [
+        "https://fletchergaleano.substack.com/p/the-backpack-analogy-of-the-mind",
+        "https://thestuffihave.online/0-about/resident-inventor.html#the-field",
+        "_data/navigation.yml",
+        "0-resident-inventor/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html",
+        "0-software-and-ai/how-i-collaborate-with-ai.html"
+      ]
+    },
+    {
+      "id": "R-0089",
+      "source": "FP-115",
+      "destination": "FP-159",
+      "relationship_type": "shared_decision_logic",
+      "evidence_classification": "INFERRED",
+      "explanation": "Both connect the decision to intervene to consequences for the affected person.",
+      "references": [
+        "https://thestuffihave.online/favorite-musings/#prioritizing-documentation-and-operational-audit-findings-by-user-impact",
+        "https://thestuffihave.online/0-about/mindsystem.html",
+        "0-writing-and-publications/favorite-musings.html",
+        "_data/favorite_musings.yml",
+        "0-about/mindsystem.html",
+        "images/systems-oriented-mind.png",
+        "images/diagram.jpeg"
+      ]
+    },
+    {
+      "id": "R-0090",
+      "source": "FP-011",
+      "destination": "FP-093",
+      "relationship_type": "shared_stop_rule",
+      "evidence_classification": "INFERRED",
+      "explanation": "Acceptance ends an engagement and a resolved coordination need ends a role. Each identifies an explicit stopping condition.",
+      "references": [
+        "https://thestuffihave.online/0-about/mindsystem.html#project-completion",
+        "https://withaporpoise.online/delegating-coordination/",
+        "0-about/mindsystem.html",
+        "0-software-and-ai/custom-software-builder.html",
+        "_includes/custom-software-body.md",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js",
+        "0-experience/jobs-prior-to-2020/coltejer.md"
+      ]
+    },
+    {
+      "id": "R-0091",
+      "source": "FP-151",
+      "destination": "FP-005",
+      "relationship_type": "shared_route_logic",
+      "evidence_classification": "INFERRED",
+      "explanation": "Both let someone describe difficulty before choosing a professional category. One offers a mall, the other actual work examples.",
+      "references": [
+        "https://thestuffihave.online/show-and-tell/#problem-store-prototype",
+        "https://thestuffihave.online/0-about/questions.html",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js",
+        "_data/workshop.yml",
+        "assets/js/workshop.js",
+        "_includes/workshop/gallery.html",
+        "0-about/questions.html"
+      ]
+    },
+    {
+      "id": "R-0092",
+      "source": "FP-151",
+      "destination": "FP-063",
+      "relationship_type": "shared_route_logic",
+      "evidence_classification": "INFERRED",
+      "explanation": "Recognizable trouble is the entry point in the mall concept and problem catalogue. The first supports finding help and the second reading guidance.",
+      "references": [
+        "https://thestuffihave.online/show-and-tell/#problem-store-prototype",
+        "https://lemonadeeconomy.online/",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js",
+        "_data/workshop.yml",
+        "assets/js/workshop.js",
+        "_includes/workshop/gallery.html",
+        "0-resident-inventor/histories/lemonade-economy/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html"
+      ]
+    },
+    {
+      "id": "R-0093",
+      "source": "FP-153",
+      "destination": "FP-052",
+      "relationship_type": "applied_analogy",
+      "evidence_classification": "INFERRED",
+      "explanation": "The shelter queue carries reasons for a match across a boundary. Handoff analysis asks what could be lost there.",
+      "references": [
+        "https://thestuffihave.online/show-and-tell/#swipet-adoption-inquiries",
+        "https://operationalentropy.com/services/focused-operational-investigations/handoff-failure-analysis/",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js"
+      ]
+    },
+    {
+      "id": "R-0094",
+      "source": "FP-070",
+      "destination": "FP-052",
+      "relationship_type": "applied_analogy",
+      "evidence_classification": "INFERRED",
+      "explanation": "Ownership transfers are visible as linked work. Handoff analysis offers a way to inspect such changes.",
+      "references": [
+        "https://thestuffihave.online/0-about/lemonless-tms-case-study.html",
+        "https://operationalentropy.com/services/focused-operational-investigations/handoff-failure-analysis/",
+        "0-software-and-ai/lemonless-tms-case-study.html",
+        "0-about/questions.html"
+      ]
+    },
+    {
+      "id": "R-0095",
+      "source": "FP-072",
+      "destination": "FP-091",
+      "relationship_type": "shared_resumption_problem",
+      "evidence_classification": "INFERRED",
+      "explanation": "A stable task pointer preserves place. A conversation handoff preserves rationale. Both lower reconstruction effort.",
+      "references": [
+        "https://thestuffihave.online/show-and-tell/#ltms-release-2-8-0",
+        "https://withaporpoise.online/george-ecosystem/#preserving-continuity",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js",
+        "0-porpoise/case-study.html",
+        "0-about/questions.html"
+      ]
+    },
+    {
+      "id": "R-0096",
+      "source": "FP-116",
+      "destination": "FP-060",
+      "relationship_type": "compatible_critique",
+      "evidence_classification": "INFERRED",
+      "explanation": "The critique questions what an interview actually tests. ECH makes observation explicit. Causation is undocumented.",
+      "references": [
+        "https://thestuffihave.online/favorite-musings/#when-job-interviews-test-the-wrong-things",
+        "https://operationalentropy.com/entropy-compatible-hiring/",
+        "0-writing-and-publications/favorite-musings.html",
+        "_data/favorite_musings.yml",
+        "0-resident-inventor/histories/entropy-compatible-hiring/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js"
+      ]
+    },
+    {
+      "id": "R-0097",
+      "source": "FP-117",
+      "destination": "FP-061",
+      "relationship_type": "compatible_critique",
+      "evidence_classification": "INFERRED",
+      "explanation": "A recall-heavy prompt can hide ability. The sample focuses on observable work. No accessibility validation follows.",
+      "references": [
+        "https://thestuffihave.online/favorite-musings/#when-behavioral-interview-questions-disadvantage-autistic-candidates",
+        "https://operationalentropy.com/entropy-compatible-hiring/#sample-workflow",
+        "0-writing-and-publications/favorite-musings.html",
+        "_data/favorite_musings.yml",
+        "0-resident-inventor/histories/entropy-compatible-hiring/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js"
+      ]
+    },
+    {
+      "id": "R-0098",
+      "source": "FP-053",
+      "destination": "FP-154",
+      "relationship_type": "shared_boundary",
+      "evidence_classification": "INFERRED",
+      "explanation": "Both require distinguishing useful variation from an invalid or harmful state before enforcing uniformity.",
+      "references": [
+        "https://operationalentropy.com/insights/process-drift/",
+        "https://thestuffihave.online/0-about/lemonless-tms-case-study.html",
+        "0-about/questions.html",
+        "0-software-and-ai/lemonless-tms-case-study.html"
+      ]
+    },
+    {
+      "id": "R-0099",
+      "source": "FP-076",
+      "destination": "FP-095",
+      "relationship_type": "shared_ordering_problem",
+      "evidence_classification": "INFERRED",
+      "explanation": "Physical aisle order and felt energy each organize choices around the activity of the person looking.",
+      "references": [
+        "https://fletchergaleano.gumroad.com/l/grocery-list-app",
+        "https://thestuffihave.online/0-things-i-do-for-fun/spotify/energy.html",
+        "0-about/what-i-sell.html",
+        "0-music-and-mischief/spotify/energy.html",
+        "_data/playlists.json",
+        "_data/playlist_headers.json",
+        "_data/playlist_journeys.json",
+        "_includes/playlist/module.html",
+        "assets/js/playlist-title-search.js"
+      ]
+    },
+    {
+      "id": "R-0100",
+      "source": "FP-127",
+      "destination": "FP-007",
+      "relationship_type": "shared_presentation_logic",
+      "evidence_classification": "INFERRED",
+      "explanation": "The essay argues for making creative labor legible. The histories expose alternatives and revisions.",
+      "references": [
+        "https://fletchergaleano.substack.com/p/the-era-of-showing-our-work",
+        "https://thestuffihave.online/0-about/resident-inventor.html#invention-paths",
+        "_data/navigation.yml",
+        "0-resident-inventor/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html"
+      ]
+    },
+    {
+      "id": "R-0101",
+      "source": "FP-159",
+      "destination": "FP-054",
+      "relationship_type": "shared_goal",
+      "evidence_classification": "INFERRED",
+      "explanation": "Institutionalization on the diagram and stewardship in the Institute both address creator dependency.",
+      "references": [
+        "https://thestuffihave.online/0-about/mindsystem.html",
+        "https://operationalentropy.com/about/history/",
+        "0-about/mindsystem.html",
+        "images/systems-oriented-mind.png",
+        "images/diagram.jpeg",
+        "0-resident-inventor/histories/operational-entropy-index/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js"
+      ]
+    },
+    {
+      "id": "R-0102",
+      "source": "FP-142",
+      "destination": "FP-063",
+      "relationship_type": "related_problem",
+      "evidence_classification": "INFERRED",
+      "explanation": "Recurring obligations are the joke in one artifact and a practical design challenge in the other. No origin is established.",
+      "references": [
+        "https://thestuffihave.online/0-things-i-do-for-fun/prison-planet.html",
+        "https://lemonadeeconomy.online/",
+        "0-music-and-mischief/prison-planet.html",
+        "images/prison-planet-posters.png",
+        "0-resident-inventor/histories/lemonade-economy/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html",
+        "0-show-and-tell/index.html",
+        "show-and-tell/updates.js",
+        "show-and-tell/assets/nook.js"
+      ]
+    },
+    {
+      "id": "R-0103",
+      "source": "FP-007",
+      "destination": "FP-063",
+      "relationship_type": "records_history",
+      "evidence_classification": "OBSERVED",
+      "explanation": "The history corpus publishes this project sequence.",
+      "references": [
+        "_data/resident_inventor.json",
+        "https://thestuffihave.online/resident-inventor/histories/lemonade-economy/"
+      ]
+    },
+    {
+      "id": "R-0104",
+      "source": "FP-007",
+      "destination": "FP-043",
+      "relationship_type": "records_history",
+      "evidence_classification": "OBSERVED",
+      "explanation": "The history corpus publishes this project sequence.",
+      "references": [
+        "_data/resident_inventor.json",
+        "https://thestuffihave.online/resident-inventor/histories/operational-entropy-index/"
+      ]
+    },
+    {
+      "id": "R-0105",
+      "source": "FP-007",
+      "destination": "FP-146",
+      "relationship_type": "records_history",
+      "evidence_classification": "OBSERVED",
+      "explanation": "The history corpus publishes this project sequence.",
+      "references": [
+        "_data/resident_inventor.json",
+        "https://thestuffihave.online/resident-inventor/histories/dream-machine/"
+      ]
+    },
+    {
+      "id": "R-0106",
+      "source": "FP-007",
+      "destination": "FP-143",
+      "relationship_type": "records_history",
+      "evidence_classification": "OBSERVED",
+      "explanation": "The history corpus publishes this project sequence.",
+      "references": [
+        "_data/resident_inventor.json",
+        "https://thestuffihave.online/resident-inventor/histories/anchorpoint/"
+      ]
+    },
+    {
+      "id": "R-0107",
+      "source": "FP-007",
+      "destination": "FP-145",
+      "relationship_type": "records_history",
+      "evidence_classification": "OBSERVED",
+      "explanation": "The history corpus publishes this project sequence.",
+      "references": [
+        "_data/resident_inventor.json",
+        "https://thestuffihave.online/resident-inventor/histories/way-they-see-it/"
+      ]
+    },
+    {
+      "id": "R-0108",
+      "source": "FP-007",
+      "destination": "FP-060",
+      "relationship_type": "records_history",
+      "evidence_classification": "OBSERVED",
+      "explanation": "The history corpus publishes this project sequence.",
+      "references": [
+        "_data/resident_inventor.json",
+        "https://thestuffihave.online/resident-inventor/histories/entropy-compatible-hiring/"
+      ]
+    },
+    {
+      "id": "R-0109",
+      "source": "FP-007",
+      "destination": "FP-079",
+      "relationship_type": "records_history",
+      "evidence_classification": "OBSERVED",
+      "explanation": "The history corpus publishes this project sequence.",
+      "references": [
+        "_data/resident_inventor.json",
+        "https://thestuffihave.online/resident-inventor/histories/porpoise/"
+      ]
+    },
+    {
+      "id": "R-0110",
+      "source": "FP-007",
+      "destination": "FP-144",
+      "relationship_type": "records_history",
+      "evidence_classification": "OBSERVED",
+      "explanation": "The history corpus publishes this project sequence.",
+      "references": [
+        "_data/resident_inventor.json",
+        "https://thestuffihave.online/resident-inventor/histories/cyoa-video-game-graphic-novels/"
+      ]
+    },
+    {
+      "id": "R-0111",
+      "source": "FP-007",
+      "destination": "FP-149",
+      "relationship_type": "records_history",
+      "evidence_classification": "OBSERVED",
+      "explanation": "The history corpus publishes this project sequence.",
+      "references": [
+        "_data/resident_inventor.json",
+        "https://thestuffihave.online/resident-inventor/histories/inventors-lab/"
+      ]
+    },
+    {
+      "id": "R-0112",
+      "source": "FP-015",
+      "destination": "FP-063",
+      "relationship_type": "tour_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Approved Rabbit Hole record lemonade-economy.",
+      "references": [
+        "_data/rabbit_hole.json",
+        "https://thestuffihave.online/resident-inventor/histories/lemonade-economy/"
+      ]
+    },
+    {
+      "id": "R-0113",
+      "source": "FP-015",
+      "destination": "FP-043",
+      "relationship_type": "tour_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Approved Rabbit Hole record oei.",
+      "references": [
+        "_data/rabbit_hole.json",
+        "https://thestuffihave.online/resident-inventor/histories/operational-entropy-index/"
+      ]
+    },
+    {
+      "id": "R-0114",
+      "source": "FP-015",
+      "destination": "FP-146",
+      "relationship_type": "tour_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Approved Rabbit Hole record dream-machine.",
+      "references": [
+        "_data/rabbit_hole.json",
+        "https://thestuffihave.online/resident-inventor/histories/dream-machine/"
+      ]
+    },
+    {
+      "id": "R-0115",
+      "source": "FP-015",
+      "destination": "FP-143",
+      "relationship_type": "tour_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Approved Rabbit Hole record anchorpoint.",
+      "references": [
+        "_data/rabbit_hole.json",
+        "https://thestuffihave.online/resident-inventor/histories/anchorpoint/"
+      ]
+    },
+    {
+      "id": "R-0116",
+      "source": "FP-015",
+      "destination": "FP-145",
+      "relationship_type": "tour_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Approved Rabbit Hole record way-they-see-it.",
+      "references": [
+        "_data/rabbit_hole.json",
+        "https://thestuffihave.online/resident-inventor/histories/way-they-see-it/"
+      ]
+    },
+    {
+      "id": "R-0117",
+      "source": "FP-015",
+      "destination": "FP-060",
+      "relationship_type": "tour_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Approved Rabbit Hole record ech.",
+      "references": [
+        "_data/rabbit_hole.json",
+        "https://thestuffihave.online/resident-inventor/histories/entropy-compatible-hiring/"
+      ]
+    },
+    {
+      "id": "R-0118",
+      "source": "FP-015",
+      "destination": "FP-079",
+      "relationship_type": "tour_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Approved Rabbit Hole record porpoise.",
+      "references": [
+        "_data/rabbit_hole.json",
+        "https://thestuffihave.online/resident-inventor/histories/porpoise/"
+      ]
+    },
+    {
+      "id": "R-0119",
+      "source": "FP-015",
+      "destination": "FP-144",
+      "relationship_type": "tour_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Approved Rabbit Hole record cyoa.",
+      "references": [
+        "_data/rabbit_hole.json",
+        "https://thestuffihave.online/resident-inventor/histories/cyoa-video-game-graphic-novels/"
+      ]
+    },
+    {
+      "id": "R-0120",
+      "source": "FP-015",
+      "destination": "FP-149",
+      "relationship_type": "tour_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Approved Rabbit Hole record inventors-lab.",
+      "references": [
+        "_data/rabbit_hole.json",
+        "https://thestuffihave.online/resident-inventor/histories/inventors-lab/"
+      ]
+    },
+    {
+      "id": "R-0121",
+      "source": "FP-015",
+      "destination": "FP-069",
+      "relationship_type": "tour_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Approved Rabbit Hole record lemonless-tms-case-study.",
+      "references": [
+        "_data/rabbit_hole.json",
+        "https://thestuffihave.online/0-about/lemonless-tms-case-study.html"
+      ]
+    },
+    {
+      "id": "R-0122",
+      "source": "FP-015",
+      "destination": "FP-142",
+      "relationship_type": "tour_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Approved Rabbit Hole record prison-planet.",
+      "references": [
+        "_data/rabbit_hole.json",
+        "https://thestuffihave.online/0-things-i-do-for-fun/prison-planet.html"
+      ]
+    },
+    {
+      "id": "R-0123",
+      "source": "FP-015",
+      "destination": "FP-102",
+      "relationship_type": "tour_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Approved Rabbit Hole record ingles-rebelde.",
+      "references": [
+        "_data/rabbit_hole.json",
+        "https://thestuffihave.online/0-things-i-do-for-fun/inglesrebelde.html"
+      ]
+    },
+    {
+      "id": "R-0124",
+      "source": "FP-015",
+      "destination": "FP-077",
+      "relationship_type": "tour_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Approved Rabbit Hole record ai-collaboration.",
+      "references": [
+        "_data/rabbit_hole.json",
+        "https://thestuffihave.online/0-about/how-i-collaborate-with-ai.html"
+      ]
+    },
+    {
+      "id": "R-0125",
+      "source": "FP-015",
+      "destination": "FP-037",
+      "relationship_type": "tour_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Approved Rabbit Hole record technical-writing-samples.",
+      "references": [
+        "_data/rabbit_hole.json",
+        "https://thestuffihave.online/0-resources/technical-writing-samples/writing.html"
+      ]
+    },
+    {
+      "id": "R-0126",
+      "source": "FP-015",
+      "destination": "FP-108",
+      "relationship_type": "tour_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Approved Rabbit Hole record job-search-timeline.",
+      "references": [
+        "_data/rabbit_hole.json",
+        "https://thestuffihave.online/0-about/job-search-timeline.html"
+      ]
+    },
+    {
+      "id": "R-0127",
+      "source": "FP-015",
+      "destination": "FP-109",
+      "relationship_type": "tour_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Approved Rabbit Hole record job-search-lessons.",
+      "references": [
+        "_data/rabbit_hole.json",
+        "https://thestuffihave.online/0-about/job-search-lessons.html"
+      ]
+    },
+    {
+      "id": "R-0128",
+      "source": "FP-015",
+      "destination": "FP-013",
+      "relationship_type": "tour_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Approved Rabbit Hole record show-and-tell-nook.",
+      "references": [
+        "_data/rabbit_hole.json",
+        "https://thestuffihave.online/show-and-tell/"
+      ]
+    },
+    {
+      "id": "R-0129",
+      "source": "FP-004",
+      "destination": "FP-143",
+      "relationship_type": "curated_comparison_form",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "What survives a change of form.",
+      "references": [
+        "_data/question_trails.yml",
+        "https://thestuffihave.online/navigation/questions/#connection-form",
+        "https://thestuffihave.online/0-about/resident-inventor.html#connection-form",
+        "https://thestuffihave.online/resident-inventor/histories/anchorpoint/"
+      ]
+    },
+    {
+      "id": "R-0130",
+      "source": "FP-004",
+      "destination": "FP-144",
+      "relationship_type": "curated_comparison_form",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "What survives a change of form.",
+      "references": [
+        "_data/question_trails.yml",
+        "https://thestuffihave.online/navigation/questions/#connection-form",
+        "https://thestuffihave.online/0-about/resident-inventor.html#connection-form",
+        "https://thestuffihave.online/resident-inventor/histories/cyoa-video-game-graphic-novels/"
+      ]
+    },
+    {
+      "id": "R-0131",
+      "source": "FP-004",
+      "destination": "FP-063",
+      "relationship_type": "curated_comparison_form",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "What survives a change of form.",
+      "references": [
+        "_data/question_trails.yml",
+        "https://thestuffihave.online/navigation/questions/#connection-form",
+        "https://thestuffihave.online/0-about/resident-inventor.html#connection-form",
+        "https://thestuffihave.online/resident-inventor/histories/lemonade-economy/"
+      ]
+    },
+    {
+      "id": "R-0132",
+      "source": "FP-004",
+      "destination": "FP-145",
+      "relationship_type": "curated_comparison_perspective",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "How different observers or roles change what comes into view.",
+      "references": [
+        "_data/question_trails.yml",
+        "https://thestuffihave.online/navigation/questions/#connection-perspective",
+        "https://thestuffihave.online/0-about/resident-inventor.html#connection-perspective",
+        "https://thestuffihave.online/resident-inventor/histories/way-they-see-it/"
+      ]
+    },
+    {
+      "id": "R-0133",
+      "source": "FP-004",
+      "destination": "FP-081",
+      "relationship_type": "curated_comparison_perspective",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "How different observers or roles change what comes into view.",
+      "references": [
+        "_data/question_trails.yml",
+        "https://thestuffihave.online/navigation/questions/#connection-perspective",
+        "https://thestuffihave.online/0-about/resident-inventor.html#connection-perspective",
+        "https://withaporpoise.online/stance-library/#demo"
+      ]
+    },
+    {
+      "id": "R-0134",
+      "source": "FP-004",
+      "destination": "FP-063",
+      "relationship_type": "curated_comparison_perspective",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "How different observers or roles change what comes into view.",
+      "references": [
+        "_data/question_trails.yml",
+        "https://thestuffihave.online/navigation/questions/#connection-perspective",
+        "https://thestuffihave.online/0-about/resident-inventor.html#connection-perspective",
+        "https://thestuffihave.online/resident-inventor/histories/lemonade-economy/"
+      ]
+    },
+    {
+      "id": "R-0135",
+      "source": "FP-004",
+      "destination": "FP-043",
+      "relationship_type": "curated_comparison_work",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "What apparent success conceals about work.",
+      "references": [
+        "_data/question_trails.yml",
+        "https://thestuffihave.online/navigation/questions/#connection-work",
+        "https://thestuffihave.online/0-about/resident-inventor.html#connection-work",
+        "https://thestuffihave.online/resident-inventor/histories/operational-entropy-index/"
+      ]
+    },
+    {
+      "id": "R-0136",
+      "source": "FP-004",
+      "destination": "FP-069",
+      "relationship_type": "curated_comparison_work",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "What apparent success conceals about work.",
+      "references": [
+        "_data/question_trails.yml",
+        "https://thestuffihave.online/navigation/questions/#connection-work",
+        "https://thestuffihave.online/0-about/resident-inventor.html#connection-work",
+        "https://thestuffihave.online/0-about/lemonless-tms-case-study.html"
+      ]
+    },
+    {
+      "id": "R-0137",
+      "source": "FP-004",
+      "destination": "FP-032",
+      "relationship_type": "curated_comparison_work",
+      "evidence_classification": "DOCUMENTED",
+      "explanation": "What apparent success conceals about work.",
+      "references": [
+        "_data/question_trails.yml",
+        "https://thestuffihave.online/navigation/questions/#connection-work",
+        "https://thestuffihave.online/0-about/resident-inventor.html#connection-work",
+        "https://thestuffihave.online/0-experience/jobs-prior-to-2020/coltejer.html"
+      ]
+    },
+    {
+      "id": "R-0138",
+      "source": "FP-005",
+      "destination": "FP-022",
+      "relationship_type": "question_routes_to",
+      "evidence_classification": "OBSERVED",
+      "explanation": "How do we capture an employee's knowledge before they retire? → Knowledge Architecture Stories.",
+      "references": [
+        "0-about/questions.html",
+        "https://thestuffihave.online/0-about/questions.html",
+        "https://fdanilogamu.github.io/fletcherlite/knowledge-architecture-stories.html"
+      ]
+    },
+    {
+      "id": "R-0139",
+      "source": "FP-005",
+      "destination": "FP-080",
+      "relationship_type": "question_routes_to",
+      "evidence_classification": "OBSERVED",
+      "explanation": "How do we capture an employee's knowledge before they retire? → The George Ecosystem.",
+      "references": [
+        "0-about/questions.html",
+        "https://thestuffihave.online/0-about/questions.html",
+        "https://thestuffihave.online/0-about/porpoise-ai-case-study.html#george-ecosystem"
+      ]
+    },
+    {
+      "id": "R-0140",
+      "source": "FP-005",
+      "destination": "FP-048",
+      "relationship_type": "question_routes_to_companion_article",
+      "evidence_classification": "OBSERVED",
+      "explanation": "How can a founder step back from day-to-day operations without compromising the business? → Operational Entropy on Founder Dependency.",
+      "references": [
+        "0-about/questions.html",
+        "https://thestuffihave.online/0-about/questions.html",
+        "https://operationalentropy.com/insights/founder-dependency/"
+      ]
+    },
+    {
+      "id": "R-0141",
+      "source": "FP-005",
+      "destination": "FP-029",
+      "relationship_type": "question_routes_to",
+      "evidence_classification": "OBSERVED",
+      "explanation": "How do we improve communication between teams that think and work differently? → Multi-Project Management at TWL.",
+      "references": [
+        "0-about/questions.html",
+        "https://thestuffihave.online/0-about/questions.html",
+        "https://thestuffihave.online/0-experience/twl.html#multi-project-management"
+      ]
+    },
+    {
+      "id": "R-0142",
+      "source": "FP-005",
+      "destination": "FP-063",
+      "relationship_type": "question_routes_to",
+      "evidence_classification": "OBSERVED",
+      "explanation": "How can we help employees working demanding shifts manage their lives outside work? → The Lemonade Economy.",
+      "references": [
+        "0-about/questions.html",
+        "https://thestuffihave.online/0-about/questions.html",
+        "https://lemonadeeconomy.online/"
+      ]
+    },
+    {
+      "id": "R-0143",
+      "source": "FP-005",
+      "destination": "FP-069",
+      "relationship_type": "question_routes_to",
+      "evidence_classification": "OBSERVED",
+      "explanation": "How can we help employees working demanding shifts manage their lives outside work? → LemonlessTMS case study.",
+      "references": [
+        "0-about/questions.html",
+        "https://thestuffihave.online/0-about/questions.html",
+        "https://thestuffihave.online/0-about/lemonless-tms-case-study.html"
+      ]
+    },
+    {
+      "id": "R-0144",
+      "source": "FP-005",
+      "destination": "FP-079",
+      "relationship_type": "question_routes_to",
+      "evidence_classification": "OBSERVED",
+      "explanation": "How do we preserve individual writing voices when everyone uses AI? → Porpoise.",
+      "references": [
+        "0-about/questions.html",
+        "https://thestuffihave.online/0-about/questions.html",
+        "https://withaporpoise.online/"
+      ]
+    },
+    {
+      "id": "R-0145",
+      "source": "FP-005",
+      "destination": "FP-085",
+      "relationship_type": "question_routes_to",
+      "evidence_classification": "OBSERVED",
+      "explanation": "How do we preserve individual writing voices when everyone uses AI? → The Drafter.",
+      "references": [
+        "0-about/questions.html",
+        "https://thestuffihave.online/0-about/questions.html",
+        "https://withaporpoise.online/stance-library/#drafter"
+      ]
+    },
+    {
+      "id": "R-0146",
+      "source": "FP-005",
+      "destination": "FP-088",
+      "relationship_type": "question_routes_to",
+      "evidence_classification": "OBSERVED",
+      "explanation": "How do we preserve individual writing voices when everyone uses AI? → The Frankenessay.",
+      "references": [
+        "0-about/questions.html",
+        "https://thestuffihave.online/0-about/questions.html",
+        "https://withaporpoise.online/frankenessay/"
+      ]
+    },
+    {
+      "id": "R-0147",
+      "source": "FP-005",
+      "destination": "FP-022",
+      "relationship_type": "question_routes_to",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Why does nobody use our knowledge base? → Knowledge Architecture Stories.",
+      "references": [
+        "0-about/questions.html",
+        "https://thestuffihave.online/0-about/questions.html",
+        "https://fdanilogamu.github.io/fletcherlite/knowledge-architecture-stories.html"
+      ]
+    },
+    {
+      "id": "R-0148",
+      "source": "FP-005",
+      "destination": "FP-027",
+      "relationship_type": "question_routes_to",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Why does nobody use our knowledge base? → Documentation Rebuild Project at Superna.",
+      "references": [
+        "0-about/questions.html",
+        "https://thestuffihave.online/0-about/questions.html",
+        "https://thestuffihave.online/0-experience/superna.html#documentation-rebuild-project"
+      ]
+    },
+    {
+      "id": "R-0149",
+      "source": "FP-005",
+      "destination": "FP-025",
+      "relationship_type": "question_routes_to",
+      "evidence_classification": "OBSERVED",
+      "explanation": "How do we demonstrate that our documentation is accurate and up to date? → Knowledge Governance and Quality at Coupa.",
+      "references": [
+        "0-about/questions.html",
+        "https://thestuffihave.online/0-about/questions.html",
+        "https://thestuffihave.online/0-experience/coupa.html#knowledge-governance-and-quality"
+      ]
+    },
+    {
+      "id": "R-0150",
+      "source": "FP-005",
+      "destination": "FP-023",
+      "relationship_type": "question_routes_to",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Why can't our customers find the answers they need? → Playlist Journey.",
+      "references": [
+        "0-about/questions.html",
+        "https://thestuffihave.online/0-about/questions.html",
+        "https://fdanilogamu.github.io/fletcherlite/playlist-journey.html"
+      ]
+    },
+    {
+      "id": "R-0151",
+      "source": "FP-005",
+      "destination": "FP-062",
+      "relationship_type": "question_routes_to",
+      "evidence_classification": "OBSERVED",
+      "explanation": "How do we identify where an employee's existing skills could benefit other parts of the company? → Entropy Compatible Hiring.",
+      "references": [
+        "0-about/questions.html",
+        "https://thestuffihave.online/0-about/questions.html",
+        "https://operationalentropy.com/entropy-compatible-hiring/#contribution-mapping-title"
+      ]
+    },
+    {
+      "id": "R-0152",
+      "source": "FP-005",
+      "destination": "FP-080",
+      "relationship_type": "question_routes_to",
+      "evidence_classification": "OBSERVED",
+      "explanation": "How do we preserve the reasoning behind organizational decisions? → The George Ecosystem.",
+      "references": [
+        "0-about/questions.html",
+        "https://thestuffihave.online/0-about/questions.html",
+        "https://thestuffihave.online/0-about/porpoise-ai-case-study.html#george-ecosystem"
+      ]
+    },
+    {
+      "id": "R-0153",
+      "source": "FP-005",
+      "destination": "FP-051",
+      "relationship_type": "question_routes_to_companion_article",
+      "evidence_classification": "OBSERVED",
+      "explanation": "What do we do when managing our productivity tools becomes another source of work? → Tool Discipline.",
+      "references": [
+        "0-about/questions.html",
+        "https://thestuffihave.online/0-about/questions.html",
+        "https://operationalentropy.com/insights/tool-discipline/"
+      ]
+    },
+    {
+      "id": "R-0154",
+      "source": "FP-005",
+      "destination": "FP-069",
+      "relationship_type": "question_routes_to",
+      "evidence_classification": "OBSERVED",
+      "explanation": "What do we do when managing our productivity tools becomes another source of work? → LemonlessTMS case study.",
+      "references": [
+        "0-about/questions.html",
+        "https://thestuffihave.online/0-about/questions.html",
+        "https://thestuffihave.online/0-about/lemonless-tms-case-study.html"
+      ]
+    },
+    {
+      "id": "R-0155",
+      "source": "FP-005",
+      "destination": "FP-063",
+      "relationship_type": "question_routes_to",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Why are people struggling with a task even though they know how to do it? → The Lemonade Economy.",
+      "references": [
+        "0-about/questions.html",
+        "https://thestuffihave.online/0-about/questions.html",
+        "https://lemonadeeconomy.online/"
+      ]
+    },
+    {
+      "id": "R-0156",
+      "source": "FP-005",
+      "destination": "FP-079",
+      "relationship_type": "question_routes_to",
+      "evidence_classification": "OBSERVED",
+      "explanation": "How can employees use AI without surrendering their independent judgment? → Porpoise.",
+      "references": [
+        "0-about/questions.html",
+        "https://thestuffihave.online/0-about/questions.html",
+        "https://withaporpoise.online/"
+      ]
+    },
+    {
+      "id": "R-0157",
+      "source": "FP-005",
+      "destination": "FP-088",
+      "relationship_type": "question_routes_to",
+      "evidence_classification": "OBSERVED",
+      "explanation": "How can employees use AI without surrendering their independent judgment? → The Frankenessay.",
+      "references": [
+        "0-about/questions.html",
+        "https://thestuffihave.online/0-about/questions.html",
+        "https://withaporpoise.online/frankenessay/"
+      ]
+    },
+    {
+      "id": "R-0158",
+      "source": "FP-005",
+      "destination": "FP-080",
+      "relationship_type": "question_routes_to",
+      "evidence_classification": "OBSERVED",
+      "explanation": "How can employees use AI without surrendering their independent judgment? → The George Ecosystem.",
+      "references": [
+        "0-about/questions.html",
+        "https://thestuffihave.online/0-about/questions.html",
+        "https://thestuffihave.online/0-about/porpoise-ai-case-study.html#george-ecosystem"
+      ]
+    },
+    {
+      "id": "R-0159",
+      "source": "FP-005",
+      "destination": "FP-080",
+      "relationship_type": "question_routes_to",
+      "evidence_classification": "OBSERVED",
+      "explanation": "How do we preserve enough context to resume a project months later? → The George Ecosystem.",
+      "references": [
+        "0-about/questions.html",
+        "https://thestuffihave.online/0-about/questions.html",
+        "https://thestuffihave.online/0-about/porpoise-ai-case-study.html#george-ecosystem"
+      ]
+    },
+    {
+      "id": "R-0160",
+      "source": "FP-005",
+      "destination": "FP-069",
+      "relationship_type": "question_routes_to",
+      "evidence_classification": "OBSERVED",
+      "explanation": "How do we preserve enough context to resume a project months later? → LemonlessTMS case study.",
+      "references": [
+        "0-about/questions.html",
+        "https://thestuffihave.online/0-about/questions.html",
+        "https://thestuffihave.online/0-about/lemonless-tms-case-study.html"
+      ]
+    },
+    {
+      "id": "R-0161",
+      "source": "FP-005",
+      "destination": "FP-074",
+      "relationship_type": "question_routes_to",
+      "evidence_classification": "OBSERVED",
+      "explanation": "How can we measure cognitive workload beyond the number of assigned tasks? → Invisible Load Calculator overview.",
+      "references": [
+        "0-about/questions.html",
+        "https://thestuffihave.online/0-about/questions.html",
+        "https://lemonadeeconomy.online/lemonless-tms#invisible-load-calculator"
+      ]
+    },
+    {
+      "id": "R-0162",
+      "source": "FP-005",
+      "destination": "FP-063",
+      "relationship_type": "question_routes_to",
+      "evidence_classification": "OBSERVED",
+      "explanation": "How can we measure cognitive workload beyond the number of assigned tasks? → The Lemonade Economy.",
+      "references": [
+        "0-about/questions.html",
+        "https://thestuffihave.online/0-about/questions.html",
+        "https://lemonadeeconomy.online/"
+      ]
+    },
+    {
+      "id": "R-0163",
+      "source": "FP-005",
+      "destination": "FP-080",
+      "relationship_type": "question_routes_to",
+      "evidence_classification": "OBSERVED",
+      "explanation": "How do we prevent AI systems from relying on outdated information about their users? → The George Ecosystem.",
+      "references": [
+        "0-about/questions.html",
+        "https://thestuffihave.online/0-about/questions.html",
+        "https://thestuffihave.online/0-about/porpoise-ai-case-study.html#george-ecosystem"
+      ]
+    },
+    {
+      "id": "R-0164",
+      "source": "FP-005",
+      "destination": "FP-042",
+      "relationship_type": "question_routes_to",
+      "evidence_classification": "OBSERVED",
+      "explanation": "How do we standardize processes without eliminating valuable individual practices? → Operational Forensics.",
+      "references": [
+        "0-about/questions.html",
+        "https://thestuffihave.online/0-about/questions.html",
+        "https://operationalentropy.com/about/"
+      ]
+    },
+    {
+      "id": "R-0165",
+      "source": "FP-005",
+      "destination": "FP-053",
+      "relationship_type": "question_routes_to",
+      "evidence_classification": "OBSERVED",
+      "explanation": "How do we standardize processes without eliminating valuable individual practices? → Process Drift.",
+      "references": [
+        "0-about/questions.html",
+        "https://thestuffihave.online/0-about/questions.html",
+        "https://operationalentropy.com/insights/process-drift/"
+      ]
+    },
+    {
+      "id": "R-0166",
+      "source": "FP-005",
+      "destination": "FP-032",
+      "relationship_type": "question_routes_to",
+      "evidence_classification": "OBSERVED",
+      "explanation": "How do we standardize processes without eliminating valuable individual practices? → Whitening Machine Project at Coltejer.",
+      "references": [
+        "0-about/questions.html",
+        "https://thestuffihave.online/0-about/questions.html",
+        "https://thestuffihave.online/0-experience/jobs-prior-to-2020/coltejer.html#whitening-machine-project"
+      ]
+    },
+    {
+      "id": "R-0167",
+      "source": "FP-110",
+      "destination": "FP-111",
+      "relationship_type": "collection_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Listed in the inspected collection.",
+      "references": [
+        "https://thestuffihave.online/favorite-musings/",
+        "https://thestuffihave.online/favorite-musings/#why-documentation-portals-need-intentional-user-journeys"
+      ]
+    },
+    {
+      "id": "R-0168",
+      "source": "FP-110",
+      "destination": "FP-112",
+      "relationship_type": "collection_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Listed in the inspected collection.",
+      "references": [
+        "https://thestuffihave.online/favorite-musings/",
+        "https://thestuffihave.online/favorite-musings/#using-ai-as-a-learning-companion-beyond-the-rewrite-button"
+      ]
+    },
+    {
+      "id": "R-0169",
+      "source": "FP-110",
+      "destination": "FP-113",
+      "relationship_type": "collection_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Listed in the inspected collection.",
+      "references": [
+        "https://thestuffihave.online/favorite-musings/",
+        "https://thestuffihave.online/favorite-musings/#reverse-job-hunting-the-time-i-posted-a-vacancy-for-my-own-boss"
+      ]
+    },
+    {
+      "id": "R-0170",
+      "source": "FP-110",
+      "destination": "FP-114",
+      "relationship_type": "collection_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Listed in the inspected collection.",
+      "references": [
+        "https://thestuffihave.online/favorite-musings/",
+        "https://thestuffihave.online/favorite-musings/#an-experiment-in-getting-chatgpt-to-do-mathematics-in-words"
+      ]
+    },
+    {
+      "id": "R-0171",
+      "source": "FP-110",
+      "destination": "FP-115",
+      "relationship_type": "collection_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Listed in the inspected collection.",
+      "references": [
+        "https://thestuffihave.online/favorite-musings/",
+        "https://thestuffihave.online/favorite-musings/#prioritizing-documentation-and-operational-audit-findings-by-user-impact"
+      ]
+    },
+    {
+      "id": "R-0172",
+      "source": "FP-110",
+      "destination": "FP-116",
+      "relationship_type": "collection_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Listed in the inspected collection.",
+      "references": [
+        "https://thestuffihave.online/favorite-musings/",
+        "https://thestuffihave.online/favorite-musings/#when-job-interviews-test-the-wrong-things"
+      ]
+    },
+    {
+      "id": "R-0173",
+      "source": "FP-110",
+      "destination": "FP-117",
+      "relationship_type": "collection_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Listed in the inspected collection.",
+      "references": [
+        "https://thestuffihave.online/favorite-musings/",
+        "https://thestuffihave.online/favorite-musings/#when-behavioral-interview-questions-disadvantage-autistic-candidates"
+      ]
+    },
+    {
+      "id": "R-0174",
+      "source": "FP-110",
+      "destination": "FP-118",
+      "relationship_type": "collection_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Listed in the inspected collection.",
+      "references": [
+        "https://thestuffihave.online/favorite-musings/",
+        "https://thestuffihave.online/favorite-musings/#how-the-way-i-think-helps-me-analyze-systems-and-optimize-processes"
+      ]
+    },
+    {
+      "id": "R-0175",
+      "source": "FP-110",
+      "destination": "FP-119",
+      "relationship_type": "collection_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Listed in the inspected collection.",
+      "references": [
+        "https://thestuffihave.online/favorite-musings/",
+        "https://thestuffihave.online/favorite-musings/#why-startups-should-organize-their-operations-and-documentation-before-a-crisis"
+      ]
+    },
+    {
+      "id": "R-0176",
+      "source": "FP-110",
+      "destination": "FP-120",
+      "relationship_type": "collection_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Listed in the inspected collection.",
+      "references": [
+        "https://thestuffihave.online/favorite-musings/",
+        "https://thestuffihave.online/favorite-musings/#when-growing-companies-need-better-systems-before-more-people"
+      ]
+    },
+    {
+      "id": "R-0177",
+      "source": "FP-110",
+      "destination": "FP-121",
+      "relationship_type": "collection_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Listed in the inspected collection.",
+      "references": [
+        "https://thestuffihave.online/favorite-musings/",
+        "https://thestuffihave.online/favorite-musings/#ai-assisted-work-does-credibility-depend-on-performing-every-task-yourself"
+      ]
+    },
+    {
+      "id": "R-0178",
+      "source": "FP-110",
+      "destination": "FP-122",
+      "relationship_type": "collection_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Listed in the inspected collection.",
+      "references": [
+        "https://thestuffihave.online/favorite-musings/",
+        "https://thestuffihave.online/favorite-musings/#impostor-syndrome-and-professional-self-comparison"
+      ]
+    },
+    {
+      "id": "R-0179",
+      "source": "FP-110",
+      "destination": "FP-123",
+      "relationship_type": "collection_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Listed in the inspected collection.",
+      "references": [
+        "https://thestuffihave.online/favorite-musings/",
+        "https://thestuffihave.online/favorite-musings/#why-do-we-discount-ai-assisted-writing-while-valuing-our-own-ai-interactions"
+      ]
+    },
+    {
+      "id": "R-0180",
+      "source": "FP-124",
+      "destination": "FP-125",
+      "relationship_type": "collection_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Listed in the inspected collection.",
+      "references": [
+        "https://fletchergaleano.substack.com/archive",
+        "https://fletchergaleano.substack.com/p/seventy-four-days-of-making-a-thing"
+      ]
+    },
+    {
+      "id": "R-0181",
+      "source": "FP-124",
+      "destination": "FP-126",
+      "relationship_type": "collection_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Listed in the inspected collection.",
+      "references": [
+        "https://fletchergaleano.substack.com/archive",
+        "https://fletchergaleano.substack.com/p/are-you-a-picky-eater-you-may-be"
+      ]
+    },
+    {
+      "id": "R-0182",
+      "source": "FP-124",
+      "destination": "FP-127",
+      "relationship_type": "collection_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Listed in the inspected collection.",
+      "references": [
+        "https://fletchergaleano.substack.com/archive",
+        "https://fletchergaleano.substack.com/p/the-era-of-showing-our-work"
+      ]
+    },
+    {
+      "id": "R-0183",
+      "source": "FP-124",
+      "destination": "FP-128",
+      "relationship_type": "collection_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Listed in the inspected collection.",
+      "references": [
+        "https://fletchergaleano.substack.com/archive",
+        "https://fletchergaleano.substack.com/p/the-backpack-analogy-of-the-mind"
+      ]
+    },
+    {
+      "id": "R-0184",
+      "source": "FP-124",
+      "destination": "FP-129",
+      "relationship_type": "collection_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Listed in the inspected collection.",
+      "references": [
+        "https://fletchergaleano.substack.com/archive",
+        "https://fletchergaleano.substack.com/p/the-lemonade-economy"
+      ]
+    },
+    {
+      "id": "R-0185",
+      "source": "FP-124",
+      "destination": "FP-130",
+      "relationship_type": "collection_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Listed in the inspected collection.",
+      "references": [
+        "https://fletchergaleano.substack.com/archive",
+        "https://fletchergaleano.substack.com/p/my-framework-has-a-website-now"
+      ]
+    },
+    {
+      "id": "R-0186",
+      "source": "FP-124",
+      "destination": "FP-131",
+      "relationship_type": "collection_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Listed in the inspected collection.",
+      "references": [
+        "https://fletchergaleano.substack.com/archive",
+        "https://fletchergaleano.substack.com/p/where-does-our-job-begin-and-end"
+      ]
+    },
+    {
+      "id": "R-0187",
+      "source": "FP-124",
+      "destination": "FP-132",
+      "relationship_type": "collection_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Listed in the inspected collection.",
+      "references": [
+        "https://fletchergaleano.substack.com/archive",
+        "https://fletchergaleano.substack.com/p/so-i-made-an-app-for-your-grandmother"
+      ]
+    },
+    {
+      "id": "R-0188",
+      "source": "FP-124",
+      "destination": "FP-133",
+      "relationship_type": "collection_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Listed in the inspected collection.",
+      "references": [
+        "https://fletchergaleano.substack.com/archive",
+        "https://fletchergaleano.substack.com/p/ingles-rebelde"
+      ]
+    },
+    {
+      "id": "R-0189",
+      "source": "FP-124",
+      "destination": "FP-134",
+      "relationship_type": "collection_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Listed in the inspected collection.",
+      "references": [
+        "https://fletchergaleano.substack.com/archive",
+        "https://fletchergaleano.substack.com/p/should-i-quit-todayor-should-i-wait"
+      ]
+    },
+    {
+      "id": "R-0190",
+      "source": "FP-124",
+      "destination": "FP-135",
+      "relationship_type": "collection_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Listed in the inspected collection.",
+      "references": [
+        "https://fletchergaleano.substack.com/archive",
+        "https://fletchergaleano.substack.com/p/youre-probably-misallocating-orchid"
+      ]
+    },
+    {
+      "id": "R-0191",
+      "source": "FP-124",
+      "destination": "FP-136",
+      "relationship_type": "collection_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Listed in the inspected collection.",
+      "references": [
+        "https://fletchergaleano.substack.com/archive",
+        "https://fletchergaleano.substack.com/p/i-may-have-typecast-myself"
+      ]
+    },
+    {
+      "id": "R-0192",
+      "source": "FP-081",
+      "destination": "FP-082",
+      "relationship_type": "collection_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Listed in the inspected collection.",
+      "references": [
+        "https://withaporpoise.online/stance-library/",
+        "https://withaporpoise.online/stance-library/#archivist"
+      ]
+    },
+    {
+      "id": "R-0193",
+      "source": "FP-081",
+      "destination": "FP-083",
+      "relationship_type": "collection_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Listed in the inspected collection.",
+      "references": [
+        "https://withaporpoise.online/stance-library/",
+        "https://withaporpoise.online/stance-library/#challenger"
+      ]
+    },
+    {
+      "id": "R-0194",
+      "source": "FP-081",
+      "destination": "FP-084",
+      "relationship_type": "collection_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Listed in the inspected collection.",
+      "references": [
+        "https://withaporpoise.online/stance-library/",
+        "https://withaporpoise.online/stance-library/#confidante"
+      ]
+    },
+    {
+      "id": "R-0195",
+      "source": "FP-081",
+      "destination": "FP-085",
+      "relationship_type": "collection_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Listed in the inspected collection.",
+      "references": [
+        "https://withaporpoise.online/stance-library/",
+        "https://withaporpoise.online/stance-library/#drafter"
+      ]
+    },
+    {
+      "id": "R-0196",
+      "source": "FP-081",
+      "destination": "FP-086",
+      "relationship_type": "collection_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Listed in the inspected collection.",
+      "references": [
+        "https://withaporpoise.online/stance-library/",
+        "https://withaporpoise.online/stance-library/#explorer"
+      ]
+    },
+    {
+      "id": "R-0197",
+      "source": "FP-081",
+      "destination": "FP-087",
+      "relationship_type": "collection_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Listed in the inspected collection.",
+      "references": [
+        "https://withaporpoise.online/stance-library/",
+        "https://withaporpoise.online/stance-library/#panic-room"
+      ]
+    },
+    {
+      "id": "R-0198",
+      "source": "FP-022",
+      "destination": "FP-023",
+      "relationship_type": "collection_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Listed in the inspected collection.",
+      "references": [
+        "https://fdanilogamu.github.io/fletcherlite/knowledge-architecture-stories.html",
+        "https://fdanilogamu.github.io/fletcherlite/playlist-journey.html"
+      ]
+    },
+    {
+      "id": "R-0199",
+      "source": "FP-022",
+      "destination": "FP-024",
+      "relationship_type": "collection_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Listed in the inspected collection.",
+      "references": [
+        "https://fdanilogamu.github.io/fletcherlite/knowledge-architecture-stories.html",
+        "https://fdanilogamu.github.io/fletcherlite/the-lemonade-economy.html"
+      ]
+    },
+    {
+      "id": "R-0200",
+      "source": "FP-047",
+      "destination": "FP-048",
+      "relationship_type": "collection_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Listed in the inspected collection.",
+      "references": [
+        "https://operationalentropy.com/services/focused-operational-investigations/",
+        "https://operationalentropy.com/services/focused-operational-investigations/founder-absence-simulation/"
+      ]
+    },
+    {
+      "id": "R-0201",
+      "source": "FP-047",
+      "destination": "FP-049",
+      "relationship_type": "collection_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Listed in the inspected collection.",
+      "references": [
+        "https://operationalentropy.com/services/focused-operational-investigations/",
+        "https://operationalentropy.com/services/focused-operational-investigations/institutional-memory-recovery/"
+      ]
+    },
+    {
+      "id": "R-0202",
+      "source": "FP-047",
+      "destination": "FP-050",
+      "relationship_type": "collection_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Listed in the inspected collection.",
+      "references": [
+        "https://operationalentropy.com/services/focused-operational-investigations/",
+        "https://operationalentropy.com/services/focused-operational-investigations/workflow-momentum-analysis/"
+      ]
+    },
+    {
+      "id": "R-0203",
+      "source": "FP-047",
+      "destination": "FP-051",
+      "relationship_type": "collection_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Listed in the inspected collection.",
+      "references": [
+        "https://operationalentropy.com/services/focused-operational-investigations/",
+        "https://operationalentropy.com/services/focused-operational-investigations/operational-stack-review/"
+      ]
+    },
+    {
+      "id": "R-0204",
+      "source": "FP-047",
+      "destination": "FP-052",
+      "relationship_type": "collection_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Listed in the inspected collection.",
+      "references": [
+        "https://operationalentropy.com/services/focused-operational-investigations/",
+        "https://operationalentropy.com/services/focused-operational-investigations/handoff-failure-analysis/"
+      ]
+    },
+    {
+      "id": "R-0205",
+      "source": "FP-158",
+      "destination": "FP-060",
+      "relationship_type": "collection_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Listed in the inspected collection.",
+      "references": [
+        "https://fletchergaleano.gumroad.com/",
+        "https://fletchergaleano.gumroad.com/l/ech"
+      ]
+    },
+    {
+      "id": "R-0206",
+      "source": "FP-158",
+      "destination": "FP-068",
+      "relationship_type": "collection_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Listed in the inspected collection.",
+      "references": [
+        "https://fletchergaleano.gumroad.com/",
+        "https://fletchergaleano.gumroad.com/l/lemonlesstms"
+      ]
+    },
+    {
+      "id": "R-0207",
+      "source": "FP-158",
+      "destination": "FP-075",
+      "relationship_type": "collection_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Listed in the inspected collection.",
+      "references": [
+        "https://fletchergaleano.gumroad.com/",
+        "https://fletchergaleano.gumroad.com/l/shouldiquit"
+      ]
+    },
+    {
+      "id": "R-0208",
+      "source": "FP-158",
+      "destination": "FP-076",
+      "relationship_type": "collection_includes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Listed in the inspected collection.",
+      "references": [
+        "https://fletchergaleano.gumroad.com/",
+        "https://fletchergaleano.gumroad.com/l/grocery-list-app"
+      ]
+    },
+    {
+      "id": "R-0209",
+      "source": "FP-002",
+      "destination": "FP-003",
+      "relationship_type": "workshop_object_opens",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Primary destination of the illustrated object.",
+      "references": [
+        "_data/workshop.yml",
+        "https://thestuffihave.online/",
+        "https://thestuffihave.online/site-navigation.html"
+      ]
+    },
+    {
+      "id": "R-0210",
+      "source": "FP-002",
+      "destination": "FP-063",
+      "relationship_type": "workshop_object_opens",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Primary destination of the illustrated object.",
+      "references": [
+        "_data/workshop.yml",
+        "https://thestuffihave.online/",
+        "https://lemonadeeconomy.online/"
+      ]
+    },
+    {
+      "id": "R-0211",
+      "source": "FP-002",
+      "destination": "FP-151",
+      "relationship_type": "workshop_object_opens",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Primary destination of the illustrated object.",
+      "references": [
+        "_data/workshop.yml",
+        "https://thestuffihave.online/",
+        "https://thestuffihave.online/show-and-tell/#problem-store-prototype"
+      ]
+    },
+    {
+      "id": "R-0212",
+      "source": "FP-002",
+      "destination": "FP-068",
+      "relationship_type": "workshop_object_opens",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Primary destination of the illustrated object.",
+      "references": [
+        "_data/workshop.yml",
+        "https://thestuffihave.online/",
+        "https://lemonadeeconomy.online/lemonless-tms"
+      ]
+    },
+    {
+      "id": "R-0213",
+      "source": "FP-002",
+      "destination": "FP-150",
+      "relationship_type": "workshop_object_opens",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Primary destination of the illustrated object.",
+      "references": [
+        "_data/workshop.yml",
+        "https://thestuffihave.online/",
+        "https://someonewashere.online/"
+      ]
+    },
+    {
+      "id": "R-0214",
+      "source": "FP-002",
+      "destination": "FP-079",
+      "relationship_type": "workshop_object_opens",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Primary destination of the illustrated object.",
+      "references": [
+        "_data/workshop.yml",
+        "https://thestuffihave.online/",
+        "https://withaporpoise.online/"
+      ]
+    },
+    {
+      "id": "R-0215",
+      "source": "FP-002",
+      "destination": "FP-043",
+      "relationship_type": "workshop_object_opens",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Primary destination of the illustrated object.",
+      "references": [
+        "_data/workshop.yml",
+        "https://thestuffihave.online/",
+        "https://operationalentropy.com/"
+      ]
+    },
+    {
+      "id": "R-0216",
+      "source": "FP-002",
+      "destination": "FP-060",
+      "relationship_type": "workshop_object_opens",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Primary destination of the illustrated object.",
+      "references": [
+        "_data/workshop.yml",
+        "https://thestuffihave.online/",
+        "https://operationalentropy.com/entropy-compatible-hiring/"
+      ]
+    },
+    {
+      "id": "R-0217",
+      "source": "FP-002",
+      "destination": "FP-143",
+      "relationship_type": "workshop_object_opens",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Primary destination of the illustrated object.",
+      "references": [
+        "_data/workshop.yml",
+        "https://thestuffihave.online/",
+        "https://thestuffihave.online/resident-inventor/histories/anchorpoint/"
+      ]
+    },
+    {
+      "id": "R-0218",
+      "source": "FP-002",
+      "destination": "FP-051",
+      "relationship_type": "workshop_object_opens",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Primary destination of the illustrated object.",
+      "references": [
+        "_data/workshop.yml",
+        "https://thestuffihave.online/",
+        "https://operationalentropy.com/services/focused-operational-investigations/operational-stack-review/"
+      ]
+    },
+    {
+      "id": "R-0219",
+      "source": "FP-002",
+      "destination": "FP-032",
+      "relationship_type": "workshop_object_opens",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Primary destination of the illustrated object.",
+      "references": [
+        "_data/workshop.yml",
+        "https://thestuffihave.online/",
+        "https://thestuffihave.online/0-experience/jobs-prior-to-2020/coltejer.html"
+      ]
+    },
+    {
+      "id": "R-0220",
+      "source": "FP-002",
+      "destination": "FP-074",
+      "relationship_type": "workshop_object_opens",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Primary destination of the illustrated object.",
+      "references": [
+        "_data/workshop.yml",
+        "https://thestuffihave.online/",
+        "https://lemonadeeconomy.online/lemonless-tms#invisible-load-calculator"
+      ]
+    },
+    {
+      "id": "R-0221",
+      "source": "FP-002",
+      "destination": "FP-075",
+      "relationship_type": "workshop_object_opens",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Primary destination of the illustrated object.",
+      "references": [
+        "_data/workshop.yml",
+        "https://thestuffihave.online/",
+        "https://fletchergaleano.gumroad.com/l/shouldiquit"
+      ]
+    },
+    {
+      "id": "R-0222",
+      "source": "FP-002",
+      "destination": "FP-141",
+      "relationship_type": "workshop_object_opens",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Primary destination of the illustrated object.",
+      "references": [
+        "_data/workshop.yml",
+        "https://thestuffihave.online/",
+        "https://ttitmnabyco.substack.com/p/how-do-you-prepare-a-child-for-a"
+      ]
+    },
+    {
+      "id": "R-0223",
+      "source": "FP-002",
+      "destination": "FP-145",
+      "relationship_type": "workshop_object_opens",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Primary destination of the illustrated object.",
+      "references": [
+        "_data/workshop.yml",
+        "https://thestuffihave.online/",
+        "https://thestuffihave.online/resident-inventor/histories/way-they-see-it/"
+      ]
+    },
+    {
+      "id": "R-0224",
+      "source": "FP-002",
+      "destination": "FP-037",
+      "relationship_type": "workshop_object_opens",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Primary destination of the illustrated object.",
+      "references": [
+        "_data/workshop.yml",
+        "https://thestuffihave.online/",
+        "https://thestuffihave.online/0-resources/technical-writing-samples/writing.html"
+      ]
+    },
+    {
+      "id": "R-0225",
+      "source": "FP-002",
+      "destination": "FP-102",
+      "relationship_type": "workshop_object_opens",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Primary destination of the illustrated object.",
+      "references": [
+        "_data/workshop.yml",
+        "https://thestuffihave.online/",
+        "https://thestuffihave.online/0-things-i-do-for-fun/inglesrebelde.html"
+      ]
+    },
+    {
+      "id": "R-0226",
+      "source": "FP-002",
+      "destination": "FP-077",
+      "relationship_type": "workshop_object_opens",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Primary destination of the illustrated object.",
+      "references": [
+        "_data/workshop.yml",
+        "https://thestuffihave.online/",
+        "https://thestuffihave.online/0-about/how-i-collaborate-with-ai.html"
+      ]
+    },
+    {
+      "id": "R-0227",
+      "source": "FP-002",
+      "destination": "FP-138",
+      "relationship_type": "workshop_object_opens",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Primary destination of the illustrated object.",
+      "references": [
+        "_data/workshop.yml",
+        "https://thestuffihave.online/",
+        "https://a.co/d/0e7aaz7M"
+      ]
+    },
+    {
+      "id": "R-0228",
+      "source": "FP-002",
+      "destination": "FP-137",
+      "relationship_type": "workshop_object_opens",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Primary destination of the illustrated object.",
+      "references": [
+        "_data/workshop.yml",
+        "https://thestuffihave.online/",
+        "https://www.amazon.com/Pantry-Behavior-Relax-Youre-failing-ebook/dp/B0GQQZ2J61/"
+      ]
+    },
+    {
+      "id": "R-0229",
+      "source": "FP-002",
+      "destination": "FP-110",
+      "relationship_type": "workshop_object_opens",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Primary destination of the illustrated object.",
+      "references": [
+        "_data/workshop.yml",
+        "https://thestuffihave.online/",
+        "https://thestuffihave.online/favorite-musings/"
+      ]
+    },
+    {
+      "id": "R-0230",
+      "source": "FP-002",
+      "destination": "FP-146",
+      "relationship_type": "workshop_object_opens",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Primary destination of the illustrated object.",
+      "references": [
+        "_data/workshop.yml",
+        "https://thestuffihave.online/",
+        "https://dream-machine-api-server.vercel.app/"
+      ]
+    },
+    {
+      "id": "R-0231",
+      "source": "FP-002",
+      "destination": "FP-094",
+      "relationship_type": "workshop_object_opens",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Primary destination of the illustrated object.",
+      "references": [
+        "_data/workshop.yml",
+        "https://thestuffihave.online/",
+        "https://thestuffihave.online/0-things-i-do-for-fun/spotify/spotify.html"
+      ]
+    },
+    {
+      "id": "R-0232",
+      "source": "FP-002",
+      "destination": "FP-152",
+      "relationship_type": "workshop_object_opens",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Primary destination of the illustrated object.",
+      "references": [
+        "_data/workshop.yml",
+        "https://thestuffihave.online/",
+        "https://thestuffihave.online/show-and-tell/#swipet-adoption-inquiries"
+      ]
+    },
+    {
+      "id": "R-0233",
+      "source": "FP-002",
+      "destination": "FP-144",
+      "relationship_type": "workshop_object_opens",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Primary destination of the illustrated object.",
+      "references": [
+        "_data/workshop.yml",
+        "https://thestuffihave.online/",
+        "https://thestuffihave.online/resident-inventor/histories/cyoa-video-game-graphic-novels/"
+      ]
+    },
+    {
+      "id": "R-0234",
+      "source": "FP-002",
+      "destination": "FP-031",
+      "relationship_type": "workshop_object_opens",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Primary destination of the illustrated object.",
+      "references": [
+        "_data/workshop.yml",
+        "https://thestuffihave.online/",
+        "https://thestuffihave.online/0-experience/jobs-prior-to-2020/friendcodes.html"
+      ]
+    },
+    {
+      "id": "R-0235",
+      "source": "FP-002",
+      "destination": "FP-020",
+      "relationship_type": "workshop_object_opens",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Primary destination of the illustrated object.",
+      "references": [
+        "_data/workshop.yml",
+        "https://thestuffihave.online/",
+        "https://fdanilogamu.github.io/fletcherlite/"
+      ]
+    },
+    {
+      "id": "R-0236",
+      "source": "FP-002",
+      "destination": "FP-142",
+      "relationship_type": "workshop_object_opens",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Primary destination of the illustrated object.",
+      "references": [
+        "_data/workshop.yml",
+        "https://thestuffihave.online/",
+        "https://thestuffihave.online/0-things-i-do-for-fun/prison-planet.html"
+      ]
+    },
+    {
+      "id": "R-0237",
+      "source": "FP-002",
+      "destination": "FP-147",
+      "relationship_type": "workshop_object_opens",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Primary destination of the illustrated object.",
+      "references": [
+        "_data/workshop.yml",
+        "https://thestuffihave.online/",
+        "https://inventors-lab.vercel.app/index.html"
+      ]
+    },
+    {
+      "id": "R-0238",
+      "source": "FP-003",
+      "destination": "FP-004",
+      "relationship_type": "presents",
+      "evidence_classification": "OBSERVED",
+      "explanation": "The first page offers the second as a named route or section.",
+      "references": [
+        "https://thestuffihave.online/site-navigation.html",
+        "https://thestuffihave.online/navigation/questions/",
+        "site-navigation.html",
+        "0-navigation/questions.html"
+      ]
+    },
+    {
+      "id": "R-0239",
+      "source": "FP-006",
+      "destination": "FP-007",
+      "relationship_type": "presents",
+      "evidence_classification": "OBSERVED",
+      "explanation": "The first page offers the second as a named route or section.",
+      "references": [
+        "https://thestuffihave.online/0-about/resident-inventor.html",
+        "https://thestuffihave.online/0-about/resident-inventor.html#invention-paths",
+        "0-resident-inventor/index.html"
+      ]
+    },
+    {
+      "id": "R-0240",
+      "source": "FP-001",
+      "destination": "FP-002",
+      "relationship_type": "hosts",
+      "evidence_classification": "OBSERVED",
+      "explanation": "The homepage renders the workshop gallery.",
+      "references": [
+        "https://thestuffihave.online/",
+        "index.html",
+        "_data/workshop.yml",
+        "assets/js/workshop.js",
+        "_includes/workshop/gallery.html"
+      ]
+    },
+    {
+      "id": "R-0241",
+      "source": "FP-001",
+      "destination": "FP-003",
+      "relationship_type": "links_to",
+      "evidence_classification": "OBSERVED",
+      "explanation": "A direct homepage invitation opens Site Navigation.",
+      "references": [
+        "https://thestuffihave.online/",
+        "index.html",
+        "https://thestuffihave.online/site-navigation.html",
+        "site-navigation.html"
+      ]
+    },
+    {
+      "id": "R-0242",
+      "source": "FP-001",
+      "destination": "FP-006",
+      "relationship_type": "links_to",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Resident Inventor is the linked role under Fletcher’s name.",
+      "references": [
+        "https://thestuffihave.online/",
+        "index.html",
+        "https://thestuffihave.online/0-about/resident-inventor.html",
+        "0-resident-inventor/index.html"
+      ]
+    },
+    {
+      "id": "R-0243",
+      "source": "FP-001",
+      "destination": "FP-016",
+      "relationship_type": "links_to",
+      "evidence_classification": "OBSERVED",
+      "explanation": "The professional section links to testimonials.",
+      "references": [
+        "https://thestuffihave.online/",
+        "index.html",
+        "https://thestuffihave.online/0-about/testimonials.html",
+        "0-about/testimonials.html"
+      ]
+    },
+    {
+      "id": "R-0244",
+      "source": "FP-001",
+      "destination": "FP-012",
+      "relationship_type": "routes_to",
+      "evidence_classification": "OBSERVED",
+      "explanation": "The directory groups creative, marketing and purchasing invitations.",
+      "references": [
+        "https://thestuffihave.online/navigation/directory/",
+        "0-navigation/directory.html",
+        "https://thestuffihave.online/0-about/creative-collaboration.html",
+        "0-about/creative-collaboration.html",
+        "https://thestuffihave.online/make-it-loud/",
+        "0-about/make-it-loud.html",
+        "https://thestuffihave.online/0-about/what-i-sell.html",
+        "0-about/what-i-sell.html"
+      ]
+    },
+    {
+      "id": "R-0245",
+      "source": "FP-006",
+      "destination": "FP-008",
+      "relationship_type": "links_to",
+      "evidence_classification": "OBSERVED",
+      "explanation": "The introduction points to its working voice guide.",
+      "references": [
+        "https://thestuffihave.online/0-about/resident-inventor.html",
+        "0-resident-inventor/index.html",
+        "https://thestuffihave.online/resident-inventor/brand-guidelines/",
+        "0-resident-inventor/brand-guidelines.html"
+      ]
+    },
+    {
+      "id": "R-0246",
+      "source": "FP-018",
+      "destination": "FP-001",
+      "relationship_type": "earlier_presentation",
+      "evidence_classification": "OBSERVED",
+      "explanation": "The retained FDG build and current workshop are distinct presentations of this portfolio.",
+      "references": [
+        "_site/index.html",
+        "_site/docs/intro.html",
+        "_site/testimonials.html",
+        "_site/gform.html",
+        "_config.yml",
+        "README.md"
+      ]
+    },
+    {
+      "id": "R-0247",
+      "source": "FP-001",
+      "destination": "FP-009",
+      "relationship_type": "has_design_reference",
+      "evidence_classification": "OBSERVED",
+      "explanation": "An excluded four-page reference adapts the portfolio design to print. Adoption is unknown.",
+      "references": [
+        "output/pdf/portfolio-pdf-style-guide.md",
+        "output/pdf/portfolio-pdf-style-guide.pdf",
+        "output/pdf/build_style_guide.py",
+        "_config.yml"
+      ]
+    },
+    {
+      "id": "R-0248",
+      "source": "FP-001",
+      "destination": "FP-010",
+      "relationship_type": "routes_to",
+      "evidence_classification": "OBSERVED",
+      "explanation": "The directory presents the working model as a colleague-facing explanation.",
+      "references": [
+        "https://thestuffihave.online/navigation/directory/",
+        "0-navigation/directory.html",
+        "https://thestuffihave.online/0-about/mindsystem.html",
+        "0-about/mindsystem.html"
+      ]
+    },
+    {
+      "id": "R-0249",
+      "source": "FP-010",
+      "destination": "FP-159",
+      "relationship_type": "diagram_contains",
+      "evidence_classification": "OBSERVED",
+      "explanation": "The linked diagram names these decision boundaries.",
+      "references": [
+        "https://thestuffihave.online/0-about/mindsystem.html",
+        "0-about/mindsystem.html",
+        "images/systems-oriented-mind.png",
+        "images/diagram.jpeg"
+      ]
+    },
+    {
+      "id": "R-0250",
+      "source": "FP-001",
+      "destination": "FP-014",
+      "relationship_type": "links_to",
+      "evidence_classification": "OBSERVED",
+      "explanation": "The footer carries a version link to release notes.",
+      "references": [
+        "https://thestuffihave.online/",
+        "index.html",
+        "https://thestuffihave.online/release-notes/",
+        "0-experience/release-notes.html"
+      ]
+    },
+    {
+      "id": "R-0251",
+      "source": "FP-001",
+      "destination": "FP-017",
+      "relationship_type": "lists_in_readme",
+      "evidence_classification": "OBSERVED",
+      "explanation": "The project is a README list item with no working route verified.",
+      "references": [
+        "README.md"
+      ]
+    },
+    {
+      "id": "R-0252",
+      "source": "FP-003",
+      "destination": "FP-026",
+      "relationship_type": "directory_lists",
+      "evidence_classification": "OBSERVED",
+      "explanation": "The Experience section includes Qount.",
+      "references": [
+        "https://thestuffihave.online/navigation/directory/",
+        "0-navigation/directory.html",
+        "https://thestuffihave.online/0-experience/qount.html",
+        "0-experience/qount.md"
+      ]
+    },
+    {
+      "id": "R-0253",
+      "source": "FP-003",
+      "destination": "FP-030",
+      "relationship_type": "directory_lists",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Earlier positions link to Fig Tree and the spreadsheet account.",
+      "references": [
+        "https://thestuffihave.online/navigation/directory/",
+        "0-navigation/directory.html",
+        "https://thestuffihave.online/0-experience/jobs-prior-to-2020/figtree.html",
+        "0-experience/jobs-prior-to-2020/figtree.md"
+      ]
+    },
+    {
+      "id": "R-0254",
+      "source": "FP-032",
+      "destination": "FP-035",
+      "relationship_type": "includes_study",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Separate model of staffing under different fabrics.",
+      "references": [
+        "https://thestuffihave.online/0-experience/jobs-prior-to-2020/coltejer.html#mercerizer-project",
+        "0-experience/jobs-prior-to-2020/coltejer.md"
+      ]
+    },
+    {
+      "id": "R-0255",
+      "source": "FP-032",
+      "destination": "FP-036",
+      "relationship_type": "includes_recollection",
+      "evidence_classification": "OBSERVED",
+      "explanation": "The page explicitly distinguishes a remembered project from report evidence.",
+      "references": [
+        "https://thestuffihave.online/0-experience/jobs-prior-to-2020/coltejer.html#forklift-project",
+        "0-experience/jobs-prior-to-2020/coltejer.md"
+      ]
+    },
+    {
+      "id": "R-0256",
+      "source": "FP-043",
+      "destination": "FP-044",
+      "relationship_type": "states_distinction",
+      "evidence_classification": "OBSERVED",
+      "explanation": "The history names compensatory work as a source of misleading appearances.",
+      "references": [
+        "https://thestuffihave.online/resident-inventor/histories/operational-entropy-index/",
+        "0-resident-inventor/histories/operational-entropy-index/index.html",
+        "_data/resident_inventor.json",
+        "RESIDENT-INVENTOR.md",
+        "_layouts/resident-inventor-history.html"
+      ]
+    },
+    {
+      "id": "R-0257",
+      "source": "FP-013",
+      "destination": "FP-056",
+      "relationship_type": "records_development",
+      "evidence_classification": "OBSERVED",
+      "explanation": "The dispatch describes an internal publishing and consistency system.",
+      "references": [
+        "https://thestuffihave.online/show-and-tell/#oei-identity-governance",
+        "0-show-and-tell/index.html"
+      ]
+    },
+    {
+      "id": "R-0258",
+      "source": "FP-013",
+      "destination": "FP-066",
+      "relationship_type": "records_development",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Two notes describe training and resumption features.",
+      "references": [
+        "https://thestuffihave.online/show-and-tell/#tle-guided-site-tour",
+        "0-show-and-tell/index.html",
+        "https://thestuffihave.online/show-and-tell/#tle-section-search-and-return"
+      ]
+    },
+    {
+      "id": "R-0259",
+      "source": "FP-068",
+      "destination": "FP-071",
+      "relationship_type": "contains_demo",
+      "evidence_classification": "OBSERVED",
+      "explanation": "The product page illustrates several task views.",
+      "references": [
+        "https://lemonadeeconomy.online/lemonless-tms#mood-modes"
+      ]
+    },
+    {
+      "id": "R-0260",
+      "source": "FP-077",
+      "destination": "FP-078",
+      "relationship_type": "demonstrates",
+      "evidence_classification": "OBSERVED",
+      "explanation": "The correction is a selectable action in the program.",
+      "references": [
+        "https://thestuffihave.online/0-about/how-i-collaborate-with-ai.html",
+        "0-software-and-ai/how-i-collaborate-with-ai.html",
+        "0-about/js/ai-collaboration-data.js",
+        "0-about/js/ai-collaboration.js"
+      ]
+    },
+    {
+      "id": "R-0261",
+      "source": "FP-089",
+      "destination": "FP-090",
+      "relationship_type": "explains",
+      "evidence_classification": "OBSERVED",
+      "explanation": "The guide gives examples of rules derived from recurring failures.",
+      "references": [
+        "https://withaporpoise.online/george-ecosystem/#the-george-constitution"
+      ]
+    },
+    {
+      "id": "R-0262",
+      "source": "FP-102",
+      "destination": "FP-104",
+      "relationship_type": "shares_brand",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Shared styles of instruction and branding connect the estimator despite no observed inbound anchor.",
+      "references": [
+        "https://thestuffihave.online/0-things-i-do-for-fun/inglesrebelde.html",
+        "0-teaching-and-learning/ingles-rebelde/inglesrebelde.html",
+        "https://thestuffihave.online/0-things-i-do-for-fun/ircalc.html",
+        "0-teaching-and-learning/ingles-rebelde/ircalc.html"
+      ]
+    },
+    {
+      "id": "R-0263",
+      "source": "FP-105",
+      "destination": "FP-106",
+      "relationship_type": "reports_delivery",
+      "evidence_classification": "OBSERVED",
+      "explanation": "The role account names and describes the spreadsheet course.",
+      "references": [
+        "https://thestuffihave.online/0-experience/jobs-prior-to-2020/eafit.html#excel-for-teachers",
+        "0-experience/jobs-prior-to-2020/eafit.md"
+      ]
+    },
+    {
+      "id": "R-0264",
+      "source": "FP-105",
+      "destination": "FP-107",
+      "relationship_type": "reports_delivery",
+      "evidence_classification": "OBSERVED",
+      "explanation": "The role account describes two presentations.",
+      "references": [
+        "https://thestuffihave.online/0-experience/jobs-prior-to-2020/eafit.html#rehearsal-tasks-kill-the-comfort-zone",
+        "0-experience/jobs-prior-to-2020/eafit.md"
+      ]
+    },
+    {
+      "id": "R-0265",
+      "source": "FP-147",
+      "destination": "FP-148",
+      "relationship_type": "links_to",
+      "evidence_classification": "OBSERVED",
+      "explanation": "The Lab presents the idea board beside its generator.",
+      "references": [
+        "https://inventors-lab.vercel.app/index.html",
+        "https://inventors-lab.vercel.app/workbench.html"
+      ]
+    },
+    {
+      "id": "R-0266",
+      "source": "FP-148",
+      "destination": "FP-149",
+      "relationship_type": "includes_example",
+      "evidence_classification": "OBSERVED",
+      "explanation": "The live board contains the same named legend as the invention history.",
+      "references": [
+        "https://inventors-lab.vercel.app/workbench.html",
+        "https://thestuffihave.online/resident-inventor/histories/inventors-lab/",
+        "0-resident-inventor/histories/inventors-lab/index.html"
+      ]
+    },
+    {
+      "id": "R-0267",
+      "source": "FP-094",
+      "destination": "FP-156",
+      "relationship_type": "proposes",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Two invitations have no journey path and carry Coming Soon labels.",
+      "references": [
+        "https://thestuffihave.online/0-things-i-do-for-fun/spotify/spotify.html",
+        "0-music-and-mischief/spotify/spotify.html",
+        "_data/playlists.json",
+        "_data/playlist_headers.json",
+        "_data/playlist_journeys.json",
+        "_includes/playlist/module.html",
+        "assets/js/playlist-title-search.js"
+      ]
+    },
+    {
+      "id": "R-0268",
+      "source": "FP-020",
+      "destination": "FP-022",
+      "relationship_type": "links_to",
+      "evidence_classification": "OBSERVED",
+      "explanation": "The navigation label I Make Other Stuff opens the two-story index.",
+      "references": [
+        "https://fdanilogamu.github.io/fletcherlite/",
+        "https://fdanilogamu.github.io/fletcherlite/knowledge-architecture-stories.html"
+      ]
+    },
+    {
+      "id": "R-0269",
+      "source": "FP-013",
+      "destination": "FP-152",
+      "relationship_type": "records_development",
+      "evidence_classification": "OBSERVED",
+      "explanation": "Dispatches trace the pet app’s evolution.",
+      "references": [
+        "https://thestuffihave.online/show-and-tell/#swipet-product-identity",
+        "0-show-and-tell/index.html",
+        "https://thestuffihave.online/show-and-tell/#swipet-adoption-inquiries"
+      ]
+    },
+    {
+      "id": "R-0270",
+      "source": "FP-013",
+      "destination": "FP-151",
+      "relationship_type": "records_development",
+      "evidence_classification": "OBSERVED",
+      "explanation": "An update describes the mall without a live marketplace link.",
+      "references": [
+        "https://thestuffihave.online/show-and-tell/#problem-store-prototype",
+        "0-show-and-tell/index.html"
+      ]
+    },
+    {
+      "id": "R-0271",
+      "source": "FP-013",
+      "destination": "FP-150",
+      "relationship_type": "records_development",
+      "evidence_classification": "OBSERVED",
+      "explanation": "The first interpretation without a diary entry is described in the feed.",
+      "references": [
+        "https://thestuffihave.online/show-and-tell/#someone-was-here",
+        "0-show-and-tell/index.html"
+      ]
+    },
+    {
+      "id": "R-0272",
+      "source": "FP-001",
+      "destination": "FP-020",
+      "relationship_type": "links_to",
+      "evidence_classification": "OBSERVED",
+      "explanation": "A professional homepage link leads to the shorter site.",
+      "references": [
+        "https://thestuffihave.online/",
+        "index.html",
+        "https://fdanilogamu.github.io/fletcherlite/"
+      ]
+    }
+  ]
+}

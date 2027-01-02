@@ -4,11 +4,14 @@ title: TL;DR
 permalink: /0-about/ideas.html
 ---
 
+{% assign routes = site.data.destinations %}
+{% capture ai_collaboration_url %}{% include navigation/url.html ref="ai-collaboration" %}{% endcapture %}
+{% capture histories_url %}{% include navigation/url.html ref="histories" %}{% endcapture %}
 <article class="tldr-page">
   <header class="tldr-header">
     <h1>TL;DR</h1>
     <p>I’m Fletcher Galeano, a resident inventor based in Medellín, Colombia.</p>
-    <p>I notice and retain material across domains, connect pieces when something in the contact matters, shape that recognition into a useful form, and test it in reality. That’s what I mean by <a href="/0-about/resident-inventor.html">Resident Inventor</a>.</p>
+    <p>I notice and retain material across domains, connect pieces when something in the contact matters, shape that recognition into a useful form, and test it in reality. That’s what I mean by <a href="{{ routes.inventor.url | relative_url }}">Resident Inventor</a>.</p>
   </header>
 
   <section>
@@ -18,27 +21,33 @@ permalink: /0-about/ideas.html
       <img src="/images/resident-inventor-projects.png" alt="A coat lined with illuminated bottles representing Fletcher’s resident inventor projects and experiments" loading="lazy" decoding="async">
       <figcaption>Image generated with ChatGPT</figcaption>
     </figure>
-    <p>I’m usually most useful when something important is happening inconsistently, information is difficult to find, ownership is unclear, or leadership has become the default answer to everything.</p>
+    <p>I’m interested in problems that persist despite intelligent people making perfectly reasonable efforts to solve them. Sometimes the interesting part is figuring out what’s getting in the way. Other times it’s discovering that the conditions under which we’re expecting something to work were never very compatible with the people expected to make it work.</p>
   </section>
 
   <section>
-    <h2>Current Focus</h2>
-    <p>One deep vertical is the Operational Entropy Index, which examines how organizations accumulate friction as information gets lost, workflows degrade, ownership becomes unclear, and temporary workarounds become permanent infrastructure.</p>
-    <p>I also collaborate with AI for retrieval, computation, mixing, challenge, drafting, modeling, specification, and implementation. Its contribution can be substantial; judgment about meaning and authorship stays with me.</p>
+    <h2>What I’m Up To These Days</h2>
+    <p>Professionally, I’m interested in <a href="{{ routes.stories.url }}">knowledge architecture</a>, including how we organize, preserve and retrieve knowledge for use by people and AI systems. I’ve also been documenting some of the <a href="{{ site.porpoise_url | escape }}/">ways in which I collaborate with AI</a>, and making those methods available for other people to experiment with.</p>
+    <p>AI’s contribution to my work can include retrieval, computation, mixing, challenge, drafting, modeling, specification and implementation. Its contribution can be substantial. Judgment about meaning and authorship stays with me.</p>
+    <p>A huge part of my independent work lately has involved executive dysfunction. I created <a href="{{ routes.lemonade.url }}">The Lemonade Economy</a>, a practical reference for people experiencing it and the people who support them, and <a href="{{ routes.lemonless.url }}">LemonlessTMS</a>, a desktop task manager that accommodates fluctuations in energy, attention and capacity.</p>
+    <p>I’m currently working on bringing LemonlessTMS to market, which means I’m getting considerably more acquainted with the part of being an inventor that comes after inventing something.</p>
+    <p>Meanwhile, I continue to make <a href="{{ histories_url | relative_url }}">other things</a>. Some of them have commercial ambitions, some are experiments, and some exist because I thought it’d be really cool if they did.</p>
   </section>
 
   <section>
     <h2>Start Based on What You Need</h2>
     <ul class="tldr-links">
-      <li><strong>Understanding the umbrella:</strong> <a href="/0-about/resident-inventor.html">Resident Inventor</a></li>
-      <li><strong>Seeing how AI enters the work:</strong> <a href="/0-about/how-i-collaborate-with-ai.html">How I Collaborate With AI</a></li>
-      <li><strong>Working with me day to day:</strong> <a href="/0-about/mindsystem.html">What It’s Like to Work With Me</a></li>
-      <li><strong>Reviewing my professional history:</strong> <a href="/0-resources/Fletcher_Galeano_Knowledge_Leader.pdf">Professional Background</a></li>
-      <li><strong>Seeing what others have said:</strong> <a href="/0-about/testimonials.html">Testimonials</a></li>
-      <li><strong>Exploring my operations framework:</strong> <a href="https://operationalentropy.com">Operational Entropy Index</a></li>
-      <li><strong>Understanding my recent transition:</strong> <a href="/0-about/job-search-timeline.html">My Recent Job Search</a></li>
+      <li><strong>Understanding what I do:</strong> <a href="{{ routes.inventor.url | relative_url }}">Resident Inventor</a></li>
+      <li><strong>Figuring out whether you need me:</strong> <a href="{{ routes.professional-questions.url | relative_url }}">The questions you may be asking if you need me</a></li>
+      <li><strong>Exploring my knowledge architecture work:</strong> <a href="{{ routes.stories.url }}">Knowledge Architecture Stories</a></li>
+      <li><strong>Seeing how I collaborate with AI:</strong> <a href="{{ ai_collaboration_url | relative_url }}">How I Collaborate With AI</a></li>
+      <li><strong>Exploring my work on executive dysfunction:</strong> <a href="{{ routes.lemonade.url }}">The Lemonade Economy</a></li>
+      <li><strong>Finding something I’ve made that you can buy:</strong> <a href="{{ routes.products.url | relative_url }}">What I Sell</a></li>
+      <li><strong>Exploring my operational research:</strong> <a href="{{ routes.oei.url }}">Operational Entropy</a></li>
+      <li><strong>Working with me day to day:</strong> <a href="{{ routes.work-style.url | relative_url }}">What It’s Like to Work With Me</a></li>
+      <li><strong>Reviewing my professional history:</strong> <a href="{{ routes.resume.url | relative_url }}">Professional Background</a></li>
+      <li><strong>Seeing what others have said:</strong> <a href="{{ routes.testimonials.url | relative_url }}">Testimonials</a></li>
+      <li><strong>Looking around independently:</strong> <a href="{{ routes.navigation.url | relative_url }}">Site Navigation</a></li>
     </ul>
-    <p>Want to explore more? <a href="{{ '/site-navigation.html' | relative_url }}">Visit Site Navigation.</a></p>
   </section>
   <div class="rabbit-hole-entry"><button type="button" data-rabbit-hole aria-label="Enter the Rabbit Hole" title="Enter the Rabbit Hole"><span aria-hidden="true">🐇</span></button></div>
 </article>
